@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated_at": "2026-11-12",
-  "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。",
+  "updated_at": "2026-12-01",
+  "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。 2026-12-01 补录 BIS 远程算力规则、黄仁勋复任及 Fleet Intelligence 合规计划；新增来源快照待归档。",
   "sources": [
     {
       "ref": "[^1]",
@@ -35,6 +35,55 @@
       "ref": "[^5]",
       "url": "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board",
       "title": "NVIDIA independent board statement, Nov 10",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+      "title": "BIS, Addressing Remote Access to Advanced Semiconductors, 91 FR 74970, 2026-11-19",
+      "snapshot": null,
+      "status": "official_rule_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director, 2026-11-23",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs, 2026-11-30",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://blogs.nvidia.com/blog/optional-data-center-fleet-management-software/",
+      "title": "NVIDIA, Opt-In NVIDIA Software Enables Data Center Fleet Management, 2025-12-10",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://developer.nvidia.com/blog/introducing-nvidia-fleet-intelligence-for-real-time-gpu-fleet-visibility-and-optimization/",
+      "title": "NVIDIA Technical Blog, Introducing NVIDIA Fleet Intelligence for Real-Time GPU Fleet Visibility and Optimization, 2026-05-11",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "title": "Reuters, Nvidia puts new compliance chief under CEO Huang, raising governance concerns, 2026-11-30",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware/",
+      "title": "NVIDIA, No Backdoors. No Kill Switches. No Spyware., 2025-08-05",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
     }
