@@ -86,6 +86,34 @@
       "title": "NVIDIA, No Backdoors. No Kill Switches. No Spyware., 2025-08-05",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "AMD Q3 2026 financial results, November 3",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "AMD completes acquisition of World Labs, November 16",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "AMD completes acquisition of Taalas, November 17",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "AMD 10-Q, filed November 4, 2026",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+      "snapshot": null,
+      "status": "regulatory_filing_reviewed_snapshot_pending"
     }
   ]
 }
