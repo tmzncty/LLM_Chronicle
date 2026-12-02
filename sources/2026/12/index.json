@@ -1,0 +1,75 @@
+{
+  "month": "2026-12",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "GTC Washington DC 2026 press kit",
+      "url": "https://nvidianews.nvidia.com/online-press-kit/gtc-dc-2026-news",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Ian Buck GTC keynote, 2026-12-01",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference, 2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer, 2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "NVIDIA and Partners Expand US Manufacturing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Reuters: Huang's prepared statement ahead of congressional testimony",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Reuters: Nvidia debuts space supercomputer amid lawmakers' scrutiny",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "StorageReview: GTC DC technical announcements",
+      "url": "https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    }
+  ]
+}
