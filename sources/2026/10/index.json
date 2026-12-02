@@ -1,0 +1,33 @@
+{
+  "month": "2026-10",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale, October 12",
+      "url": "https://newsroom.amd.com/news/open-rack-blueprint-scale-agentic-ai/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Intel Accelerates Open Infrastructure for the Agentic AI Era",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-accelerates-open-infrastructure-agentic-ai-era.html",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Data Center Dynamics: AMD Helion CPU-only rack, October 12",
+      "url": "https://www.datacenterdynamics.com/en/news/amd-unveils-cpu-only-helion-rack-to-support-agentic-ai-workloads/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Tom's Hardware: Intel GPU D-series",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intels-crescent-island-ai-accelerator-officially-powers-new-gpu-d-series-products-chip-delivers-1-3-peak-pflops-of-fp8-compute-and-1-5-tb-s-of-memory-bandwidth",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    }
+  ]
+}
