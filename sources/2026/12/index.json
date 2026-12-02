@@ -70,6 +70,55 @@
       "url": "https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell",
       "snapshot": null,
       "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "House Foreign Affairs Committee, MEDIA ADVISORY: Jensen Huang To Appear Before House Foreign Affairs and Select Committee on CCP, 2026-11-30",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "The Guardian, Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy, updated 2026-12-02 01:35 GMT",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Associated Press, Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy, 2026-12-01",
+      "url": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "House Foreign Affairs Committee, Chairmen Mast, Moolenaar, and Crawford Send Second Request to Jensen Huang and NVIDIA, 2026-11-12",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-send-second-request-to-jensen-huang-and-nvidia-to-brief-congress-on-the-chinese-intelligence-asset",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "House Foreign Affairs Committee, news index: MEDIA ADVISORY: NVIDIA General Counsel Tim Teter To Appear Before House Foreign Affairs and Select Committee on CCP, 2026-11-30",
+      "url": "https://foreignaffairs.house.gov/news",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Senate Banking Committee, Protecting America’s AI Advantage: Oversight of U.S. Export Controls, scheduled 2026-12-03",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs, 2026-11-30",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ]
 }
