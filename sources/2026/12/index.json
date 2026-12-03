@@ -119,6 +119,76 @@
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Tan et al., Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332",
+      "snapshot": null,
+      "status": "primary_research_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Tan et al., Lumine 2, full paper",
+      "url": "https://arxiv.org/html/2612.02332v1",
+      "snapshot": null,
+      "status": "primary_research_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems, 2026-12-02",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities, 2026-12-02",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Filippo Valsorda, What to Make of the NSA Advisory, 2026-12-02",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "snapshot": null,
+      "status": "expert_interpretation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Reuters, NSA says recent discoveries by AI firms pose significant threat to encryption, 2026-12-02",
+      "url": "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Cloudflare, Post-quantum cryptography is still safe, 2026-12-01",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "snapshot": null,
+      "status": "industry_technical_analysis_snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "title": "OpenSSH, Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "snapshot": null,
+      "status": "official_technical_documentation_snapshot_pending"
+    },
+    {
+      "ref": "[^26]",
+      "title": "RFC 10042, Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH",
+      "url": "https://www.rfc-editor.org/rfc/rfc10042.html",
+      "snapshot": null,
+      "status": "standard_documentation_snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "title": "NSA, Immediate Actions to Push Toward Post-Quantum, linked from press release",
+      "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+      "snapshot": null,
+      "status": "official_link_identified_pdf_access_failed_snapshot_pending"
     }
   ]
 }
