@@ -189,6 +189,34 @@
       "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
       "snapshot": null,
       "status": "official_link_identified_pdf_access_failed_snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Reuters, US tech companies tell organizations to migrate to advanced encryption 'as soon as possible', 2026-12-03 05:28 UTC",
+      "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+      "status": "independent_reporting_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^29]",
+      "title": "Reuters, Anthropic, others support US post-quantum encryption guidance, 2026-12-03 04:07 UTC",
+      "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
+      "status": "independent_reporting_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^30]",
+      "title": "Australian Signals Directorate, AI and the future of cryptography",
+      "url": "https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography",
+      "status": "official_source_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^31]",
+      "title": "UK NCSC, NCSC statement on recent post-quantum cryptography research, 2026-12-01",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "status": "official_source_reviewed_snapshot_pending",
+      "snapshot": null
     }
   ]
 }
