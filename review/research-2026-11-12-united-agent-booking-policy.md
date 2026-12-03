@@ -4,15 +4,17 @@
 
 ## 事件及可核事实
 
-- **2026-11-11**，United Airlines 宣布限制**未经其许可**的第三方个人 AI Agent/assistant 通过 United 网站、App，以及旅行社/聚合商等间接渠道执行订票与相关操作；公司表示正在更新 booking、ticketing、distribution 规则。不是“禁止所有 AI 研究航班”，也不是“所有旅行代理都被禁止”。
-- 当事方声明经 PhocusWire、Reuters、AirlineGeeks 直接引述：账户凭据共享可能泄露个人/支付信息；Agent 可能引发非预期购买、账户变更、MileagePlus 里程使用；自动办理值机可能绕过旅客对危险品等事项的法定确认。**这是公司提出的风险理由，不等于已有大规模真实事故证据**。
+- **2026-11-11**，United Airlines 宣布限制**未经其许可**的第三方个人 AI Agent/assistant 通过 United 网站、App，以及旅行社/聚合商等间接渠道执行订票与相关操作；公司表示正在更新 booking、ticketing、distribution 规则。官方公告不等于禁止所有 AI 用途或所有人类旅行代理；也不能仅据这份公告推定未经许可的 Agent 可以在 United 渠道模拟只读搜索。
+- United 官方声明并经 PhocusWire、AirlineGeeks 报道核对：账户凭据共享可能泄露个人/支付信息；Agent 可能引发非预期购买、账户变更、MileagePlus 里程使用；自动办理值机可能绕过旅客对危险品等事项的法定确认。**这是公司提出的风险理由，不等于已有大规模真实事故证据**。
 - PhocusWire 报道 United Digital Trust Center 对规则作进一步说明：旅行社或预订平台若使用第三方 AI Agent，需要 United 许可；浏览器扩展和自动化浏览器也可能被覆盖；**旅客授权 Agent ≠ 航司授权 Agent**。公司表示此前由 Agent 完成的预订不会仅因 11 月 11 日新限制而取消，但建议核对出票状态。
 - 有二手报道称合同条款赋予取消 AI Agent 处理订单的权利；**具体条款版本、例外、执行与既有订单保护之间的关系仍应通过 United 当日正式合同文本及网页快照复核**，不可据此宣称所有订单已被自动取消。
 - **政策公布/文本变更**已有当事方声明和多家独立报道交叉核验；**真实封禁技术实施率、检测准确率、各渠道是否同步生效**尚无独立大规模复现。
 
 ## 一手与独立证据
 
-1. **A-（当事方原话，经多家独立媒体引述）**：PhocusWire, Abby Crotty, *United blocks third-party AI agents from app, website*, **2026-11-11**, https://www.phocuswire.com/news/technology/united-blocks-third-party-ai-agents-from-app-website 。直接引述 United 声明与 Digital Trust Center 的说明。待补 United 原站政策的定版 URL / 网页快照。
+**A（当事方公开公告）**：United Airlines, [United Restricts Access for Third-Party AI Agents](https://united.mediaroom.com/news-releases?item=125496), 2026-11-11。可核对限制的公布日期、直接与间接渠道及公司说明；公告不是运输合同定本，也不证明实际拦截率。
+
+1. **A-（当事方原话，经多家独立媒体引述）**：PhocusWire, Abby Crotty, *United blocks third-party AI agents from app, website*, **2026-11-11**, https://www.phocuswire.com/news/technology/united-blocks-third-party-ai-agents-from-app-website 。直接引述 United 声明与 Digital Trust Center 的说明。[United Digital Trust Center 页面](https://www.united.com/en/us/fly/help-center/digital-trust-center/artificial-intelligence/third-party-ai-agents.html)已定位；该页当日版本和合同条款快照仍待补。
 2. **B（独立通讯社）**：Reuters, *United Airlines moves to block AI agents from its platform over security concerns*, **2026-11-11**, https://www.reuters.com/legal/litigation/united-airlines-moves-block-ai-agents-its-platform-over-security-concerns-2026-11-11/ 。
 3. **B（垂直媒体交叉核验）**：AirlineGeeks, Zach Vasile, *United Bans AI Agents From Booking Flights For Customers*, **2026-11-11**, https://airlinegeeks.com/2026/11/11/united-bans-ai-agents-from-booking-flights-for-customers/ 。
 4. **B（同日产品影响报道）**：The Verge, *United won't let your AI agent book your flight*, https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents 。
