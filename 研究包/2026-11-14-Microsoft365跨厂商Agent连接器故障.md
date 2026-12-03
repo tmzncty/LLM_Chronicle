@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | Microsoft 365 大范围中断，波及 Outlook、Teams、Copilot | Microsoft 官方状态声明（由多家媒体转述），AP、Reuters、Guardian | **官方确认 + 多家独立媒体**；不能由故障报告数推出精确受影响用户数 |
 | 11 月 14 日 Microsoft 宣布恢复剩余客户和区域 | 官方 @MSFT365Status 11 月 14 日恢复声明、AP/Guardian | **官方宣布恢复**，非所有业务队列逐项核验 |
-| OpenAI、Anthropic Microsoft 365 连接器出现连带故障 | 两厂商状态事件，经第三方追踪核对 | **厂商事故记录**；不能推出模型 API 核心推理服务同时宕机 |
+| OpenAI、Anthropic Microsoft 365 连接器出现连带故障 | 两厂商各自的官方状态事件（见下方第 5 项） | **厂商事故记录**；不能推出模型 API 核心推理服务同时宕机 |
 | 故障起因是网络容量升级遗留问题在网络变更后暴露；非 AI Agent / 网络攻击 | Microsoft 11 月 13 日公开解释，Guardian/AP 引述 | **厂商初步根因声明**；最终 RCA 待补 |
 | 公共服务、医疗、法院等实际业务受影响 | AP、Guardian 独立报道 | **多地报道**；不同组织损失与恢复程度未统一核验 |
 
@@ -25,7 +25,7 @@
 2. Associated Press, 2026-11-14, “Microsoft says services fully restored after hourslong global outage”: https://apnews.com/article/ca395c0f1e51af784b6d70afb6554f6a
 3. Reuters, 2026-11-14, Microsoft consumer services recovery and enterprise backlog: https://www.reuters.com/technology/microsoft-says-consumer-products-services-recovered-still-monitoring-enterprise-2026-11-14/
 4. The Guardian, 2026-11-14, full-restoration announcement, service impact and company explanation: https://www.theguardian.com/technology/2026/nov/14/microsoft-says-services-fully-restored-after-global-outage
-5. OpenAI、Anthropic 状态事件的跨厂商核对（**二手聚合，非一手替代**）：https://www.oktsec.com/radar/microsoft-365-outage-ai-connectors-november-2026
+5. [OpenAI Status：Microsoft 365 connector](https://status.openai.com/incidents/9gn0ywf2)；[Claude Status：Microsoft 365 connector](https://status.claude.com/incidents/sqn3fg1l96dl)。两条均为厂商事故原文；Claude 明载影响区间与 11 月 13 日 21:49 UTC 结案时间。
 6. Microsoft Learn 社区关于 EX1550543 的讨论（**社区支持/转述，不能替代事故原文**）：https://learn.microsoft.com/en-us/answers/a/13044588
 
 ## 最近 30 天的产品竞争与 Agent 意义
@@ -43,6 +43,6 @@
 - **编年/2026/11.md**：在 11 月 12—14 日加入简洁跨厂商 outage 条目，保留官方恢复与最终 RCA 区分；目前文件主要为 NVIDIA 领导权交接，**不覆盖、不重写**。
 - **志/AI Agent 生态.md** 与 **志/Agent记忆状态与可恢复性.md**：作为上游工具依赖、幂等重试、side-effect reconciliation 的具体案例；不得用本次单一事故证明普遍故障率。
 - **表/Agent发展大事表.md** 或 **表/大事年表.md**：加入 Microsoft 365 → Copilot/ChatGPT/Claude connector 的跨厂商依赖故障索引。
-- **后续**：取得 Microsoft 官方 MO1550821 完整事故报告、OpenAI/Anthropic 事故原始链接及各自精确关闭时间，核验 connector 成功率/失败模式；有证据再提升因果与可靠性结论。
+- **后续**：取得 Microsoft 官方 MO1550821 完整事故报告，进一步核对各产品恢复时间，核验 connector 成功率/失败模式；有证据再提升因果与可靠性结论。
 
 **判定**：值得留档的重大基础设施与 Agent 连接器故障；本轮是对 11 月 14 日正式恢复节点的增量记录，而不是误写成 11 月 15 日新发生的 outage。
