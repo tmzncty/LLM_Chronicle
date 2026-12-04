@@ -217,6 +217,41 @@
       "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "status": "official_source_reviewed_snapshot_pending",
       "snapshot": null
+    },
+    {
+      "ref": "[^32]",
+      "title": "Ron Diamant, AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted, 2026-12-03",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Amazon, Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained, 2026-12-01",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^34]",
+      "title": "SemiAnalysis, The Everything Store Now Sells Annapurna Silicon, 2026-12-04",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "snapshot": null,
+      "status": "industry_technical_analysis_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Amazon, Q3 Earnings: Andy Jassy on why demand for Amazon’s custom chips keeps growing, 2026-10-30",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings?trk=article-ssr-frontend-pulse_little-text-block",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Reuters, Amazon unveils new open-weight AI model, faster chip at annual conference, 2026-12-01",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
     }
   ]
 }
