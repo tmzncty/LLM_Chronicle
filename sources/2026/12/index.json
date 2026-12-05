@@ -288,6 +288,14 @@
       "url": "https://www.teapawt.net/julien_c/status/2128827800442597607",
       "snapshot": null,
       "status": "third_party_mirror_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^42]",
+      "title": "2026-12-05 MI308X ROCm training optimization, anonymized community self-report and user-supplied screenshots",
+      "url": null,
+      "snapshot": null,
+      "local_note": "2026-12-05-rocm-agent-community-note.md",
+      "status": "nonpublic_single_community_self_report_screenshots_not_independently_verified"
     }
   ]
 }
