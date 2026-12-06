@@ -296,6 +296,55 @@
       "snapshot": null,
       "local_note": "2026-12-05-rocm-agent-community-note.md",
       "status": "nonpublic_single_community_self_report_screenshots_not_independently_verified"
+    },
+    {
+      "ref": "[^43]",
+      "title": "迈信林，采购合同之补充协议的进展暨合同解除的公告（2026-049），2026-12-02",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80711326&gather=1&id=12736362",
+      "snapshot": null,
+      "status": "official_disclosure_republished_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^44]",
+      "title": "行云科技，日常经营合同解除及相关风险提示公告（2026-157），2026-12-01",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80172267&gather=1&id=12736361",
+      "snapshot": null,
+      "status": "official_disclosure_republished_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^45]",
+      "title": "GPU Jack，2026-12-02 19:26 UTC 发帖，公开镜像",
+      "url": "https://www.xitter.cf/gpujack/status/2128209301575516313",
+      "snapshot": null,
+      "status": "interested_party_self_report_mirror_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^46]",
+      "title": "云头条，B300、GB300 遭遇大量撤单，2026-12-03",
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkawmkc0255266.shtml",
+      "snapshot": null,
+      "status": "secondary_reporting_same_source_snapshot_pending"
+    },
+    {
+      "ref": "[^47]",
+      "title": "Blade AI，2026-11-27 两则撤单货源公告",
+      "url": "https://blade-ai.co.uk/news/",
+      "snapshot": null,
+      "status": "independent_seller_self_report_snapshot_pending"
+    },
+    {
+      "ref": "[^48]",
+      "title": "GPU Mart，美国买家求购350+台八卡B300节点",
+      "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-nvidia-hgx-b300-8x-gpu-server-various-us-buyer-looking-for-350-nodes-xnic2ifbk3",
+      "snapshot": null,
+      "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
+    },
+    {
+      "ref": "[^49]",
+      "title": "GPU Mart，美国买家求购64台现货B300节点，2026-10-02更新",
+      "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-b300-servers-64-nodes-us-based-6etexypfy5",
+      "snapshot": null,
+      "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
     }
   ]
 }
