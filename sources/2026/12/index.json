@@ -345,6 +345,41 @@
       "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-b300-servers-64-nodes-us-based-6etexypfy5",
       "snapshot": null,
       "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
+    },
+    {
+      "ref": "[^55]",
+      "title": "MiniMax-AI MFlashKV official repository",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^56]",
+      "title": "MiniMax M4 official research introduction",
+      "url": "https://www.minimax.io/blog/m4",
+      "snapshot": null,
+      "status": "official_source_identified_snapshot_pending"
+    },
+    {
+      "ref": "[^57]",
+      "title": "科技区角，MFlashKV 开源报道，2026-12-07",
+      "url": "https://m.x-techcon.com/article/215584.html",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^58]",
+      "title": "區塊鏈周刊，MFlashKV 厂商指标转述，2026-12-07",
+      "url": "https://chainweeks.com/news/183862.html",
+      "snapshot": null,
+      "status": "vendor_metrics_relayed_not_independently_reproduced_snapshot_pending"
+    },
+    {
+      "ref": "[^59]",
+      "title": "MFlashKV paper, pinned revision 3abc20c",
+      "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
+      "snapshot": null,
+      "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
     }
   ]
 }
