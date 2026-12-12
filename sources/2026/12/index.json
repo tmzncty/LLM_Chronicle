@@ -217,6 +217,169 @@
       "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "status": "official_source_reviewed_snapshot_pending",
       "snapshot": null
+    },
+    {
+      "ref": "[^32]",
+      "title": "Ron Diamant, AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted, 2026-12-03",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Amazon, Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained, 2026-12-01",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^34]",
+      "title": "SemiAnalysis, The Everything Store Now Sells Annapurna Silicon, 2026-12-04",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "snapshot": null,
+      "status": "industry_technical_analysis_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Amazon, Q3 Earnings: Andy Jassy on why demand for Amazon’s custom chips keeps growing, 2026-10-30",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings?trk=article-ssr-frontend-pulse_little-text-block",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Reuters, Amazon unveils new open-weight AI model, faster chip at annual conference, 2026-12-01",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^37]",
+      "title": "Hugging Face, Welcome Qwen 4: Cutting-edge intelligence on-device, 2026-12-04",
+      "url": "https://huggingface.co/blog/qwen4",
+      "snapshot": null,
+      "status": "official_platform_technical_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^38]",
+      "title": "Qwen Team, Qwen4-35B-A3B model card",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "snapshot": null,
+      "status": "official_model_card_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^39]",
+      "title": "Qwen Team, Qwen4 official repository, release log 2026-12-04",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "snapshot": null,
+      "status": "official_release_log_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^40]",
+      "title": "Julien Chaumond, X post, 2026-12-04 12:24 UTC; user-supplied dashboard screenshot",
+      "url": "https://x.com/julien_c/status/2128827800442597607",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "post_text_and_timestamp_mirror_verified_dashboard_user_supplied_screenshot_not_independently_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^41]",
+      "title": "Teapawt mirror of Julien Chaumond post, 2026-12-04 12:24 UTC",
+      "url": "https://www.teapawt.net/julien_c/status/2128827800442597607",
+      "snapshot": null,
+      "status": "third_party_mirror_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^42]",
+      "title": "2026-12-05 MI308X ROCm training optimization, anonymized community self-report and user-supplied screenshots",
+      "url": null,
+      "snapshot": null,
+      "local_note": "2026-12-05-rocm-agent-community-note.md",
+      "status": "nonpublic_single_community_self_report_screenshots_not_independently_verified"
+    },
+    {
+      "ref": "[^43]",
+      "title": "迈信林，采购合同之补充协议的进展暨合同解除的公告（2026-049），2026-12-02",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80711326&gather=1&id=12736362",
+      "snapshot": null,
+      "status": "official_disclosure_republished_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^44]",
+      "title": "行云科技，日常经营合同解除及相关风险提示公告（2026-157），2026-12-01",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80172267&gather=1&id=12736361",
+      "snapshot": null,
+      "status": "official_disclosure_republished_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^45]",
+      "title": "GPU Jack，2026-12-02 19:26 UTC 发帖，公开镜像",
+      "url": "https://www.xitter.cf/gpujack/status/2128209301575516313",
+      "snapshot": null,
+      "status": "interested_party_self_report_mirror_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^46]",
+      "title": "云头条，B300、GB300 遭遇大量撤单，2026-12-03",
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkawmkc0255266.shtml",
+      "snapshot": null,
+      "status": "secondary_reporting_same_source_snapshot_pending"
+    },
+    {
+      "ref": "[^47]",
+      "title": "Blade AI，2026-11-27 两则撤单货源公告",
+      "url": "https://blade-ai.co.uk/news/",
+      "snapshot": null,
+      "status": "independent_seller_self_report_snapshot_pending"
+    },
+    {
+      "ref": "[^48]",
+      "title": "GPU Mart，美国买家求购350+台八卡B300节点",
+      "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-nvidia-hgx-b300-8x-gpu-server-various-us-buyer-looking-for-350-nodes-xnic2ifbk3",
+      "snapshot": null,
+      "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
+    },
+    {
+      "ref": "[^49]",
+      "title": "GPU Mart，美国买家求购64台现货B300节点，2026-10-02更新",
+      "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-b300-servers-64-nodes-us-based-6etexypfy5",
+      "snapshot": null,
+      "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
+    },
+    {
+      "ref": "[^55]",
+      "title": "MiniMax-AI MFlashKV official repository",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^56]",
+      "title": "MiniMax M4 official research introduction",
+      "url": "https://www.minimax.io/blog/m4",
+      "snapshot": null,
+      "status": "official_source_identified_snapshot_pending"
+    },
+    {
+      "ref": "[^57]",
+      "title": "科技区角，MFlashKV 开源报道，2026-12-07",
+      "url": "https://m.x-techcon.com/article/215584.html",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^58]",
+      "title": "區塊鏈周刊，MFlashKV 厂商指标转述，2026-12-07",
+      "url": "https://chainweeks.com/news/183862.html",
+      "snapshot": null,
+      "status": "vendor_metrics_relayed_not_independently_reproduced_snapshot_pending"
+    },
+    {
+      "ref": "[^59]",
+      "title": "MFlashKV paper, pinned revision 3abc20c",
+      "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
+      "snapshot": null,
+      "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
     }
   ]
 }
