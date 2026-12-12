@@ -328,6 +328,16 @@ Agent 一项任务可能调用模型几十次甚至几千次，还包括：
 
 ---
 
+### 2026年12月补论：Harness 的两面性
+
+Freehand 的研究提供了一个反例：在作者的11组前沿模型比较中，减少预设策略提高了成绩；而在 Terminal-Bench 4 的三组较低能力模型对照中，原厂框架仍占优势。详见[《编年·2026年12月》](../编年/2026/12.md)。[^14]
+
+编纂者于12月10日指出，这一变化须从两面看。应区分策略性约束与制度性边界：前者指导模型怎样规划、执行和管理上下文，可能随能力提升而减少；后者决定授权范围、资源上限、隔离、审计和恢复机制，不应仅凭模型能力增长而取消。Freehand 自身不提供沙箱或审批，恰好说明精简决策框架与落实外部治理并不矛盾。
+
+因此，最佳 harness 不是预设最多或最少的框架，而是能够按模型、任务及失败代价分配决策权的框架。此为编纂评议与待验证的工程假说，非论文已经建立的普遍规律。
+
+---
+
 ## 十五、评曰：Agent 的历史，是授权制度的历史
 
 把 Agent 说成“会自己做事的 AI”没有错，但太粗。
@@ -370,3 +380,4 @@ Function Calling 授予的是一把钥匙；Computer Use 授予的是一间房�
 [^11]: OpenAI, “GPT-5.6”. https://openai.com/index/gpt-5-6/
 [^12]: GitHub Changelog, “Introducing the Agents tab in your repository”, 2026-01-26. https://github.blog/changelog/2026-01-26-introducing-the-agents-tab-in-your-repository/
 [^13]: GitHub Changelog, “Trigger Copilot automations with comments”, 2026-08-03. https://github.blog/changelog/2026-08-03-trigger-copilot-automations-with-comments/
+[^14]: Zeng et al., Freehand: The Bitter Lesson Comes to Agent Harnesses, arXiv:2612.02442; 项目页与代码说明，2026-12-10 核读，网页快照待归档。https://arxiv.org/abs/2612.02442 ; https://microsoft.github.io/FreeHand/ ; https://github.com/microsoft/FreeHand

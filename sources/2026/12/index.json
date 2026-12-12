@@ -1,0 +1,385 @@
+{
+  "month": "2026-12",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "GTC Washington DC 2026 press kit",
+      "url": "https://nvidianews.nvidia.com/online-press-kit/gtc-dc-2026-news",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Ian Buck GTC keynote, 2026-12-01",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference, 2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer, 2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "NVIDIA and Partners Expand US Manufacturing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Reuters: Huang's prepared statement ahead of congressional testimony",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Reuters: Nvidia debuts space supercomputer amid lawmakers' scrutiny",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "StorageReview: GTC DC technical announcements",
+      "url": "https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "House Foreign Affairs Committee, MEDIA ADVISORY: Jensen Huang To Appear Before House Foreign Affairs and Select Committee on CCP, 2026-11-30",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "The Guardian, Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy, updated 2026-12-02 01:35 GMT",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Associated Press, Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy, 2026-12-01",
+      "url": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "House Foreign Affairs Committee, Chairmen Mast, Moolenaar, and Crawford Send Second Request to Jensen Huang and NVIDIA, 2026-11-12",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-send-second-request-to-jensen-huang-and-nvidia-to-brief-congress-on-the-chinese-intelligence-asset",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "House Foreign Affairs Committee, news index: MEDIA ADVISORY: NVIDIA General Counsel Tim Teter To Appear Before House Foreign Affairs and Select Committee on CCP, 2026-11-30",
+      "url": "https://foreignaffairs.house.gov/news",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Senate Banking Committee, Protecting America’s AI Advantage: Oversight of U.S. Export Controls, scheduled 2026-12-03",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs, 2026-11-30",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Tan et al., Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332",
+      "snapshot": null,
+      "status": "primary_research_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Tan et al., Lumine 2, full paper",
+      "url": "https://arxiv.org/html/2612.02332v1",
+      "snapshot": null,
+      "status": "primary_research_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems, 2026-12-02",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities, 2026-12-02",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Filippo Valsorda, What to Make of the NSA Advisory, 2026-12-02",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "snapshot": null,
+      "status": "expert_interpretation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Reuters, NSA says recent discoveries by AI firms pose significant threat to encryption, 2026-12-02",
+      "url": "https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Cloudflare, Post-quantum cryptography is still safe, 2026-12-01",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "snapshot": null,
+      "status": "industry_technical_analysis_snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "title": "OpenSSH, Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "snapshot": null,
+      "status": "official_technical_documentation_snapshot_pending"
+    },
+    {
+      "ref": "[^26]",
+      "title": "RFC 10042, Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH",
+      "url": "https://www.rfc-editor.org/rfc/rfc10042.html",
+      "snapshot": null,
+      "status": "standard_documentation_snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "title": "NSA, Immediate Actions to Push Toward Post-Quantum, linked from press release",
+      "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+      "snapshot": null,
+      "status": "official_link_identified_pdf_access_failed_snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Reuters, US tech companies tell organizations to migrate to advanced encryption 'as soon as possible', 2026-12-03 05:28 UTC",
+      "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+      "status": "independent_reporting_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^29]",
+      "title": "Reuters, Anthropic, others support US post-quantum encryption guidance, 2026-12-03 04:07 UTC",
+      "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
+      "status": "independent_reporting_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^30]",
+      "title": "Australian Signals Directorate, AI and the future of cryptography",
+      "url": "https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography",
+      "status": "official_source_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^31]",
+      "title": "UK NCSC, NCSC statement on recent post-quantum cryptography research, 2026-12-01",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "status": "official_source_reviewed_snapshot_pending",
+      "snapshot": null
+    },
+    {
+      "ref": "[^32]",
+      "title": "Ron Diamant, AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted, 2026-12-03",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Amazon, Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained, 2026-12-01",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^34]",
+      "title": "SemiAnalysis, The Everything Store Now Sells Annapurna Silicon, 2026-12-04",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "snapshot": null,
+      "status": "industry_technical_analysis_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Amazon, Q3 Earnings: Andy Jassy on why demand for Amazon’s custom chips keeps growing, 2026-10-30",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings?trk=article-ssr-frontend-pulse_little-text-block",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Reuters, Amazon unveils new open-weight AI model, faster chip at annual conference, 2026-12-01",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^37]",
+      "title": "Hugging Face, Welcome Qwen 4: Cutting-edge intelligence on-device, 2026-12-04",
+      "url": "https://huggingface.co/blog/qwen4",
+      "snapshot": null,
+      "status": "official_platform_technical_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^38]",
+      "title": "Qwen Team, Qwen4-35B-A3B model card",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "snapshot": null,
+      "status": "official_model_card_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^39]",
+      "title": "Qwen Team, Qwen4 official repository, release log 2026-12-04",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "snapshot": null,
+      "status": "official_release_log_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^40]",
+      "title": "Julien Chaumond, X post, 2026-12-04 12:24 UTC; user-supplied dashboard screenshot",
+      "url": "https://x.com/julien_c/status/2128827800442597607",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "post_text_and_timestamp_mirror_verified_dashboard_user_supplied_screenshot_not_independently_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^41]",
+      "title": "Teapawt mirror of Julien Chaumond post, 2026-12-04 12:24 UTC",
+      "url": "https://www.teapawt.net/julien_c/status/2128827800442597607",
+      "snapshot": null,
+      "status": "third_party_mirror_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^42]",
+      "title": "2026-12-05 MI308X ROCm training optimization, anonymized community self-report and user-supplied screenshots",
+      "url": null,
+      "snapshot": null,
+      "local_note": "2026-12-05-rocm-agent-community-note.md",
+      "status": "nonpublic_single_community_self_report_screenshots_not_independently_verified"
+    },
+    {
+      "ref": "[^43]",
+      "title": "迈信林，采购合同之补充协议的进展暨合同解除的公告（2026-049），2026-12-02",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80711326&gather=1&id=12736362",
+      "snapshot": null,
+      "status": "official_disclosure_republished_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^44]",
+      "title": "行云科技，日常经营合同解除及相关风险提示公告（2026-157），2026-12-01",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80172267&gather=1&id=12736361",
+      "snapshot": null,
+      "status": "official_disclosure_republished_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^45]",
+      "title": "GPU Jack，2026-12-02 19:26 UTC 发帖，公开镜像",
+      "url": "https://www.xitter.cf/gpujack/status/2128209301575516313",
+      "snapshot": null,
+      "status": "interested_party_self_report_mirror_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^46]",
+      "title": "云头条，B300、GB300 遭遇大量撤单，2026-12-03",
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkawmkc0255266.shtml",
+      "snapshot": null,
+      "status": "secondary_reporting_same_source_snapshot_pending"
+    },
+    {
+      "ref": "[^47]",
+      "title": "Blade AI，2026-11-27 两则撤单货源公告",
+      "url": "https://blade-ai.co.uk/news/",
+      "snapshot": null,
+      "status": "independent_seller_self_report_snapshot_pending"
+    },
+    {
+      "ref": "[^48]",
+      "title": "GPU Mart，美国买家求购350+台八卡B300节点",
+      "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-nvidia-hgx-b300-8x-gpu-server-various-us-buyer-looking-for-350-nodes-xnic2ifbk3",
+      "snapshot": null,
+      "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
+    },
+    {
+      "ref": "[^49]",
+      "title": "GPU Mart，美国买家求购64台现货B300节点，2026-10-02更新",
+      "url": "https://www.gpumart.com/rfqs/buying-ready-to-ship-b300-servers-64-nodes-us-based-6etexypfy5",
+      "snapshot": null,
+      "status": "marketplace_rfq_not_completed_transaction_snapshot_pending"
+    },
+    {
+      "ref": "[^55]",
+      "title": "MiniMax-AI MFlashKV official repository",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^56]",
+      "title": "MiniMax M4 official research introduction",
+      "url": "https://www.minimax.io/blog/m4",
+      "snapshot": null,
+      "status": "official_source_identified_snapshot_pending"
+    },
+    {
+      "ref": "[^57]",
+      "title": "科技区角，MFlashKV 开源报道，2026-12-07",
+      "url": "https://m.x-techcon.com/article/215584.html",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^58]",
+      "title": "區塊鏈周刊，MFlashKV 厂商指标转述，2026-12-07",
+      "url": "https://chainweeks.com/news/183862.html",
+      "snapshot": null,
+      "status": "vendor_metrics_relayed_not_independently_reproduced_snapshot_pending"
+    },
+    {
+      "ref": "[^59]",
+      "title": "MFlashKV paper, pinned revision 3abc20c",
+      "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
+      "snapshot": null,
+      "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
+    }
+  ]
+}
