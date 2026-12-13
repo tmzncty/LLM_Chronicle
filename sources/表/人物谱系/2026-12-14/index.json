@@ -1,0 +1,134 @@
+{
+  "topic": "表/人物谱系.md",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "ref": "[^27]",
+      "url": "https://www.anthropic.com/company/leadership",
+      "title": "Anthropic leadership",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "url": "https://openai.com/index/introducing-openai/",
+      "title": "Introducing OpenAI",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^29]",
+      "url": "https://forum.openai.com/public/videos/event-replay-sam-altman-on-building-the-future-of-ai-2026-04-06",
+      "title": "Sam Altman on Building the Future of AI",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^30]",
+      "url": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx",
+      "title": "Alphabet management change",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^31]",
+      "url": "https://finance.sina.com.cn/money/fund/jjzl/2024-07-18/doc-incephkf2221511.shtml",
+      "title": "梁文锋采访转载",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^32]",
+      "url": "https://www.zhipuai.cn/investor_relations/",
+      "title": "智谱投资者关系",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^33]",
+      "url": "https://ir.minimax.io/zh/corporate-information/management",
+      "title": "MiniMax 管理团队",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^34]",
+      "url": "https://openai.com/index/openai-supporters/",
+      "title": "OpenAI supporters",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^34]",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "Tesla proxy statement",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^35]",
+      "url": "https://www.cac.gov.cn/2016sjhlwdh/",
+      "title": "第三届世界互联网大会",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^35]",
+      "url": "https://it.people.com.cn/n/2015/0211/c1009-26550242.html",
+      "title": "2014中国互联网年度人物",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^36]",
+      "url": "https://www.meituan.com/news/NN261102280001343",
+      "title": "美团 LongCat-2.5",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^37]",
+      "url": "https://www.gatesfoundation.org/about/leadership/bill-gates",
+      "title": "Bill Gates biography",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^37]",
+      "url": "https://news.microsoft.com/source/2020/03/13/microsoft-announces-change-to-its-board-of-directors/",
+      "title": "Microsoft board change",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^38]",
+      "url": "https://ycpai.ycwb.com/content/ikinvjitjh/content_53849621.html",
+      "title": "羊城晚报李松伦专访",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/",
+      "title": "Sam Altman returns as CEO",
+      "snapshot": null,
+      "screenshot": null,
+      "status": "snapshot_pending"
+    }
+  ]
+}
