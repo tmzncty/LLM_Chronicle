@@ -380,6 +380,34 @@
       "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
       "snapshot": null,
       "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
+    },
+    {
+      "ref": "[^63]",
+      "title": "OpenAI, Introducing GPT-6.3 Astra, 2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "snapshot": null,
+      "status": "official_release_vendor_evaluations_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^66]",
+      "title": "OpenAI API, Persistent reasoning, 2026-12-13 核读",
+      "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+      "snapshot": null,
+      "status": "official_technical_documentation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^83]",
+      "title": "OpenAI ChatGPT Learn, Long-running work, 2026-12-13 核读",
+      "url": "https://learn.chatgpt.com/docs/long-running-work",
+      "snapshot": null,
+      "status": "official_product_documentation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^84]",
+      "title": "IT之家，OpenAI 详解 Codex 持续模式，2026-12-13 08:22 CST",
+      "url": "https://www.ithome.com/1/041/080.htm",
+      "snapshot": null,
+      "status": "secondary_reporting_of_official_documentation_not_independent_testing_snapshot_pending"
     }
   ]
 }
