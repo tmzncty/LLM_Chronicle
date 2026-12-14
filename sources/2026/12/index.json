@@ -422,6 +422,27 @@
       "url": "https://github.com/zju3dv/SADL",
       "snapshot": null,
       "status": "prior_official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^89]",
+      "title": "我的金色童年，GPT-6.3 Astra 十二层 RK3568 核心板视频（约 2026-12-12）",
+      "url": "https://www.bilibili.com/video/av117772885432998?p=1",
+      "snapshot": null,
+      "status": "user_supplied_primary_video_original_unretrieved_snapshot_pending"
+    },
+    {
+      "ref": "[^90]",
+      "title": "Bilibili 站内搜索 PCB制图，2026-12-14 核读标题、作者、相对日期",
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=PCB%E5%88%B6%E5%9B%BE",
+      "snapshot": null,
+      "status": "same_platform_search_metadata_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^91]",
+      "title": "Rockchip RK3568 High Speed PCB Design Guide V1.0, third-party mirror",
+      "url": "https://github.com/hqnicolas/RK3568-hardware-design/blob/main/01_Common%20Document/Rockchip_RK3568_High_Speed_PCB_Design_Guide_V10_EN_2021-4-12.pdf",
+      "snapshot": null,
+      "status": "technical_context_document_listing_reviewed_full_text_unretrieved_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-14"
