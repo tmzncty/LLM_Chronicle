@@ -394,6 +394,34 @@
       "title": "Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13)",
       "snapshot": null,
       "status": "primary_user_measurement_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^85]",
+      "title": "Junhan Sun, X JEPA claim (2026-12-13; timestamp inferred from post ID; user-supplied repost screenshot)",
+      "url": "https://x.com/DavidSunok47/status/2132123317746499813",
+      "snapshot": null,
+      "status": "researcher_claim_original_unretrieved_repost_screenshot_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^86]",
+      "title": "Sotwe mirror of Junhan Sun claim quoted by @WShuiyin, reviewed 2026-12-14",
+      "url": "https://www.sotwe.com/WShuiyin?lang=en",
+      "snapshot": null,
+      "status": "same_source_public_repost_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^87]",
+      "title": "Sun et al., SADL, arXiv:2611.21596v1, 2026-11-16",
+      "url": "https://arxiv.org/abs/2611.21596",
+      "snapshot": null,
+      "status": "prior_preprint_author_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^88]",
+      "title": "zju3dv/SADL official implementation, reviewed 2026-12-14",
+      "url": "https://github.com/zju3dv/SADL",
+      "snapshot": null,
+      "status": "prior_official_repository_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-14"
