@@ -380,6 +380,21 @@
       "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
       "snapshot": null,
       "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
+    },
+    {
+      "ref": "[^83]",
+      "url": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954",
+      "title": "Google AI Developers Forum, Antigravity is about to kill my SSD (2026-12-03; replies through 2026-12-13)",
+      "snapshot": null,
+      "status": "primary_user_measurement_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^84]",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "title": "Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13)",
+      "snapshot": null,
+      "status": "primary_user_measurement_reviewed_snapshot_pending"
     }
-  ]
+  ],
+  "updated_at": "2026-12-14"
 }

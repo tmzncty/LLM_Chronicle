@@ -306,7 +306,7 @@ WPS 的公开宣传强调 AI 办公智能体、“一句话搞定复杂工作”
 
 ---
 
-## 十、Agent 的失败至少有六种，不应只记“任务失败”
+## 十、Agent 的失败至少有七种，不应只记“任务失败”
 
 ### 1. 未完成
 
@@ -337,6 +337,14 @@ Agent 声称“已经完成”，但文件、订单、邮件或数据库状态�
 Agent 中途失败后，无法从 checkpoint / state 继续，只能全部重跑。
 
 一个“成功率 90%”的 Agent，如果失败 10% 时都会造成不可逆损失，和失败后安全停止的 Agent 完全不是同一种产品。
+
+
+### 7. 运行时资源失控与设备耐久性
+
+2026 年 11 月 18 日，Antigravity CLI 用户报告后台日志重复全量写入；12 月 3 日，macOS 桌面端用户借助 Codex 排查出约 210 TB 的进程组累计写入；12 月 13 日又出现 Linux、Termux 与 Windows 的复现报告（见《编年·2026年11月》《编年·2026年12月》）。这些是公开用户测量，不能当作全体用户的事故率或 NAND 磨损量。[^15][^16]
+
+这类故障即使模型已经结束回合、没有新增推理，也可能持续消耗主机资源。固定频率的全量重写在稳定输出下产生二次累计写入；增量追加、日志大小与生命周期上限、异常熔断是应验证的运行时机制。应用进程 I/O、块设备写入、SSD 主机写入与 NAND 写入必须分开计量。长程测试除任务成功率、token 和人工接管外，还应记录内存、磁盘 I/O、运行时间、取消后的资源回收及持久化边界。
+
 
 ---
 
@@ -420,3 +428,7 @@ Agent 史里的：
 [^12]: 支付宝 Agent 支付, “AI按量付费产品接入指南”. https://aipay.alipay.com/docs/ai-receive/MACHINE_PAY.html
 [^13]: 支付宝 Agent 支付, 支付凭证验证接口. https://aipay.alipay.com/docs/ai-receive/api-list/alipay-aipay-agent-payment-verify.html
 [^14]: 支付宝 Agent 支付 Changelog, AIPay Benchmark, 2026-08-07. https://aipay.alipay.com/developers/Changelog
+
+[^15]: Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13). https://github.com/google-antigravity/antigravity-cli/issues/1641
+
+[^16]: Google AI Developers Forum, Antigravity is about to kill my SSD (2026-12-03; replies through 2026-12-13). https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954

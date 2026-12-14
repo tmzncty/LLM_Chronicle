@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-14",
   "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。 2026-12-01 补录 BIS 远程算力规则、黄仁勋复任及 Fleet Intelligence 合规计划；新增来源快照待归档。 2026-12-12 合并补录 11 月 24 日审查调查及地方 AI 政策背景；十项来源的快照仍待归档。",
   "sources": [
     {
@@ -184,6 +184,13 @@
       "title": "财联社：2024 全球开发者先锋大会开幕在即，陈吉宁调研模速空间（2024-02）",
       "snapshot": null,
       "status": "reporting_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "title": "Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13)",
+      "snapshot": null,
+      "status": "primary_user_measurement_reviewed_snapshot_pending"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-08-28。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-14。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -18,6 +18,7 @@
 | ChatGPT Agent / Work | 商业产品 | browser/research/workspace/long-running tasks | 大规模用户入口；具体任务性能依场景而异 | 真实权限/网站变化/人工确认/成本会显著影响任务结果 | **不应把产品存在等同于所有网页任务可无人化完成** |
 | Claude Cowork / Computer Use | research preview → 产品化演进 | desktop/files/computer-use/knowledge work | OSWorld / computer-use 研究提供环境评测 | computer-use 重复执行存在显著方差；环境、任务歧义影响成功 | **单次成功不足以证明可靠性，适合用 repeated-run 指标** |
 | Codex / coding agents | 商业产品 | repo、terminal、sandbox、PR、background work | 软件工程有 test/Git/CI verifier，生产采用最成熟 | hidden tests、环境配置、依赖、并行写冲突、错误修复可能反复 | **Agent 最先跑通的市场，但 benchmark 也要看 rollout 与 verifier** |
+| Google Antigravity Desktop / CLI | 公开产品 / CLI；用户测试版本见编年 | 后台命令与任务日志持久化 | 2026-11-18 至 12-13 多平台用户实测：[CLI #1641](https://github.com/google-antigravity/antigravity-cli/issues/1641)、[论坛原帖](https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954) | 输出变化触发全量重写，长期 I/O 放大；约 210 TB 为单个用户报告的进程组写入 | **运行时资源失控是独立于任务成功率的失败模式；厂商修复及总体事故率未证实** |
 | 支付宝 Agent 支付 | 生产支付基础设施 | 402、Agent 自动购买、Payment-Proof、API/Skill/MCP 收付款 | 官方披露真实交易规模并提供集成 benchmark | 金钱动作必须授权、验证、风控；支付正确不等于 Agent 意图正确 | **行动错误开始变成金钱错误，可靠性要求显著高于普通工具调用** |
 
 ---
