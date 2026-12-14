@@ -382,6 +382,42 @@
       "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
     },
     {
+      "ref": "[^110]",
+      "title": "我的金色童年，RK3568 核心板演示（平台公开元数据；2026-12-14 核读）",
+      "url": "https://www.bilibili.com/video/BV1f5yAzvEUA/",
+      "snapshot": null,
+      "status": "creator_claim_platform_metadata_reviewed_snapshot_pending",
+      "metadata_excerpt": "2026-12-12-rk3568-bilibili-metadata.json"
+    },
+    {
+      "ref": "[^111]",
+      "title": "Li et al., PCB-Bench, ICLR 2026 项目页，Benchmark Overview",
+      "url": "https://digailab.github.io/PCB-Bench/",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^112]",
+      "title": "Qiu et al., HWE-Bench, 2026-03-18，v1，§III–IV",
+      "url": "https://arxiv.org/html/2603.18102v1",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^113]",
+      "title": "Lu et al., OmniLayout, 2026-07-03 首发，2026-09-27 v3，§3–4",
+      "url": "https://arxiv.org/abs/2607.03261v3",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^114]",
+      "title": "KiCad 9.0 官方 PCB Editor 文档，Design rule checking",
+      "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html#design-rule-checking",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
       "ref": "[^83]",
       "url": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954",
       "title": "Google AI Developers Forum, Antigravity is about to kill my SSD (2026-12-03; replies through 2026-12-13)",
