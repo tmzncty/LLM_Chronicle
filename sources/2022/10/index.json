@@ -1,0 +1,20 @@
+{
+  "month": "2022-10",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Chung et al., Scaling Instruction-Finetuned Language Models, v1, Tables 3–4",
+      "url": "https://arxiv.org/pdf/2210.11416v1",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Google Flan-T5 XXL model card",
+      "url": "https://huggingface.co/google/flan-t5-xxl",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-14"
+}
