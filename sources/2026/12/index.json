@@ -422,6 +422,35 @@
       "url": "https://github.com/zju3dv/SADL",
       "snapshot": null,
       "status": "prior_official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^89]",
+      "title": "DeepSeek Monitor Archive：公开导出的 10 月 27 日基线与 12 月 14 日两轮观测",
+      "url": "https://deepseek-monitor-archive.pages.dev/data/site.json",
+      "snapshot": "deepseek-monitor-fingerprint-excerpt-20261214.json",
+      "archived_at": "2026-12-14",
+      "status": "public_monitor_verbatim_record_excerpt_not_independent_reproduction"
+    },
+    {
+      "ref": "[^90]",
+      "title": "DeepSeek Chat Completions API：model 与 system_fingerprint 字段",
+      "url": "https://api-docs.deepseek.com/api/create-chat-completion/",
+      "snapshot": null,
+      "status": "official_reference_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^91]",
+      "title": "DeepSeek Models & Pricing：Flash 模型及两个旧调用名",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "snapshot": null,
+      "status": "official_alias_mapping_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^92]",
+      "title": "DeepSeek API Change Log：10 月 17 日模型更新、11 月 13 日应用 API 更新",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "snapshot": null,
+      "status": "official_changelog_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-14"
