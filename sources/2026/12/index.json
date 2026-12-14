@@ -422,6 +422,27 @@
       "url": "https://github.com/zju3dv/SADL",
       "snapshot": null,
       "status": "prior_official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^89]",
+      "title": "DeepSeek API Docs，获取模型列表，页面顶部 V4.1-Flash-1214 更新公告，2026-12-14 核读",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/list-models/",
+      "snapshot": null,
+      "status": "single_authoritative_source_snapshot_pending"
+    },
+    {
+      "ref": "[^90]",
+      "title": "DeepSeek API Docs，更新日志，2026-12-14 核读；可见版本截至 2026-11-13，含 2026-09-10 与 2026-10-17 前史",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^91]",
+      "title": "DeepSeek API Docs，模型 & 价格，2026-12-14 核读时仍列 V4.1-Flash-1017",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-14"
