@@ -443,7 +443,16 @@
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^92]",
+      "title": "2026-12-15 猫咪急症中的大模型辅助救助：匿名社区史料摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-ai-assisted-cat-emergency-community-note.md",
+      "status": "nonpublic_single_community_self_report_partial_chat_screenshots_reviewed_anonymized_note_only_no_independent_clinical_verification"
     }
   ],
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-15"
 }
