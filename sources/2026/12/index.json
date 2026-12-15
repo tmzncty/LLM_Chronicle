@@ -396,18 +396,82 @@
       "status": "official_technical_documentation_reviewed_snapshot_pending"
     },
     {
-      "ref": "[^83]",
+      "ref": "[^96]",
       "title": "OpenAI ChatGPT Learn, Long-running work, 2026-12-13 核读",
       "url": "https://learn.chatgpt.com/docs/long-running-work",
       "snapshot": null,
       "status": "official_product_documentation_reviewed_snapshot_pending"
     },
     {
-      "ref": "[^84]",
+      "ref": "[^97]",
       "title": "IT之家，OpenAI 详解 Codex 持续模式，2026-12-13 08:22 CST",
       "url": "https://www.ithome.com/1/041/080.htm",
       "snapshot": null,
       "status": "secondary_reporting_of_official_documentation_not_independent_testing_snapshot_pending"
+    },
+    {
+      "ref": "[^83]",
+      "url": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954",
+      "title": "Google AI Developers Forum, Antigravity is about to kill my SSD (2026-12-03; replies through 2026-12-13)",
+      "snapshot": null,
+      "status": "primary_user_measurement_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^84]",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "title": "Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13)",
+      "snapshot": null,
+      "status": "primary_user_measurement_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^85]",
+      "title": "Junhan Sun, X JEPA claim (2026-12-13; timestamp inferred from post ID; user-supplied repost screenshot)",
+      "url": "https://x.com/DavidSunok47/status/2132123317746499813",
+      "snapshot": null,
+      "status": "researcher_claim_original_unretrieved_repost_screenshot_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^86]",
+      "title": "Sotwe mirror of Junhan Sun claim quoted by @WShuiyin, reviewed 2026-12-14",
+      "url": "https://www.sotwe.com/WShuiyin?lang=en",
+      "snapshot": null,
+      "status": "same_source_public_repost_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^87]",
+      "title": "Sun et al., SADL, arXiv:2611.21596v1, 2026-11-16",
+      "url": "https://arxiv.org/abs/2611.21596",
+      "snapshot": null,
+      "status": "prior_preprint_author_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^88]",
+      "title": "zju3dv/SADL official implementation, reviewed 2026-12-14",
+      "url": "https://github.com/zju3dv/SADL",
+      "snapshot": null,
+      "status": "prior_official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^89]",
+      "title": "DeepSeek API Docs，获取模型列表，页面顶部 V4.1-Flash-1214 更新公告，2026-12-14 核读",
+      "url": "https://api-docs.deepseek.com/zh-cn/api/list-models/",
+      "snapshot": null,
+      "status": "single_authoritative_source_snapshot_pending"
+    },
+    {
+      "ref": "[^90]",
+      "title": "DeepSeek API Docs，更新日志，2026-12-14 核读；可见版本截至 2026-11-13，含 2026-09-10 与 2026-10-17 前史",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^91]",
+      "title": "DeepSeek API Docs，模型 & 价格，2026-12-14 核读时仍列 V4.1-Flash-1017",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
-  ]
+  ],
+  "updated_at": "2026-12-14"
 }
