@@ -452,6 +452,43 @@
       "screenshot": null,
       "local_note": "2026-12-15-ai-assisted-cat-emergency-community-note.md",
       "status": "nonpublic_single_community_self_report_partial_chat_screenshots_reviewed_anonymized_note_only_no_independent_clinical_verification"
+    },
+    {
+      "ref": "[^93]",
+      "title": "OpenAI, Meet Skydive, 2026-12-14",
+      "url": "https://openai.com/index/meet-skydive/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^94]",
+      "title": "OpenAI, GPT-6.1 Terra system card, §10.1–10.2 Skydive appendix",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+      "snapshot": null,
+      "status": "official_system_card_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^95]",
+      "title": "TechCrunch, OpenAI’s Skydive offers high-speed voice-controlled computer use, 2026-12-14",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "snapshot": null,
+      "status": "independent_launch_reporting_not_independent_robotics_validation_snapshot_pending"
+    },
+    {
+      "ref": "[^96]",
+      "title": "Sharpa, About Sharpa, CraftNet hierarchy, accessed 2026-12-15",
+      "url": "https://www.sharpa.com/pages/about",
+      "snapshot": null,
+      "status": "official_architecture_reviewed_not_confirmation_of_demo_snapshot_pending"
+    },
+    {
+      "ref": "[^97]",
+      "title": "2026-12-15 Skydive 与机器人操作：社区史料摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-skydive-robot-transfer-community-note.md",
+      "status": "user_supplied_public_post_and_nonpublic_chat_screenshots_reviewed_original_post_permalink_and_video_unretrieved_no_independent_replication_anonymized_note_only"
     }
   ],
   "updated_at": "2026-12-15"
