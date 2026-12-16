@@ -521,6 +521,36 @@
       "url": "https://aidukey.uk/post/2132761486321914076",
       "snapshot": null,
       "status": "third_party_same_source_post_text_and_id_reviewed_original_inaccessible_snapshot_pending"
+    },
+    {
+      "ref": "[^102]",
+      "title": "证券时报网，火山引擎：Seedance 2.6发布 豆包工作上新，2026-12-16",
+      "url": "https://stock.stockstar.com/IG2026121600020350.shtml",
+      "snapshot": null,
+      "status": "contemporaneous_launch_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^103]",
+      "title": "IT之家，Seedance 2.6 发布报道，2026-12-16",
+      "url": "https://www.ithome.com/1/042/676.htm",
+      "snapshot": null,
+      "status": "contemporaneous_launch_reporting_vendor_claims_not_independent_benchmark_snapshot_pending"
+    },
+    {
+      "ref": "[^104]",
+      "title": "潮新闻，字节跳动发布视频生成模型Seedance 2.6设旗舰版与Flash版，2026-12-16",
+      "url": "https://m.sohu.com/a/1115553702_121627717",
+      "snapshot": null,
+      "status": "contemporaneous_launch_reporting_vendor_plans_snapshot_pending"
+    },
+    {
+      "ref": "[^105]",
+      "title": "2026-12-16 人机适配、工程妥协与后劳动想象：匿名社区史料摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-16-adaptation-agent-post-labor-community-note.md",
+      "status": "nonpublic_single_community_chat_and_four_screenshots_reviewed_anonymized_note_only_technical_hypotheses_and_predictions_unverified"
     }
   ],
   "updated_at": "2026-12-16"
