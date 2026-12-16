@@ -1,0 +1,118 @@
+{
+  "topic": "通用智能增长与专用研发资产的提前贬值——兼论大睡理论的技术经济学基础",
+  "updated_at": "2026-12-16",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Brown et al., Language Models are Few-Shot Learners, 2020",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Google DeepMind, AI achieves silver-medal standard solving IMO problems, 2024-07-25",
+      "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+      "snapshot": null,
+      "status": "official_research_report_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Google DeepMind, Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the IMO, 2025-07-21",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+      "snapshot": null,
+      "status": "official_research_report_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI, Hello GPT-4o, 2024-05-13",
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "snapshot": null,
+      "status": "official_architecture_and_latency_report_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Kocmi et al., Findings of the WMT24 General Machine Translation Shared Task, 2024",
+      "url": "https://aclanthology.org/2024.wmt-1.1/",
+      "snapshot": null,
+      "status": "shared_task_report_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Deutsch et al., WMT24++: Expanding the Language Coverage of WMT24 to 55 Languages & Dialects, 2025",
+      "url": "https://aclanthology.org/2025.findings-acl.634/",
+      "snapshot": null,
+      "status": "research_automatic_metrics_human_evaluation_pending_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "OpenAI, CLIP: Connecting text and images, 2021",
+      "url": "https://openai.com/index/clip/",
+      "snapshot": null,
+      "status": "official_zero_shot_research_report_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Kirillov et al., Segment Anything, 2023",
+      "url": "https://arxiv.org/abs/2304.02643",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Segment Anything Model (SAM) for Digital Pathology: Assess Zero-shot Segmentation on Whole Slide Imaging, 2023",
+      "url": "https://arxiv.org/abs/2304.04155",
+      "snapshot": null,
+      "status": "independent_domain_limitation_report_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OmniDocBench, public README, v1.6_full end-to-end evaluation table, accessed 2026-12-16",
+      "url": "https://github.com/opendatalab/OmniDocBench/blob/main/README.md",
+      "snapshot": null,
+      "status": "mutable_benchmark_table_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Singhal et al., Towards Expert-Level Medical Question Answering with Large Language Models, 2023 preprint",
+      "url": "https://arxiv.org/abs/2305.09617",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Singhal et al., Toward expert-level medical question answering with large language models, Nature Medicine, 2025",
+      "url": "https://www.nature.com/articles/s41591-024-03423-7",
+      "snapshot": null,
+      "status": "published_research_benchmark_comparison_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Google, Our next-generation model: Gemini 1.5, 2024-02-15",
+      "url": "https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/",
+      "snapshot": null,
+      "status": "official_capability_report_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "OpenAI, Computer-Using Agent, 2025-01-23",
+      "url": "https://openai.com/index/computer-using-agent/",
+      "snapshot": null,
+      "status": "official_benchmark_report_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "OSWorld2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks, 2026-06",
+      "url": "https://arxiv.org/abs/2606.29537",
+      "snapshot": null,
+      "status": "benchmark_author_report_different_protocol_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Stanford HAI, 2025 AI Index Report, Research and Development",
+      "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development",
+      "snapshot": null,
+      "status": "secondary_aggregated_price_benchmark_snapshot_pending"
+    }
+  ]
+}
