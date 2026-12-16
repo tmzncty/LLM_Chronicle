@@ -28,6 +28,28 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intels-crescent-island-ai-accelerator-officially-powers-new-gpu-d-series-products-chip-delivers-1-3-peak-pflops-of-fp8-compute-and-1-5-tb-s-of-memory-bandwidth",
       "snapshot": null,
       "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Florent Kermarrec, USB3-PIPE: USB 3 SuperSpeed in the FPGA fabric, from a 2019 link to a 5Gbps device, 2026-10-30",
+      "url": "https://enjoy-digital.github.io/posts/usb3-pipe/",
+      "snapshot": null,
+      "status": "developer_firsthand_report_reviewed_no_independent_replication_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Florent Kermarrec, USB3-PIPE at 10Gbps: SuperSpeedPlus on a second-hand Kintex UltraScale+ card, 2026-10-30",
+      "url": "https://enjoy-digital.github.io/posts/usb3-pipe-gen2/",
+      "snapshot": null,
+      "status": "developer_firsthand_benchmark_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Enjoy-Digital, USB3-PIPE public code repository",
+      "url": "https://github.com/enjoy-digital/usb3_pipe",
+      "snapshot": null,
+      "status": "public_project_repository_snapshot_pending"
     }
-  ]
+  ],
+  "updated_at": "2026-12-16"
 }
