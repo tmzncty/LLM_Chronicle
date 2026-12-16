@@ -551,6 +551,41 @@
       "screenshot": null,
       "local_note": "2026-12-16-adaptation-agent-post-labor-community-note.md",
       "status": "nonpublic_single_community_chat_and_four_screenshots_reviewed_anonymized_note_only_technical_hypotheses_and_predictions_unverified"
+    },
+    {
+      "ref": "[^106]",
+      "title": "Advance Intelligence, SemiAnalysis X announcement transcription, 2026-12-15 ET",
+      "url": "https://www.advanceintelligence.ai/2026-12-15",
+      "snapshot": null,
+      "status": "third_party_transcription_original_post_unretrieved_snapshot_pending"
+    },
+    {
+      "ref": "[^107]",
+      "title": "量子位（凤凰网转载），Jalapeño AgentX 成绩报道，2026-12-16",
+      "url": "https://tech.ifeng.com/c/8ysIw9m3tGa",
+      "snapshot": null,
+      "status": "contemporaneous_reporting_same_benchmark_not_independent_replication_snapshot_pending"
+    },
+    {
+      "ref": "[^108]",
+      "title": "InferenceX, Jalapeño AgentX result, dated 2026-12-14; explicitly marked unofficial deployment",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
+      "snapshot": null,
+      "status": "unofficial_mirror_exact_metrics_pending_official_verification_snapshot_pending"
+    },
+    {
+      "ref": "[^109]",
+      "title": "OpenAI, Advancing chip design with OpenAI models, 2026-11-18",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "snapshot": null,
+      "status": "official_vendor_research_report_silicon_validation_claim_snapshot_pending"
+    },
+    {
+      "ref": "[^110]",
+      "title": "OpenAI, OpenAI and Broadcom unveil LLM-optimized inference chip, 2026-06",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+      "snapshot": null,
+      "status": "official_vendor_announcement_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-16"
