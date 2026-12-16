@@ -498,6 +498,29 @@
       "screenshot": null,
       "local_note": "2026-12-15-enjoy-digital-sfp-usbc-note.md",
       "status": "user_supplied_public_post_screenshot_reviewed_permalink_unretrieved_developer_claim_no_independent_replication_note_only"
+    },
+    {
+      "ref": "[^99]",
+      "title": "2026-12-16 海明Dev 删帖后续截图摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-skydive-robot-transfer-community-note.md",
+      "status": "user_supplied_followup_screenshot_reviewed_deletion_author_claim_dismissal_secondhand_unverified_note_only"
+    },
+    {
+      "ref": "[^100]",
+      "title": "X指数榜，海明Dev 2026-12-15 原帖采集记录",
+      "url": "https://xzhishu.com/tweets/00f9874f-a643-4d4a-8e8c-8b839b4479f1",
+      "snapshot": null,
+      "status": "third_party_same_source_post_text_and_engagement_record_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^101]",
+      "title": "XTI，海明Dev 原帖传播表现与帖子 ID",
+      "url": "https://aidukey.uk/post/2132761486321914076",
+      "snapshot": null,
+      "status": "third_party_same_source_post_text_and_id_reviewed_original_inaccessible_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-16"
