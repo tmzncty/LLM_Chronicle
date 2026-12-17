@@ -597,7 +597,45 @@
       "original_image_filename": "2026-12-16-liu-jia-lun.webp",
       "original_image_sha256": "8675704ba61e106cd42ab39311c4a0620bb757d725f49c8c8749d0f98a27160d",
       "status": "user_supplied_image_reviewed_transcription_and_ai_continuation_archived_original_binary_pending_provenance_unknown_cultural_parody_not_technical_evidence"
+    },
+    {
+      "ref": "[^112]",
+      "title": "2026-12-16 AI 学术传播与审查讽喻",
+      "url": null,
+      "snapshot": null,
+      "local_note": "2026-12-16-ai-publication-review-cultural-note.md",
+      "status": "user_supplied_text_reviewed_original_provenance_unknown"
+    },
+    {
+      "ref": "[^113]",
+      "title": "2026-12-17 教育与 AI 替代梗图",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-17-school-28-years-ai-replacement-cultural-note.md",
+      "status": "user_supplied_image_reviewed_transcription_only_provenance_unknown_rights_unverified_binary_not_publicly_archived"
+    },
+    {
+      "ref": "[^114]",
+      "title": "ILO/NASK 2025 occupational exposure update",
+      "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+      "snapshot": null,
+      "status": "official_research_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^115]",
+      "title": "ILO 2026 empirical evidence review",
+      "url": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical",
+      "snapshot": null,
+      "status": "official_research_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^116]",
+      "title": "Stanford Canaries August 2026",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "snapshot": null,
+      "status": "research_paper_reviewed_descriptive_not_causal_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-17"
 }
