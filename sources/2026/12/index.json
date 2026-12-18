@@ -635,7 +635,224 @@
       "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
       "snapshot": null,
       "status": "research_paper_reviewed_descriptive_not_causal_snapshot_pending"
+    },
+    {
+      "ref": "[^117]",
+      "title": "Google DeepMind, Gemini Live 1 and Gemini Live Duplex 1, 2026-12-16",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^118]",
+      "title": "Google DeepMind, Gemini Live Duplex 1 model card, 2026-12-16",
+      "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^119]",
+      "title": "9to5Google, 2026-12-16",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^120]",
+      "title": "Meta developer blog, 2026-12-15",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^121]",
+      "title": "Meta AI Research, 2026-12-16",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^122]",
+      "title": "Meta corporate announcement, 2026-12-16",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^123]",
+      "title": "TestingCatalog, 2026-12-16",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^124]",
+      "title": "OpenAI API deprecations, 2026-12-17 核读",
+      "url": "https://developers.openai.com/api/docs/deprecations?site_locale=en",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^125]",
+      "title": "Since.dev, 2026-12-16 核查记录",
+      "url": "https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-jobs",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^126]",
+      "title": "Rhode Island federal complaint, 1:26-cv-00944, Document 1, filed 2026-12-16（首页核对四州）",
+      "url": "https://riag.ri.gov/media/9586/download",
+      "snapshot": null,
+      "status": "filed_complaint_cover_verified_not_court_finding_snapshot_pending"
+    },
+    {
+      "ref": "[^127]",
+      "title": "New Mexico DOJ, 2026-12-16",
+      "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^128]",
+      "title": "Reuters, 2026-12-16/17, 四州诉讼及 Anthropic 回应；原告以已核诉状为准",
+      "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^128]",
+      "title": "Reuters, 2026-12-16/17, 四州诉讼及 Anthropic 回应；原告以已核诉状为准",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^129]",
+      "title": "Anthropic, Advancing the Model Hardware Standard with Arm, 2026-12-16",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^130]",
+      "title": "Arm Newsroom, 2026-12-16",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^131]",
+      "title": "Mistral, Mistral 5. Nano and Flash, 2026-12-17",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^132]",
+      "title": "Mistral Nano model card, 2026-12-17",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^133]",
+      "title": "Mistral Flash model card, 2026-12-17",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^134]",
+      "title": "Vercel AI Gateway changelog, 2026-12-17",
+      "url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+      "snapshot": null,
+      "status": "provider_catalog_reviewed_not_direct_api_test_snapshot_pending"
+    },
+    {
+      "ref": "[^135]",
+      "title": "OpenRouter 两款模型渠道目录，2026-12-18 核读",
+      "url": "https://openrouter.ai/mistralai/mistral-5-flash/",
+      "snapshot": null,
+      "status": "provider_catalog_reviewed_not_direct_api_test_snapshot_pending"
+    },
+    {
+      "ref": "[^135]",
+      "title": "OpenRouter 两款模型渠道目录，2026-12-18 核读",
+      "url": "https://openrouter.ai/mistralai/mistral-5-nano/",
+      "snapshot": null,
+      "status": "provider_catalog_reviewed_not_direct_api_test_snapshot_pending"
+    },
+    {
+      "ref": "[^136]",
+      "title": "Mistral 5 Ecosystem Open-Weight License",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^137]",
+      "title": "Artificial Analysis, 2026-12-17, independent benchmark report",
+      "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+      "snapshot": null,
+      "status": "independent_benchmark_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^138]",
+      "title": "WIRED, 2026-12-17",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^139]",
+      "title": "LocalLLaMA, 2026-12-17, M3 Max community measurements, unreplicated",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ync9us/mistral_5_nano_nemochonk_95b_running_on_a_128_gb/",
+      "snapshot": null,
+      "status": "community_self_report_unreplicated_snapshot_pending"
+    },
+    {
+      "ref": "[^140]",
+      "title": "LocalLLaMA, 2026-12-17, M5 Ultra community observations, unreplicated",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yng7y4/nemochonk_mistral_nano_bench/",
+      "snapshot": null,
+      "status": "community_self_report_unreplicated_snapshot_pending"
+    },
+    {
+      "ref": "[^141]",
+      "title": "Anthropic, Claude Conjectures, 2026-12-17",
+      "url": "https://www.anthropic.com/conjectures",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^142]",
+      "title": "Nature, Elie Dolgin, 2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^143]",
+      "title": "Reuters, 2026-12-17",
+      "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^144]",
+      "title": "GitHub, Copilot Day Q&A, 2026-12-17",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^145]",
+      "title": "OpenAI Status, Elevated errors with ChatGPT Work conversations, 2026-12-17 PST",
+      "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-17"
+  "updated_at": "2026-12-18"
 }
