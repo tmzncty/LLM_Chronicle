@@ -77,6 +77,9 @@
 | 2026-08-17 | Managed Agent Runtime / 中国 | **阿里云百炼 Managed Agents 商业化** | 0.5 元/小时 session runtime + model token + tools/MCP 独立计费 | [^59] |
 | 2026-08-27 | Open Agent Platform / 中国团队 | **Dify 重构 Agent** | workflow-first 平台把 Agent 升级成可独立运行、可复用的长期主体 | [^60] |
 | 2026-08-27 | Physical Agent | **Anthropic MHS research preview** | Agent 标准接口延伸到显微镜、机械臂等物理设备；当前按 Reuters 单一权威来源记录 | [^53] |
+| 2026-12-16 | Physical Agent / network | **MHS 与 Arm Device Connect** | 从单台设备延伸至联网设备发现、授权和协调；仍研究预览，开源待完成 | [^69][^70] |
+| 2026-12-17 | Agent orchestration / metering | **Copilot Fusion 官方路由问答** | 单模型、cascade、critique 三种路由方式，组织模型池与健康状态约束；并非首发 | [^71] |
+| 2026-12-17 | Research Agent / verification | **Claude Conjectures** | 公开科学猜想目录及最高 1 亿美元外部实验验证资助；猜想不等于发现 | [^72][^73] |
 
 ---
 
@@ -196,3 +199,11 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^66]: Peter Steinberger, “Introducing OpenClaw”, 2026-01-29. https://github.com/openclaw/openclaw.ai/blob/main/src/content/blog/introducing-openclaw.md
 [^67]: Tencent Cloud Techpedia, WorkBuddy public/formal launch record, 2026-03-09. https://cloud.tencent.com/developer/techpedia/2610
 [^68]: Reuters, “As OpenClaw enthusiasm grips China, schoolkids and retirees alike raise ‘lobsters’”, 2026-03-19. https://www.reuters.com/technology/openclaw-enthusiasm-grips-china-schoolkids-retirees-alike-raise-lobsters-2026-03-19/
+
+[^69]: Anthropic, Advancing the Model Hardware Standard with Arm, 2026-12-16. https://www.anthropic.com/news/model-hardware-standard-arm
+[^70]: Arm Newsroom, 2026-12-16. https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard
+[^71]: GitHub Copilot Day Q&A, 2026-12-17. https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+[^72]: Anthropic, Claude Conjectures, 2026-12-17. https://www.anthropic.com/conjectures
+[^73]: Nature, 2026-12-17. https://www.nature.com/articles/d41586-026-04156-y
+
+*2026-12-18 增补来源快照待归档；9—11 月缺项待系统补订。*
