@@ -852,6 +852,41 @@
       "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^146]",
+      "title": "DeepSeek API Change Log, 2026-12-14 update（12 月 18 日补核）.",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^147]",
+      "title": "DeepSeek official model card, MIT license.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^148]",
+      "title": "Google DeepMind, Introducing EmbeddingGemma for Biomedicine, 2026-12-16.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^149]",
+      "title": "Google for Developers, EmbeddingGemma for Biomedicine model card.",
+      "url": "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^150]",
+      "title": "Google official weights repository.",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-18"
