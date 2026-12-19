@@ -1,0 +1,17 @@
+{
+  "source_url": "https://api.bilibili.com/x/web-interface/view?aid=117772885432998",
+  "checked_on": "2026-12-14",
+  "source_response_sha256": "b96e17fe06fc967139dd8c99b9cd6b7277d22a996f37d85fea63d5eb8be2b9dd",
+  "excerpt": {
+    "aid": 117772885432998,
+    "bvid": "BV1f5yAzvEUA",
+    "title": "奇点降临!GPT6.3Astra两小时一轮绘制12层RK3568核心板",
+    "pubdate": 1797071798,
+    "duration": 85
+  },
+  "uploader": {
+    "mid": 440722350,
+    "name": "我的金色童年"
+  },
+  "published_at_beijing": "2026-12-12T18:36:38+08:00"
+}

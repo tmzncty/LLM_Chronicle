@@ -396,6 +396,49 @@
       "status": "primary_user_measurement_reviewed_snapshot_pending"
     },
     {
+      "ref": "[^110]",
+      "title": "我的金色童年，RK3568 核心板演示（平台公开元数据；2026-12-14 核读）",
+      "url": "https://www.bilibili.com/video/BV1f5yAzvEUA/",
+      "snapshot": null,
+      "status": "creator_claim_platform_metadata_reviewed_snapshot_pending",
+      "metadata_excerpt": "2026-12-12-rk3568-bilibili-metadata.json"
+    },
+    {
+      "ref": "[^111]",
+      "title": "Li et al., PCB-Bench, ICLR 2026 项目页，Benchmark Overview",
+      "url": "https://digailab.github.io/PCB-Bench/",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^112]",
+      "title": "Qiu et al., HWE-Bench, 2026-03-18，v1，§III–IV",
+      "url": "https://arxiv.org/html/2603.18102v1",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^113]",
+      "title": "Lu et al., OmniLayout, 2026-07-03 首发，2026-09-27 v3，§3–4",
+      "url": "https://arxiv.org/abs/2607.03261v3",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^114]",
+      "title": "KiCad 9.0 官方 PCB Editor 文档，Design rule checking",
+      "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html#design-rule-checking",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^115]",
+      "title": "Rockchip RK3568 High Speed PCB Design Guide V1.0, third-party mirror",
+      "url": "https://github.com/hqnicolas/RK3568-hardware-design/blob/main/01_Common%20Document/Rockchip_RK3568_High_Speed_PCB_Design_Guide_V10_EN_2021-4-12.pdf",
+      "snapshot": null,
+      "status": "technical_context_document_listing_reviewed_full_text_unretrieved_snapshot_pending"
+    },
+    {
       "ref": "[^85]",
       "title": "Junhan Sun, X JEPA claim (2026-12-13; timestamp inferred from post ID; user-supplied repost screenshot)",
       "url": "https://x.com/DavidSunok47/status/2132123317746499813",
