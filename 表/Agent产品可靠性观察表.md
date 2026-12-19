@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-14。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-19。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -20,6 +20,8 @@
 | Codex / coding agents | 商业产品 | repo、terminal、sandbox、PR、background work | 软件工程有 test/Git/CI verifier，生产采用最成熟 | hidden tests、环境配置、依赖、并行写冲突、错误修复可能反复 | **Agent 最先跑通的市场，但 benchmark 也要看 rollout 与 verifier** |
 | Google Antigravity Desktop / CLI | 公开产品 / CLI；用户测试版本见编年 | 后台命令与任务日志持久化 | 2026-11-18 至 12-13 多平台用户实测：[CLI #1641](https://github.com/google-antigravity/antigravity-cli/issues/1641)、[论坛原帖](https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954) | 输出变化触发全量重写，长期 I/O 放大；约 210 TB 为单个用户报告的进程组写入 | **运行时资源失控是独立于任务成功率的失败模式；厂商修复及总体事故率未证实** |
 | 支付宝 Agent 支付 | 生产支付基础设施 | 402、Agent 自动购买、Payment-Proof、API/Skill/MCP 收付款 | 官方披露真实交易规模并提供集成 benchmark | 金钱动作必须授权、验证、风控；支付正确不等于 Agent 意图正确 | **行动错误开始变成金钱错误，可靠性要求显著高于普通工具调用** |
+| OpenAI 跨产品事件交付（2026-12-18） | 已恢复事故 | Codex PR review、事件触发 Automations、API webhook、Dots、Compliance API | [官方事故记录](https://status.openai.com/incidents/ph9ajcx5)，调查至恢复约 50 分钟，缓解后处理积压 | 事件交付延迟、订阅更新延迟；未披露丢失、重复交付、重试成本或根因 | **异步交付可靠性独立于模型推理成功率；恢复公告不等于逐任务交付核验** |
+| GPT-Live-1.2 / Inkling Interaction | API / 产品逐步上线；Inkling Playground / API 伙伴预览 | 全双工交互、后端委派或并行 Agent 流 | [OpenAI 系统卡](https://deploymentsafety.openai.com/gpt-live-1-2)、[Inkling 公告](https://thinkingmachines.ai/news/inkling-interaction/)，同期评测转述见编年 | 前端与后端配置影响成绩；长会话、人工接管及实际成本缺独立重复数据 | **语音任务得分不代表全双工视觉或后端行动可靠性** |
 
 ---
 
