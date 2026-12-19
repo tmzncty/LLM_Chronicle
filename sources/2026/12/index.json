@@ -887,7 +887,182 @@
       "url": "https://huggingface.co/google/embeddinggemma-biomed",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^151]",
+      "title": "OpenAI, GPT-Live-1.2 system card, 2026-12-18",
+      "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^152]",
+      "title": "OpenAI, API model reference, GPT-Live-1.2",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^153]",
+      "title": "OpenAI, ChatGPT release notes, 2026-12-17—18",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^154]",
+      "title": "CryptoBriefing, Artificial Analysis voice results, 2026-12-18",
+      "url": "https://cryptobriefing.com/openai-gpt-live-1-2-tau-voice-benchmark/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^155]",
+      "title": "Thinking Machines Lab, Introducing Inkling Interaction, 2026-12-17",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^156]",
+      "title": "Meta, Muse Glimmer 1.5, 2026-12-18",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^157]",
+      "title": "Meta, Muse Glimmer 1.5 model card",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^158]",
+      "title": "LocalLLaMA, local inference reports, 2026-12-19",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yocjtc/xmas_drops_inkling2mini_qwen435b_nemochonknano/",
+      "snapshot": null,
+      "status": "community_self_report_unreplicated_snapshot_pending"
+    },
+    {
+      "ref": "[^159]",
+      "title": "NVIDIA, Nemotron-Labs Cascade-3, 2026-12-18",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^160]",
+      "title": "NVIDIA, Cascade-3 model card",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^161]",
+      "title": "Corewire, Cascade-3 deployment, 2026-12-19",
+      "url": "https://www.corewire.ai/blog/nemotron-cascade-3",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^162]",
+      "title": "Prime Intellect, INTELLECT-4, 2026-12-18",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^163]",
+      "title": "Prime Intellect, INTELLECT-4 model card",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^164]",
+      "title": "OpenRouter, INTELLECT-4 listing dated 2026-12-19",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^165]",
+      "title": "Anthropic, Expanding our safeguards on AI research, 2026-12-18",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^166]",
+      "title": "Reuters, Anthropic safeguards, Dec 18 ET / Dec 19 UTC",
+      "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^167]",
+      "title": "Epoch AI, Evidence of distillation in AI models' outputs, 2026-12-18",
+      "url": "https://epoch.ai/publications/evidence-of-distillation",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^168]",
+      "title": "Epoch AI, Model similarity data",
+      "url": "https://epoch.ai/data/model-similarity",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^169]",
+      "title": "Neel Nanda, Guardian first-person commentary, 2026-12-18",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "snapshot": null,
+      "status": "first_person_snapshot_pending"
+    },
+    {
+      "ref": "[^170]",
+      "title": "AP, Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://apnews.com/article/fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^171]",
+      "title": "GitHub, Copilot model retirement, 2026-12-18",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^172]",
+      "title": "GitHub, Corrected VS Code agent counts, 2026-12-17",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^173]",
+      "title": "OpenAI Status, Issues with Codex reviews, ChatGPT Automations, and API webhooks, 2026-12-18",
+      "url": "https://status.openai.com/incidents/ph9ajcx5",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^174]",
+      "title": "OpenAI Status, Elevated errors across ChatGPT plans, 2026-12-18",
+      "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^175]",
+      "title": "GitHub, cloud dotfiles customizations, 2026-12-17",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-18"
+  "updated_at": "2026-12-19"
 }
