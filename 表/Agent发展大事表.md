@@ -80,6 +80,10 @@
 | 2026-12-16 | Physical Agent / network | **MHS 与 Arm Device Connect** | 从单台设备延伸至联网设备发现、授权和协调；仍研究预览，开源待完成 | [^69][^70] |
 | 2026-12-17 | Agent orchestration / metering | **Copilot Fusion 官方路由问答** | 单模型、cascade、critique 三种路由方式，组织模型池与健康状态约束；并非首发 | [^71] |
 | 2026-12-17 | Research Agent / verification | **Claude Conjectures** | 公开科学猜想目录及最高 1 亿美元外部实验验证资助；猜想不等于发现 | [^72][^73] |
+| 2026-12-17—18 | Realtime interaction / delegation | **Inkling Interaction、GPT-Live-1.2** | 实时交互与后台行动分离，前端/后端能力和计价须分别核验 | [^74][^75] |
+| 2026-12-18 | Agent training / native harness | **INTELLECT-4** | 递归语言模型与持久 Python kernel、上下文压缩、工具和子 Agent 联合后训练 | [^76] |
+| 2026-12-18 | AI R&D governance | **Anthropic 研发限制公告** | 下一 Opus 拟默认拦截预训练工作；公开模型训练调整已先行，内部模型另有治理机制 | [^77] |
+| 2026-12-18 | Asynchronous delivery reliability | **OpenAI 跨产品事件交付事故** | webhook、PR review、事件触发、通知及审计链的积压和恢复成为独立可靠性指标 | [^78] |
 
 ---
 
@@ -207,3 +211,11 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^73]: Nature, 2026-12-17. https://www.nature.com/articles/d41586-026-04156-y
 
 *2026-12-18 增补来源快照待归档；9—11 月缺项待系统补订。*
+
+[^74]: Thinking Machines Lab, Inkling Interaction, 2026-12-17. https://thinkingmachines.ai/news/inkling-interaction/
+[^75]: OpenAI, GPT-Live-1.2 system card, 2026-12-18. https://deploymentsafety.openai.com/gpt-live-1-2
+[^76]: Prime Intellect, INTELLECT-4, 2026-12-18. https://www.primeintellect.ai/blog/intellect-4
+[^77]: Anthropic, Expanding our safeguards on AI research, 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research
+[^78]: OpenAI Status, cross-product event delivery incident, 2026-12-18. https://status.openai.com/incidents/ph9ajcx5
+
+*2026-12-19 增补：网页快照待归档。详见《编年·2026年12月》。*
