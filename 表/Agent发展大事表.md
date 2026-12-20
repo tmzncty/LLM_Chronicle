@@ -77,6 +77,15 @@
 | 2026-08-17 | Managed Agent Runtime / 中国 | **阿里云百炼 Managed Agents 商业化** | 0.5 元/小时 session runtime + model token + tools/MCP 独立计费 | [^59] |
 | 2026-08-27 | Open Agent Platform / 中国团队 | **Dify 重构 Agent** | workflow-first 平台把 Agent 升级成可独立运行、可复用的长期主体 | [^60] |
 | 2026-08-27 | Physical Agent | **Anthropic MHS research preview** | Agent 标准接口延伸到显微镜、机械臂等物理设备；当前按 Reuters 单一权威来源记录 | [^53] |
+| 2026-12-16 | Physical Agent / network | **MHS 与 Arm Device Connect** | 从单台设备延伸至联网设备发现、授权和协调；仍研究预览，开源待完成 | [^69][^70] |
+| 2026-12-17 | Agent orchestration / metering | **Copilot Fusion 官方路由问答** | 单模型、cascade、critique 三种路由方式，组织模型池与健康状态约束；并非首发 | [^71] |
+| 2026-12-17 | Research Agent / verification | **Claude Conjectures** | 公开科学猜想目录及最高 1 亿美元外部实验验证资助；猜想不等于发现 | [^72][^73] |
+| 2026-12-17—18 | Realtime interaction / delegation | **Inkling Interaction、GPT-Live-1.2** | 实时交互与后台行动分离，前端/后端能力和计价须分别核验 | [^74][^75] |
+| 2026-12-18 | Agent training / native harness | **INTELLECT-4** | 递归语言模型与持久 Python kernel、上下文压缩、工具和子 Agent 联合后训练 | [^76] |
+| 2026-12-18 | AI R&D governance | **Anthropic 研发限制公告** | 下一 Opus 拟默认拦截预训练工作；公开模型训练调整已先行，内部模型另有治理机制 | [^77] |
+| 2026-12-18 | Asynchronous delivery reliability | **OpenAI 跨产品事件交付事故** | webhook、PR review、事件触发、通知及审计链的积压和恢复成为独立可靠性指标 | [^78] |
+| 2026-12-17 | Code verification | **Rattle / AnTT** | 研究预览；面向 Agent 生成的系统代码，以契约及形式证明连接 MIR 和机器码，可信基与规格仍需审查 | [^79] |
+| 2026-12-18 | Computer Use / governed runtime | **NVIDIA NOCA** | 观察绑定、确切审批、对账式恢复及证据门控；目标账户权限仍是边界，安全遏制实验进行中 | [^80] |
 
 ---
 
@@ -196,3 +205,24 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^66]: Peter Steinberger, “Introducing OpenClaw”, 2026-01-29. https://github.com/openclaw/openclaw.ai/blob/main/src/content/blog/introducing-openclaw.md
 [^67]: Tencent Cloud Techpedia, WorkBuddy public/formal launch record, 2026-03-09. https://cloud.tencent.com/developer/techpedia/2610
 [^68]: Reuters, “As OpenClaw enthusiasm grips China, schoolkids and retirees alike raise ‘lobsters’”, 2026-03-19. https://www.reuters.com/technology/openclaw-enthusiasm-grips-china-schoolkids-retirees-alike-raise-lobsters-2026-03-19/
+
+[^69]: Anthropic, Advancing the Model Hardware Standard with Arm, 2026-12-16. https://www.anthropic.com/news/model-hardware-standard-arm
+[^70]: Arm Newsroom, 2026-12-16. https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard
+[^71]: GitHub Copilot Day Q&A, 2026-12-17. https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+[^72]: Anthropic, Claude Conjectures, 2026-12-17. https://www.anthropic.com/conjectures
+[^73]: Nature, 2026-12-17. https://www.nature.com/articles/d41586-026-04156-y
+
+*2026-12-18 增补来源快照待归档；9—11 月缺项待系统补订。*
+
+[^74]: Thinking Machines Lab, Inkling Interaction, 2026-12-17. https://thinkingmachines.ai/news/inkling-interaction/
+[^75]: OpenAI, GPT-Live-1.2 system card, 2026-12-18. https://deploymentsafety.openai.com/gpt-live-1-2
+[^76]: Prime Intellect, INTELLECT-4, 2026-12-18. https://www.primeintellect.ai/blog/intellect-4
+[^77]: Anthropic, Expanding our safeguards on AI research, 2026-12-18. https://www.anthropic.com/news/expanding-safeguards-ai-research
+[^78]: OpenAI Status, cross-product event delivery incident, 2026-12-18. https://status.openai.com/incidents/ph9ajcx5
+
+*2026-12-19 增补：网页快照待归档。详见《编年·2026年12月》。*
+
+[^79]: Anthropic, Rattle initial release, 2026-12-17 UTC. https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56
+[^80]: NVIDIA Research, Five Controls That Help Keep Computer-Use Agents Within Scope, 2026-12-18. https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope
+
+*2026-12-20 增补：网页快照待归档。*
