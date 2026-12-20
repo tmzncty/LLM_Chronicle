@@ -1202,6 +1202,34 @@
       "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^196]",
+      "title": "Artificial Analysis, Gemini Helium independent evaluation, 2026-12-18",
+      "url": "https://artificialanalysis.ai/zh/articles/gemini-helium",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^197]",
+      "title": "Reddit r/google_antigravity weekly support thread, 2026-12-19 Helium Pro quota user report",
+      "url": "https://www.reddit.com/r/google_antigravity/comments/1ykifyk/weekly_quotas_known_issues_support_december_14/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^198]",
+      "title": "Reddit r/Bard, Introducing Gemini Helium, 2026-12-18 onward",
+      "url": "https://www.reddit.com/r/Bard/comments/1ynzueo/introducing_gemini_helium/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^199]",
+      "title": "Reddit r/GeminiAI, Gemini Helium released, 2026-12-18",
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1ynyg5u/gemini_helium_released/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-20"
