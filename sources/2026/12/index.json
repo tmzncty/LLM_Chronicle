@@ -382,6 +382,49 @@
       "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
     },
     {
+      "ref": "[^220]",
+      "title": "我的金色童年，RK3568 核心板演示（平台公开元数据；2026-12-14 核读）",
+      "url": "https://www.bilibili.com/video/BV1f5yAzvEUA/",
+      "snapshot": null,
+      "status": "creator_claim_platform_metadata_reviewed_snapshot_pending",
+      "metadata_excerpt": "2026-12-12-rk3568-bilibili-metadata.json"
+    },
+    {
+      "ref": "[^221]",
+      "title": "Li et al., PCB-Bench, ICLR 2026 项目页，Benchmark Overview",
+      "url": "https://digailab.github.io/PCB-Bench/",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^222]",
+      "title": "Qiu et al., HWE-Bench, 2026-03-18，v1，§III–IV",
+      "url": "https://arxiv.org/html/2603.18102v1",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^223]",
+      "title": "Lu et al., OmniLayout, 2026-07-03 首发，2026-09-27 v3，§3–4",
+      "url": "https://arxiv.org/abs/2607.03261v3",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^224]",
+      "title": "KiCad 9.0 官方 PCB Editor 文档，Design rule checking",
+      "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html#design-rule-checking",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^225]",
+      "title": "Rockchip RK3568 High Speed PCB Design Guide V1.0, third-party mirror",
+      "url": "https://github.com/hqnicolas/RK3568-hardware-design/blob/main/01_Common%20Document/Rockchip_RK3568_High_Speed_PCB_Design_Guide_V10_EN_2021-4-12.pdf",
+      "snapshot": null,
+      "status": "technical_context_document_listing_reviewed_full_text_unretrieved_snapshot_pending"
+    },
+    {
       "ref": "[^83]",
       "url": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954",
       "title": "Google AI Developers Forum, Antigravity is about to kill my SSD (2026-12-03; replies through 2026-12-13)",
@@ -394,49 +437,6 @@
       "title": "Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13)",
       "snapshot": null,
       "status": "primary_user_measurement_reviewed_snapshot_pending"
-    },
-    {
-      "ref": "[^110]",
-      "title": "我的金色童年，RK3568 核心板演示（平台公开元数据；2026-12-14 核读）",
-      "url": "https://www.bilibili.com/video/BV1f5yAzvEUA/",
-      "snapshot": null,
-      "status": "creator_claim_platform_metadata_reviewed_snapshot_pending",
-      "metadata_excerpt": "2026-12-12-rk3568-bilibili-metadata.json"
-    },
-    {
-      "ref": "[^111]",
-      "title": "Li et al., PCB-Bench, ICLR 2026 项目页，Benchmark Overview",
-      "url": "https://digailab.github.io/PCB-Bench/",
-      "snapshot": null,
-      "status": "primary_source_reviewed_snapshot_pending"
-    },
-    {
-      "ref": "[^112]",
-      "title": "Qiu et al., HWE-Bench, 2026-03-18，v1，§III–IV",
-      "url": "https://arxiv.org/html/2603.18102v1",
-      "snapshot": null,
-      "status": "primary_source_reviewed_snapshot_pending"
-    },
-    {
-      "ref": "[^113]",
-      "title": "Lu et al., OmniLayout, 2026-07-03 首发，2026-09-27 v3，§3–4",
-      "url": "https://arxiv.org/abs/2607.03261v3",
-      "snapshot": null,
-      "status": "primary_source_reviewed_snapshot_pending"
-    },
-    {
-      "ref": "[^114]",
-      "title": "KiCad 9.0 官方 PCB Editor 文档，Design rule checking",
-      "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html#design-rule-checking",
-      "snapshot": null,
-      "status": "official_source_reviewed_snapshot_pending"
-    },
-    {
-      "ref": "[^115]",
-      "title": "Rockchip RK3568 High Speed PCB Design Guide V1.0, third-party mirror",
-      "url": "https://github.com/hqnicolas/RK3568-hardware-design/blob/main/01_Common%20Document/Rockchip_RK3568_High_Speed_PCB_Design_Guide_V10_EN_2021-4-12.pdf",
-      "snapshot": null,
-      "status": "technical_context_document_listing_reviewed_full_text_unretrieved_snapshot_pending"
     },
     {
       "ref": "[^85]",
@@ -486,7 +486,794 @@
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^92]",
+      "title": "2026-12-15 猫咪急症中的大模型辅助救助：匿名社区史料摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-ai-assisted-cat-emergency-community-note.md",
+      "status": "nonpublic_single_community_self_report_partial_chat_screenshots_reviewed_anonymized_note_only_no_independent_clinical_verification"
+    },
+    {
+      "ref": "[^93]",
+      "title": "OpenAI, Meet Skydive, 2026-12-14",
+      "url": "https://openai.com/index/meet-skydive/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^94]",
+      "title": "OpenAI, GPT-6.1 Terra system card, §10.1–10.2 Skydive appendix",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+      "snapshot": null,
+      "status": "official_system_card_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^95]",
+      "title": "TechCrunch, OpenAI’s Skydive offers high-speed voice-controlled computer use, 2026-12-14",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "snapshot": null,
+      "status": "independent_launch_reporting_not_independent_robotics_validation_snapshot_pending"
+    },
+    {
+      "ref": "[^96]",
+      "title": "Sharpa, About Sharpa, CraftNet hierarchy, accessed 2026-12-15",
+      "url": "https://www.sharpa.com/pages/about",
+      "snapshot": null,
+      "status": "official_architecture_reviewed_not_confirmation_of_demo_snapshot_pending"
+    },
+    {
+      "ref": "[^97]",
+      "title": "2026-12-15 Skydive 与机器人操作：社区史料摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-skydive-robot-transfer-community-note.md",
+      "status": "user_supplied_public_post_and_nonpublic_chat_screenshots_reviewed_original_post_permalink_and_video_unretrieved_no_independent_replication_anonymized_note_only"
+    },
+    {
+      "ref": "[^98]",
+      "title": "2026-12-15 Enjoy Digital SFP—USB-C 模块公告摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-enjoy-digital-sfp-usbc-note.md",
+      "status": "user_supplied_public_post_screenshot_reviewed_permalink_unretrieved_developer_claim_no_independent_replication_note_only"
+    },
+    {
+      "ref": "[^99]",
+      "title": "2026-12-16 海明Dev 删帖后续截图摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-15-skydive-robot-transfer-community-note.md",
+      "status": "user_supplied_followup_screenshot_reviewed_deletion_author_claim_dismissal_secondhand_unverified_note_only"
+    },
+    {
+      "ref": "[^100]",
+      "title": "X指数榜，海明Dev 2026-12-15 原帖采集记录",
+      "url": "https://xzhishu.com/tweets/00f9874f-a643-4d4a-8e8c-8b839b4479f1",
+      "snapshot": null,
+      "status": "third_party_same_source_post_text_and_engagement_record_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^101]",
+      "title": "XTI，海明Dev 原帖传播表现与帖子 ID",
+      "url": "https://aidukey.uk/post/2132761486321914076",
+      "snapshot": null,
+      "status": "third_party_same_source_post_text_and_id_reviewed_original_inaccessible_snapshot_pending"
+    },
+    {
+      "ref": "[^102]",
+      "title": "证券时报网，火山引擎：Seedance 2.6发布 豆包工作上新，2026-12-16",
+      "url": "https://stock.stockstar.com/IG2026121600020350.shtml",
+      "snapshot": null,
+      "status": "contemporaneous_launch_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^103]",
+      "title": "IT之家，Seedance 2.6 发布报道，2026-12-16",
+      "url": "https://www.ithome.com/1/042/676.htm",
+      "snapshot": null,
+      "status": "contemporaneous_launch_reporting_vendor_claims_not_independent_benchmark_snapshot_pending"
+    },
+    {
+      "ref": "[^104]",
+      "title": "潮新闻，字节跳动发布视频生成模型Seedance 2.6设旗舰版与Flash版，2026-12-16",
+      "url": "https://m.sohu.com/a/1115553702_121627717",
+      "snapshot": null,
+      "status": "contemporaneous_launch_reporting_vendor_plans_snapshot_pending"
+    },
+    {
+      "ref": "[^105]",
+      "title": "2026-12-16 人机适配、工程妥协与后劳动想象：匿名社区史料摘记",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-16-adaptation-agent-post-labor-community-note.md",
+      "status": "nonpublic_single_community_chat_and_four_screenshots_reviewed_anonymized_note_only_technical_hypotheses_and_predictions_unverified"
+    },
+    {
+      "ref": "[^106]",
+      "title": "Advance Intelligence, SemiAnalysis X announcement transcription, 2026-12-15 ET",
+      "url": "https://www.advanceintelligence.ai/2026-12-15",
+      "snapshot": null,
+      "status": "third_party_transcription_original_post_unretrieved_snapshot_pending"
+    },
+    {
+      "ref": "[^107]",
+      "title": "量子位（凤凰网转载），Jalapeño AgentX 成绩报道，2026-12-16",
+      "url": "https://tech.ifeng.com/c/8ysIw9m3tGa",
+      "snapshot": null,
+      "status": "contemporaneous_reporting_same_benchmark_not_independent_replication_snapshot_pending"
+    },
+    {
+      "ref": "[^108]",
+      "title": "InferenceX, Jalapeño AgentX result, dated 2026-12-14; explicitly marked unofficial deployment",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
+      "snapshot": null,
+      "status": "unofficial_mirror_exact_metrics_pending_official_verification_snapshot_pending"
+    },
+    {
+      "ref": "[^109]",
+      "title": "OpenAI, Advancing chip design with OpenAI models, 2026-11-18",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "snapshot": null,
+      "status": "official_vendor_research_report_silicon_validation_claim_snapshot_pending"
+    },
+    {
+      "ref": "[^110]",
+      "title": "OpenAI, OpenAI and Broadcom unveil LLM-optimized inference chip, 2026-06",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+      "snapshot": null,
+      "status": "official_vendor_announcement_snapshot_pending"
+    },
+    {
+      "ref": "[^111]",
+      "title": "2026-12-16 《六家论》漫画与 ChatGPT（墨鸢）续作",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-16-liu-jia-lun-cultural-note.md",
+      "original_image_filename": "2026-12-16-liu-jia-lun.webp",
+      "original_image_sha256": "8675704ba61e106cd42ab39311c4a0620bb757d725f49c8c8749d0f98a27160d",
+      "status": "user_supplied_image_reviewed_transcription_and_ai_continuation_archived_original_binary_pending_provenance_unknown_cultural_parody_not_technical_evidence"
+    },
+    {
+      "ref": "[^112]",
+      "title": "2026-12-16 AI 学术传播与审查讽喻",
+      "url": null,
+      "snapshot": null,
+      "local_note": "2026-12-16-ai-publication-review-cultural-note.md",
+      "status": "user_supplied_text_reviewed_original_provenance_unknown"
+    },
+    {
+      "ref": "[^113]",
+      "title": "2026-12-17 教育与 AI 替代梗图",
+      "url": null,
+      "snapshot": null,
+      "screenshot": null,
+      "local_note": "2026-12-17-school-28-years-ai-replacement-cultural-note.md",
+      "status": "user_supplied_image_reviewed_transcription_only_provenance_unknown_rights_unverified_binary_not_publicly_archived"
+    },
+    {
+      "ref": "[^114]",
+      "title": "ILO/NASK 2025 occupational exposure update",
+      "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+      "snapshot": null,
+      "status": "official_research_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^115]",
+      "title": "ILO 2026 empirical evidence review",
+      "url": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical",
+      "snapshot": null,
+      "status": "official_research_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^116]",
+      "title": "Stanford Canaries August 2026",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "snapshot": null,
+      "status": "research_paper_reviewed_descriptive_not_causal_snapshot_pending"
+    },
+    {
+      "ref": "[^117]",
+      "title": "Google DeepMind, Gemini Live 1 and Gemini Live Duplex 1, 2026-12-16",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^118]",
+      "title": "Google DeepMind, Gemini Live Duplex 1 model card, 2026-12-16",
+      "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^119]",
+      "title": "9to5Google, 2026-12-16",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^120]",
+      "title": "Meta developer blog, 2026-12-15",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^121]",
+      "title": "Meta AI Research, 2026-12-16",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^122]",
+      "title": "Meta corporate announcement, 2026-12-16",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^123]",
+      "title": "TestingCatalog, 2026-12-16",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^124]",
+      "title": "OpenAI API deprecations, 2026-12-17 核读",
+      "url": "https://developers.openai.com/api/docs/deprecations?site_locale=en",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^125]",
+      "title": "Since.dev, 2026-12-16 核查记录",
+      "url": "https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-jobs",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^126]",
+      "title": "Rhode Island federal complaint, 1:26-cv-00944, Document 1, filed 2026-12-16（首页核对四州）",
+      "url": "https://riag.ri.gov/media/9586/download",
+      "snapshot": null,
+      "status": "filed_complaint_cover_verified_not_court_finding_snapshot_pending"
+    },
+    {
+      "ref": "[^127]",
+      "title": "New Mexico DOJ, 2026-12-16",
+      "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^128]",
+      "title": "Reuters, 2026-12-16/17, 四州诉讼及 Anthropic 回应；原告以已核诉状为准",
+      "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^128]",
+      "title": "Reuters, 2026-12-16/17, 四州诉讼及 Anthropic 回应；原告以已核诉状为准",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^129]",
+      "title": "Anthropic, Advancing the Model Hardware Standard with Arm, 2026-12-16",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^130]",
+      "title": "Arm Newsroom, 2026-12-16",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^131]",
+      "title": "Mistral, Mistral 5. Nano and Flash, 2026-12-17",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^132]",
+      "title": "Mistral Nano model card, 2026-12-17",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^133]",
+      "title": "Mistral Flash model card, 2026-12-17",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^134]",
+      "title": "Vercel AI Gateway changelog, 2026-12-17",
+      "url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+      "snapshot": null,
+      "status": "provider_catalog_reviewed_not_direct_api_test_snapshot_pending"
+    },
+    {
+      "ref": "[^135]",
+      "title": "OpenRouter 两款模型渠道目录，2026-12-18 核读",
+      "url": "https://openrouter.ai/mistralai/mistral-5-flash/",
+      "snapshot": null,
+      "status": "provider_catalog_reviewed_not_direct_api_test_snapshot_pending"
+    },
+    {
+      "ref": "[^135]",
+      "title": "OpenRouter 两款模型渠道目录，2026-12-18 核读",
+      "url": "https://openrouter.ai/mistralai/mistral-5-nano/",
+      "snapshot": null,
+      "status": "provider_catalog_reviewed_not_direct_api_test_snapshot_pending"
+    },
+    {
+      "ref": "[^136]",
+      "title": "Mistral 5 Ecosystem Open-Weight License",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^137]",
+      "title": "Artificial Analysis, 2026-12-17, independent benchmark report",
+      "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+      "snapshot": null,
+      "status": "independent_benchmark_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^138]",
+      "title": "WIRED, 2026-12-17",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^139]",
+      "title": "LocalLLaMA, 2026-12-17, M3 Max community measurements, unreplicated",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ync9us/mistral_5_nano_nemochonk_95b_running_on_a_128_gb/",
+      "snapshot": null,
+      "status": "community_self_report_unreplicated_snapshot_pending"
+    },
+    {
+      "ref": "[^140]",
+      "title": "LocalLLaMA, 2026-12-17, M5 Ultra community observations, unreplicated",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yng7y4/nemochonk_mistral_nano_bench/",
+      "snapshot": null,
+      "status": "community_self_report_unreplicated_snapshot_pending"
+    },
+    {
+      "ref": "[^141]",
+      "title": "Anthropic, Claude Conjectures, 2026-12-17",
+      "url": "https://www.anthropic.com/conjectures",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^142]",
+      "title": "Nature, Elie Dolgin, 2026-12-17",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^143]",
+      "title": "Reuters, 2026-12-17",
+      "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^144]",
+      "title": "GitHub, Copilot Day Q&A, 2026-12-17",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^145]",
+      "title": "OpenAI Status, Elevated errors with ChatGPT Work conversations, 2026-12-17 PST",
+      "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^146]",
+      "title": "DeepSeek API Change Log, 2026-12-14 update（12 月 18 日补核）.",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^147]",
+      "title": "DeepSeek official model card, MIT license.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^148]",
+      "title": "Google DeepMind, Introducing EmbeddingGemma for Biomedicine, 2026-12-16.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^149]",
+      "title": "Google for Developers, EmbeddingGemma for Biomedicine model card.",
+      "url": "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^150]",
+      "title": "Google official weights repository.",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^151]",
+      "title": "OpenAI, GPT-Live-1.2 system card, 2026-12-18",
+      "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^152]",
+      "title": "OpenAI, API model reference, GPT-Live-1.2",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^153]",
+      "title": "OpenAI, ChatGPT release notes, 2026-12-17—18",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^154]",
+      "title": "CryptoBriefing, Artificial Analysis voice results, 2026-12-18",
+      "url": "https://cryptobriefing.com/openai-gpt-live-1-2-tau-voice-benchmark/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^155]",
+      "title": "Thinking Machines Lab, Introducing Inkling Interaction, 2026-12-17",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^156]",
+      "title": "Meta, Muse Glimmer 1.5, 2026-12-18",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^157]",
+      "title": "Meta, Muse Glimmer 1.5 model card",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^158]",
+      "title": "LocalLLaMA, local inference reports, 2026-12-19",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yocjtc/xmas_drops_inkling2mini_qwen435b_nemochonknano/",
+      "snapshot": null,
+      "status": "community_self_report_unreplicated_snapshot_pending"
+    },
+    {
+      "ref": "[^159]",
+      "title": "NVIDIA, Nemotron-Labs Cascade-3, 2026-12-18",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^160]",
+      "title": "NVIDIA, Cascade-3 model card",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^161]",
+      "title": "Corewire, Cascade-3 deployment, 2026-12-19",
+      "url": "https://www.corewire.ai/blog/nemotron-cascade-3",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^162]",
+      "title": "Prime Intellect, INTELLECT-4, 2026-12-18",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^163]",
+      "title": "Prime Intellect, INTELLECT-4 model card",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^164]",
+      "title": "OpenRouter, INTELLECT-4 listing dated 2026-12-19",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^165]",
+      "title": "Anthropic, Expanding our safeguards on AI research, 2026-12-18",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^166]",
+      "title": "Reuters, Anthropic safeguards, Dec 18 ET / Dec 19 UTC",
+      "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^167]",
+      "title": "Epoch AI, Evidence of distillation in AI models' outputs, 2026-12-18",
+      "url": "https://epoch.ai/publications/evidence-of-distillation",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^168]",
+      "title": "Epoch AI, Model similarity data",
+      "url": "https://epoch.ai/data/model-similarity",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^169]",
+      "title": "Neel Nanda, Guardian first-person commentary, 2026-12-18",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "snapshot": null,
+      "status": "first_person_snapshot_pending"
+    },
+    {
+      "ref": "[^170]",
+      "title": "AP, Second Google engineer resigns publicly amid AI concerns",
+      "url": "https://apnews.com/article/fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^171]",
+      "title": "GitHub, Copilot model retirement, 2026-12-18",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^172]",
+      "title": "GitHub, Corrected VS Code agent counts, 2026-12-17",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^173]",
+      "title": "OpenAI Status, Issues with Codex reviews, ChatGPT Automations, and API webhooks, 2026-12-18",
+      "url": "https://status.openai.com/incidents/ph9ajcx5",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^174]",
+      "title": "OpenAI Status, Elevated errors across ChatGPT plans, 2026-12-18",
+      "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^175]",
+      "title": "GitHub, cloud dotfiles customizations, 2026-12-17",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^176]",
+      "title": "Google, Introducing Gemini Helium, 2026-12-18",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^177]",
+      "title": "Google Cloud, Gemini Helium model reference",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^178]",
+      "title": "Google Cloud, Developer's guide to Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^179]",
+      "title": "VentureBeat, Gemini Helium launch and independent benchmark coverage, 2026-12-18",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^180]",
+      "title": "Anthropic, Rattle initial release, commit 3237c14, 2026-12-17 UTC",
+      "url": "https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^181]",
+      "title": "Modestas Valauskas, Three bugs in Anthropic's verified Rattle parser, 2026-12-19",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^182]",
+      "title": "Anthropic Rattle issue #33, support discussion, 2026-12-18",
+      "url": "https://github.com/anthropics/rattle/issues/33",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^183]",
+      "title": "NVIDIA Research, Five Controls That Help Keep Computer-Use Agents Within Scope, 2026-12-18",
+      "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^184]",
+      "title": "NVIDIA NOCA repository, commit c0b61d3, 2026-12-18 UTC",
+      "url": "https://github.com/NVIDIA/NOCA/tree/c0b61d3ed4c209803c2dbb524343b788b86af27a",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^185]",
+      "title": "Superpower Daily, NOCA reporting, 2026-12-19 PST",
+      "url": "https://superpowerdaily.com/posts/nvidia-releases-noca-to-put-computer-use-agent-controls-outside-the-model",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^186]",
+      "title": "The Shop, MITNC-1.0 initial commit, 2026-12-19 UTC",
+      "url": "https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^187]",
+      "title": "Hacker News, MIT + NO CLAUDE License, 2026-12-19",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^188]",
+      "title": "Hacker News, Opus 5.5 biology-adjacent code user report, 2026-12-19",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^189]",
+      "title": "Hacker News, front page archive for 2026-12-19 UTC",
+      "url": "https://news.ycombinator.com/front?day=2026-12-19",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^190]",
+      "title": "OpenAI math, history.md family 386, fixed main merge 25d68c0",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/history.md",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^191]",
+      "title": "OpenAI math PR #10, merged 2026-12-20 UTC",
+      "url": "https://github.com/openai/math/pull/10",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^192]",
+      "title": "Clay Mathematics Institute, Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^193]",
+      "title": "The Defiant, OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture, 2026-12-19/20",
+      "url": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^194]",
+      "title": "BleepingComputer, Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware, 2026-12-19",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^195]",
+      "title": "OpenAI Status, Elevated errors and latency across several APIs, 2026-12-19",
+      "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^196]",
+      "title": "Artificial Analysis, Gemini Helium independent evaluation, 2026-12-18",
+      "url": "https://artificialanalysis.ai/zh/articles/gemini-helium",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^197]",
+      "title": "Reddit r/google_antigravity weekly support thread, 2026-12-19 Helium Pro quota user report",
+      "url": "https://www.reddit.com/r/google_antigravity/comments/1ykifyk/weekly_quotas_known_issues_support_december_14/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^198]",
+      "title": "Reddit r/Bard, Introducing Gemini Helium, 2026-12-18 onward",
+      "url": "https://www.reddit.com/r/Bard/comments/1ynzueo/introducing_gemini_helium/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^199]",
+      "title": "Reddit r/GeminiAI, Gemini Helium released, 2026-12-18",
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1ynyg5u/gemini_helium_released/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-20"
 }

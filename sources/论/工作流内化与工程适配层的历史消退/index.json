@@ -1,0 +1,181 @@
+{
+  "topic": "工作流内化与工程适配层的历史消退",
+  "updated_at": "2026-12-16",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "OpenAI, Hello GPT-4o, 2024-05-13",
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "snapshot": null,
+      "status": "official_architecture_comparison_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Wei et al., Chain-of-Thought Prompting Elicits Reasoning in Large Language Models, 2022",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "OpenAI, Learning to reason with LLMs, 2024-09-12",
+      "url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "snapshot": null,
+      "status": "official_training_description_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI API, Reasoning best practices",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
+      "snapshot": null,
+      "status": "official_usage_guidance_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Kim et al., OCR-free Document Understanding Transformer, arXiv 2021 / ECCV 2022",
+      "url": "https://arxiv.org/abs/2111.15664",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "OpenAI Cookbook, Getting the Most out of GPT-5.4 for Vision and Document Understanding, 2026",
+      "url": "https://developers.openai.com/cookbook/examples/multimodal/document_and_multimodal_understanding_tips",
+      "snapshot": null,
+      "status": "official_usage_guidance_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Google, Introducing Gemini 1.5, 2024-02-15",
+      "url": "https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/",
+      "snapshot": null,
+      "status": "official_launch_and_availability_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Gemini Team, Gemini 1.5 technical report, 2024",
+      "url": "https://arxiv.org/abs/2403.05530",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI, Introducing Structured Outputs in the API, 2024-08-06",
+      "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+      "snapshot": null,
+      "status": "official_interface_and_decoding_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI, Introducing deep research, 2025-02",
+      "url": "https://openai.com/index/introducing-deep-research/",
+      "snapshot": null,
+      "status": "official_product_and_training_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "OpenAI, Introducing 4o Image Generation, 2025-03-25",
+      "url": "https://openai.com/index/introducing-4o-image-generation/",
+      "snapshot": null,
+      "status": "official_product_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "OpenAI, Addendum to GPT-4o System Card: 4o image generation",
+      "url": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum/",
+      "snapshot": null,
+      "status": "official_architecture_description_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Zhang et al., Adding Conditional Control to Text-to-Image Diffusion Models, 2023",
+      "url": "https://arxiv.org/abs/2302.05543",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Ye et al., IP-Adapter: Text Compatible Image Prompt Adapter for Text-to-Image Diffusion Models, 2023",
+      "url": "https://arxiv.org/abs/2308.06721",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Google, Nano Banana image editing upgrade, 2025-08-26",
+      "url": "https://blog.google/products-and-platforms/products/gemini/updated-image-editing-model/",
+      "snapshot": null,
+      "status": "official_product_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Google, Fuel your creativity with new generative media models and tools, 2025-05-20",
+      "url": "https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/",
+      "snapshot": null,
+      "status": "official_product_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Google, Bringing new Veo 3.1 updates into Flow to edit AI video, 2025-10-15",
+      "url": "https://blog.google/innovation-and-ai/products/veo-updates-flow/",
+      "snapshot": null,
+      "status": "official_product_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Google, Introducing Gemini Omni for Google Flow and Flow Music, 2026-05-19",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/",
+      "snapshot": null,
+      "status": "official_product_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "title": "OpenAI, Introducing GPT-6.3 Astra, 2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "snapshot": null,
+      "status": "official_product_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "title": "OpenAI API, Persistent reasoning",
+      "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en",
+      "snapshot": null,
+      "status": "official_beta_interface_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Zeng et al., Freehand: The Bitter Lesson Comes to Agent Harnesses, arXiv:2612.02442v2, 2026-12-09",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "snapshot": null,
+      "status": "research_author_report_v2_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Freehand project page, December 2026",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Microsoft, FreeHand official repository and README",
+      "url": "https://github.com/microsoft/FreeHand",
+      "snapshot": null,
+      "status": "official_code_and_safety_guidance_snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, 2020",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "snapshot": null,
+      "status": "research_author_report_snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Richard Sutton, The Bitter Lesson, 2019-03-13",
+      "url": "https://bitterlesson.ai/",
+      "snapshot": null,
+      "status": "primary_essay_text_snapshot_pending"
+    }
+  ]
+}
