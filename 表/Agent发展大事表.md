@@ -84,6 +84,8 @@
 | 2026-12-18 | Agent training / native harness | **INTELLECT-4** | 递归语言模型与持久 Python kernel、上下文压缩、工具和子 Agent 联合后训练 | [^76] |
 | 2026-12-18 | AI R&D governance | **Anthropic 研发限制公告** | 下一 Opus 拟默认拦截预训练工作；公开模型训练调整已先行，内部模型另有治理机制 | [^77] |
 | 2026-12-18 | Asynchronous delivery reliability | **OpenAI 跨产品事件交付事故** | webhook、PR review、事件触发、通知及审计链的积压和恢复成为独立可靠性指标 | [^78] |
+| 2026-12-17 | Code verification | **Rattle / AnTT** | 研究预览；面向 Agent 生成的系统代码，以契约及形式证明连接 MIR 和机器码，可信基与规格仍需审查 | [^79] |
+| 2026-12-18 | Computer Use / governed runtime | **NVIDIA NOCA** | 观察绑定、确切审批、对账式恢复及证据门控；目标账户权限仍是边界，安全遏制实验进行中 | [^80] |
 
 ---
 
@@ -219,3 +221,8 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^78]: OpenAI Status, cross-product event delivery incident, 2026-12-18. https://status.openai.com/incidents/ph9ajcx5
 
 *2026-12-19 增补：网页快照待归档。详见《编年·2026年12月》。*
+
+[^79]: Anthropic, Rattle initial release, 2026-12-17 UTC. https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56
+[^80]: NVIDIA Research, Five Controls That Help Keep Computer-Use Agents Within Scope, 2026-12-18. https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope
+
+*2026-12-20 增补：网页快照待归档。*
