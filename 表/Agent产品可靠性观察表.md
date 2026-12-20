@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-19。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-20。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -22,6 +22,8 @@
 | 支付宝 Agent 支付 | 生产支付基础设施 | 402、Agent 自动购买、Payment-Proof、API/Skill/MCP 收付款 | 官方披露真实交易规模并提供集成 benchmark | 金钱动作必须授权、验证、风控；支付正确不等于 Agent 意图正确 | **行动错误开始变成金钱错误，可靠性要求显著高于普通工具调用** |
 | OpenAI 跨产品事件交付（2026-12-18） | 已恢复事故 | Codex PR review、事件触发 Automations、API webhook、Dots、Compliance API | [官方事故记录](https://status.openai.com/incidents/ph9ajcx5)，调查至恢复约 50 分钟，缓解后处理积压 | 事件交付延迟、订阅更新延迟；未披露丢失、重复交付、重试成本或根因 | **异步交付可靠性独立于模型推理成功率；恢复公告不等于逐任务交付核验** |
 | GPT-Live-1.2 / Inkling Interaction | API / 产品逐步上线；Inkling Playground / API 伙伴预览 | 全双工交互、后端委派或并行 Agent 流 | [OpenAI 系统卡](https://deploymentsafety.openai.com/gpt-live-1-2)、[Inkling 公告](https://thinkingmachines.ai/news/inkling-interaction/)，同期评测转述见编年 | 前端与后端配置影响成绩；长会话、人工接管及实际成本缺独立重复数据 | **语音任务得分不代表全双工视觉或后端行动可靠性** |
+| NVIDIA NOCA | Apache-2.0 实验性研究框架 | 沙箱、凭据分离、观察绑定、精确审批、对账恢复、证据门控 | [官方报告](https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope)：Opus 5.5 在 OSWorld 1.0/2.1 完整成功率 88.1%/44.4%，单次尝试、不同任务集 | 目标账号权限、其他入口缺部分控制、评估器相关性判断；遏制实验进行中 | **安全机制可研究，不等同于安全性及生产可靠性已证明** |
+| OpenAI Live / Realtime 等 API（2026-12-19） | 已恢复部分事故 | Live/Realtime 创建及部分 Moderations 请求错误，另有 Embeddings / Chat Completions 延迟 | [官方事故记录](https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ)，调查至恢复约 2 小时 42 分钟 | 影响比例、会话中断及状态恢复、重试费用和根因未披露 | **服务恢复不能替代每个实时会话的连续性核验；不推定与模型发布有关** |
 
 ---
 
