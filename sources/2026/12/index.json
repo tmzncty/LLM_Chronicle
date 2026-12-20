@@ -1062,7 +1062,147 @@
       "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^176]",
+      "title": "Google, Introducing Gemini Helium, 2026-12-18",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^177]",
+      "title": "Google Cloud, Gemini Helium model reference",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^178]",
+      "title": "Google Cloud, Developer's guide to Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^179]",
+      "title": "VentureBeat, Gemini Helium launch and independent benchmark coverage, 2026-12-18",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^180]",
+      "title": "Anthropic, Rattle initial release, commit 3237c14, 2026-12-17 UTC",
+      "url": "https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^181]",
+      "title": "Modestas Valauskas, Three bugs in Anthropic's verified Rattle parser, 2026-12-19",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^182]",
+      "title": "Anthropic Rattle issue #33, support discussion, 2026-12-18",
+      "url": "https://github.com/anthropics/rattle/issues/33",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^183]",
+      "title": "NVIDIA Research, Five Controls That Help Keep Computer-Use Agents Within Scope, 2026-12-18",
+      "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^184]",
+      "title": "NVIDIA NOCA repository, commit c0b61d3, 2026-12-18 UTC",
+      "url": "https://github.com/NVIDIA/NOCA/tree/c0b61d3ed4c209803c2dbb524343b788b86af27a",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^185]",
+      "title": "Superpower Daily, NOCA reporting, 2026-12-19 PST",
+      "url": "https://superpowerdaily.com/posts/nvidia-releases-noca-to-put-computer-use-agent-controls-outside-the-model",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^186]",
+      "title": "The Shop, MITNC-1.0 initial commit, 2026-12-19 UTC",
+      "url": "https://github.com/the-shop/mitnc/commit/c60939f0d38bcd3368c16680de33d2cf96adb87a",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^187]",
+      "title": "Hacker News, MIT + NO CLAUDE License, 2026-12-19",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^188]",
+      "title": "Hacker News, Opus 5.5 biology-adjacent code user report, 2026-12-19",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^189]",
+      "title": "Hacker News, front page archive for 2026-12-19 UTC",
+      "url": "https://news.ycombinator.com/front?day=2026-12-19",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^190]",
+      "title": "OpenAI math, history.md family 386, fixed main merge 25d68c0",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/history.md",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^191]",
+      "title": "OpenAI math PR #10, merged 2026-12-20 UTC",
+      "url": "https://github.com/openai/math/pull/10",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^192]",
+      "title": "Clay Mathematics Institute, Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^193]",
+      "title": "The Defiant, OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture, 2026-12-19/20",
+      "url": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^194]",
+      "title": "BleepingComputer, Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware, 2026-12-19",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^195]",
+      "title": "OpenAI Status, Elevated errors and latency across several APIs, 2026-12-19",
+      "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-19"
+  "updated_at": "2026-12-20"
 }
