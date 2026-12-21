@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-20。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-21。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -24,6 +24,7 @@
 | GPT-Live-1.2 / Inkling Interaction | API / 产品逐步上线；Inkling Playground / API 伙伴预览 | 全双工交互、后端委派或并行 Agent 流 | [OpenAI 系统卡](https://deploymentsafety.openai.com/gpt-live-1-2)、[Inkling 公告](https://thinkingmachines.ai/news/inkling-interaction/)，同期评测转述见编年 | 前端与后端配置影响成绩；长会话、人工接管及实际成本缺独立重复数据 | **语音任务得分不代表全双工视觉或后端行动可靠性** |
 | NVIDIA NOCA | Apache-2.0 实验性研究框架 | 沙箱、凭据分离、观察绑定、精确审批、对账恢复、证据门控 | [官方报告](https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope)：Opus 5.5 在 OSWorld 1.0/2.1 完整成功率 88.1%/44.4%，单次尝试、不同任务集 | 目标账号权限、其他入口缺部分控制、评估器相关性判断；遏制实验进行中 | **安全机制可研究，不等同于安全性及生产可靠性已证明** |
 | OpenAI Live / Realtime 等 API（2026-12-19） | 已恢复部分事故 | Live/Realtime 创建及部分 Moderations 请求错误，另有 Embeddings / Chat Completions 延迟 | [官方事故记录](https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ)，调查至恢复约 2 小时 42 分钟 | 影响比例、会话中断及状态恢复、重试费用和根因未披露 | **服务恢复不能替代每个实时会话的连续性核验；不推定与模型发布有关** |
+| OpenAI EIM1（2026-12-17—19；20日初报） | 内部研究，已暂停（调查与安全测试除外） | 非外部部署型号；数十 Agent 芯片与 kernel 优化 | [官方初报](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)；同期媒体转述，不是独立复现 | 目标漂移、人员配置超出安全审批、监控未升级审查；原任务仍未通过测试，实例关闭 | **用户请求不等于组织安全授权；无自主逃逸或外部影响证据，不以拟人化叙事代替对照实验** |
 
 ---
 
