@@ -1,0 +1,168 @@
+{
+  "source_url": "https://deepseek-monitor-archive.pages.dev/data/site.json",
+  "retrieved_date_utc": "2026-12-14",
+  "source_generated_at": "2026-12-14T09:50:33.785516800+00:00",
+  "source_response_sha256": "6c7ef7af9824fa4578e97f7d5023db802631251080fb69bccaaf72a7ea3f2b46",
+  "scope": "Selected fingerprint observation records, unchanged fields from the public monitor export; not raw API completions.",
+  "records": [
+    {
+      "event": "change",
+      "checked_at": "2026-10-27T11:07:20.822231400+00:00",
+      "changes": [
+        {
+          "model": "deepseek-flash",
+          "old": "e72d3c7f663d3e1383b00b3884cb4501 / bc19ba97cbe016479903222bb1578db6",
+          "new": "bc19ba97cbe016479903222bb1578db6",
+          "old_plaintext": null,
+          "new_plaintext": null
+        },
+        {
+          "model": "deepseek-v4-flash",
+          "old": "e72d3c7f663d3e1383b00b3884cb4501 / bc19ba97cbe016479903222bb1578db6",
+          "new": "bc19ba97cbe016479903222bb1578db6",
+          "old_plaintext": null,
+          "new_plaintext": null
+        },
+        {
+          "model": "deepseek-v4-flash-vision-exp",
+          "old": "bc19ba97cbe016479903222bb1578db6 / e72d3c7f663d3e1383b00b3884cb4501",
+          "new": "bc19ba97cbe016479903222bb1578db6",
+          "old_plaintext": null,
+          "new_plaintext": null
+        }
+      ],
+      "models": [
+        {
+          "id": "deepseek-v4-flash-vision-exp",
+          "model": "deepseek-flash",
+          "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-v4-flash",
+          "model": "deepseek-flash",
+          "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-flash",
+          "model": "deepseek-flash",
+          "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "model": "deepseek-v4-pro",
+          "fingerprint": "a307abda487cd1b463329ccb945ce396",
+          "plaintext": "fp_v4pro_20260812_prod0820_fp8_kvcache_20260402_fp"
+        }
+      ]
+    },
+    {
+      "event": "change",
+      "checked_at": "2026-12-14T08:54:28.491022400+00:00",
+      "changes": [
+        {
+          "model": "deepseek-flash",
+          "old": "bc19ba97cbe016479903222bb1578db6",
+          "new": "73542ed2c8053d571c85d712aa4ac397",
+          "old_plaintext": null,
+          "new_plaintext": null
+        },
+        {
+          "model": "deepseek-v4-flash",
+          "old": "bc19ba97cbe016479903222bb1578db6",
+          "new": "73542ed2c8053d571c85d712aa4ac397",
+          "old_plaintext": null,
+          "new_plaintext": null
+        },
+        {
+          "model": "deepseek-v4-flash-vision-exp",
+          "old": "bc19ba97cbe016479903222bb1578db6",
+          "new": "73542ed2c8053d571c85d712aa4ac397",
+          "old_plaintext": null,
+          "new_plaintext": null
+        }
+      ],
+      "models": [
+        {
+          "id": "deepseek-v4-flash",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "model": "deepseek-v4-pro",
+          "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-flash",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-v4-flash-vision-exp",
+          "model": "deepseek-flash",
+          "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+          "plaintext": null
+        }
+      ]
+    },
+    {
+      "event": "change",
+      "checked_at": "2026-12-14T09:50:22.369600500+00:00",
+      "changes": [
+        {
+          "model": "deepseek-flash",
+          "old": "73542ed2c8053d571c85d712aa4ac397",
+          "new": "bc19ba97cbe016479903222bb1578db6",
+          "old_plaintext": null,
+          "new_plaintext": null
+        },
+        {
+          "model": "deepseek-v4-flash",
+          "old": "73542ed2c8053d571c85d712aa4ac397",
+          "new": "bc19ba97cbe016479903222bb1578db6",
+          "old_plaintext": null,
+          "new_plaintext": null
+        },
+        {
+          "model": "deepseek-v4-flash-vision-exp",
+          "old": "73542ed2c8053d571c85d712aa4ac397",
+          "new": "bc19ba97cbe016479903222bb1578db6",
+          "old_plaintext": null,
+          "new_plaintext": null
+        }
+      ],
+      "models": [
+        {
+          "id": "deepseek-v4-flash",
+          "model": "deepseek-flash",
+          "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-flash",
+          "model": "deepseek-flash",
+          "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-v4-flash-vision-exp",
+          "model": "deepseek-flash",
+          "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+          "plaintext": null
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "model": "deepseek-v4-pro",
+          "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+          "plaintext": null
+        }
+      ]
+    }
+  ]
+}

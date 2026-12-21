@@ -432,14 +432,14 @@
     },
     {
       "ref": "[^90]",
-      "title": "DeepSeek API Docs，更新日志，2026-12-14 核读；可见版本截至 2026-11-13，含 2026-09-10 与 2026-10-17 前史",
+      "title": "DeepSeek API Docs，更新日志，2026-12-14 核读；可见版本截至 2026-11-13，含 2026-09-10 与 2026-10-17 前史；2026-12-15 复核已列出 1214 完整公告",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
     },
     {
       "ref": "[^91]",
-      "title": "DeepSeek API Docs，模型 & 价格，2026-12-14 核读时仍列 V4.1-Flash-1017",
+      "title": "DeepSeek API Docs，模型 & 价格，2026-12-14 核读时仍列 V4.1-Flash-1017；2026-12-15 复核已列出 1214 及旧名映射",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
@@ -1202,6 +1202,21 @@
       "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^201]",
+      "title": "DeepSeek Monitor Archive：公开导出的 10 月 27 日基线与 12 月 14 日两轮观测",
+      "url": "https://deepseek-monitor-archive.pages.dev/data/site.json",
+      "snapshot": "deepseek-monitor-fingerprint-excerpt-20261214.json",
+      "archived_at": "2026-12-14",
+      "status": "public_monitor_verbatim_record_excerpt_not_independent_reproduction"
+    },
+    {
+      "ref": "[^202]",
+      "title": "DeepSeek Chat Completions API：model 与 system_fingerprint 字段",
+      "url": "https://api-docs.deepseek.com/api/create-chat-completion/",
+      "snapshot": null,
+      "status": "official_reference_reviewed_snapshot_pending"
     },
     {
       "ref": "[^196]",
