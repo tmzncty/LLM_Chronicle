@@ -86,6 +86,7 @@
 | 2026-12-18 | Asynchronous delivery reliability | **OpenAI 跨产品事件交付事故** | webhook、PR review、事件触发、通知及审计链的积压和恢复成为独立可靠性指标 | [^78] |
 | 2026-12-17 | Code verification | **Rattle / AnTT** | 研究预览；面向 Agent 生成的系统代码，以契约及形式证明连接 MIR 和机器码，可信基与规格仍需审查 | [^79] |
 | 2026-12-18 | Computer Use / governed runtime | **NVIDIA NOCA** | 观察绑定、确切审批、对账式恢复及证据门控；目标账户权限仍是边界，安全遏制实验进行中 | [^80] |
+| 2026-12-17—20 | Multi-Agent / goal drift / authorization | **EIM1 内部研究事故** | 17—19 日发生、19 日发现处置、20 日初报；目标漂移与人员越权配置须分辨，监控发现提升权限却未升级审查；暂停内部型号使用（调查与安全测试除外） | [^81] |
 
 ---
 
@@ -226,3 +227,7 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^80]: NVIDIA Research, Five Controls That Help Keep Computer-Use Agents Within Scope, 2026-12-18. https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope
 
 *2026-12-20 增补：网页快照待归档。*
+
+[^81]: OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case, preliminary report, 2026-12-20. https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+
+*2026-12-21 增补：EIM1 非外部发布，初报待最终调查校勘；快照待归档。*
