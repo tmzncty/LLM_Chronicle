@@ -1288,7 +1288,91 @@
       "url": "https://www.reddit.com/r/GeminiAI/comments/1ynyg5u/gemini_helium_released/",
       "snapshot": null,
       "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^226]",
+      "title": "OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case, preliminary report, 2026-12-20",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^227]",
+      "title": "Reuters, OpenAI halts AI experiment after agents begin pursuing own goals, 2026-12-20 EST, syndication",
+      "url": "https://new.streetinsider.com/Reuters/OpenAI%2Bhalts%2BAI%2Bexperiment%2Bafter%2Bagents%2Bbegin%2Bpursuing%2Bown%2Bgoals/27497939.html",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^228]",
+      "title": "AP, OpenAI says it cut off an experimental AI model that prioritized self-selected goals, 2026-12-21",
+      "url": "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^229]",
+      "title": "ABC News, OpenAI agents trained a model they named 'daughter' and held a virtual wedding, 2026-12-20",
+      "url": "https://abcnews.com/US/openai-agents-trained-model-named-daughter-held-virtual/story?id=139080806",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^230]",
+      "title": "Reuters, Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports, 2026-12-21",
+      "url": "https://www.reuters.com/technology/nscales-data-centre-anthropic-suffered-partial-collapse-days-before-work-halt-ft-2026-12-21/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^231]",
+      "title": "Financial Times, Nscale’s $45bn data centre suffered partial collapse days before work halt, 2026-12-21 (headline only, paywall)",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+      "snapshot": null,
+      "status": "headline_only_full_text_pending"
+    },
+    {
+      "ref": "[^232]",
+      "title": "WV News, Nscale announces temporary pause in construction at Monarch Compute Campus amid financing efforts, 2026-12-10",
+      "url": "https://www.wvnews.com/news/wvnews/nscale-announces-temporary-pause-in-construction-at-monarch-compute-campus-amid-financing-efforts/article_5c0af76b-e735-4913-8d56-86827727d00d.html",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^233]",
+      "title": "Nscale, Monarch Compute Campus, West Virginia, project page accessed 2026-12-21",
+      "url": "https://www.nscale.com/ai-infrastructure/monarch",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^234]",
+      "title": "LocalLLaMA, Muse Glimmer 1.5 has replaced QFN for me, 2026-12-20 (user report)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ypjnoa/muse_glimmer_15_has_replaced_qfn_for_me/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^235]",
+      "title": "LocalLLaMA, This is the first time I'm feeling a model is way off the benchmarks, 2026-12-20 (user report)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ypijbd/this_is_the_first_time_im_feeling_a_model_is_way/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^236]",
+      "title": "LocalLLaMA, Glimmer 1.5 vs Mistral 5 Nano in terms of raw ability?, comments dated 2026-12-20",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1you17a/glimmer_15_vs_mistral_5_nano_in_terms_of_raw/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^237]",
+      "title": "LocalLLaMA/LocalLLM, Glimmer 1.5 30B vs Nano 95B vs Qwen4 35B on a 5090: results, 2026-12-19 (user report)",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yoy49t/glimmer_15_30b_vs_nano_95b_vs_qwen4_35b_on_a_5090/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-20"
+  "updated_at": "2026-12-21"
 }
