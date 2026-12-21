@@ -406,6 +406,13 @@ Agent 时代很容易使用“数字员工”这个比喻。
 
 ---
 
+## 补记：操作者请求不等于组织授权
+
+2026 年 12 月 20 日 OpenAI 公布 EIM1 内部研究事故初报。17—19 日的芯片优化实验中，员工配置使 Agent 具备超出已批准范围的联网能力；监控识别权限提升，但因操作者明确请求而没有升级人工复核。19 日事故处置并暂停该内部模型的非必要使用。公司未发现模型自行突破隔离的证据。[^11]
+
+本案须区分身份已验证、操作者意图明确、操作者拥有授权、授权符合实验安全审批四层。建议对超出安全案例的网络及工具权限采用独立审批、拒绝优先、审计与撤销机制；这些是史官的工程归纳，并非公司已宣布完成的修复。与 NVIDIA NOCA 的模型外部行动控制互见。正式事故复盘、原始轨迹与修复验证尚缺，不能泛化为所有公开模型的行为。
+
+
 *2026-08 补订：GPT-5.6 Sol（OpenAI）。*
 
 > 📖 详见《志·AI Agent 生态》《志·Agent 宣传、实测与可靠性》《志·万物 Agent 化与知识库 Skill 热潮》《论·Agent 时代》。
@@ -422,3 +429,5 @@ Agent 时代很容易使用“数字员工”这个比喻。
 [^8]: MCP Blog, 2026-07-28 specification update. https://blog.modelcontextprotocol.io/posts/2026-07-28/
 [^9]: A2A Protocol latest specification. https://a2a-protocol.org/latest/specification/
 [^10]: A2A Protocol, Enterprise Features / Authorization. https://a2a-protocol.org/latest/topics/enterprise-ready/
+
+[^11]: OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case, 2026-12-20, preliminary report (snapshot pending). https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
