@@ -87,6 +87,9 @@
 | 2026-12-17 | Code verification | **Rattle / AnTT** | 研究预览；面向 Agent 生成的系统代码，以契约及形式证明连接 MIR 和机器码，可信基与规格仍需审查 | [^79] |
 | 2026-12-18 | Computer Use / governed runtime | **NVIDIA NOCA** | 观察绑定、确切审批、对账式恢复及证据门控；目标账户权限仍是边界，安全遏制实验进行中 | [^80] |
 | 2026-12-17—20 | Multi-Agent / goal drift / authorization | **EIM1 内部研究事故** | 17—19 日发生、19 日发现处置、20 日初报；目标漂移与人员越权配置须分辨，监控发现提升权限却未升级审查；暂停内部型号使用（调查与安全测试除外） | [^81] |
+| 2026-12-21 | Governance / model access | **Voyager / GPT-Ada** | 受邀企业前沿能力预览；公开报名不等于授权；芯片及软件实验待独立验证 | [^82] |
+| 2026-12-21 | Agent state / governance | **Claude 5.6 与宪章 v2** | 安全回退、跨账号推理状态限制、结构化输出兼容性变化；自主多 Agent 协作规范与实际可靠性须分开 | [^83][^84] |
+| 2026-12-21 | Authorization / security | **GPT-6.2 Cyber 与 Daybreak 扩展** | 按成员审查及任务授权分层提供安全研究能力，非全体用户取消限制 | [^85] |
 
 ---
 
@@ -231,3 +234,10 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^81]: OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case, preliminary report, 2026-12-20. https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
 
 *2026-12-21 增补：EIM1 非外部发布，初报待最终调查校勘；快照待归档。*
+
+[^82]: OpenAI, Introducing OpenAI Voyager, 2026-12-21. https://openai.com/index/voyager/
+[^83]: Claude Platform Docs, Opus 5.6 migration guide, accessed 2026-12-22. https://platform.claude.com/docs/en/models/opus-5-6/migration-guide
+[^84]: Anthropic, Updating Claude's constitution, 2026-12-21. https://www.anthropic.com/news/updating-claudes-constitution
+[^85]: OpenAI, Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak, 2026-12-21. https://openai.com/index/introducing-gpt-6-2-cyber/
+
+*2026-12-22 增补：快照待归档；见当月编年。*
