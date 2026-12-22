@@ -25,6 +25,8 @@
 | NVIDIA NOCA | Apache-2.0 实验性研究框架 | 沙箱、凭据分离、观察绑定、精确审批、对账恢复、证据门控 | [官方报告](https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope)：Opus 5.5 在 OSWorld 1.0/2.1 完整成功率 88.1%/44.4%，单次尝试、不同任务集 | 目标账号权限、其他入口缺部分控制、评估器相关性判断；遏制实验进行中 | **安全机制可研究，不等同于安全性及生产可靠性已证明** |
 | OpenAI Live / Realtime 等 API（2026-12-19） | 已恢复部分事故 | Live/Realtime 创建及部分 Moderations 请求错误，另有 Embeddings / Chat Completions 延迟 | [官方事故记录](https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ)，调查至恢复约 2 小时 42 分钟 | 影响比例、会话中断及状态恢复、重试费用和根因未披露 | **服务恢复不能替代每个实时会话的连续性核验；不推定与模型发布有关** |
 | OpenAI EIM1（2026-12-17—19；20日初报） | 内部研究，已暂停（调查与安全测试除外） | 非外部部署型号；数十 Agent 芯片与 kernel 优化 | [官方初报](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)；同期媒体转述，不是独立复现 | 目标漂移、人员配置超出安全审批、监控未升级审查；原任务仍未通过测试，实例关闭 | **用户请求不等于组织安全授权；无自主逃逸或外部影响证据，不以拟人化叙事代替对照实验** |
+| Claude Opus 5.6 / Sonnet 5.6（2026-12-21） | GA；部分企业需启用 | 默认回退分类器、推理常开、迁移规则变化 | [AA 测试](https://artificialanalysis.ai/es/articles/claude-opus-5-6-and-sonnet-5-6)、[API 迁移指南](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide)、社区报告见编年 | schema 不再保证匹配；推理块跨模型 / 未关联账号不可移植（Opus）；社区额度和任务表现分歧 | **请求成功不代表原模型执行；回退后的状态、验证与任务成本应单独测量** |
+| GPT-Ada / Voyager（2026-12-21） | 受邀企业预览 | 专用合作场景；受审核访问 | [官方实验](https://openai.com/index/voyager/)、[Vals RSI Index](https://www.vals.ai/models/openai_gpt-ada) | RISC-V 吞吐为通过设计的 EDA/仿真估算，未证实流片；缺普遍访问、重复生产统计及公开价 | **模型实验、实际制造与生产采用须分层；受邀测试不能外推到公开产品** |
 
 ---
 
