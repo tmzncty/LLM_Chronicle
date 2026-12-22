@@ -1540,6 +1540,41 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yqof41/opus_56_sonnet_56_greyed_out_in_the_desktop_app/",
       "snapshot": null,
       "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^262]",
+      "title": "Senator Warren, Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA’s Acquisition of Hugging Face, 2026-12-21",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^263]",
+      "title": "US senators, letter to DOJ re NVIDIA acquisition of Hugging Face, signed letter dated 2026-12-20, published 21; PDF first and signature pages reviewed",
+      "url": "https://www.warren.senate.gov/wp-content/uploads/2026/12/2026.12.20-Letter-to-DOJ-re-NVIDIAs-Acquisition-of-Hugging-Face.pdf",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^264]",
+      "title": "NVIDIA, Form 8-K Item 8.01, 2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^265]",
+      "title": "Reuters, US Senator Warren urges DOJ scrutiny of Nvidia’s Hugging Face acquisition, 2026-12-21",
+      "url": "https://www.reuters.com/legal/litigation/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-2026-12-21/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^266]",
+      "title": "Bloomberg Law, Hugging Face CEO Calls DOJ Scrutiny of Nvidia Deal a Mistake, 2026-12-21",
+      "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/hugging-face-ceo-calls-doj-scrutiny-of-nvidia-deal-a-mistake",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-22"
