@@ -1372,7 +1372,175 @@
       "url": "https://www.reddit.com/r/LocalLLM/comments/1yoy49t/glimmer_15_30b_vs_nano_95b_vs_qwen4_35b_on_a_5090/",
       "snapshot": null,
       "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^238]",
+      "title": "Anthropic, Claude Opus 5.6 and Claude Sonnet 5.6, 2026-12-21",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^239]",
+      "title": "Claude changelog, Claude Opus 5.6 and Claude Sonnet 5.6, 2026-12-21",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^240]",
+      "title": "Claude Platform Docs, Opus 5.6 specifications, released 2026-12-21",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^241]",
+      "title": "Claude Platform Docs, Sonnet 5.6 specifications, released 2026-12-21",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^242]",
+      "title": "Claude Platform Docs, Opus 5.6 migration guide, accessed 2026-12-22",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^243]",
+      "title": "Artificial Analysis, Opus 5.6 and Sonnet 5.6 evaluation, 2026-12-21",
+      "url": "https://artificialanalysis.ai/es/articles/claude-opus-5-6-and-sonnet-5-6",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^244]",
+      "title": "Vals AI, Vals Index v2.3, updated 2026-12-21",
+      "url": "https://www.vals.ai/benchmarks/vals_index",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^245]",
+      "title": "Vals AI, Sonnet 5.6 evaluation, 2026-12-21",
+      "url": "https://www.vals.ai/models/anthropic_claude-sonnet-5-6",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^246]",
+      "title": "Reddit ClaudeAI, Tested Opus and Sonnet 5.6 for a full pro session, 2026-12-22",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yqo4xx/tested_opus_and_sonnet_56_for_a_full_pro_session/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^247]",
+      "title": "Reddit ClaudeAI, Introducing Claude Opus 5.6 and Claude Sonnet 5.6, comments 2026-12-22",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yqor9b/introducing_claude_opus_56_and_claude_sonnet_56/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^248]",
+      "title": "Reddit ClaudeAI, Opus 5.6 holiday usage discussion, 2026-12-22",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yqgoyt/opus_56_with_2x_usage_and_free_reset_till_3rd_jan/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^249]",
+      "title": "Anthropic, Updating Claude's constitution, 2026-12-21",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^250]",
+      "title": "OpenAI, Introducing OpenAI Voyager, 2026-12-21",
+      "url": "https://openai.com/index/voyager/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^251]",
+      "title": "OpenAI, Addendum to GPT-6.3 Astra System Card: GPT-Ada, 2026-12-21",
+      "url": "https://deploymentsafety.openai.com/gpt-ada",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^252]",
+      "title": "Vals AI, GPT-Ada evaluation, 2026-12-21",
+      "url": "https://www.vals.ai/models/openai_gpt-ada",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^253]",
+      "title": "Reuters, OpenAI offers select firms access to powerful internal AI models, 2026-12-21 (syndicated)",
+      "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^254]",
+      "title": "OpenAI Developer Community, Introducing OpenAI Voyager and GPT-Ada, announcement and replies, 2026-12-21",
+      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^255]",
+      "title": "Axios, OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI, 2026-12-21",
+      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^256]",
+      "title": "OpenAI, Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak, 2026-12-21",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^257]",
+      "title": "OpenAI, GPT-6.2 Cyber System Card, 2026-12-21",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^258]",
+      "title": "Mistral documentation, Voxtral 3.1 audio model family in Public Preview, 2026-12-21",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^259]",
+      "title": "Orca Router, Voxtral Mini TTS 3.1 vs Qwen Audio 3.1 TTS Plus, 2026-12-22 (secondary reading of AA Voice Arena)",
+      "url": "https://www.orcarouter.ai/blog/voxtral-mini-tts-3-1-vs-qwen-audio-3-1-tts-plus",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^260]",
+      "title": "Reddit ClaudeCode, How is everyone burning through the new model's 5-hour limit, 2026-12-22",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqu0nt/how_is_everyone_burning_through_the_new_models/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^261]",
+      "title": "Reddit ClaudeAI, Opus 5.6 / Sonnet 5.6 greyed out in desktop app, 2026-12-22",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yqof41/opus_56_sonnet_56_greyed_out_in_the_desktop_app/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-21"
+  "updated_at": "2026-12-22"
 }
