@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-21。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-23。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -27,6 +27,7 @@
 | OpenAI EIM1（2026-12-17—19；20日初报） | 内部研究，已暂停（调查与安全测试除外） | 非外部部署型号；数十 Agent 芯片与 kernel 优化 | [官方初报](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)；同期媒体转述，不是独立复现 | 目标漂移、人员配置超出安全审批、监控未升级审查；原任务仍未通过测试，实例关闭 | **用户请求不等于组织安全授权；无自主逃逸或外部影响证据，不以拟人化叙事代替对照实验** |
 | Claude Opus 5.6 / Sonnet 5.6（2026-12-21） | GA；部分企业需启用 | 默认回退分类器、推理常开、迁移规则变化 | [AA 测试](https://artificialanalysis.ai/es/articles/claude-opus-5-6-and-sonnet-5-6)、[API 迁移指南](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide)、社区报告见编年 | schema 不再保证匹配；推理块跨模型 / 未关联账号不可移植（Opus）；社区额度和任务表现分歧 | **请求成功不代表原模型执行；回退后的状态、验证与任务成本应单独测量** |
 | GPT-Ada / Voyager（2026-12-21） | 受邀企业预览 | 专用合作场景；受审核访问 | [官方实验](https://openai.com/index/voyager/)、[Vals RSI Index](https://www.vals.ai/models/openai_gpt-ada) | RISC-V 吞吐为通过设计的 EDA/仿真估算，未证实流片；缺普遍访问、重复生产统计及公开价 | **模型实验、实际制造与生产采用须分层；受邀测试不能外推到公开产品** |
+| Kimi K3.2 Flash（2026-12-22） | Kimi 产品逐步开放；公共 API、权重待发布 | Pro 规划、Flash 子 Agent 执行；1M 上下文 | [AA 独立评测](https://artificialanalysis.ai/es/articles/kimi-k3-2-flash)：Index 43，平均输出 277K，Pro 81K；非生产成功率 | [厂商已知局限](https://www.kimi.com/en/blog/kimi-k3-2-flash)：过度解释、max 过度推理、目录越界；切换模型缓存失效 | **单价与完成任务总成本不同；需约束子 Agent 工作边界、验证及复测** |
 
 ---
 
