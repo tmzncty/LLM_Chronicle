@@ -1575,7 +1575,77 @@
       "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/hugging-face-ceo-calls-doj-scrutiny-of-nvidia-deal-a-mistake",
       "snapshot": null,
       "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^267]",
+      "title": "Moonshot AI, Meet Kimi K3.2 Flash, public rollout announcement, 2026-12-22",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^268]",
+      "title": "Kimi Code Docs, What's New, K3.2 Flash entry dated 2026-12-21",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^269]",
+      "title": "Artificial Analysis, Kimi K3.2 Flash Intelligence Index and AA-Briefcase, page dated 2026-12-21",
+      "url": "https://artificialanalysis.ai/es/articles/kimi-k3-2-flash",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^270]",
+      "title": "SiliconANGLE, Moonshot launches Kimi K3.2 Flash, 2026-12-22",
+      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^271]",
+      "title": "Reddit r/kimi, Meet Kimi K3.2 Flash, 2026-12-22",
+      "url": "https://www.reddit.com/r/kimi/comments/1yqpszd/meet_kimi_k32_flash/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^272]",
+      "title": "Reddit r/LocalLLaMA, Meet Kimi K3.2 Flash, 2026-12-22",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/",
+      "snapshot": null,
+      "status": "community_source_snapshot_pending"
+    },
+    {
+      "ref": "[^273]",
+      "title": "Reuters, Intel wins major China AI chip commitments as Nvidia falters, 2026-12-22",
+      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^274]",
+      "title": "Reuters, Japan plans curbs on overseas access to data centre computing power, 2026-12-22",
+      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^275]",
+      "title": "Reuters, White House AI task force says US already has laws to protect Americans, 2026-12-22",
+      "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^276]",
+      "title": "Quartz, White House AI task force says existing U.S. laws already protect Americans, 2026-12-22",
+      "url": "https://qz.com/white-house-ai-task-force-existing-laws-protect-americans-122226",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-23"
 }
