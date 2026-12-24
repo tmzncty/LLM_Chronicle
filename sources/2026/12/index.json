@@ -1799,6 +1799,20 @@
       "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
       "snapshot": null,
       "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^299]",
+      "title": "METR, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, 2026-12-22",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^300]",
+      "title": "Google, Introducing Gemini Helium, editor’s note and cyber availability update dated 2026-12-23",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-24"
