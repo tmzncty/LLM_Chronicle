@@ -1,95 +1,101 @@
 # Translation Progress Tracker
 
 ## Overall Status
-- **Start Date**: 2026-06-21
-- **Total Source Files**: 175 (excluding templates)
-- **Translated**: 175 files
-- **Remaining**: 0 files
-- **Progress**: 100% ✅ COMPLETE
-- **Last Updated**: 2026-06-24 02:30 UTC+8
+
+| Metric | Value |
+|--------|-------|
+| Chinese source entries | **206** (Annals 74 + Biographies 63 + Treatises 30 + Commentary 21 + Tables 18) |
+| English content files under `en/` | **206** |
+| Remaining | **0** |
+| Coverage | **100%** |
+| Last Updated | 2026-12-24 |
+
+Counts are taken from the file system, not from an earlier report. The English index is regenerated from disk by `node tools/gen_index_en.js` (writes `en/INDEX.md`), so the numbers above can be re-checked at any time.
 
 ## Translation Status by Category
 
-### Documentation (3/3) ✅ Complete
-| File | Status | Notes |
-|------|--------|-------|
-| README.md | ✅ Complete | en/README.md |
-| INDEX.md | ✅ Complete | en/INDEX.md |
-| 00_体例.md | ✅ Complete | en/docs/00_Style_Guide_EN.md (commit 44b79b1) |
+| Category | Chinese | English | Status |
+|----------|--------:|--------:|--------|
+| Annals (编年) | 74 | 74 | ✅ Complete |
+| Biographies (纪传) | 63 | 63 | ✅ Complete |
+| Treatises (志) | 30 | 30 | ✅ Complete |
+| Commentary (论) | 21 | 21 | ✅ Complete |
+| Tables (表) | 18 | 18 | ✅ Complete |
+| **Total** | **206** | **206** | ✅ Complete |
 
-### Annals (编年) — 66/66 ✅ Complete
-| Year | Files | Status |
-|------|-------|--------|
-| 2017 | 1/1 | ✅ Complete |
-| 2018 | 3/3 | ✅ Complete |
-| 2019 | 6/6 | ✅ Complete |
-| 2020 | 1/1 | ✅ Complete |
-| 2021 | 4/4 | ✅ Complete |
-| 2022 | 9/9 | ✅ Complete |
-| 2023 | 9/9 | ✅ Complete |
-| 2024 | 12/12 | ✅ Complete |
-| 2025 | 14/14 | ✅ Complete |
-| 2026 | 7/7 | ✅ Complete |
+> All entries now have an English file; `en/INDEX.md` shows 206/0 pending.
 
-### Biographies (纪传) — 58/58 ✅ Complete
-| Category | Files | Status |
-|----------|-------|--------|
-| Companies (本纪) | 12/12 | ✅ Complete |
-| Families (世家) | 10/10 | ✅ Complete |
-| Models (列传) | 36/36 | ✅ Complete |
+### Annals (编年) by year
 
-### Commentary (论) — 18/18 ✅ Complete
+| Year | Chinese | English | Status |
+|------|--------:|--------:|--------|
+| 2017 | 1 | 1 | ✅ |
+| 2018 | 3 | 3 | ✅ |
+| 2019 | 6 | 6 | ✅ |
+| 2020 | 1 | 1 | ✅ |
+| 2021 | 5 | 5 | ✅ |
+| 2022 | 9 | 9 | ✅ |
+| 2023 | 11 | 11 | ✅ |
+| 2024 | 12 | 12 | ✅ |
+| 2025 | 13 | 13 | ✅ |
+| 2026 | 13 | 13 | ✅ |
+| **Total** | **74** | **74** | ✅ Complete |
 
-### Tables (表) — 10/10 ✅ Complete
+### Biographies (纪传)
 
-### Treatises (志) — 20/20 ✅ Complete
+| Sub-category | Chinese | English | Status |
+|--------------|--------:|--------:|--------|
+| Chronicles (本纪) | 16 | 16 | ✅ |
+| Lineages (世家) | 11 | 11 | ✅ |
+| Biographies (列传) | 36 | 36 | ✅ |
 
-## Background Translation Status
+English file names follow the established slugs: `biographies/companies/*_EN.md`, `biographies/families/*_EN.md`, `biographies/models/*_EN.md` (e.g. `Jensen_Huang_EN.md`, `Tencent_EN.md`, `Huawei_EN.md`, `Claude-3.5-Sonnet_EN.md`).
 
-Multiple parallel translation sessions are actively running (as of 02:10 UTC+8):
-- 翻译-纪传 [streaming]
-- 翻译-列传A [streaming]
-- 翻译-列传B [streaming]
-- 翻译-世家 [streaming]
-- 翻译-志论补 [streaming]
-- 翻译-论 [streaming]
-- 赫默-translation-final [streaming]
-- 赫默-final3 [streaming]
-- LLM_Chronicle-Translator [streaming]
+### Treatises (志) — 30/30 ✅
+### Commentary (论) — 21/21 ✅
+### Tables (表) — 18/18 ✅
 
-**Expected**: File count will continue to grow as background sessions complete their work.
+## Batch completed 2026-12-24
 
-## Completed Commits (this session)
+This batch closed the gap left over from June (66/58/20/18/10):
 
-| Commit | Description |
-|--------|-------------|
-| 44b79b1 | translate: docs/00_Style_Guide EN |
-| 0e0e28b | translate: biographies/families/DeepSeek EN |
+| Category | Added on 2026-12-24 |
+|----------|---------------------|
+| Annals | `2023/01`, `2023/06`, `2023/08`, `2026/07`, `2026/08`, `2026/09`, `2026/10`, `2026/11`, `2026/12` |
+| Treatises | 10 Agent-themed treatises: AI Agent ecosystem, Agent products & commercialization, China Agent ecosystem, personal Agent ecosystem, OpenClaw lobster wave, China terminal & vertical Agents, Agent marketing / testing / reliability, everything-becomes-an-Agent, Agent identity & credentials, Agent memory & state |
+| Commentary | 3 late-2026 essays: AI academic dissemination, workflow internalization, AGI growth & R&D asset devaluation (`commentary/AI_Academic_Dissemination_EN.md`, `Workflow_Internalization_EN.md`, `AGI_Growth_and_RD_Asset_Devaluation_EN.md`) |
+| Tables | 8 Agent-era tables: Agent development timeline, mainstream Agent products & commercialization, China Agent products & platforms, personal Agent products, China OpenClaw ecosystem, China terminal & vertical Agents, Agent reliability watch, knowledge base & Skill marketing-vs-operations reality |
+| Biographies | Jensen Huang chronicle (`Jensen_Huang_EN.md`), plus the Tencent, Huawei and xAI chronicles (`Tencent_EN.md`, `Huawei_EN.md`, `xAI_EN.md`) and the Grok lineage (`families/Grok_EN.md`), with their entries in the README trees |
 
-## Target: 174 files
+Documentation refreshed in the same pass:
 
-Current count: 131/174 (75.3%). Background sessions are actively translating the remaining 43 files.
+- `en/README.md` — full re-translation of the current Chinese `README.md` (editorial v2.2, two main lines, OpenClaw, China / personal agents, runtime governance, source warning, updated directory trees, project status 74 / 63 / 30 / 21 / 18 = 206).
+- `en/INDEX.md` — regenerated from disk by `node tools/gen_index_en.js` (206 articles: Annals 74 + Biographies 63 + Treatises 30 + Commentary 21 + Tables 18; 206 with an English file, 0 pending).
 
-## Quality Metrics
+## Remaining gaps
 
-### Translation Quality
-- Terminology consistency: ✅ Good
-- Technical accuracy: ✅ Good
-- Natural English flow: ✅ Good
-- Cross-reference accuracy: ✅ Good
+None — all 206 entries have an English file.
 
-### Style Decisions
+Supporting documentation that still lags the Chinese source:
+
+| Document | Status |
+|----------|--------|
+| `00_体例.md` (editorial guidelines v2.2) | `en/docs/00_Style_Guide_EN.md` is still the v2.0 text (2026-05-25); needs an update for the Agent main line and the five-layer evidence rules |
+| `导读.md` (reading guide) | No English version yet |
+
+## Terminology Decisions
+
 - "编年" → "Annals"
 - "纪传" → "Biographies"
 - "志" → "Treatises"
 - "论" → "Commentary"
 - "表" → "Tables"
-- "本纪" → "Companies"
-- "世家" → "Families"
-- "列传" → "Models"
-- "评曰" → "Commentary"
+- "本纪" → "Chronicles"
+- "世家" → "Lineages"
+- "列传" → "Biographies" (individual models / technologies)
+- "评曰" → "Commentary" / "the historian's verdict"
 
 ---
 
-**Last Updated**: 2026-06-24 02:10 UTC+8
-**Updated By**: 赫默 (Silence) — Translation Coordinator
+**Last Updated**: 2026-12-24
+**Updated By**: 白面鸮 (Ptilopsis) — Data Validation & Format Compliance

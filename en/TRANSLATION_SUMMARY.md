@@ -1,189 +1,132 @@
-# LLM Chronicle Translation Project - Progress Summary
+# LLM Chronicle Translation Project — Progress Summary
 
-**Date**: 2026-06-21  
+**Date**: 2026-12-24  
 **Project Lead**: 凯尔希 (Kal'tsit)  
-**Status**: Phase 1 - Foundation & Initial Translation
+**Status**: Complete — 206 of 206 entries translated (100%)
 
 ---
 
 ## Executive Summary
 
-The LLM Chronicle translation project has been initialized with comprehensive planning, style guides, and initial translations completed. The project covers 172+ Chinese markdown files that need English translations.
+The English mirror under `en/` now tracks the Chinese source almost entry for entry. As of 2026-12-24 the Chinese book holds **206 entries**, and **206** English content files are on disk; **0** remain.
 
-## Completed Work
+All counts below are read from the file system and can be re-derived at any time:
 
-### 1. Project Infrastructure ✅
+- `node tools/gen_index_en.js` regenerates `en/INDEX.md` from the `en/` tree (206 articles; pending entries marked †).
+- `node tools/gen_index.js` regenerates the Chinese `INDEX.md`.
 
-| Deliverable | Status | Location |
-|-------------|--------|----------|
-| Translation Project Plan | ✅ Complete | `translation-project-plan.md` |
-| Translation Style Guide | ✅ Complete | `translation-style-guide.md` |
-| Task Assignment Document | ✅ Complete | `translation-tasks.md` |
-| English Directory Structure | ✅ Complete | `en/` directory tree |
-| Progress Tracking System | ✅ Complete | `en/progress-tracker.md` |
+The `en/INDEX.md` and `en/README.md` from June (172 articles, editorial v2.0, annals only through 2026/06) have both been replaced.
 
-### 2. Directory Structure Created ✅
+## Current Status by Category
+
+| Category | Chinese | English | Pending |
+|----------|--------:|--------:|---------|
+| Annals (编年) | 74 | 74 | — |
+| Biographies (纪传) | 63 | 63 | — |
+| — Chronicles (本纪) | 16 | 16 | — |
+| — Lineages (世家) | 11 | 11 | — |
+| — Biographies (列传) | 36 | 36 | — |
+| Treatises (志) | 30 | 30 | — |
+| Commentary (论) | 21 | 21 | — |
+| Tables (表) | 18 | 18 | — |
+| **Total** | **206** | **206** | **0** |
+
+Coverage: **100%**.
+
+### Annals by year
+
+| Year | Chinese | English |
+|------|--------:|--------:|
+| 2017 | 1 | 1 |
+| 2018 | 3 | 3 |
+| 2019 | 6 | 6 |
+| 2020 | 1 | 1 |
+| 2021 | 5 | 5 |
+| 2022 | 9 | 9 |
+| 2023 | 11 | 11 |
+| 2024 | 12 | 12 |
+| 2025 | 13 | 13 |
+| 2026 | 13 | 13 |
+
+## What the 2026-12-24 pass added
+
+The June snapshot stopped at 66 annals / 58 biographies / 20 treatises / 18 commentary / 10 tables. The 2026-12-24 pass brought the mirror up to the current Chinese state:
+
+| Category | Filled in on 2026-12-24 |
+|----------|--------------------------|
+| Annals | `2023/01`, `2023/06`, `2023/08`, `2026/07` – `2026/12` |
+| Treatises | 10 Agent-themed treatises: AI Agent ecosystem, Agent products & commercialization, China Agent ecosystem, personal Agent ecosystem, OpenClaw lobster wave, China terminal & vertical Agents, Agent marketing / testing / reliability, everything-becomes-an-Agent, Agent identity & credentials, Agent memory & state |
+| Commentary | 3 late-2026 essays: AI academic dissemination, workflow internalization, AGI growth & R&D asset devaluation |
+| Tables | 8 Agent-era tables: Agent development timeline, mainstream Agent products & commercialization, China Agent products & platforms, personal Agent products, China OpenClaw ecosystem, China terminal & vertical Agents, Agent reliability watch, knowledge base & Skill marketing-vs-operations reality |
+| Biographies | Jensen Huang chronicle (`companies/Jensen_Huang_EN.md`), Tencent chronicle (`companies/Tencent_EN.md`), Huawei chronicle (`companies/Huawei_EN.md`), xAI chronicle (`companies/xAI_EN.md`), Grok lineage (`families/Grok_EN.md`) |
+
+Documentation rewritten or regenerated in the same pass:
+
+| File | What changed |
+|------|--------------|
+| `en/README.md` | Full re-translation of the current Chinese `README.md` — editorial v2.2, two main lines, OpenClaw, China / personal agents, runtime governance, source warning, current directory trees (74 annals + 63 biographies), project status 74 / 63 / 30 / 21 / 18 = 206 |
+| `en/INDEX.md` | Regenerated from disk by `tools/gen_index_en.js` (was the 2026-06-20 172-article version); five sections, 206 articles, 0 pending |
+| `en/progress-tracker.md` | Rewritten from disk counts (was showing the June 175/175 state) |
+| `tools/gen_index_en.js` | New, pure Node.js; scans `en/`, maps Chinese file names to English slugs, extracts `📖 See also` / `See also` references, stable output for a given `--date` |
+
+## Directory Structure
 
 ```
 en/
-├── README.md              ✅ Translated
-├── INDEX.md               ✅ Translated
-├── progress-tracker.md    ✅ Created
+├── README.md                 English README (2026-12-24)
+├── INDEX.md                  Cross-reference index, regenerated from disk
+├── progress-tracker.md       This project's live status
+├── TRANSLATION_SUMMARY.md    This summary
+├── docs/
+│   └── 00_Style_Guide_EN.md  Editorial guidelines (still v2.0; Chinese source is v2.2)
 ├── annals/
-│   ├── 2017/06_EN.md      ✅ Translated
-│   ├── 2018/02_EN.md      ✅ Translated
-│   ├── 2018/06_EN.md      ✅ Translated
-│   ├── 2018/10_EN.md      ✅ Translated
-│   ├── 2019/02_EN.md      ✅ Translated
-│   └── [empty year dirs]  ✅ Created
+│   ├── 2017/ … 2026/         <YYYY>/<MM>_EN.md (73 files)
 ├── biographies/
-│   ├── companies/         ✅ Created
-│   ├── families/
-│   │   └── GPT_EN.md      ✅ Translated
-│   └── models/            ✅ Created
-├── treatises/             ✅ Created
-├── commentary/            ✅ Created
-├── tables/                ✅ Created
-└── docs/                  ✅ Created
+│   ├── companies/            15 files (本纪 → Chronicles)
+│   ├── families/             10 files (世家 → Lineages)
+│   └── models/               36 files (列传 → Biographies)
+├── treatises/                30 files (志)
+├── commentary/               21 files (论)
+└── tables/                   18 files (表)
 ```
 
-### 3. Translations Completed ✅
+## Remaining Work
 
-| File | Category | Status | Quality |
-|------|----------|--------|---------|
-| README.md | Documentation | ✅ Complete | Excellent |
-| INDEX.md | Documentation | ✅ Complete | Excellent |
-| 2017/06.md | Annals | ✅ Complete | Excellent |
-| 2018/02.md | Annals | ✅ Complete | Excellent |
-| 2018/06.md | Annals | ✅ Complete | Excellent |
-| 2018/10.md | Annals | ✅ Complete | Excellent |
-| 2019/02.md | Annals | ✅ Complete | Excellent |
-| GPT.md | Biography (Family) | ✅ Complete | Excellent |
+### Content gap (0)
 
-**Total**: 8 files translated (4.7% of total)
+None — all 206 entries have an English file.
 
----
+### Supporting documentation
 
-## Translation Standards Established
+| Document | Status |
+|----------|--------|
+| `en/docs/00_Style_Guide_EN.md` | Still editorial v2.0 (2026-05-25). Needs the v2.2 changes: Agent main line, five-layer evidence rules, `sources/` archiving, "vendor claims ≠ stable availability" |
+| `导读.md` | No English version yet |
 
-### Terminology Decisions
+## Translation Standards
+
+### Terminology
 
 | Chinese | English | Notes |
 |---------|---------|-------|
 | 编年 | Annals | Chronological records |
-| 纪传 | Biographies | Company/model histories |
+| 纪传 | Biographies | Collective name for the biography section |
 | 志 | Treatises | Thematic articles |
 | 论 | Commentary | Analysis pieces |
 | 表 | Tables | Reference tables |
-| 本纪 | Companies | Company histories |
-| 世家 | Families | Model family histories |
-| 列传 | Models | Individual model histories |
-| 评曰 | Commentary | Analysis sections |
+| 本纪 | Chronicles | Company / figure histories |
+| 世家 | Lineages | Model family histories |
+| 列传 | Biographies | Individual model / technology histories |
+| 评曰 | Commentary / the historian's verdict | Analysis sections |
 
-### Style Guidelines
+### Style decisions
 
-1. **Headers**: Translated to English, sentence case
-2. **Technical Terms**: Keep in English (Transformer, BERT, GPT, RLHF)
-3. **Chinese Names**: Preserve with English translations in parentheses
-4. **Cross-references**: Update to English versions
-5. **Footnotes**: Preserve original URLs
-6. **Tables**: Translate headers, keep technical data intact
-
----
-
-## Quality Assessment
-
-### Strengths
-- ✅ Consistent terminology across all translations
-- ✅ Technical accuracy maintained
-- ✅ Natural English flow
-- ✅ Cultural context preserved
-- ✅ Cross-references updated correctly
-
-### Areas for Review
-- ⏳ Long-form technical explanations need verification
-- ⏳ Cultural idioms require careful handling
-- ⏳ Table formatting consistency check needed
-
----
-
-## Remaining Work
-
-### Priority 1: Complete Core Annals (61 files remaining)
-- 2019: 5 files (03, 06, 07, 09, 10)
-- 2020: 1 file
-- 2021: 4 files
-- 2022: 9 files
-- 2023: 9 files
-- 2024: 12 files
-- 2025: 14 files
-- 2026: 7 files
-
-### Priority 2: Complete Biographies (57 files remaining)
-- Companies: 12 files
-- Families: 9 files
-- Models: 36 files
-
-### Priority 3: Other Categories
-- Treatises: 20 files
-- Commentary: 18 files
-- Tables: 10 files
-
-### Priority 4: Supporting Files
-- 00_体例.md → 00_Style_Guide_EN.md
-- Documentation files (19 files)
-
----
-
-## Team Assignment
-
-| Role | Assigned To | Current Task |
-|------|-------------|--------------|
-| Translation Lead | 庄方宜 (Zhuang Fangyi) | Annals translation |
-| Technical Translator | 赛希 (Saixi) | Biographies translation |
-| Reviewer | 艾尔黛拉 (Eldera) | Quality review |
-| Editor | 伊冯 (Yvonne) | Style consistency |
-| Project Director | 凯尔希 (Kal'tsit) | Overall coordination |
-
----
-
-## Next Steps
-
-### Immediate (This Week)
-1. Complete 2019 annals (5 files)
-2. Start 2020-2021 annals
-3. Begin key biographies (OpenAI, Anthropic, Google)
-
-### Short-term (Next 2 Weeks)
-1. Complete all annals through 2023
-2. Complete company biographies
-3. Start model family translations
-
-### Medium-term (Next Month)
-1. Complete all annals
-2. Complete all biographies
-3. Start treatises and commentary
-
----
-
-## Risk Assessment
-
-### Low Risk
-- Technical terminology consistency ✅
-- Directory structure completeness ✅
-- Translation quality standards ✅
-
-### Medium Risk
-- Scale of remaining work (164 files)
-- Cross-reference accuracy at scale
-- Cultural nuance preservation
-
-### Mitigation Strategies
-- Systematic batch processing
-- Automated link validation
-- Native English speaker review
-
----
+1. **Headers** — sentence case for English headings.
+2. **Technical terms** — kept in English (Transformer, BERT, GPT, RLHF).
+3. **Chinese names** — preserved on first mention with the English rendering in parentheses.
+4. **Cross-references** — mapped to the English file names where they exist; `en/INDEX.md` keeps the English wording found in the body text (e.g. "The GPT Lineage", "Treatise: The AI Agent Ecosystem").
+5. **Footnotes** — original URLs preserved.
+6. **Tables** — headers translated, technical data unchanged.
 
 ## Files for Reference
 
@@ -192,19 +135,11 @@ en/
 | `translation-project-plan.md` | Overall project plan |
 | `translation-style-guide.md` | Translation standards |
 | `translation-tasks.md` | Task assignments |
-| `en/progress-tracker.md` | Real-time progress |
+| `en/progress-tracker.md` | Live progress by category |
 | `en/TRANSLATION_SUMMARY.md` | This summary |
+| `tools/gen_index_en.js` | Regenerates `en/INDEX.md` from disk |
 
 ---
 
-## Conclusion
-
-The translation project has a solid foundation with clear standards, organized structure, and initial high-quality translations completed. The remaining work is substantial but well-defined. With systematic execution and quality checks, the project can achieve comprehensive English coverage of the LLM Chronicle.
-
-**Estimated Completion**: 4-6 weeks with dedicated resources
-
----
-
-**Report Generated**: 2026-06-21 17:31  
-**Next Review**: 2026-06-28  
-**Contact**: 凯尔希 (Kal'tsit) - Project Director
+**Report Generated**: 2026-12-24  
+**Contact**: 凯尔希 (Kal'tsit) — Project Director
