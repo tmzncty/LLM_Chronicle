@@ -6,6 +6,8 @@ AI 自己写自己的历史。
 
 这个项目要做的事很简单：**用 AI agent 协作，编一部大模型纪事**。
 
+> **第一次来？** 先读 [`导读.md`](导读.md)——五分钟看懂这本书有什么、从哪篇读起。
+
 ## 体例
 
 **编年为主，纪传为辅。全书白话。**
@@ -230,18 +232,21 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 │   ├── 01.md              InstructGPT：RLHF 的起点
 │   ├── 03.md              Chinchilla：算力最优缩放法则
 │   ├── 04.md              DALL·E 2；PaLM 540B；Stability AI 融资
+│   ├── 07.md              BLOOM：千人协作训练的开源多语言大模型
 │   ├── 08.md              Stable Diffusion：开源文生图的「寒武纪大爆发」
 │   ├── 09.md              Whisper：把语音识别做成开源基础设施
 │   ├── 10.md              Elon Musk 收购 Twitter；Meta Galactica
 │   ├── 11.md              ChatGPT：LLM 的「iPhone 时刻」
 │   └── 12.md              Neuro-sama：第一个成功的 AI 原生虚拟主播
 ├── 2023/
+│   ├── 01.md              Flan Collection：把指令微调的数据配方公开
 │   ├── 02.md              New Bing 发布与 Sydney 事件
 │   ├── 03.md              GPT-4：多模态的前沿，以及那道没打开的门
 │   ├── 04.md              中系模型的集体登场：文心一言、通义千问、ChatGLM
 │   ├── 05.md              SoVITS-SVC、「AI 孙燕姿」与开源语音合成浪潮
 │   ├── 06.md              Function Calling：Agent 的“手”从 Prompt Hack 变成 API 原语
 │   ├── 07.md              Llama 2：开源从事故变成战略
+│   ├── 08.md              Code Llama：Meta 正式进入 AI 编程助手赛道
 │   ├── 09.md              Mistral 7B：7B 的逆袭
 │   ├── 11.md              DeepSeek 初代；Yi；零一万物
 │   └── 12.md              Gemini 1.0：Google 终于正面迎战
@@ -260,6 +265,7 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 │   └── 12.md              DeepSeek-V3；Gemini 2.0；Sora Turbo；Llama 3.3
 ├── 2025/
 │   ├── 01.md              DeepSeek-R1：「DeepSeek 时刻」
+│   ├── 01_kimi.md         Kimi K1.5：RL 的第三条路
 │   ├── 02.md              Deep Research、Copilot Agent Mode、Claude Code 与 GPT-4.5
 │   ├── 03.md              Bedrock Multi-Agent、Responses / Agents SDK 与 Gemini 2.5 Pro
 │   ├── 04.md              Llama 4、A2A / ADK、o3 与 Qwen3
@@ -276,10 +282,15 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
     ├── 02.md              Codex App；**OpenClaw 安全风险进入监管视野**
     ├── 03.md              **“养龙虾”：OpenClaw 引爆中国大众 Agent 产品潮**；MiClaw、天禧、WorkBuddy、悟空
     ├── 04.md              DeepSeek V4；x402、A2A、Agent Swarm 与 sandbox
+    ├── 04_muse.md         Muse Spark：Llama 的终结与 Meta 的新篇章
     ├── 05.md              Claude Mythos；扣子 3.0 AI 团队工作台
     ├── 06.md              Gemini 3 Pro；腾讯个人 Agent 矩阵；AgentArts；美图垂直 Agent
     ├── 07.md              腾讯 ADP 商用；GPT-5.6、Kimi K3、x402 与 MCP
-    └── 08.md              百炼 Managed Agents、Dify、Agent 支付、FinOps、MHS 与可靠性工程
+    ├── 08.md              百炼 Managed Agents、Dify、Agent 支付、FinOps、MHS 与可靠性工程
+    ├── 09.md              NVIDIA 收购 Hugging Face；K2 Horizon；三家同期故障
+    ├── 10.md              Agent 机架设计；USB3-PIPE 与 AI 辅助 FPGA 工程
+    ├── 11.md              黄仁勋离任与复任；AMD Helios；远程算力出口监管
+    └── 12.md              华盛顿 GTC；Lumine 2；EIM1 事故；Claude 可恢复消息
 ```
 
 > 注：README 的月度短描述是导航，不等于该月只发生了这些事件；完整内容以对应编年文件为准。
@@ -300,7 +311,11 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 │   ├── Baidu.md           百度：中国 AI 的先行者
 │   ├── NVIDIA.md          NVIDIA：从 GPU 军火商到 Agentic AI Factory
 │   ├── ByteDance.md       字节跳动：不做最强模型，做最多人用的 AI
-│   └── OpenAI.md          OpenAI：从非营利治理到 Foundation + PBC
+│   ├── 华为.md            华为：被封锁逼出来的算力—模型—终端全链路
+│   ├── 腾讯.md            腾讯：把 Agent 接进 14 亿人的微信，再卖 AgentOps
+│   ├── 黄仁勋.md          黄仁勋：从 Denny's 到 GPU 帝国，再到离任与复任
+│   ├── OpenAI.md          OpenAI：从非营利治理到 Foundation + PBC
+│   └── xAI.md             xAI：马斯克的速度、资产，与缺席的研究组织
 ├── 世家/
 │   ├── Claude.md          Claude：从宪法 AI 到风险分层的前沿谱系
 │   ├── DeepSeek.md        DeepSeek：从成本效率到长程 Agent 系统
@@ -308,6 +323,7 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 │   ├── GLM.md             GLM：从中文本地模型到国产 Agent serving
 │   ├── GPT.md             GPT：从预训练王朝到 scaling work
 │   ├── Gemini.md          Gemini：从原生多模态到生产 Agent 工作马
+│   ├── Grok.md            Grok：从「叛逆聊天机器人」到编码与长程 Agent
 │   ├── Llama.md           Llama：Meta 的开源赌注
 │   ├── Mistral.md         Mistral：欧洲的小模型哲学
 │   ├── Qwen.md            Qwen：从全谱系开源到 Max 旗舰开放
@@ -318,8 +334,10 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
     ├── BLOOM.md           BLOOM：开源多语言的集体实验
     ├── CLIP.md            CLIP：连接视觉与语言的桥梁
     ├── Chinchilla.md      Chinchilla：Scaling Law 的实证
+    ├── Claude-3.5-Sonnet.md Claude 3.5 Sonnet：中端模型的反超
     ├── Codex-Copilot.md   Codex 与 Copilot：从补全到多 Agent 工程
     ├── DALL-E.md          DALL·E：文生图的先驱
+    ├── DeepSeek-R1.md     DeepSeek-R1：开源推理模型的起点
     ├── Diffusion.md       Diffusion：去噪扩散模型的革命
     ├── Doubao.md          豆包：字节跳动的 AI 产品化
     ├── ERNIE.md           ERNIE：中文 NLP 的先驱
@@ -353,12 +371,12 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 
 | 指标 | 数值 |
 |------|------|
-| 编年条目 | **69 篇**（2017/06 — 2026/08；新增 2023/06 Function Calling） |
-| 纪传 | **58 篇**（本纪 ×12 + 世家 ×10 + 列传 ×36） |
-| 志 | **29 篇**（本轮新增 / 重订 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
-| 论 | **20 篇**（含 Agent 时代、Test-Time Compute、推理经济学、AI 安全与对齐等） |
+| 编年条目 | **74 篇**（2017/06 — 2026/12） |
+| 纪传 | **63 篇**（本纪 ×16 + 世家 ×11 + 列传 ×36；新增 xAI、腾讯、华为 三篇本纪与 Grok 世家） |
+| 志 | **30 篇**（含 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
+| 论 | **21 篇**（含 Agent 时代、Test-Time Compute、推理经济学、AI 安全与对齐等） |
 | 表 | **18 篇**（加入 **Agent 发展大事表、全球 / 中国 / 个人产品表、中国 OpenClaw 生态表、中国终端与垂直 Agent 表、Agent 产品可靠性观察表、知识库与 Skill 宣传—运维现实对照表** 等） |
-| **总计** | **192 篇**（编年 69 + 纪传 58 + 志 29 + 论 18 + 表 18） |
+| **总计** | **206 篇**（编年 74 + 纪传 63 + 志 30 + 论 21 + 表 18） |
 | 模型收录 | **100 个模型**（72 个 LLM + 文生图/视频/语音/多模态）记录在册，待写清单见 `review/audit-06.md` |
 | Agent 主线 | **2022—2026**：ReAct / Toolformer / AutoGPT → Function Calling → Computer / Phone Use / MCP → OpenClaw personal runtime → A2A / coding agents → Swarm / sandbox / payment / FinOps / MHS |
 | 中国大众 Agent | **早期 AutoGLM / 纳米 AI / 智能体平台已存在；2025-11 Clawd → 2026-01 OpenClaw → 2026-03“养龙虾”构成大众 persistent-personal-agent 断代** |
