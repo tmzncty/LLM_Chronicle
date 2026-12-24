@@ -1645,7 +1645,161 @@
       "url": "https://qz.com/white-house-ai-task-force-existing-laws-protect-americans-122226",
       "snapshot": null,
       "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^277]",
+      "title": "OpenAI, A sonnet for another machine, 2026-12-23",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^278]",
+      "title": "OpenAI, An update on OpenAI’s approach to safety cases, 2026-12-22",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^279]",
+      "title": "METR, Independent Assessment of Anthropic’s Agent Control and Monitoring Systems, 2026-12-22",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^280]",
+      "title": "Claude Platform release notes, 2026-12-22",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^281]",
+      "title": "Claude Platform, Resumable Messages",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^282]",
+      "title": "Claude Platform, Resumable Messages requests and limits",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-requests",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^283]",
+      "title": "Claude Platform, Resumable Messages pricing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-pricing",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^284]",
+      "title": "Claude Platform, Resumable Messages troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^285]",
+      "title": "Dataconomy, Anthropic adds beta feature to resume cut-off Claude responses, 2026-12-23",
+      "url": "https://dataconomy.com/2026/12/23/anthropic-adds-beta-feature-to-resume-cut-off-claude/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^286]",
+      "title": "The Verge, Claude is refusing to do a ton of math now, 2026-12-23",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^287]",
+      "title": "On The Wire, IACR board statement coverage, 2026-12-23",
+      "url": "https://onthewire.ai/article/cryptology-association-s-board-says-ai-providers-should-not-impose-sweeping-rest",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^288]",
+      "title": "TechCrunch, Sam Altman proposes a new federal agency, 2026-12-23 PST",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^289]",
+      "title": "Bloomberg Law, Altman Says Industry Would Benefit From Federal Direction, 2026-12-23 UTC",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/altman-says-industry-would-benefit-from-federal-direction",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^290]",
+      "title": "BytePlus ModelArk model releases, updated 2026-12-22",
+      "url": "https://console.byteplus.com/ark-stg/region%3Aap-southeast-1/docs/model-release-announcement",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^291]",
+      "title": "Vercel, Seedance 2.6 Flash now available on AI Gateway, 2026-12-22",
+      "url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^292]",
+      "title": "Andon Labs, publications date index",
+      "url": "https://andonlabs.com/publications",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^293]",
+      "title": "Andon Labs, Vending-Bench 2 retirement notice",
+      "url": "https://andonlabs.com/evals/vending-bench-2",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^294]",
+      "title": "Andon Labs, Vending-Bench 3, dated 2026-12-18 in publications index",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "snapshot": null,
+      "status": "independent_evaluation_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^295]",
+      "title": "Tom’s Guide, Vending-Bench 3 coverage, 2026-12-23",
+      "url": "https://www.tomsguide.com/ai/19-ai-models-were-given-usd5-550-to-run-a-business-openais-gpt-6-3-astra-turned-it-into-usd73k-beating-claude-by-467-percent",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^296]",
+      "title": "European Commission, daily news, 2026-12-21, French version",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/fr/mex_26_2893",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^297]",
+      "title": "Wall Street Journal, EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal, 2026-12-22",
+      "url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^298]",
+      "title": "Reuters, SK Hynix says it will invest $10 billion in AI, semiconductors, 2026-12-23",
+      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-23"
+  "updated_at": "2026-12-24"
 }
