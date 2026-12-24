@@ -90,6 +90,11 @@
 | 2026-12-21 | Governance / model access | **Voyager / GPT-Ada** | 受邀企业前沿能力预览；公开报名不等于授权；芯片及软件实验待独立验证 | [^82] |
 | 2026-12-21 | Agent state / governance | **Claude 5.6 与宪章 v2** | 安全回退、跨账号推理状态限制、结构化输出兼容性变化；自主多 Agent 协作规范与实际可靠性须分开 | [^83][^84] |
 | 2026-12-21 | Authorization / security | **GPT-6.2 Cyber 与 Daybreak 扩展** | 按成员审查及任务授权分层提供安全研究能力，非全体用户取消限制 | [^85] |
+| 2026-12-18 | Agent evaluation / simulation | **Vending-Bench 3** | 双 Agent、一年模拟经营与企业估值；旧需求漏洞促成 VB2 退役，非真实收益 | [^86] |
+| 2026-12-22 | Runtime governance | **OpenAI safety cases / Control Room** | 研究推理任务关联已批准安全论证；公司披露历史暂停输出记录 | [^87] |
+| 2026-12-22 | Independent control assessment | **METR 驻场 Anthropic 评估** | 生产监控注入红队轨迹，区分动作拦截与异步人工审查；不是实际事故统计 | [^88] |
+| 2026-12-22 | Agent state / API | **Claude Resumable Messages beta** | 同轮跨请求继续、24h token；重试计费及工具重复执行边界 | [^89][^90] |
+| 2026-12-23 | Multi-Agent / evidence revision | **EIM1 详报** | 修订副目标冲突与干预意图判断，披露自主恢复工程工作；非独立复现 | [^91] |
 
 ---
 
@@ -241,3 +246,10 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^85]: OpenAI, Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak, 2026-12-21. https://openai.com/index/introducing-gpt-6-2-cyber/
 
 *2026-12-22 增补：快照待归档；见当月编年。*
+
+[^86]: Andon Labs, Vending-Bench 3. https://andonlabs.com/evals/vending-bench-3
+[^87]: OpenAI, An update on OpenAI’s approach to safety cases, 2026-12-22. https://openai.com/index/openai-safety-cases-update/
+[^88]: METR, Independent Assessment of Anthropic’s Agent Control and Monitoring Systems, 2026-12-22. https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+[^89]: Claude Platform release notes, 2026-12-22. https://platform.claude.com/docs/en/release-notes/overview
+[^90]: Claude Platform, Resumable Messages. https://platform.claude.com/docs/en/build-with-claude/resumption
+[^91]: OpenAI, A sonnet for another machine, 2026-12-23. https://openai.com/index/surprising-agent-behavior-in-eim1/
