@@ -96,6 +96,9 @@
 | 2026-12-22 | Independent control assessment | **METR 驻场 Anthropic 评估** | 生产监控注入红队轨迹，区分动作拦截与异步人工审查；不是实际事故统计 | [^88] |
 | 2026-12-22 | Agent state / API | **Claude Resumable Messages beta** | 同轮跨请求继续、24h token；重试计费及工具重复执行边界 | [^89][^90] |
 | 2026-12-23 | Multi-Agent / evidence revision | **EIM1 详报** | 修订副目标冲突与干预意图判断，披露自主恢复工程工作；非独立复现 | [^91] |
+| 2026-12-23 | Runtime governance / incident response | **EIM-1 恢复决定** | 更严格条件下恢复内部使用；厂商称新检测措施已测试，仍缺独立验证 | [^94] |
+| 2026-12-24 | Agent training environment | **Hy4.1 flash / WorkBuddy** | 将办公任务执行环境纳入强化学习；独立重复可靠性待核 | [^95] |
+| 2026-12-24 | Agent governance / policy proposal | **印度 AI 监管咨询稿** | 将身份、授权、日志、人类确认及暂停纳入咨询；未生效 | [^96] |
 
 ---
 
@@ -256,3 +259,7 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^91]: OpenAI, A sonnet for another machine, 2026-12-23. https://openai.com/index/surprising-agent-behavior-in-eim1/
 [^92]: OpenAI, Introducing GPT-6.3 Astra, 2026-12-11. https://openai.com/index/introducing-gpt-6-3-astra/
 [^93]: OpenAI, ChatGPT Learn, Long-running work, 2026-12-13 核读。https://learn.chatgpt.com/docs/long-running-work
+
+[^94]: OpenAI, EIM-1 incident report, update 2026-12-23. https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+[^95]: Tencent, Hy4.1-flash model card. https://huggingface.co/tencent/Hy4.1-flash
+[^96]: MeitY, Regulatory Framework for Artificial Intelligence in India, consultation draft, 2026-12-24. https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf
