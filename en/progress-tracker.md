@@ -4,11 +4,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Chinese source entries | **206** (Annals 74 + Biographies 63 + Treatises 30 + Commentary 21 + Tables 18) |
-| English content files under `en/` | **206** |
+| Chinese source entries | **210** (Annals 74 + Biographies 66 + Treatises 30 + Commentary 21 + Tables 19) |
+| English content files under `en/` | **210** |
 | Remaining | **0** |
 | Coverage | **100%** |
-| Last Updated | 2026-12-24 |
+| Last Updated | 2026-12-25 |
 
 Counts are taken from the file system, not from an earlier report. The English index is regenerated from disk by `node tools/gen_index_en.js` (writes `en/INDEX.md`), so the numbers above can be re-checked at any time.
 
@@ -17,13 +17,13 @@ Counts are taken from the file system, not from an earlier report. The English i
 | Category | Chinese | English | Status |
 |----------|--------:|--------:|--------|
 | Annals (编年) | 74 | 74 | ✅ Complete |
-| Biographies (纪传) | 63 | 63 | ✅ Complete |
+| Biographies (纪传) | 66 | 66 | ✅ Complete |
 | Treatises (志) | 30 | 30 | ✅ Complete |
 | Commentary (论) | 21 | 21 | ✅ Complete |
-| Tables (表) | 18 | 18 | ✅ Complete |
-| **Total** | **206** | **206** | ✅ Complete |
+| Tables (表) | 19 | 19 | ✅ Complete |
+| **Total** | **210** | **210** | ✅ Complete |
 
-> All entries now have an English file; `en/INDEX.md` shows 206/0 pending.
+> All entries now have an English file; `en/INDEX.md` shows 210/0 pending.
 
 ### Annals (编年) by year
 
@@ -47,13 +47,17 @@ Counts are taken from the file system, not from an earlier report. The English i
 |--------------|--------:|--------:|--------|
 | Chronicles (本纪) | 16 | 16 | ✅ |
 | Lineages (世家) | 11 | 11 | ✅ |
-| Biographies (列传) | 36 | 36 | ✅ |
+| Biographies (列传) | 39 | 39 | ✅ |
 
 English file names follow the established slugs: `biographies/companies/*_EN.md`, `biographies/families/*_EN.md`, `biographies/models/*_EN.md` (e.g. `Jensen_Huang_EN.md`, `Tencent_EN.md`, `Huawei_EN.md`, `Claude-3.5-Sonnet_EN.md`).
 
 ### Treatises (志) — 30/30 ✅
 ### Commentary (论) — 21/21 ✅
-### Tables (表) — 18/18 ✅
+### Tables (表) — 19/19 ✅
+
+## Batch completed 2026-12-25
+
+Merged from the editorial branches: 3 person biographies (Dario-Daniela-Amodei, Ilya-Sutskever, Noam-Shazeer), the *People, institutions and collaboration* table, and updates to the figure genealogy table; 210 entries now all have an English file (+4).
 
 ## Batch completed 2026-12-24
 
@@ -70,11 +74,11 @@ This batch closed the gap left over from June (66/58/20/18/10):
 Documentation refreshed in the same pass:
 
 - `en/README.md` — full re-translation of the current Chinese `README.md` (editorial v2.2, two main lines, OpenClaw, China / personal agents, runtime governance, source warning, updated directory trees, project status 74 / 63 / 30 / 21 / 18 = 206).
-- `en/INDEX.md` — regenerated from disk by `node tools/gen_index_en.js` (206 articles: Annals 74 + Biographies 63 + Treatises 30 + Commentary 21 + Tables 18; 206 with an English file, 0 pending).
+- `en/INDEX.md` — regenerated from disk by `node tools/gen_index_en.js` (210 articles: Annals 74 + Biographies 66 + Treatises 30 + Commentary 21 + Tables 19; 210 with an English file, 0 pending).
 
 ## Remaining gaps
 
-None — all 206 entries have an English file.
+None — all 210 entries have an English file.
 
 Supporting documentation that still lags the Chinese source:
 

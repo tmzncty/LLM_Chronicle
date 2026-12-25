@@ -4,7 +4,7 @@
 > According to §6.4 of the Style Guide: after more than 20 biographies, keep a cross-reference index in the root directory.
 >
 > **Statistics**: 210 articles = Annals 74 + Biographies 66 + Treatises 30 + Commentary 21 + Tables 19
-> Translation status: 206 entries have an English file, 4 still pending (marked †).
+> Translation status: 210 entries have an English file, 0 still pending (marked †).
 
 ## I. Annals Index (74 articles)
 
@@ -138,7 +138,7 @@ In chronological order. The "Related" column lists the biographies / treatises /
 | Claude-3.5-Sonnet | The Biography of Claude 3.5 Sonnet | — |
 | Codex-Copilot | The Biography of Codex / GitHub Copilot | — |
 | DALL-E | The Biography of DALL·E | — |
-| Dario-Daniela-Amodei | 阿莫代兄妹合传——Dario 与 Daniela Amodei † | — |
+| Dario-Daniela-Amodei | The Joint Biography of Dario and Daniela Amodei | — |
 | DeepSeek-R1 | The Biography of DeepSeek-R1 | — |
 | Diffusion | The Biography of Diffusion | — |
 | Doubao | The Biography of Doubao | — |
@@ -147,7 +147,7 @@ In chronological order. The "Related" column lists the biographies / treatises /
 | GPT-4 | The Biography of GPT-4 | — |
 | GPT-4o | The Biography of GPT-4o | — |
 | Gemma | The Biography of Gemma | — |
-| Ilya-Sutskever | 伊利亚·苏茨克维列传（Ilya Sutskever） † | — |
+| Ilya-Sutskever | The Biography of Ilya Sutskever | — |
 | InstructGPT | The Biography of InstructGPT | See The GPT Lineage, See The Biography of RLHF |
 | Kimi | Kimi | — |
 | LLaVA | The Biography of LLaVA | — |
@@ -157,7 +157,7 @@ In chronological order. The "Related" column lists the biographies / treatises /
 | Megatron-LM | The Biography of Megatron-LM | — |
 | Midjourney | The Biography of Midjourney | — |
 | MoE | The Biography of MoE | — |
-| Noam-Shazeer | 诺姆·沙泽尔列传（Noam Shazeer） † | — |
+| Noam-Shazeer | The Biography of Noam Shazeer | — |
 | PEFT | The Biography of PEFT | — |
 | PaLM | The Biography of PaLM | — |
 | Phi | The Biography of the Phi Series | — |
@@ -244,7 +244,7 @@ In chronological order. The "Related" column lists the biographies / treatises /
 | 中国OpenClaw龙虾生态对照表 | China's OpenClaw "Lobster" ecosystem comparison table |
 | 中国终端与垂直Agent对照表 | China terminal and vertical Agent comparison table |
 | 主要融资与估值表 | Major funding and valuation table |
-| 人物机构与协作关系考 | 人物机构与协作关系考：所属、流动、共著、治理 † |
+| 人物机构与协作关系考 | Figures, institutions, and collaboration relations: affiliation, mobility, co-authorship, governance |
 | 人物谱系 | Key figures genealogy table |
 | 前沿模型对比 | Frontier model comparison matrix (2026 frontier edition) |
 | 大事年表 | Chronology of Major Events |

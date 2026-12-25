@@ -2,17 +2,17 @@
 
 **Date**: 2026-12-24  
 **Project Lead**: 凯尔希 (Kal'tsit)  
-**Status**: Complete — 206 of 206 entries translated (100%)
+**Status**: Complete — 210 of 210 entries translated (100%)
 
 ---
 
 ## Executive Summary
 
-The English mirror under `en/` now tracks the Chinese source almost entry for entry. As of 2026-12-24 the Chinese book holds **206 entries**, and **206** English content files are on disk; **0** remain.
+The English mirror under `en/` now tracks the Chinese source almost entry for entry. As of 2026-12-24 the Chinese book holds **210 entries**, and **210** English content files are on disk; **0** remain.
 
 All counts below are read from the file system and can be re-derived at any time:
 
-- `node tools/gen_index_en.js` regenerates `en/INDEX.md` from the `en/` tree (206 articles; pending entries marked †).
+- `node tools/gen_index_en.js` regenerates `en/INDEX.md` from the `en/` tree (210 articles; pending entries marked †).
 - `node tools/gen_index.js` regenerates the Chinese `INDEX.md`.
 
 The `en/INDEX.md` and `en/README.md` from June (172 articles, editorial v2.0, annals only through 2026/06) have both been replaced.
@@ -25,11 +25,11 @@ The `en/INDEX.md` and `en/README.md` from June (172 articles, editorial v2.0, an
 | Biographies (纪传) | 63 | 63 | — |
 | — Chronicles (本纪) | 16 | 16 | — |
 | — Lineages (世家) | 11 | 11 | — |
-| — Biographies (列传) | 36 | 36 | — |
+| — Biographies (列传) | 39 | 39 | — |
 | Treatises (志) | 30 | 30 | — |
 | Commentary (论) | 21 | 21 | — |
 | Tables (表) | 18 | 18 | — |
-| **Total** | **206** | **206** | **0** |
+| **Total** | **210** | **210** | **0** |
 
 Coverage: **100%**.
 
@@ -84,7 +84,7 @@ en/
 ├── biographies/
 │   ├── companies/            15 files (本纪 → Chronicles)
 │   ├── families/             10 files (世家 → Lineages)
-│   └── models/               36 files (列传 → Biographies)
+│   └── models/               39 files (列传 → Biographies)
 ├── treatises/                30 files (志)
 ├── commentary/               21 files (论)
 └── tables/                   18 files (表)
@@ -94,7 +94,7 @@ en/
 
 ### Content gap (0)
 
-None — all 206 entries have an English file.
+None — all 210 entries have an English file.
 
 ### Supporting documentation
 
