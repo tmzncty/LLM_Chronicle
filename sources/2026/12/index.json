@@ -1813,7 +1813,154 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^301]",
+      "title": "OpenAI, ChatGPT Learn, Long-running work, 2026-12-13 核读",
+      "url": "https://learn.chatgpt.com/docs/long-running-work",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^302]",
+      "title": "IT之家，OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务，2026-12-13 08:22（北京时间）",
+      "url": "https://www.ithome.com/1/041/080.htm",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^303]",
+      "title": "Tencent, Hy4.1-flash model card",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^304]",
+      "title": "Tencent Hy License v1.0, §10",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^305]",
+      "title": "OpenRouter, Tencent Hy4.1 flash, listed 2026-12-24",
+      "url": "https://openrouter.ai/zh-CN/tencent/hy4.1-flash",
+      "snapshot": null,
+      "status": "commercial_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^306]",
+      "title": "Pandaily, Hy4.1 Flash release, 2026-12-25",
+      "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^307]",
+      "title": "LocalLLaMA, Hy4.1 Flash release discussion, 2026-12-24",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysct4r/tencenthy41flash_hugging_face/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^308]",
+      "title": "LocalLLaMA, RTX Pro 6000 INT4 measurement, 2026-12-24",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysr2jw/hy41_flash_over_600ts_on_a_single_rtx_6000_pro/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^309]",
+      "title": "OpenAI, Sound System Card, 2026-12-23",
+      "url": "https://deploymentsafety.openai.com/sound",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^310]",
+      "title": "OpenAI Help Center, Generating sound in ChatGPT and Codex",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^311]",
+      "title": "OpenAI Developer Community, Sound generation announcement, 2026-12-24",
+      "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^312]",
+      "title": "OpenAI, EIM-1 incident report, update 2026-12-23",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^313]",
+      "title": "The Next Web, EIM-1 resumption, 2026-12-24",
+      "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^314]",
+      "title": "Actively Research, Introducing ACT-1, 2026-12-22",
+      "url": "https://research.actively.ai/act-1",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^315]",
+      "title": "Actively press release, 2026-12-24 16:35 ET",
+      "url": "https://www.prnewswire.com/news-releases/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models-302974918.html",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^316]",
+      "title": "Vals AI, SalesBench methodology, 2026-12-08",
+      "url": "https://www.vals.ai/community/salesbench",
+      "snapshot": null,
+      "status": "benchmark_partner_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^317]",
+      "title": "MeitY, Regulatory Framework for Artificial Intelligence in India, consultation draft, 2026-12-24, pp. 8, 14, 17",
+      "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^318]",
+      "title": "ThePrint, India AI consultation coverage, 2026-12-25",
+      "url": "https://theprint.in/tech/under-meitys-proposed-framework-ai-models-may-face-mandatory-safety-tests-before-india-release/3135912/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^319]",
+      "title": "Reuters, chip export legislation passes House, 2026-12-21",
+      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^320]",
+      "title": "Reuters, Trump announces intention to sign chip bill, 2026-12-24",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^321]",
+      "title": "TechTarget, S.6088 passage, 2026-12-21",
+      "url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
+      "snapshot": null,
+      "status": "secondary_report_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-24"
+  "updated_at": "2026-12-25"
 }
