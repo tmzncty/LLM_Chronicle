@@ -335,6 +335,7 @@ Chinese OpenClaw users' complaints about token cost and inefficiency, ArkClaw's 
     ├── BLOOM.md           BLOOM: a collective open-source multilingual experiment
     ├── CLIP.md            CLIP: the bridge between vision and language
     ├── Chinchilla.md      Chinchilla: empirical proof of Scaling Laws
+    ├── Dario-Daniela-Amodei.md The Amodei Siblings: Dario and Daniela Amodei
     ├── Claude-3.5-Sonnet.md Claude 3.5 Sonnet: the mid-tier model that overtook
     ├── Codex-Copilot.md   Codex and Copilot: from autocomplete to multi-agent engineering
     ├── DALL-E.md          DALL·E: the pioneer of text-to-image
@@ -347,6 +348,7 @@ Chinese OpenClaw users' complaints about token cost and inefficiency, ArkClaw's 
     ├── GPT-4o.md          GPT-4o: native multimodality and real-time conversation
     ├── Gemma.md           Gemma: Google's open lightweight model
     ├── InstructGPT.md     InstructGPT: the founding work of alignment training
+    ├── Ilya-Sutskever.md  Ilya Sutskever: co-founder of OpenAI and SSI
     ├── Kimi.md            Kimi: from ultra-long context to an open frontier agent
     ├── LLaVA.md           LLaVA: a pioneer of open multimodal dialogue
     ├── LaMDA.md           LaMDA: the starting point of Google's conversational AI
@@ -355,6 +357,7 @@ Chinese OpenClaw users' complaints about token cost and inefficiency, ArkClaw's 
     ├── Megatron-LM.md     Megatron-LM: the large-model training framework
     ├── Midjourney.md      Midjourney: aesthetics-driven text-to-image
     ├── MoE.md             MoE: the revival of mixture-of-experts
+    ├── Noam-Shazeer.md    Noam Shazeer: Transformer co-author, Character.AI and Gemini
     ├── PaLM.md            PaLM: Google's Pathways era
     ├── o1.md              o1: the beginning of reasoning models
     ├── PEFT.md            PEFT: the methodology of parameter-efficient fine-tuning
@@ -373,11 +376,11 @@ Chinese OpenClaw users' complaints about token cost and inefficiency, ArkClaw's 
 | Metric | Value |
 |--------|-------|
 | Annals entries | **74** (2017/06 — 2026/12) |
-| Biographies | **63** (Chronicles ×16 + Lineages ×11 + Biographies ×36; newly added the xAI, Tencent and Huawei chronicles and the Grok lineage) |
+| Biographies | **66** (Chronicles ×16 + Lineages ×11 + Biographies ×39; added the xAI, Tencent and Huawei chronicles, the Grok lineage and three person biographies: Dario & Daniela Amodei, Ilya Sutskever, Noam Shazeer) |
 | Treatises | **30** (including **The AI Agent Ecosystem, Agent Products and Commercialization, China / Personal Agents, the OpenClaw lobster wave, China's terminal and vertical agents, agent marketing / testing / reliability, everything-becomes-an-agent, agent identity and permissions, agent memory and state**) |
 | Commentary | **21** (including The Agent Era, Test-Time Compute, Reasoning Economics, AI Safety and Alignment, and others) |
-| Tables | **18** (adding **Major Events in Agent Development, the global / China / personal product tables, the China OpenClaw ecosystem table, the China terminal and vertical agent table, the Agent Product Reliability Watch, the Knowledge Base and Skill marketing–operations reality table**, and others) |
-| **Total** | **206** (Annals 74 + Biographies 63 + Treatises 30 + Commentary 21 + Tables 18) |
+| Tables | **19** (including the *People, Institutions and Collaboration* reference table; adding **Major Events in Agent Development, the global / China / personal product tables, the China OpenClaw ecosystem table, the China terminal and vertical agent table, the Agent Product Reliability Watch, the Knowledge Base and Skill marketing–operations reality table**, and others) |
+| **Total** | **210** (Annals 74 + Biographies 66 + Treatises 30 + Commentary 21 + Tables 19) |
 | Models catalogued | **100 models** (72 LLMs + text-to-image / video / speech / multimodal) on record; the to-write list is in `review/audit-06.md` |
 | Agent main line | **2022—2026**: ReAct / Toolformer / AutoGPT → Function Calling → Computer / Phone Use / MCP → OpenClaw personal runtime → A2A / coding agents → Swarm / sandbox / payment / FinOps / MHS |
 | Mass-market agents in China | **AutoGLM / Nami AI / agent platforms already existed; 2025-11 Clawd → 2026-01 OpenClaw → 2026-03 "raising lobsters" forms the mass-market persistent-personal-agent periodization** |

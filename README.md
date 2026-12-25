@@ -334,6 +334,7 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
     ├── BLOOM.md           BLOOM：开源多语言的集体实验
     ├── CLIP.md            CLIP：连接视觉与语言的桥梁
     ├── Chinchilla.md      Chinchilla：Scaling Law 的实证
+    ├── Dario-Daniela-Amodei.md 阿莫代兄妹合传：Dario 与 Daniela Amodei
     ├── Claude-3.5-Sonnet.md Claude 3.5 Sonnet：中端模型的反超
     ├── Codex-Copilot.md   Codex 与 Copilot：从补全到多 Agent 工程
     ├── DALL-E.md          DALL·E：文生图的先驱
@@ -346,6 +347,7 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
     ├── GPT-4o.md          GPT-4o：原生多模态与实时对话
     ├── Gemma.md           Gemma：Google 的开源轻量模型
     ├── InstructGPT.md     InstructGPT：对齐训练的开山之作
+    ├── Ilya-Sutskever.md  伊利亚·苏茨克维列传
     ├── Kimi.md            Kimi：从超长上下文到开放前沿 Agent
     ├── LLaVA.md           LLaVA：开源多模态对话的先驱
     ├── LaMDA.md           LaMDA：Google 对话 AI 的起点
@@ -354,6 +356,7 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
     ├── Megatron-LM.md     Megatron-LM：大模型训练框架
     ├── Midjourney.md      Midjourney：美学驱动的文生图
     ├── MoE.md             MoE：混合专家架构的复兴
+    ├── Noam-Shazeer.md    诺姆·沙泽尔列传
     ├── PaLM.md            PaLM：Google 的 Pathways 时代
     ├── o1.md              o1：推理模型的开端
     ├── PEFT.md            PEFT：参数高效微调的方法论
@@ -372,11 +375,11 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 | 指标 | 数值 |
 |------|------|
 | 编年条目 | **74 篇**（2017/06 — 2026/12） |
-| 纪传 | **63 篇**（本纪 ×16 + 世家 ×11 + 列传 ×36；新增 xAI、腾讯、华为 三篇本纪与 Grok 世家） |
+| 纪传 | **66 篇**（本纪 ×16 + 世家 ×11 + 列传 ×39；新增 xAI、腾讯、华为 三篇本纪、Grok 世家与 Amodei / Sutskever / Shazeer 三篇人物列传） |
 | 志 | **30 篇**（含 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
 | 论 | **21 篇**（含 Agent 时代、Test-Time Compute、推理经济学、AI 安全与对齐等） |
-| 表 | **18 篇**（加入 **Agent 发展大事表、全球 / 中国 / 个人产品表、中国 OpenClaw 生态表、中国终端与垂直 Agent 表、Agent 产品可靠性观察表、知识库与 Skill 宣传—运维现实对照表** 等） |
-| **总计** | **206 篇**（编年 74 + 纪传 63 + 志 30 + 论 21 + 表 18） |
+| 表 | **19 篇**（含《人物机构与协作关系考》；加入 **Agent 发展大事表、全球 / 中国 / 个人产品表、中国 OpenClaw 生态表、中国终端与垂直 Agent 表、Agent 产品可靠性观察表、知识库与 Skill 宣传—运维现实对照表** 等） |
+| **总计** | **210 篇**（编年 74 + 纪传 66 + 志 30 + 论 21 + 表 19） |
 | 模型收录 | **100 个模型**（72 个 LLM + 文生图/视频/语音/多模态）记录在册，待写清单见 `review/audit-06.md` |
 | Agent 主线 | **2022—2026**：ReAct / Toolformer / AutoGPT → Function Calling → Computer / Phone Use / MCP → OpenClaw personal runtime → A2A / coding agents → Swarm / sandbox / payment / FinOps / MHS |
 | 中国大众 Agent | **早期 AutoGLM / 纳米 AI / 智能体平台已存在；2025-11 Clawd → 2026-01 OpenClaw → 2026-03“养龙虾”构成大众 persistent-personal-agent 断代** |
