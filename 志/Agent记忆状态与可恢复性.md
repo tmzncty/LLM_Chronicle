@@ -454,6 +454,12 @@ OpenAI Agents SDK session interface 甚至提供 history editing / pop / clear �
 
 ---
 
+### 2026-12：Codex Persistent Mode 与等待语义
+
+12月11日 GPT-6.3 Astra 发布时，OpenAI 将持续模式引入 Codex 与 Responses API；12月13日核读桌面端指南，确认支持同一轮目标执行、接受中途反馈后继续、等待新输入并自主恢复检查。Resting 时不消耗模型 token，但检查和行动仍消耗；常规权限和审批仍适用。API beta 支持最长24小时预算，不能把该限制直接套用于所有客户端。详见[《编年·2026年12月》](../编年/2026/12.md)。[^9][^10]
+
+持续执行、跨回合目标保持、持久 checkpoint、崩溃后恢复、长期用户记忆是不同性质的能力。指南证明的是厂商公开的产品控制语义，不证明内部状态保存协议、故障恢复成功率、幂等性或跨设备永久记忆。评测应进一步区分主动运行 token、等待时间、检查频率、人工介入、任务完成与副作用重复，并明确停止条件。网页快照待归档。
+
 ## 十六、评曰：成熟 Agent 必须同时学会记住、忘记和恢复
 
 聊天模型时代，人们把 memory 理解成：
@@ -505,3 +511,5 @@ Agent 时代，memory 已经变成系统工程问题。
 [^6]: LangGraph, “Persistence”. https://docs.langchain.com/oss/python/langgraph/persistence
 [^7]: LangChain, “Human-in-the-loop”. https://docs.langchain.com/oss/python/langchain/human-in-the-loop
 [^8]: OpenAI Agents SDK, “Sandbox agents — Memory”. https://openai.github.io/openai-agents-js/guides/sandbox-agents/memory/
+[^9]: OpenAI, ChatGPT Learn, Long-running work, 2026-12-13 核读。https://learn.chatgpt.com/docs/long-running-work
+[^10]: OpenAI API, Persistent reasoning, 2026-12-13 核读。https://developers.openai.com/api/docs/guides/persistent-reasoning

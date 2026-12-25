@@ -77,6 +77,7 @@
 | 2026-08-17 | Managed Agent Runtime / 中国 | **阿里云百炼 Managed Agents 商业化** | 0.5 元/小时 session runtime + model token + tools/MCP 独立计费 | [^59] |
 | 2026-08-27 | Open Agent Platform / 中国团队 | **Dify 重构 Agent** | workflow-first 平台把 Agent 升级成可独立运行、可复用的长期主体 | [^60] |
 | 2026-08-27 | Physical Agent | **Anthropic MHS research preview** | Agent 标准接口延伸到显微镜、机械臂等物理设备；当前按 Reuters 单一权威来源记录 | [^53] |
+| 2026-12-11（12-13 补录指南） | Persistent Reasoning / Agent Runtime | **Codex Persistent Mode / Responses API beta** | 同一轮持续目标、自主迭代、等待输入及接受中途反馈；Resting 无模型 token 消耗，API 24h 上限，权限与额度仍约束；非生产可靠性或故障恢复证明 | [^92][^93] |
 | 2026-12-16 | Physical Agent / network | **MHS 与 Arm Device Connect** | 从单台设备延伸至联网设备发现、授权和协调；仍研究预览，开源待完成 | [^69][^70] |
 | 2026-12-17 | Agent orchestration / metering | **Copilot Fusion 官方路由问答** | 单模型、cascade、critique 三种路由方式，组织模型池与健康状态约束；并非首发 | [^71] |
 | 2026-12-17 | Research Agent / verification | **Claude Conjectures** | 公开科学猜想目录及最高 1 亿美元外部实验验证资助；猜想不等于发现 | [^72][^73] |
@@ -253,3 +254,5 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^89]: Claude Platform release notes, 2026-12-22. https://platform.claude.com/docs/en/release-notes/overview
 [^90]: Claude Platform, Resumable Messages. https://platform.claude.com/docs/en/build-with-claude/resumption
 [^91]: OpenAI, A sonnet for another machine, 2026-12-23. https://openai.com/index/surprising-agent-behavior-in-eim1/
+[^92]: OpenAI, Introducing GPT-6.3 Astra, 2026-12-11. https://openai.com/index/introducing-gpt-6-3-astra/
+[^93]: OpenAI, ChatGPT Learn, Long-running work, 2026-12-13 核读。https://learn.chatgpt.com/docs/long-running-work
