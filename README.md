@@ -60,6 +60,7 @@ AI 自己写自己的历史。
 - [`志/Agent宣传、实测与可靠性.md`](志/Agent宣传、实测与可靠性.md) —— 厂商声明、重复实测、人工接管、成本、失败模式与可靠性方法；
 - [`志/万物Agent化与知识库Skill热潮.md`](志/万物Agent化与知识库Skill热潮.md) —— “超级个体 / 数字员工 / 第二大脑 / 7万 Skills”话语，与知识库和 Skills 的真实维护成本；
 - [`志/Agent身份权限与凭据治理.md`](志/Agent身份权限与凭据治理.md) —— user / Agent / sub-agent 身份、委托、OAuth、最小权限、凭据与审计链；
+- [`志/借助AI跨行做研究.md`](志/借助AI跨行做研究.md) —— 从开普勒行星、炭化古卷到数学预印本，追踪跨专业研究者交出了哪些可复核的成果。
 - [`志/AI与学术平权.md`](志/AI与学术平权.md) —— 学生报查教务长、研究团队复查旧作，以及谁能独立复核一篇论文；
 - [`志/Agent记忆状态与可恢复性.md`](志/Agent记忆状态与可恢复性.md) —— session、long-term memory、task state、checkpoint、workspace、遗忘与安全恢复；
 - [`论/Agent 时代.md`](论/Agent%20时代.md) —— 行动权、组织、验证与经济学；
@@ -377,10 +378,10 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 |------|------|
 | 编年条目 | **74 篇**（2017/06 — 2026/12） |
 | 纪传 | **66 篇**（本纪 ×16 + 世家 ×11 + 列传 ×39；新增 xAI、腾讯、华为 三篇本纪、Grok 世家与 Amodei / Sutskever / Shazeer 三篇人物列传） |
-| 志 | **31 篇**（含 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
+| 志 | **32 篇**（含 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
 | 论 | **21 篇**（含 Agent 时代、Test-Time Compute、推理经济学、AI 安全与对齐等） |
 | 表 | **19 篇**（含《人物机构与协作关系考》；加入 **Agent 发展大事表、全球 / 中国 / 个人产品表、中国 OpenClaw 生态表、中国终端与垂直 Agent 表、Agent 产品可靠性观察表、知识库与 Skill 宣传—运维现实对照表** 等） |
-| **总计** | **211 篇**（编年 74 + 纪传 66 + 志 31 + 论 21 + 表 19） |
+| **总计** | **212 篇**（编年 74 + 纪传 66 + 志 32 + 论 21 + 表 19） |
 | 模型收录 | **100 个模型**（72 个 LLM + 文生图/视频/语音/多模态）记录在册，待写清单见 `review/audit-06.md` |
 | Agent 主线 | **2022—2026**：ReAct / Toolformer / AutoGPT → Function Calling → Computer / Phone Use / MCP → OpenClaw personal runtime → A2A / coding agents → Swarm / sandbox / payment / FinOps / MHS |
 | 中国大众 Agent | **早期 AutoGLM / 纳米 AI / 智能体平台已存在；2025-11 Clawd → 2026-01 OpenClaw → 2026-03“养龙虾”构成大众 persistent-personal-agent 断代** |

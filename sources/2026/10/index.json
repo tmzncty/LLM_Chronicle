@@ -71,6 +71,61 @@
       "http_status": 200,
       "excerpt": "../../志/AI与学术平权/excerpts.md",
       "retrieved_sha256": "9c754d9acd01ee27a1eaa68598ebf0bd89103fd6372ffd1342077f8142a68cb2"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://zenodo.org/records/22967456",
+      "title": "预印本，Rabtsevich，2026-09-25，TIC 4206066 两组信号，Zenodo 记录摘要",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "6a01595aee16aaf41e87ea17703e491b085234e179cac949abcd7d2145637305",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://zenodo.org/records/22967099",
+      "title": "数据和代码，Rabtsevich，2026-09-25，输入、测量、误报检查与软件环境的资料清单",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "0f6b8121841665fbc65bc3a1b34a9f441e50ab4d3e4e85c5a47aa5c3431482b7",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.23175179",
+      "title": "预注册，Rabtsevich，2026-10-06，第 110 观测区检验方案，DataCite 收录的作者摘要",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "8e7e639f5d0ef84c08834fc96ecb389b1469e20516f6297253a335b5fc0123fd",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://news.ssbcrack.com/ai-helps-amateur-astronomer-find-two-possible-exoplanets/",
+      "title": "报道，SSBCrack News 对 Pavel Rabtsevich 专业背景和 Claude Code 分工的报道",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "da1d45843843ee8f49edc2abe11a78b18ca40b0df16333ddf875ca8d6e366566",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://tess.mit.edu/science/ddt/",
+      "title": "任务目录，TESS，Director’s Discretionary Targets，第 100 项的 PI、天体编号及采样间隔",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "311d74730c5929c242f9271414518e4962a9eb7dc9479372505d65962dfc6086",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
     }
   ],
   "updated_at": "2026-12-26"

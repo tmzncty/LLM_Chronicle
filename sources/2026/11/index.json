@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-26",
   "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。 2026-12-01 补录 BIS 远程算力规则、黄仁勋复任及 Fleet Intelligence 合规计划；新增来源快照待归档。 2026-12-12 合并补录 11 月 24 日审查调查及地方 AI 政策背景；十项来源的快照仍待归档。",
   "sources": [
     {
@@ -191,6 +191,17 @@
       "title": "Antigravity CLI issue #1641, background-task log rewrite (2026-11-18; subsequent reports through 2026-12-13)",
       "snapshot": null,
       "status": "primary_user_measurement_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^30]",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "当事人记录，Joshua Wolk，2026-11-11 原文及 12 月 11 日更新，含旧图和两组临时编号",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "190dcd9a8568f22bc76bb724afc8093f78d8d0f90432e5d1791bfd3496317b45",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
     }
   ]
 }

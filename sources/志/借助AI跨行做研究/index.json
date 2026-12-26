@@ -1,0 +1,332 @@
+{
+  "topic": "借助 AI 跨行做研究",
+  "updated_at": "2026-12-26",
+  "note": "http_status 为链接检查结果。retrieved_sha256 仅标识本次核对的公开源文件字节。短摘不替代原文，完整网页和 PDF 快照未随文发布。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "url": "https://practicalai.show/5/transcript",
+      "title": "访谈，Practical AI 第 5 期，Christopher Shallue 讲自己的学术背景及写信邀约的经过",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "d51e9fdc523b42d0375dec583743375a49ea5a712ddcf590e47ff55ba6aaaba9",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://shallue.me/cv.pdf",
+      "title": "履历，Shallue 本人简历，Education、Google Brain 及 Publications 栏",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "04369d70e5a86fba8f8582d3b2f433b8e32b0ea13f9274047b6aea4f09d8e4f8",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://www.nasa.gov/news-release/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/",
+      "title": "机构公告，NASA，2017-12-14，神经网络筛选与两颗行星的发现",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "17acb1deb1a957195f800cb98a2cdae3301071f74013bae9fae3bd4d092d5aa2",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://arxiv.org/abs/1712.05044",
+      "title": "论文，Shallue、Vanderburg，Identifying Exoplanets with Deep Learning，摘要、第五至七节",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "f339870bc1fa65fe66af87a824b29c33391fc3f97c34f3cc0db5b2f94e328a9e",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-90-i/",
+      "title": "天体目录，NASA，Kepler-90 i 条目",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "47b338857bc21571a5259ae1fa640f6e7f2e2ea30fcbb1fd257f3f2cae08c50e"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-80-g/",
+      "title": "天体目录，NASA，Kepler-80 g 条目",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "e86ac5a24a09b12cda852246ba430915f149f3d03a52b3520aeff303bce4f8d6"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://scrollprize.org/firstletters",
+      "title": "项目记录，Vesuvius Challenge，First Letters，Casey’s crackle pattern 及首次提交图",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "afd14e33387242052324d9d79af86ff62a8b42054681aaaca35c83ebea9f8795",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://news.unl.edu/article-2",
+      "title": "校方报道，Nebraska Today，Farritor 的专业、获奖及纸草学家的释读",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "730d65f8865f1313f47d5c0604f183a65e80ff790144e3ce7766b615c12aeb3c",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://scrollprize.org/grandprize",
+      "title": "评审记录，Vesuvius Challenge，2024-02-05，获奖条件、匿名评审、技术复现及墨迹检测",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "33b20c15370ea02e8468ee002500e2f6e8481a1ffe82943884e5a81acbc9829d",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://github.com/younader/Vesuvius-Grandprize-Winner",
+      "title": "代码，Nader 等，获奖团队公开的标签、图像与模型代码",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "2d94976334d338d8051d666fdded1de6cd427b5cd35eb301add710e84757e79f"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://vesuviuschallenge.org/firstscroll",
+      "title": "项目公告，Vesuvius Challenge，2026-06-25，对照 PHerc. Paris. 4 与 PHerc. 1667 两节",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "3e7e48262d8d49853999734be09743c31e0d71ca9e941a8a67cf5300ff4a54df",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://vesuviuschallenge.org/pdf/main-v2.pdf",
+      "title": "预印本，Complete virtual unwrapping and reading of a rolled Herculaneum papyrus，摘要及 PHerc. Paris. 4 墨迹对照",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "f9da47b7e187a27954cba64819052458b568f26dc04ac5272ff0bdbeb5055731",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://www.joshuawolk.com/writing/math",
+      "title": "当事人回忆，Joshua Wolk，The Armchair Mathematician，2026-09-02，开头的天文学投稿经历",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "fc5a1707211f79d6958e4a29d1e460507e0f70f75426b2dbfc7b01ccc2192a5c",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://www.joshuawolk.com/",
+      "title": "个人主页，Joshua Wolk，职业自述",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "95edc73a5e3e1eee9077bb009c136b5d7460458fe2297a18e4fbecf4599e1142",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://tokenstrom.com/posts/amateur-astronomers-let-claude-write-the-code-and-spot-a-possible-dwar/",
+      "title": "报道，Tokenstrom 据 Scientific American 转述，三人的学科背景仅据报道",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "ba85b523a3116ff74ca7a81b049555c37bbac7750d4397264189bacbd04d9a21",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "当事人记录，Joshua Wolk，2026-11-11 原文及 12 月 11 日更新，含旧图和两组临时编号",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "190dcd9a8568f22bc76bb724afc8093f78d8d0f90432e5d1791bfd3496317b45",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://web.gps.caltech.edu/~mbrown/dps.html",
+      "title": "专业目录，Mike Brown，外太阳系矮行星候选表，查 2017HT119 及 2022TW58",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "e99c516bde5d20a483b542b4c53724435171aba4811f63a928d81324dc233df8",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://skydex.org/2017-ht119",
+      "title": "公开复核，Skydex，2017 HT119 条目，见 Corrected 下的近邻角距复核及数据表",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "7ad00b5d3aca11abad4e566144f6137b3c43e04a36db410c82b2d4c5931e0f6e",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://news.ssbcrack.com/ai-helps-amateur-astronomer-find-two-possible-exoplanets/",
+      "title": "报道，SSBCrack News 对 Pavel Rabtsevich 专业背景和 Claude Code 分工的报道",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "da1d45843843ee8f49edc2abe11a78b18ca40b0df16333ddf875ca8d6e366566",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^20]",
+      "url": "https://www.nature.com/articles/d41586-026-03790-w",
+      "title": "报道，Nature，2026-11-20，业余天文搜寻报道，首段",
+      "checked_at": "2026-12-26",
+      "http_status": 503,
+      "snapshot": null,
+      "status": "search_excerpt_reviewed_direct_fetch_failed_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "url": "https://zenodo.org/records/22967456",
+      "title": "预印本，Rabtsevich，2026-09-25，TIC 4206066 两组信号，Zenodo 记录摘要",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "6a01595aee16aaf41e87ea17703e491b085234e179cac949abcd7d2145637305",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^22]",
+      "url": "https://zenodo.org/records/22967099",
+      "title": "数据和代码，Rabtsevich，2026-09-25，输入、测量、误报检查与软件环境的资料清单",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "0f6b8121841665fbc65bc3a1b34a9f441e50ab4d3e4e85c5a47aa5c3431482b7",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^23]",
+      "url": "https://tess.mit.edu/science/ddt/",
+      "title": "任务目录，TESS，Director’s Discretionary Targets，第 100 项的 PI、天体编号及采样间隔",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "311d74730c5929c242f9271414518e4962a9eb7dc9479372505d65962dfc6086",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^24]",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.23175179",
+      "title": "预注册，Rabtsevich，2026-10-06，第 110 观测区检验方案，DataCite 收录的作者摘要",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "8e7e639f5d0ef84c08834fc96ecb389b1469e20516f6297253a335b5fc0123fd",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^25]",
+      "url": "https://communications.yale.edu/sites/default/files/2026-11/Yale-astronomer-Greg-Laughlin-on-how-large-language-models-could-help-discover-new-planets%20.pdf",
+      "title": "背景报道，Tech Times，2026-10-15，耶鲁大学存档，Pablo Mercader Perez 关于 2020 年旧信号的说明",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "e9969c39f44137121bdd10b2cd5a533eda416f73520abd4f54715fc587d8966a",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^26]",
+      "url": "https://people.math.harvard.edu/~williams/Nature-AI-Better.pdf",
+      "title": "新闻特写，Nature，How AI is transforming mathematics，关于 Price 求学经历的说法，哈佛存档",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "5e8c6e8ebd88082c369b9bceeacdd57a2cc7994d36ff3440791e67948b1adc24",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^27]",
+      "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/",
+      "title": "后续采访，Quanta Magazine，2026-08-03，Price 的数学学习经历与第 1196 题",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "36847a542d5497a548de02d7a91cec50189b8ad15e602f597650d34d90faef2f",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^28]",
+      "url": "https://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/",
+      "title": "研究回顾，Grant Sanderson，2026-09-18，陶哲轩博客客座文章，查文中 1196 一例",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "7a6c0570c7f15d3268e99f8ef81beeb39d143a35145dcfdf6752de8a3fa958fa",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^29]",
+      "url": "https://arxiv.org/abs/2605.00301",
+      "title": "预印本，Alexeev 等，2026-05-01，arXiv:2605.00301 的作者、摘要与版本说明",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "c9fbe0694027a3070605cc2848e1dd88e67688b95aee56da4d00a7ebf97200d9",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^30]",
+      "url": "https://terrytao.wordpress.com/2026/05/03/primitive-sets-and-von-mangoldt-chains-erdos-problem-1196-and-beyond/",
+      "title": "作者说明，陶哲轩，2026-05-03，第 1196 题及其后续研究",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "d8a377e9c7803e3c1d8fa6fa096e9cee6dd82bf0de2b2278140f8f73ccb6f8ca",
+      "excerpt": "excerpts.md"
+    }
+  ]
+}

@@ -72,6 +72,39 @@
       "status": "partial_url",
       "note": "原文脚注中 URL 仅为 The Verge AI 频道首页，非具体文章链接。已存档频道页作为参考。",
       "wayback_url": null
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://scrollprize.org/grandprize",
+      "title": "评审记录，Vesuvius Challenge，2024-02-05，获奖条件、匿名评审、技术复现及墨迹检测",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "33b20c15370ea02e8468ee002500e2f6e8481a1ffe82943884e5a81acbc9829d",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://vesuviuschallenge.org/firstscroll",
+      "title": "项目公告，Vesuvius Challenge，2026-06-25，对照 PHerc. Paris. 4 与 PHerc. 1667 两节",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "3e7e48262d8d49853999734be09743c31e0d71ca9e941a8a67cf5300ff4a54df",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://vesuviuschallenge.org/pdf/main-v2.pdf",
+      "title": "预印本，Complete virtual unwrapping and reading of a rolled Herculaneum papyrus，摘要及 PHerc. Paris. 4 墨迹对照",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "f9da47b7e187a27954cba64819052458b568f26dc04ac5272ff0bdbeb5055731",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
     }
   ]
 }

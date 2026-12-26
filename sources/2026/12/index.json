@@ -2219,6 +2219,28 @@
       "local_note": "2026-12-26-academic-scrutiny.md",
       "snapshot": null,
       "status": "user_supplied_text_reviewed_original_provenance_unknown"
+    },
+    {
+      "ref": "[^356]",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "当事人记录，Joshua Wolk，2026-11-11 原文及 12 月 11 日更新，含旧图和两组临时编号",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "190dcd9a8568f22bc76bb724afc8093f78d8d0f90432e5d1791bfd3496317b45",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^357]",
+      "url": "https://web.gps.caltech.edu/~mbrown/dps.html",
+      "title": "专业目录，Mike Brown，外太阳系矮行星候选表，查 2017HT119 及 2022TW58",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "retrieved_sha256": "e99c516bde5d20a483b542b4c53724435171aba4811f63a928d81324dc233df8",
+      "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
     }
   ],
   "updated_at": "2026-12-26"
