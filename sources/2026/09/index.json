@@ -222,6 +222,15 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^34]",
+      "title": "LINUX DO，24g 显存下本地 qwen3.8 27b 真的能用来干活了？，2026-09-29，第 1、4、6—10 楼",
+      "url": "https://linux.do/t/topic/2964642",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-27"

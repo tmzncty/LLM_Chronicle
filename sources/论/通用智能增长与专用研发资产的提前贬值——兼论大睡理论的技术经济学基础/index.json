@@ -1,6 +1,6 @@
 {
   "topic": "通用智能增长与专用研发资产的提前贬值——兼论大睡理论的技术经济学基础",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-27",
   "sources": [
     {
       "ref": "[^1]",
@@ -113,6 +113,24 @@
       "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development",
       "snapshot": null,
       "status": "secondary_aggregated_price_benchmark_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Zhiyang Liu、Rui Zheng，The Big Sleep Theory: When to Sleep in the Era of AI?，arXiv:2612.38354，摘要及 v1 提交时间",
+      "url": "https://arxiv.org/abs/2612.38354",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Liu、Zheng，arXiv:2612.38354v1，图 1、§1、§4、§6，等待时长、门槛和竞争条件",
+      "url": "https://arxiv.org/html/2612.38354v1",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
     }
   ]
 }

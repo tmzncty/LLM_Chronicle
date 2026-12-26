@@ -71,6 +71,14 @@ Gemma 3n 的定位是让大模型跑在手机上——在 Pixel、Samsung Galaxy
 
 ---
 
+### 2.5 Gemma 4（2026-04）：同一系列，从手机到工作站
+
+2026 年 4 月 2 日，Google 发布 Gemma 4。E2B、E4B 面向端侧，支持原生音频输入。另两款分别为 26B 混合专家模型与 31B 稠密模型。四款采用 Apache 2.0 许可。谈本地部署，公告把较大模型在 80GB H100 上装入未量化权重的情形，与消费级显卡上运行量化版本的情形分开写。[^11]
+
+> 📖 中文传播见[《志·互联网乐子理论》](../../志/互联网乐子理论.md)。
+
+---
+
 ## 三、影响与后继
 
 ### 3.1 开源生态中的定位
@@ -131,3 +139,4 @@ Gemma 的历史意义在于：它改变了"开源模型 = 大公司的残羹冷�
 [^8]: Gemma Team, "Gemma 3 Technical Report", arXiv:2503.19786, 2025-03-12. https://arxiv.org/abs/2503.19786
 [^9]: LMSYS Chatbot Arena, "Gemma 3 27B Ranking", LMSYS, 2025-03. https://chat.lmsys.org/
 [^10]: Google, "Introducing Gemma 3n: The most capable model you can run on a phone", Google AI Blog, 2025-05-20. https://blog.google/technology/developers/gemma-3n/
+[^11]: Google，Gemma 4，2026-04-02，四个型号、许可与开发者硬件段。https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/

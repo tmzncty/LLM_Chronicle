@@ -2512,6 +2512,87 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^364]",
+      "title": "联合早报，2026-12-06，中国年轻人搞抽象，导语与“大睡理论”的释义",
+      "url": "https://www.zaobao.com.sg/news/china/story20261206-9995611",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^365]",
+      "title": "LINUX DO，有没有性价比本地部署模型方案，2026-12-09—10，第 1—3、5—8 楼",
+      "url": "https://linux.do/t/topic/3332826",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^366]",
+      "title": "LINUX DO，Qwen4-35B-A3B 4090 本地部署效果，2026-12-11，第 1、5、7、11 楼",
+      "url": "https://linux.do/t/topic/3340865",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^367]",
+      "title": "LINUX DO，佬们怎么看大睡理论，2026-12-21，主楼及第 4、10 楼",
+      "url": "https://linux.do/t/topic/3400511",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^368]",
+      "title": "界面新闻，李开复谈“大睡理论”，2026-12-22，新浪科技转载，发布会后问答",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeyxxu2565590.shtml",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^369]",
+      "title": "LINUX DO，Hansimov，我宣布：大叫理论 >> 大睡理论，2026-12-23，首帖、一更与楼内续帖",
+      "url": "https://linux.do/t/topic/3415766",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^370]",
+      "title": "Zhiyang Liu、Rui Zheng，The Big Sleep Theory: When to Sleep in the Era of AI?，arXiv:2612.38354，摘要及 v1 提交时间",
+      "url": "https://arxiv.org/abs/2612.38354",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^371]",
+      "title": "Liu、Zheng，arXiv:2612.38354v1，图 1、§1、§4、§6，等待时长、门槛和竞争条件",
+      "url": "https://arxiv.org/html/2612.38354v1",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^372]",
+      "title": "LINUX DO，大睡理论：在人工智能时代什么时候该睡觉？，第 1—7 楼，页面标 12 月 25 日 17:09，所附截图文件名为 26 日 01:09，时区未定",
+      "url": "https://linux.do/t/topic/3431384",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-27",

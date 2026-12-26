@@ -1,0 +1,232 @@
+{
+  "topic": "互联网乐子理论",
+  "updated_at": "2026-12-27",
+  "scope": "序号与正文逐条对应。页面所见日期保留原口径，第三方采集仅证明所见文字。未核定首创者，未复现实验或跑分，未保存整页快照。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "LINUX DO，佬们怎么看大睡理论，2026-12-21，主楼及第 4、10 楼",
+      "url": "https://linux.do/t/topic/3400511",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "LINUX DO，大睡理论：在人工智能时代什么时候该睡觉？，第 1—7 楼，页面标 12 月 25 日 17:09，所附截图文件名为 26 日 01:09，时区未定",
+      "url": "https://linux.do/t/topic/3431384",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "联合早报，2026-12-06，中国年轻人搞抽象，导语与“大睡理论”的释义",
+      "url": "https://www.zaobao.com.sg/news/china/story20261206-9995611",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "X 指数榜，海明 Dev 2026-12-15 帖文采集页，原帖内容区，非 X 直连",
+      "url": "https://xzhishu.com/tweets/00f9874f-a643-4d4a-8e8c-8b839b4479f1",
+      "kind": "第三方帖子采集",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Fortune，2026-12-17，转述 Jack Clark 接受 Sky News 采访的圣诞休息建议",
+      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "南方评论，《“大睡理论”，AI时代的自我开解》，2026-12-21，开头及就业段",
+      "url": "https://static.nfnews.com/content/202612/21/c13103759.html",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "LINUX DO，佬们，对于 GPT-Ada 有什么看法，2026-12-22，第 1—6 楼",
+      "url": "https://linux.do/t/topic/3407951",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "界面新闻，李开复谈“大睡理论”，2026-12-22，新浪科技转载，发布会后问答",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeyxxu2565590.shtml",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "LINUX DO，Hansimov，我宣布：大叫理论 >> 大睡理论，2026-12-23，首帖、一更与楼内续帖",
+      "url": "https://linux.do/t/topic/3415766",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "X 指数榜，CuiMao 2026-12-25 帖文采集页，关于两人都有 GPT-8 的假想，非 X 直连",
+      "url": "https://xzhishu.com/tweets/6dacf5b1-49f2-43a1-9c2a-3efd5a9e70c8",
+      "kind": "第三方帖子采集",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Zhiyang Liu、Rui Zheng，The Big Sleep Theory: When to Sleep in the Era of AI?，arXiv:2612.38354，摘要及 v1 提交时间",
+      "url": "https://arxiv.org/abs/2612.38354",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Liu、Zheng，arXiv:2612.38354v1，图 1、§1、§4、§6，等待时长、门槛和竞争条件",
+      "url": "https://arxiv.org/html/2612.38354v1",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "深潮 TechFlow，2026-12-26，大睡理论预印本快讯，标题与建议段",
+      "url": "https://www.techflowpost.com/newsletter/151275/arxiv-paper-models-big-sleep-theory-when-to-wait-in-ai-era",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Gottbrath 等，The Effects of Moore’s Law and Slacking on Large Computations，1999-12-09，摘要",
+      "url": "https://arxiv.org/abs/astro-ph/9912202",
+      "kind": "论文或预印本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Simon Willison，2023-03-11，Running LLaMA 7B on a 64GB M2 MacBook Pro with llama.cpp，正文",
+      "url": "https://simonwillison.net/2023/Mar/11/running-llama-7b-on-a-64gb-m2-macbook-pro-with-llamacpp/",
+      "kind": "作者实践记录",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "DeepSeek-AI，DeepSeek-R1，Model Downloads 中的主模型与 Distill 两表",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "kind": "项目方发布",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "title": "IT 之家，2025-02-15，RTX 4090 单卡实现 DeepSeek-R1 满血运行，标题及 2 月 10 日配置段",
+      "url": "https://www.ithome.com/0/831/172.htm",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "KTransformers，GitHub issue #319，2025-02-15，首帖硬件、量化与速度自报",
+      "url": "https://github.com/kvcache-ai/ktransformers/issues/319",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "title": "V2EX，Deepseek R1 671B 本地部署方案，2025-03-19，主帖及第 6、9 楼",
+      "url": "https://v2ex.com/t/1119511",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Google，Gemma 4，2026-04-02，四个型号、许可与开发者硬件段",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+      "kind": "项目方发布",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "title": "实战产品说，《本地部署大模型的春天，真的来了！》，人人都是产品经理，2026-04-03，标题与第二、三节",
+      "url": "https://www.woshipm.com/ai/6369958.html",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "LINUX DO，24g 显存下本地 qwen3.8 27b 真的能用来干活了？，2026-09-29，第 1、4、6—10 楼",
+      "url": "https://linux.do/t/topic/2964642",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^23]",
+      "title": "LINUX DO，有没有性价比本地部署模型方案，2026-12-09—10，第 1—3、5—8 楼",
+      "url": "https://linux.do/t/topic/3332826",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "title": "LINUX DO，Qwen4-35B-A3B 4090 本地部署效果，2026-12-11，第 1、5、7、11 楼",
+      "url": "https://linux.do/t/topic/3340865",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "title": "V2EX，企业内部搭满足 10 个人开发用的开源模型，得投多少钱？，2026-06-17—18，主帖及第 9、11 楼",
+      "url": "https://global.v2ex.com/t/1221049",
+      "kind": "论坛自述或讨论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    }
+  ]
+}
