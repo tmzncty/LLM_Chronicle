@@ -1960,7 +1960,196 @@
       "url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
       "snapshot": null,
       "status": "secondary_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^322]",
+      "title": "inclusionAI, Ling-3.3-flash model card",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^323]",
+      "title": "inclusionAI, Ling-3.3-flash commit history, 2026-12-24–25",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^324]",
+      "title": "Artificial Analysis, Ling 3.3 Flash, accessed 2026-12-26",
+      "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+      "snapshot": null,
+      "status": "independent_benchmark_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^325]",
+      "title": "Artificial Analysis, Ling 3.2 Flash, accessed 2026-12-26",
+      "url": "https://artificialanalysis.ai/models/ling-3-2-flash/",
+      "snapshot": null,
+      "status": "independent_benchmark_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^326]",
+      "title": "DeepInfra, Ling-3.3-flash pricing and hosted specifications, accessed 2026-12-26",
+      "url": "https://deepinfra.com/inclusionAI/Ling-3.3-flash",
+      "snapshot": null,
+      "status": "commercial_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^327]",
+      "title": "蚂蚁百灵开发平台，模型定价，2026-12-26 核读",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^328]",
+      "title": "科创板日报，蚂蚁发布 Ling-3.3-flash 并适配平头哥芯片，2026-12-26 11:53 CST",
+      "url": "https://m.cls.cn/detail/2573431",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^329]",
+      "title": "LocalLLaMA, Ling-3.3-flash release discussion, 2026-12-25–26",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yt9ppy/httpshuggingfacecoinclusionailing33flash/",
+      "snapshot": null,
+      "status": "community_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^330]",
+      "title": "New AI Models, December release log, Ling-3.3-flash announcement 2026-12-25 UTC",
+      "url": "https://newaimodels.org/releases/2026-12",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^331]",
+      "title": "国家数据局，2027年全国数据工作会议在京召开，2026-12-25",
+      "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^332]",
+      "title": "央视新闻，国家数据局：2027年将深化全国一体化数据市场建设，2026-12-26",
+      "url": "https://news.cctv.com/2026/12/26/ARTIav3TbmQEgOYx6R3W4m3N261226.shtml",
+      "snapshot": null,
+      "status": "official_media_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^333]",
+      "title": "国家数据局，国家数据基础设施建设行动计划公开征求意见公告，2026-12-20",
+      "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167-01a2-91ce04d0-5e1f",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^334]",
+      "title": "联合早报，中国将加快出台数据规则支持AI训练和推理，2026-12-26",
+      "url": "https://www.zaobao.com.sg/news/china/story20261226-10206874",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^335]",
+      "title": "AI Model DB, reproduction of Sottiaux Christmas reset statements, 2026-12-26; linked X original inaccessible",
+      "url": "https://aimodeldb.com/news/2026-12-openai-christmas-quota-resets",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^336]",
+      "title": "Sysnote, Codex Christmas usage-limit reset and second announced reset, 2026-12-26",
+      "url": "https://sysnote.net/news/openai-s-tibo-rolls-out-a-christmas-codex-usage-limit-reset-and-announces-a-seco",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^337]",
+      "title": "r/codex, Great timing for a Christmas reset, 2026-12-25",
+      "url": "https://www.reddit.com/r/codex/comments/1ytjoex/great_timing_for_a_christmas_reset/",
+      "snapshot": null,
+      "status": "community_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^338]",
+      "title": "r/codex, Awful usage limits after this Christmas reset, 2026-12-26",
+      "url": "https://www.reddit.com/r/codex/comments/1ytnd3a/awful_usage_limits_after_this_christmas_reset_bad/",
+      "snapshot": null,
+      "status": "community_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^339]",
+      "title": "OpenAI Help Center, How resets work in Codex, accessed 2026-12-26",
+      "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^340]",
+      "title": "OpenAI Help Center, Understanding ChatGPT and Codex shared usage limits, accessed 2026-12-26",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^341]",
+      "title": "Bloomberg via Energy Connects, SB Energy IPO pause, 2026-12-25",
+      "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^342]",
+      "title": "The Next Web, SB Energy IPO pause coverage, 2026-12-25 12:12 GMT",
+      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^343]",
+      "title": "NVIDIA, SEC exhibit 99.1, PORTS-Pike credit support announcement, 2026-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/sbeoainvidia-portsrelease.htm",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^344]",
+      "title": "NVIDIA, SEC exhibit 99.2, FY2027 Q3 CFO commentary, guarantees section",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^345]",
+      "title": "New York State Legislature, A11560 signed chapter 595 on 2026-12-23, text and actions",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A11560",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^346]",
+      "title": "Senator Kristen Gonzalez, signing statement, 2026-12-24",
+      "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^347]",
+      "title": "FingerLakes1, signed law versus chapter amendment agreement, 2026-12-24",
+      "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^348]",
+      "title": "Morabito Investment Group, Chapter 595 and proposed amendment, updated 2026-12-25",
+      "url": "https://www.morabitoig.com/news/new-york-data-center-moratorium-law-signed-chapter-595-2026",
+      "snapshot": null,
+      "status": "secondary_report_source_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-25"
+  "updated_at": "2026-12-26"
 }
