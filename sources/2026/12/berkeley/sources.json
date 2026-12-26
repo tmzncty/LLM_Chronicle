@@ -1,0 +1,102 @@
+{
+  "checked_at": "2026-12-27",
+  "sources": [
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/commit/1840635baa13bc7aeec0965b20d3adb45da982dc",
+      "http_status": 200,
+      "retrieved_sha256": "e8a058cf07125032342137f555e1681f3f4cb01391b5c53ff3f0df68c2a82728",
+      "page_title": "Give a ZF argument for uniqueness of a Berkeley cardinal · hzyhhzy/large-cardinal-research@1840635 · GitHub",
+      "commit": "1840635baa13bc7aeec0965b20d3adb45da982dc",
+      "committed_at": "2026-12-26T06:38:45Z",
+      "tree": "433ccbced8f2b6f603c90ef946cd75c9ed491b12"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/commit/452d30bc8dad89efcb78fe44e693682b8d963c6e",
+      "http_status": 200,
+      "retrieved_sha256": "1ef874d0869ce3508fa60c4708f06616860ed3bfc61c775a516be5613fdcb9c3",
+      "page_title": "Formalize the Berkeley obstruction for arbitrary models of ZF in Lean · hzyhhzy/large-cardinal-research@452d30b · GitHub",
+      "commit": "452d30bc8dad89efcb78fe44e693682b8d963c6e",
+      "committed_at": "2026-12-26T07:24:49Z",
+      "tree": "79f30636a83fb4d2be12980dbd651aab99253cd1"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/commit/8f444635cb4e90e2c090901b410a42d6c59d423f",
+      "http_status": 200,
+      "retrieved_sha256": "9734ce5604529f46c52548c5a93ebfa45bf212933dab7c5a8430cee142b32661",
+      "page_title": "Give a two-embedding argument against a single proto-Berkeley cardinal · hzyhhzy/large-cardinal-research@8f44463 · GitHub",
+      "commit": "8f444635cb4e90e2c090901b410a42d6c59d423f",
+      "committed_at": "2026-12-26T08:59:04Z",
+      "tree": "ca98deac9f056e91ef6c1112c94a38bec742453b"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/commit/ce8815d693b7dce7d189838322ba837a82caf4f7",
+      "http_status": 200,
+      "retrieved_sha256": "fc3e9c078b5232974bd58d8ab4fcbf72c52cd59dff990e2148f5a288691e451a",
+      "page_title": "Formalize the single proto-Berkeley obstruction and finite first-orde… · hzyhhzy/large-cardinal-research@ce8815d · GitHub",
+      "commit": "ce8815d693b7dce7d189838322ba837a82caf4f7",
+      "committed_at": "2026-12-26T09:15:42Z",
+      "tree": "9a715d1f0c6cd46c0bea2e70beb3b9399ade9dd5"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/commit/bafa17abfd61ce2dc785bb546b960fd90631d9c8",
+      "http_status": 200,
+      "retrieved_sha256": "393659d51a26e20d833d1c1ade18ed09b06e1f22596f8e827c382545e9cf341e",
+      "page_title": "Compare restricted Power Set with ZF and give a conditional club Berk… · hzyhhzy/large-cardinal-research@bafa17a · GitHub",
+      "commit": "bafa17abfd61ce2dc785bb546b960fd90631d9c8",
+      "committed_at": "2026-12-26T15:08:27Z",
+      "tree": "6b48bb577d324dd46c7734be8856dce6a552327f"
+    },
+    {
+      "url": "https://events.math.unipd.it/aila2017/sites/default/files/BAGARIA.pdf",
+      "http_status": 200,
+      "retrieved_sha256": "69bd68458c112e9001f1b1b4bb54c96fdcf0235b1d139de25d9fd09d9729453c",
+      "location": "pp. 12–13"
+    },
+    {
+      "url": "https://api.github.com/repos/leanprover/lean4/releases/tags/v4.33.1",
+      "http_status": 200,
+      "retrieved_sha256": "db6933f10d6a60bb09feba8b4589c93cfe984dcae9d0f6bfba5365545ba0629d",
+      "asset": {
+        "name": "lean-4.33.1-linux.tar.zst",
+        "size": 570405234,
+        "digest": "sha256:890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+        "browser_download_url": "https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst"
+      }
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/No-Berkeley.md",
+      "http_status": 200,
+      "retrieved_sha256": "59aaf8d857dfba6d1d49ed490e529622ffee16c59ebf3f6e6dde527ff25299be",
+      "page_title": "large-cardinal-research/berkeley/No-Berkeley.md at bafa17abfd61ce2dc785bb546b960fd90631d9c8 · hzyhhzy/large-cardinal-research · GitHub",
+      "file_sha256": "eb2ed178e8f807320e81a4b5c50afbc7529273e4228cad6e3f93f5243a9d3346"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/lean/Verify.lean",
+      "http_status": 200,
+      "retrieved_sha256": "076fa935b5182953f3e0a27989a9d5637a7e3b2c322c3ff65e00a04edb2253a9",
+      "page_title": "large-cardinal-research/berkeley/lean/Verify.lean at bafa17abfd61ce2dc785bb546b960fd90631d9c8 · hzyhhzy/large-cardinal-research · GitHub",
+      "file_sha256": "0134756b601760a6b678753f798b89522530bc3193e97bb64034fcf21861c47c"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/lean/Embeddings.lean",
+      "http_status": 200,
+      "retrieved_sha256": "64da90bdfff82e15eb469c944c8072ac173d78fcdf4386452e4eba11cf9c9ec6",
+      "page_title": "large-cardinal-research/berkeley/lean/Embeddings.lean at bafa17abfd61ce2dc785bb546b960fd90631d9c8 · hzyhhzy/large-cardinal-research · GitHub",
+      "file_sha256": "e7ad6900ef74f81a5c983453801bac9b81fe36522f93923df234c3e39c9cf2e4"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/lean/check.py",
+      "http_status": 200,
+      "retrieved_sha256": "e33803b23a064aadd9cf0cb93352e6476c8b2dfa6e42748de89f9caee57e62cb",
+      "page_title": "large-cardinal-research/berkeley/lean/check.py at bafa17abfd61ce2dc785bb546b960fd90631d9c8 · hzyhhzy/large-cardinal-research · GitHub",
+      "file_sha256": "6e0ce301df58cfcc6ad45dc262e83d6d0fa8cdee8100f456755622d39f48780e"
+    },
+    {
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/lean/Axioms.lean",
+      "http_status": 200,
+      "retrieved_sha256": "c6a66cbce4a8f95d690b5270ee1dae1f5c13401506c73b5c8db358fae9b3c514",
+      "page_title": "large-cardinal-research/berkeley/lean/Axioms.lean at bafa17abfd61ce2dc785bb546b960fd90631d9c8 · hzyhhzy/large-cardinal-research · GitHub",
+      "file_sha256": "7edfef4c3471c1e6e50055bdd9521ebef558b18abe2b19fdfaa6a5b8379fb4a7"
+    }
+  ]
+}

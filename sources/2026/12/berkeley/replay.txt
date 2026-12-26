@@ -1,0 +1,74 @@
+2026-12-27T02:15:09+08:00
+Python 3.12.16
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+[1/39] FirstOrder
+[2/39] Def
+[3/39] DefTac
+[4/39] Sets
+[5/39] Ordinal
+[6/39] Embeddings
+[7/39] Compilation
+[8/39] Models
+[9/39] Axioms
+[10/39] Tableau
+[11/39] Agenda
+[12/39] Saturation
+[13/39] Countermodel
+[14/39] Derivation
+[15/39] Control
+[16/39] Recursion
+[17/39] Omega
+[18/39] TransitiveHull
+[19/39] Responses
+[20/39] KetonenBase
+[21/39] Rank
+[22/39] Ketonen
+[23/39] Arena
+[24/39] Action
+[25/39] Thin
+[26/39] Candidates
+[27/39] Lower
+[28/39] Upper
+[29/39] Conclusion
+'Bk.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.at_most_one_berkeley_cardinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.no_limit_club_berkeley' depends on axioms: [propext, Classical.choice, Quot.sound]
+[30/39] Fragment
+[31/39] Sentence
+'Bk.ModelsZF.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.ModelsZF.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+[32/39] Escape
+[33/39] ThinHeights
+[34/39] LocalRows
+[35/39] Landings
+[36/39] TwoMaps
+[37/39] Single
+[38/39] FiniteNames
+[39/39] Verify
+Bk.zf_proves_no_proto : Bk.ZFProves Bk.Test.singleSentence
+'Bk.zf_proves_no_proto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.zf_proves_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.zf_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bk.zf_entails_no_proto : Bk.ZFEntails Bk.Test.singleSentence
+'Bk.zf_entails_no_proto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.ModelsZFAxioms.no_proto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.ModelsZFAxioms.no_berkeley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.ModelsZFAxioms.no_club' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bk.zf_entails_obstruction : Bk.ZFEntails Bk.Test.sentence
+'Bk.zf_entails_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.ModelsZFAxioms.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.ModelsZFAxioms.no_limit_club_berkeley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.Audit.finite_iff_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.Audit.finite_iff_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.Audit.finite_iff_proto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.Audit.reduction_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.Audit.finiteZF_no_relFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bk.Audit.finiteZF_no_proto' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Verify with --fresh
+All checks passed.
+
+real	2m3.636s
+user	2m0.575s
+sys	0m8.349s
+2026-12-27T02:17:12+08:00
+Exit code 0

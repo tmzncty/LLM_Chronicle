@@ -2241,7 +2241,70 @@
       "status": "reviewed_full_snapshot_pending",
       "retrieved_sha256": "e99c516bde5d20a483b542b4c53724435171aba4811f63a928d81324dc233df8",
       "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^358]",
+      "title": "单个 proto-Berkeley 基数的形式化提交与版本沿革",
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/commit/ce8815d693b7dce7d189838322ba837a82caf4f7",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "local_note": "berkeley/README.md",
+      "status": "reviewed_full_snapshot_pending",
+      "http_status": 200,
+      "retrieved_sha256": "fc3e9c078b5232974bd58d8ab4fcbf72c52cd59dff990e2148f5a288691e451a",
+      "manifest": "berkeley/sources.json",
+      "excerpt": "berkeley/headers.html"
+    },
+    {
+      "ref": "[^359]",
+      "title": "两嵌入论证的文字稿",
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/No-Berkeley.md",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "local_note": "berkeley/README.md",
+      "status": "reviewed_full_snapshot_pending",
+      "http_status": 200,
+      "retrieved_sha256": "59aaf8d857dfba6d1d49ed490e529622ffee16c59ebf3f6e6dde527ff25299be",
+      "manifest": "berkeley/sources.json",
+      "excerpt": "berkeley/headers.html"
+    },
+    {
+      "ref": "[^360]",
+      "title": "Bagaria 讲义第 12、13 页",
+      "url": "https://events.math.unipd.it/aila2017/sites/default/files/BAGARIA.pdf",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "local_note": "berkeley/README.md",
+      "status": "reviewed_full_snapshot_pending",
+      "http_status": 200,
+      "retrieved_sha256": "69bd68458c112e9001f1b1b4bb54c96fdcf0235b1d139de25d9fd09d9729453c",
+      "manifest": "berkeley/sources.json"
+    },
+    {
+      "ref": "[^361]",
+      "title": "群聊中的 GPT 归属说法，匿名节录",
+      "linked_repository": "https://github.com/hzyhhzy/large-cardinal-research",
+      "url": null,
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "local_note": "berkeley/README.md",
+      "status": "user_supplied_screenshot_original_unverified"
+    },
+    {
+      "ref": "[^362]",
+      "title": "Lean 4.33.1 原脚本与本书复跑日志",
+      "url": "https://github.com/hzyhhzy/large-cardinal-research/blob/bafa17abfd61ce2dc785bb546b960fd90631d9c8/berkeley/lean/check.py",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "local_note": "berkeley/README.md",
+      "status": "replayed_passed_full_web_snapshot_pending",
+      "http_status": 200,
+      "retrieved_sha256": "e33803b23a064aadd9cf0cb93352e6476c8b2dfa6e42748de89f9caee57e62cb",
+      "manifest": "berkeley/sources.json",
+      "excerpt": "berkeley/headers.html",
+      "log": "berkeley/replay.txt",
+      "check": "berkeley/ChronicleCheck.lean"
     }
   ],
-  "updated_at": "2026-12-26"
+  "updated_at": "2026-12-27"
 }
