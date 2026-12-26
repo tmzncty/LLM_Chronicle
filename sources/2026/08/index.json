@@ -1,6 +1,6 @@
 {
   "entry": "编年/2026/08",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-27",
   "archive_note": "2026-08-28 编纂 8 月编年时逐条核验活链。当前 GitHub 连接器无法执行仓库网页快照工具，因此新增来源暂登记为待归档，不伪造 HTML snapshot。MHS 条目截至补录时仅检索到 Reuters 权威报道与 Anthropic 先前 physical-AI 官方材料，正文已明确标记单一直接来源。",
   "sources": [
     {"ref":"[^1]","url":"https://www.alibabagroup.com/en-US/document-2021044032125272064","title":"Alibaba Unveils Qwen3.8-Max","snapshot":null,"status":"live_verified_snapshot_pending"},
@@ -33,6 +33,9 @@
     {"ref":"[^28]","url":"https://cloud.google.com/blog/products/ai-machine-learning/flexible-billing-and-cost-controls-for-agents-on-google-cloud","title":"FinOps for the AI era — Google Cloud","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^29]","url":"https://www.reuters.com/legal/litigation/ai-agents-go-rogue-cyber-insurers-are-adapting-their-policies-2026-08-27/","title":"Cyber insurers adapt to AI agents — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^30]","url":"https://help.aliyun.com/zh/model-studio/managed-agents-billing","title":"Managed Agents 计费 — Alibaba Cloud Model Studio","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^31]","url":"https://dify.ai/zh/blog/a-new-chapter-for-dify-agent","title":"A New Chapter for Dify Agent — Dify","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {"ref":"[^31]","url":"https://dify.ai/zh/blog/a-new-chapter-for-dify-agent","title":"A New Chapter for Dify Agent — Dify","snapshot":null,"status":"live_verified_snapshot_pending"},
+    {"ref":"[^32]","title":"智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目","url":"https://docs.bigmodel.cn/cn/update/new-releases","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
+    {"ref":"[^33]","title":"Z.ai，GLM-5.3 模型卡与许可证","url":"https://huggingface.co/zai-org/GLM-5.3","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
+    {"ref":"[^34]","title":"Z.ai，GLM-5.3-Flash 模型卡，参数与许可证","url":"https://huggingface.co/zai-org/GLM-5.3-Flash","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"}
   ]
 }

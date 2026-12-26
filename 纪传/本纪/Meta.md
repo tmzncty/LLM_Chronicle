@@ -75,7 +75,7 @@ Zuckerberg 的核心论证有三点：
 
 MSL 的成立标志着 Meta AI 战略的重大升级：从"开源 Llama 作为商业策略"转向"正面竞争前沿模型"。Zuckerberg 在内部备忘中表示，MSL 的目标是"构建世界上最强大的 AI 系统"——这与之前"削弱竞争对手护城河"的防御性定位截然不同。
 
-MSL 成立后发布了 Llama 系列的继任者 Muse Spark（2026-04），标志着 Llama 品牌时代的正式结束。Meta 的 AI 故事从"意外的开源旗手"进入了一个新篇章——正面竞逐 AGI。
+2026 年 4 月 8 日，MSL 发布 Muse 系列首款模型 Spark，先让用户在 Meta AI 使用，API 限受邀者预览。8 月 10 日，同一团队以 Apache 2.0 许可开放 Muse Glimmer 权重。产品入口与本地部署在同一个系列里并存。[^8][^9]
 
 ---
 
@@ -99,7 +99,7 @@ MSL 成立后发布了 Llama 系列的继任者 Muse Spark（2026-04），标志
 
 ### 阶段三：战略升级（2025-至今）
 
-**发生了什么**：Llama 4 评测争议损害品牌信任；MSL 成立标志从"开源旗手"转向"正面竞逐 AGI"；Muse Spark 标志 Llama 时代的结束。
+**发生了什么**：Llama 4 评测争议损害品牌信任；MSL 成立标志从"开源旗手"转向"正面竞逐 AGI"；Muse 系列开始同时经营应用、API 与开放权重几种渠道。[^8][^9]
 
 **为什么发生**：DeepSeek-R1 和 Qwen 3 以"真正的开源"（MIT 许可）重新定义了行业标准，Llama 的"限于研究和部分商用"不再够用。Meta 需要在 AI 的"硬实力"（前沿模型能力）上证明自己，而非仅靠"开源策略"维持影响力。
 
@@ -132,3 +132,5 @@ Zuckerberg 那句话至今仍是 Meta AI 战略最精准的总结："We don't ne
 [^5]: Mark Zuckerberg, "Open Source AI Is the Path Forward", Meta, 2024-07-23. https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/
 [^6]: Meta AI Blog, "Introducing Llama 4: Behemoths of the Open", 2025-04-05. https://ai.meta.com/blog/llama-4-multimodal-intelligence/
 [^7]: The Information / Reuters, "Meta creates Superintelligence Labs, led by Alexandr Wang", 2025-06. (综合报道)
+[^8]: Meta，Introducing Muse Spark，2026-04-08，首发渠道与技术说明。https://ai.meta.com/blog/introducing-model-meta-superintelligence-labs/
+[^9]: Meta，Introducing Muse Glimmer，2026-08-10，权重许可。https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model

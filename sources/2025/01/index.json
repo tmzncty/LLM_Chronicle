@@ -3,26 +3,13 @@
   "sources": [
     {
       "ref": "[^1]",
-      "url": "https://api-docs.deepseek.com/zh-cn/news/news250120",
-      "title": "DeepSeek-R1 发布 — DeepSeek 官方博客, 2025-01-20",
-      "snapshot": "api-docs-deepseek-com-news-news250120.html",
-      "screenshot": null,
-      "archived_at": "2026-05-25",
-      "status": "ok",
-      "wayback_url": null
+      "title": "DeepSeek-AI, “DeepSeek-R1” official repository, 2025-01-20",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
     },
     {
       "ref": "[^2]",
-      "url": "https://zh.wikipedia.org/wiki/DeepSeek-R1",
-      "title": "DeepSeek-R1 — 维基百科",
-      "snapshot": "zh-wikipedia-org-wiki-DeepSeek-R1.html",
-      "screenshot": null,
-      "archived_at": "2026-05-25",
-      "status": "ok",
-      "wayback_url": null
-    },
-    {
-      "ref": "[^3]",
       "url": "https://arxiv.org/abs/2501.12948",
       "title": "DeepSeek-R1: Incentivizing Reasoning Capability — arXiv:2501.12948",
       "snapshot": "arxiv-org-abs-2501.html",
@@ -32,82 +19,30 @@
       "wayback_url": null
     },
     {
-      "ref": "[^4]",
-      "url": null,
-      "title": "财联社 — DeepSeek 理想主义（链接已变更，原文脚注标注\"链接待补\"）",
+      "ref": "[^3]",
+      "title": "DeepSeek-AI et al., “DeepSeek-V3 Technical Report”, arXiv:2412.19437",
+      "url": "https://arxiv.org/abs/2412.19437",
       "snapshot": null,
-      "screenshot": null,
-      "archived_at": null,
-      "status": "no_url",
-      "note": "原文脚注标注\"财联社文章 ID 已变更，需通过站内搜索定位原文\"。暂无可用 URL。",
-      "wayback_url": null
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Reuters，DeepSeek 登上美国 App Store 免费榜首，2025-01-27",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/chinese-ai-startup-deepseek-overtakes-chatgpt-apple-app-store-2025-01-27/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     },
     {
       "ref": "[^5]",
-      "url": "https://cloud.tencent.com/developer/article/2491379",
-      "title": "腾讯云 — DeepSeek-R1 正式登场, 2025-01-23",
-      "snapshot": "cloud-tencent-com-article-2491379.html",
-      "screenshot": null,
-      "archived_at": "2026-05-25",
-      "status": "ok",
-      "wayback_url": null
+      "title": "Reuters，DeepSeek sparks AI stock selloff，2025-01-27，LSEG 统计",
+      "url": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     },
     {
       "ref": "[^6]",
-      "url": "https://www.voachinese.com/",
-      "title": "美国之音中文网（通用 URL，非具体文章页）",
-      "snapshot": "voachinese-com.html",
-      "screenshot": null,
-      "archived_at": "2026-06-20",
-      "status": "partial_url",
-      "note": "原文脚注标注\"原文快照待补\"，URL 仅为美国之音中文网首页。具体文章路径未知。",
-      "wayback_url": null
-    },
-    {
-      "ref": "[^7]",
-      "url": "https://www.thepaper.cn/",
-      "title": "澎湃新闻（通用 URL，非具体文章页）",
-      "snapshot": "thepaper-cn.html",
-      "screenshot": null,
-      "archived_at": "2026-06-20",
-      "status": "partial_url",
-      "note": "原文脚注标注\"原文快照待补\"，URL 仅为澎湃新闻首页。具体文章路径未知。",
-      "wayback_url": null
-    },
-    {
-      "ref": "[^8]",
-      "url": "https://wallstreetcn.com/",
-      "title": "华尔街见闻（通用 URL，非具体文章页）",
-      "snapshot": "wallstreetcn-com.html",
-      "screenshot": null,
-      "archived_at": "2026-06-20",
-      "status": "partial_url",
-      "note": "原文脚注标注\"原文快照待补\"，URL 仅为华尔街见闻首页。具体文章路径未知。",
-      "wayback_url": null
-    },
-    {
-      "ref": "[^9]",
-      "url": "https://www.theinformation.com/articles/meta-scrambles-after-chinese-ai-equals-its-own-upending-silicon-valley",
-      "title": "Meta Scrambles After Chinese AI Equals Its Own — The Information, 2025-01-27",
-      "snapshot": "theinformation-com-meta-scrambles.html",
-      "screenshot": null,
-      "archived_at": "2026-06-20",
-      "status": "blocked",
-      "note": "Cloudflare 封锁 + 付费墙。快照为 Cloudflare 拦截页面。需浏览器认证后访问。",
-      "wayback_url": null
-    },
-    {
-      "ref": "[^10]",
-      "url": "https://doi.org/10.1038/d41586-025-03015-6",
-      "title": "Secrets of DeepSeek AI model revealed in landmark paper — Nature, 2025-09-17",
-      "snapshot": "doi-org-d41586-025-03015-6.html",
-      "screenshot": null,
-      "archived_at": "2026-06-20",
-      "status": "ok",
-      "wayback_url": null
-    },
-    {
-      "ref": "[^11]",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528",
       "title": "DeepSeek-R1-0528 — HuggingFace, 2025-05-28",
       "snapshot": "huggingface-co-deepseek-ai-DeepSeek-R1-0528.html",
@@ -115,7 +50,40 @@
       "archived_at": "2026-05-25",
       "status": "ok",
       "wayback_url": null
+    },
+    {
+      "ref": "[^7]",
+      "title": "DeepSeek-AI et al., “DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning”, Nature, 2025",
+      "url": "https://www.nature.com/articles/s41586-025-09422-z",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Kimi Team，arXiv:2501.12599，Submission history",
+      "url": "https://arxiv.org/abs/2501.12599",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Kimi Team，Kimi k1.5，2025-01-22，初版摘要、引言及 long2short 实验",
+      "url": "https://arxiv.org/html/2501.12599v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Moonshot AI，Kimi-k1.5 项目仓库",
+      "url": "https://github.com/MoonshotAI/Kimi-k1.5",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     }
   ],
-  "updated_at": "2026-06-20"
+  "updated_at": "2026-12-27",
+  "archive_note": "2026-12-27 按当前脚注重新对齐。旧编号及快照元数据完整保存在同目录 index-2026-06-20.json，未改动快照文件。"
 }

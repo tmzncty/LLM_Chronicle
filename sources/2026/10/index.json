@@ -126,7 +126,55 @@
       "status": "reviewed_full_snapshot_pending",
       "retrieved_sha256": "311d74730c5929c242f9271414518e4962a9eb7dc9479372505d65962dfc6086",
       "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Anthropic，Claude Haiku 5.5，2026-10-07，Pricing 表",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Meta，Muse Wonder，2026-10-12，Active Memory、Active Focus 与产品入口",
+      "url": "https://research.meta.ai/blog/muse-wonder",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Google，Gemini 4 Argon is now available in the Gemini app，2026-10-13",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Moonshot AI，研究成果目录，Kimi K3.1 Pro 日期",
+      "url": "https://www.moonshot.ai/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Moonshot AI，Kimi K3.1 Pro Tech Blog，Availability，含预定权重日期",
+      "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Google，Introducing Gemini 4 Carbon，2026-10-28，首批接入范围",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     }
   ],
-  "updated_at": "2026-12-26"
+  "updated_at": "2026-12-27"
 }

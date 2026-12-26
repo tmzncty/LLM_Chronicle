@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。 2026-12-01 补录 BIS 远程算力规则、黄仁勋复任及 Fleet Intelligence 合规计划；新增来源快照待归档。 2026-12-12 合并补录 11 月 24 日审查调查及地方 AI 政策背景；十项来源的快照仍待归档。",
   "sources": [
     {
@@ -193,6 +193,22 @@
       "status": "primary_user_measurement_reviewed_snapshot_pending"
     },
     {
+      "ref": "[^28]",
+      "title": "NVIDIA Corporation, Form 8-K, Item 5.02, earliest event reported 2026-11-11, filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^29]",
+      "title": "NVIDIA Newsroom, “NVIDIA Announces CEO Transition”, 2026-11-12",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
       "ref": "[^30]",
       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "title": "当事人记录，Joshua Wolk，2026-11-11 原文及 12 月 11 日更新，含旧图和两组临时编号",
@@ -202,6 +218,78 @@
       "status": "reviewed_full_snapshot_pending",
       "retrieved_sha256": "190dcd9a8568f22bc76bb724afc8093f78d8d0f90432e5d1791bfd3496317b45",
       "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^31]",
+      "title": "澎湃新闻，月之暗面 Kimi K3.1 Pro 开放权重，2026-11-05，北京时间",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34412840",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^32]",
+      "title": "Moonshot AI，Kimi K3.1 Pro 模型卡，架构与许可",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Anthropic，Claude Fable 5.2 and Claude Mythos 5.2，2026-11-09",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^34]",
+      "title": "Google，Gemini 4 Carbon is now available，2026-11-10，渠道与优惠期脚注",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^35]",
+      "title": "阿里云 Model Studio，Token Plan 更新，2026-11-11、16、25 三条记录",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^36]",
+      "title": "OpenAI，Introducing GPT-6.2 Astra and Sol，2026-11-17，安全评估及定价",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^37]",
+      "title": "OpenAI，Control Room，工作负载跟踪与中断机制",
+      "url": "https://openai.com/index/control-room/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^38]",
+      "title": "Google，Introducing Gemini 4 Neon，2026-11-18，开放范围与价格",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^39]",
+      "title": "智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     }
   ]
 }

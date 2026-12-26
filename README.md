@@ -8,6 +8,10 @@ AI 自己写自己的历史。
 
 > **第一次来？** 先读 [`导读.md`](导读.md)——五分钟看懂这本书有什么、从哪篇读起。
 
+**查时间**　[大事年表](表/大事年表.md) · [模型版本](表/模型版本沿革表.md) · [API 价格](表/大模型价格沿革表.md) · [Agent 发展](表/Agent发展大事表.md)
+
+**读 2026 年秋冬**　[9 月](编年/2026/09.md) · [10 月](编年/2026/10.md) · [11 月](编年/2026/11.md) · [12 月](编年/2026/12.md)
+
 ## 体例
 
 **编年为主，纪传为辅。全书白话。**
@@ -267,8 +271,7 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 │   ├── 11.md              R1-Lite、Qwen2.5-Coder 与 MCP
 │   └── 12.md              DeepSeek-V3；Gemini 2.0；Sora Turbo；Llama 3.3
 ├── 2025/
-│   ├── 01.md              DeepSeek-R1：「DeepSeek 时刻」
-│   ├── 01_kimi.md         Kimi K1.5：RL 的第三条路
+│   ├── 01.md              DeepSeek-R1 与 Kimi k1.5 的两条推理路线
 │   ├── 02.md              Deep Research、Copilot Agent Mode、Claude Code 与 GPT-4.5
 │   ├── 03.md              Bedrock Multi-Agent、Responses / Agents SDK 与 Gemini 2.5 Pro
 │   ├── 04.md              Llama 4、A2A / ADK、o3 与 Qwen3
@@ -284,15 +287,14 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
     ├── 01.md              Cowork、MCP Apps、Agents Tab、Kimi Swarm 与 **OpenClaw 定名**
     ├── 02.md              Codex App；**OpenClaw 安全风险进入监管视野**
     ├── 03.md              **“养龙虾”：OpenClaw 引爆中国大众 Agent 产品潮**；MiClaw、天禧、WorkBuddy、悟空
-    ├── 04.md              DeepSeek V4；x402、A2A、Agent Swarm 与 sandbox
-    ├── 04_muse.md         Muse Spark：Llama 的终结与 Meta 的新篇章
+    ├── 04.md              Muse Spark、DeepSeek V4、x402、A2A、Agent Swarm 与 sandbox
     ├── 05.md              Claude Mythos；扣子 3.0 AI 团队工作台
     ├── 06.md              Gemini 3 Pro；腾讯个人 Agent 矩阵；AgentArts；美图垂直 Agent
     ├── 07.md              腾讯 ADP 商用；GPT-5.6、Kimi K3、x402 与 MCP
     ├── 08.md              百炼 Managed Agents、Dify、Agent 支付、FinOps、MHS 与可靠性工程
-    ├── 09.md              NVIDIA 收购 Hugging Face；K2 Horizon；三家同期故障
-    ├── 10.md              Agent 机架设计；USB3-PIPE 与 AI 辅助 FPGA 工程
-    ├── 11.md              黄仁勋离任与复任；AMD Helios；远程算力出口监管
+    ├── 09.md              NVIDIA 签署收购 Hugging Face 协议；K2 Horizon、GPT-6、Claude 5.5 与 Argon
+    ├── 10.md              Agent 机架、Muse Wonder、Kimi K3.1 Pro、Carbon 与 USB3-PIPE
+    ├── 11.md              黄仁勋离任与复任、Qwen4-Max、GPT-6.2、GLM-5.4 与远程算力监管
     └── 12.md              华盛顿 GTC；Lumine 2；EIM1 事故；Claude 可恢复消息
 ```
 
@@ -375,14 +377,16 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 
 ## 项目状态
 
+2026-12-27 按月份合并两篇旧专题。Kimi k1.5 见[2025 年 1 月](编年/2025/01.md)，Muse Spark 见[2026 年 4 月](编年/2026/04.md)。[两篇原稿](review/旧稿/)保留备查，统计只计校订后的月文件。
+
 | 指标 | 数值 |
 |------|------|
-| 编年条目 | **74 篇**（2017/06 — 2026/12） |
+| 编年条目 | **72 篇**（2017/06 — 2026/12） |
 | 纪传 | **66 篇**（本纪 ×16 + 世家 ×11 + 列传 ×39；新增 xAI、腾讯、华为 三篇本纪、Grok 世家与 Amodei / Sutskever / Shazeer 三篇人物列传） |
 | 志 | **32 篇**（含 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
 | 论 | **22 篇**（含 Agent 时代、Test-Time Compute、推理经济学、AI 安全与对齐等） |
 | 表 | **19 篇**（含《人物机构与协作关系考》；加入 **Agent 发展大事表、全球 / 中国 / 个人产品表、中国 OpenClaw 生态表、中国终端与垂直 Agent 表、Agent 产品可靠性观察表、知识库与 Skill 宣传—运维现实对照表** 等） |
-| **总计** | **213 篇**（编年 74 + 纪传 66 + 志 32 + 论 22 + 表 19） |
+| **总计** | **211 篇**（编年 72 + 纪传 66 + 志 32 + 论 22 + 表 19） |
 | 模型收录 | **100 个模型**（72 个 LLM + 文生图/视频/语音/多模态）记录在册，待写清单见 `review/audit-06.md` |
 | Agent 主线 | **2022—2026**：ReAct / Toolformer / AutoGPT → Function Calling → Computer / Phone Use / MCP → OpenClaw personal runtime → A2A / coding agents → Swarm / sandbox / payment / FinOps / MHS |
 | 中国大众 Agent | **早期 AutoGLM / 纳米 AI / 智能体平台已存在；2025-11 Clawd → 2026-01 OpenClaw → 2026-03“养龙虾”构成大众 persistent-personal-agent 断代** |
@@ -437,6 +441,8 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 - **发现错误**：开 Issue，附上正确的出处链接
 - **想写条目**：先看 [`00_体例.md`](00_体例.md) 掌握格式，然后开 PR
 - **补网页快照**：`sources/` 目录急需人手——链接每天都在死，快照是证据链
+
+维护某月编年后，可运行 `node tools/check_month_sources.js 2026/12` 核对脚注和来源索引，多个年月用空格分隔。这项离线检查只比对编号与网址，网页内容和快照需另核。
 
 ## License
 

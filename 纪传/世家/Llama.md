@@ -21,7 +21,6 @@ Llama 的核心贡献不在于技术独创性——它的基础架构始终是 T
 | Llama 3 | 2024-04 | 8B/70B | 15T tokens 训练数据 | 开源（非 OSI 认证） |
 | Llama 3.1 | 2024-07 | 8B/70B/**405B** | 首次对标 GPT-4 + 开源宣言 | 同上 |
 | Llama 4 | 2025-04 | Scout 109B / Maverick 400B | 首个 MoE Llama + 评测争议 | 同上 |
-| Muse Spark | 2026-04 | 未公开 | Llama 继任者，Meta 超级智能实验室发布 | 待确认 |
 
 ### 2.1 Llama 1：四天内的"被开源"
 
@@ -64,9 +63,11 @@ Llama 4 的发布也标志着——在开源 LLM 领域，"旗手"的角色已�
 
 （详见《编年·2025年4月》）
 
-### 2.5 Muse Spark：Llama 的终结与新开端
+### 2.5 从 Llama 4 看到 Muse，谱系能接到哪里
 
-2026 年 4 月，Meta Superintelligence Labs 发布了 **Muse Spark**——Llama 系列的正式继任者。Meta 明确表示这是一个全新的模型系列，不再是 Llama 的"迭代版本"。标志着一个时代的正式结束。
+2026 年 4 月 8 日，Meta 发布 Muse Spark。公告将它列为 Muse 的第一款模型，拿 Llama 4 Maverick 比较训练效率。公司相同、前后相继、同台比较，这三件事都不能证明两款模型沿用了同一组权重。公告也未宣布取消 Llama 5。因此本表把 Spark 放在表外叙述。[^6]
+
+> 📖 参见《编年·2026年4月》《Meta 本纪》。
 
 ---
 
@@ -105,7 +106,7 @@ Llama 1 的泄漏是全球开源 LLM 生态的"大爆炸"时刻。从 Alpaca（$
 
 ### 4.2 竞品关系
 
-Llama 的定义性竞争关系是与 OpenAI 的"。Llama 3.1 405B 首次在纯文本上达到了与 GPT-4 对标的能力，证明了"开源可以到达闭源前沿"。但 Llama 始终是**追赶者**——从 GPT-3 → GPT-4 → GPT-4o，每一代 Llama 都在追赶上一代 GPT，从未在发布时超越当前的 GPT 前沿。DeepSeek-R1 在 2025 年 1 月改变了这个格局——MIT 开源的推理模型直接对标当下的 o1 前沿，而非上一个版本。
+Llama 经常被拿来与 OpenAI 的同期模型比较。Llama 3.1 405B 首次在纯文本上达到了与 GPT-4 对标的能力，证明了"开源可以到达闭源前沿"。但 Llama 始终是**追赶者**——从 GPT-3 → GPT-4 → GPT-4o，每一代 Llama 都在追赶上一代 GPT，从未在发布时超越当前的 GPT 前沿。DeepSeek-R1 在 2025 年 1 月改变了这个格局——MIT 开源的推理模型直接对标当下的 o1 前沿，而非上一个版本。
 
 ### 4.3 行业影响
 
@@ -136,3 +137,4 @@ Llama 系列的真正遗产是：它证明了开源 LLM 不仅在技术上可行
 [^3]: Meta AI Blog, "Introducing Llama 3.1: Our most capable models to date", 2024-07-23. https://ai.meta.com/blog/meta-llama-3-1/
 [^4]: Mark Zuckerberg, "Open Source AI Is the Path Forward", Meta, 2024-07-23. https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/
 [^5]: Meta AI Blog, "Introducing Llama 4: Behemoths of the Open", 2025-04-05. https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+[^6]: Meta，Introducing Muse Spark，2026-04-08，首发渠道与技术说明。https://ai.meta.com/blog/introducing-model-meta-superintelligence-labs/

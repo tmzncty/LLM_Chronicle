@@ -77,6 +77,12 @@
 | 2026-08-17 | Managed Agent Runtime / 中国 | **阿里云百炼 Managed Agents 商业化** | 0.5 元/小时 session runtime + model token + tools/MCP 独立计费 | [^59] |
 | 2026-08-27 | Open Agent Platform / 中国团队 | **Dify 重构 Agent** | workflow-first 平台把 Agent 升级成可独立运行、可复用的长期主体 | [^60] |
 | 2026-08-27 | Physical Agent | **Anthropic MHS research preview** | Agent 标准接口延伸到显微镜、机械臂等物理设备；当前按 Reuters 单一权威来源记录 | [^53] |
+| 2026-09-03 | 执行控制 | **Responses API** | 异步工具结果与执行中追加指令，调用方可以在答案完成前干预 | [^97] |
+| 2026-09-28 | 配置迁移 | **Claude Sonnet 5.5** | 旧应用关闭思考的配置需改动，工具之间的思考行为随之改变 | [^98] |
+| 2026-10-12 | 执行基础设施 | **AMD Helion** | 将工具运行和推理的不同资源需求纳入机架设计，属厂商方案 | [^99] |
+| 2026-10-12 | 记忆与执行 | **Muse Wonder** | 分别考察找回跨会话信息与遇阻后继续执行的能力 | [^100] |
+| 2026-11-17 | 研究治理 | **GPT-6.2 与 Control Room** | 切断特定工作负载的推理输出，调用进程本身可能仍在运行 | [^101][^102] |
+| 2026-11-23 | 运行中引导 | **智谱 Managed Agents** | 通过会话事件追加要求，符合条件时在下一次模型请求前送达 | [^103] |
 | 2026-12-11（12-13 补录指南） | Persistent Reasoning / Agent Runtime | **Codex Persistent Mode / Responses API beta** | 同一轮持续目标、自主迭代、等待输入及接受中途反馈；Resting 无模型 token 消耗，API 24h 上限，权限与额度仍约束；非生产可靠性或故障恢复证明 | [^92][^93] |
 | 2026-12-16 | Physical Agent / network | **MHS 与 Arm Device Connect** | 从单台设备延伸至联网设备发现、授权和协调；仍研究预览，开源待完成 | [^69][^70] |
 | 2026-12-17 | Agent orchestration / metering | **Copilot Fusion 官方路由问答** | 单模型、cascade、critique 三种路由方式，组织模型池与健康状态约束；并非首发 | [^71] |
@@ -263,3 +269,10 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^94]: OpenAI, EIM-1 incident report, update 2026-12-23. https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
 [^95]: Tencent, Hy4.1-flash model card. https://huggingface.co/tencent/Hy4.1-flash
 [^96]: MeitY, Regulatory Framework for Artificial Intelligence in India, consultation draft, 2026-12-24. https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf
+[^97]: OpenAI API，2026-09-03 更新日志，GPT-6 Astra 与 Responses API。https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-03-3f56515da8b13ccc
+[^98]: Anthropic，Claude Sonnet 5.5，2026-09-28，价格与迁移提示。https://www.anthropic.com/claude-sonnet-5-5
+[^99]: Introducing AMD Helion, Agentic AI Compute at Rack Scale, October 12。https://newsroom.amd.com/news/open-rack-blueprint-scale-agentic-ai/
+[^100]: Meta，Muse Wonder，2026-10-12，Active Memory、Active Focus 与产品入口。https://research.meta.ai/blog/muse-wonder
+[^101]: OpenAI，Introducing GPT-6.2 Astra and Sol，2026-11-17，安全评估及定价。https://openai.com/index/introducing-gpt-6-2-astra-sol/
+[^102]: OpenAI，Control Room，工作负载跟踪与中断机制。https://openai.com/index/control-room/
+[^103]: 智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目。https://docs.bigmodel.cn/cn/update/new-releases

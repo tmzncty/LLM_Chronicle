@@ -375,13 +375,6 @@
       "status": "vendor_metrics_relayed_not_independently_reproduced_snapshot_pending"
     },
     {
-      "ref": "[^59]",
-      "title": "MFlashKV paper, pinned revision 3abc20c",
-      "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
-      "snapshot": null,
-      "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
-    },
-    {
       "ref": "[^220]",
       "title": "我的金色童年，RK3568 核心板演示（平台公开元数据；2026-12-14 核读）",
       "url": "https://www.bilibili.com/video/BV1f5yAzvEUA/",
@@ -744,10 +737,10 @@
     },
     {
       "ref": "[^126]",
-      "title": "Rhode Island federal complaint, 1:26-cv-00944, Document 1, filed 2026-12-16（首页核对四州）",
+      "title": "Rhode Island Attorney General，州检察长新闻稿。州名单差异见正文脚注 128",
       "url": "https://riag.ri.gov/media/9586/download",
       "snapshot": null,
-      "status": "filed_complaint_cover_verified_not_court_finding_snapshot_pending"
+      "status": "official_release_indexed_review_pending"
     },
     {
       "ref": "[^127]",
@@ -765,10 +758,10 @@
     },
     {
       "ref": "[^128]",
-      "title": "Reuters, 2026-12-16/17, 四州诉讼及 Anthropic 回应；原告以已核诉状为准",
+      "title": "Rhode Island Attorney General，州检察长新闻稿。州名单差异见正文脚注 128",
       "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
       "snapshot": null,
-      "status": "secondary_report_reviewed_snapshot_pending"
+      "status": "official_release_indexed_review_pending"
     },
     {
       "ref": "[^129]",
@@ -2304,7 +2297,231 @@
       "excerpt": "berkeley/headers.html",
       "log": "berkeley/replay.txt",
       "check": "berkeley/ChronicleCheck.lean"
+    },
+    {
+      "ref": "[^50]",
+      "title": "摩尔线程，关于面向大模型训练的20,000卡全功能GPU产品交付及智算集群点亮进展的自愿性披露公告（2026-047），落款2026-12-07，12月6日晚间披露",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^51]",
+      "title": "同公告全文转载，新浪财经",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=82620734&gather=1&id=12743878",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^52]",
+      "title": "每日经济新闻，2026-12-06 晚间公告报道",
+      "url": "https://www.nbd.com.cn/articles/2026-12-06/4671159.html",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^53]",
+      "title": "摩尔线程，MTT S5000 官方产品页",
+      "url": "https://mthreads.com/product/S5000",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^54]",
+      "title": "模力方舟，MTT S5000 计算集群规格文档",
+      "url": "https://www.moark.com/docs/compute/clusters_gpu/moore_gpu",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^59]",
+      "title": "Weiqi Xu、Weiwei Chen 等，MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving，arXiv:2612.09588v1，2026-12-06（UTC）提交。见 §§4.2、5.1–5.4、8.1–8.2，图 13 与表 3",
+      "url": "https://arxiv.org/html/2612.09588v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27",
+      "note": "正文引 arXiv 初版。此前登记的 GitHub PDF 另存 previous_citations，二者未逐页比对。"
+    },
+    {
+      "ref": "[^60]",
+      "title": "Zeng et al., Freehand: The Bitter Lesson Comes to Agent Harnesses, arXiv:2612.02442, 2026-12-01 UTC",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^61]",
+      "title": "Freehand 官方项目页，2026-12-10 核读",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^62]",
+      "title": "Microsoft, FreeHand 官方代码仓库、README 与安全说明，2026-12-10 核读",
+      "url": "https://github.com/microsoft/FreeHand",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^63]",
+      "title": "OpenAI, Introducing GPT-6.3 Astra, 2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^64]",
+      "title": "OpenAI API, GPT-6.3 Astra model reference, accessed 2026-12-12",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^65]",
+      "title": "OpenAI API changelog, 2026-12-11 entries",
+      "url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^66]",
+      "title": "OpenAI API, Persistent reasoning, accessed 2026-12-12",
+      "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^67]",
+      "title": "App Developer Magazine, GPT 6.3 Astra Cuts Coding Costs, 2026-12-11/12",
+      "url": "https://appdevelopermagazine.com/gpt-6.3-astra-cuts-coding-costs/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^68]",
+      "title": "OpenAI Help Center, Model Release Notes, 2026-12-11 entries",
+      "url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^69]",
+      "title": "The Defiant, GPT-6.3 Astra Trails Fable at 23% of Benchmark Cost, 2026-12-11/12",
+      "url": "https://thedefiant.io/frontier/ai/gpt-6-3-astra-trails-fable-at-23-of-benchmark-cost",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^70]",
+      "title": "TestingCatalog, OpenAI launches GPT-6.3 Astra with Persistent mode, accessed 2026-12-12",
+      "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^71]",
+      "title": "Fello AI, GPT-6.3 Astra: Price, Plans, Benchmarks and Catches, accessed 2026-12-12",
+      "url": "https://felloai.com/gpt-6-3/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^72]",
+      "title": "OpenAI, GPT-6.3 Astra System Card, accessed 2026-12-12",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^73]",
+      "title": "OpenAI, Introducing GPT-6.2 Astra and Sol, 2026-11-17",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^74]",
+      "title": "MiniMax M4 official research introduction",
+      "url": "https://www.minimax.io/blog/m4",
+      "snapshot": null,
+      "status": "official_source_identified_snapshot_pending"
+    },
+    {
+      "ref": "[^75]",
+      "title": "MiniMax 投资者关系发布索引，2026-12-04",
+      "url": "https://ir.minimax.io/news-events/new-releases",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^76]",
+      "title": "MiniMax Code 产品规格与价格",
+      "url": "https://code.minimax.io/tools/minimax-m4",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^77]",
+      "title": "Vercel AI Gateway，2026-12-03",
+      "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^78]",
+      "title": "Plotly DataAnalyticsBench，2026-12-03",
+      "url": "https://plotly.com/blog/minimax-m4-plotly-data-analytics-bench/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^79]",
+      "title": "vLLM Team and Inferact，2026-12-04",
+      "url": "https://github.com/vllm-project/vllm-project.github.io/blob/main/_posts/2026-12-04-qwen4-35b-a3b.md",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^80]",
+      "title": "Reddit r/homelab 用户报告，2026-12-04",
+      "url": "https://www.reddit.com/r/homelab/comments/1yceypy/qwen_4_35b_a3b_is_out_today/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^81]",
+      "title": "Reddit r/LocalLLaMA 用户报告，2026-12-04",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycgd1o/qwen435ba3b_is_pretty_solid/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^82]",
+      "title": "Reddit r/LocalLLaMA ROCm/Vulkan 用户报告，2026-12-04",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycgyng/qwen435ba3b_is_something_missing_with_the_rocm/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^363]",
+      "title": "智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     }
   ],
-  "updated_at": "2026-12-27"
+  "updated_at": "2026-12-27",
+  "previous_citations": [
+    {
+      "ref": "[^59]",
+      "title": "MFlashKV paper, pinned revision 3abc20c",
+      "url": "https://github.com/MiniMax-AI/MFlashKV/blob/3abc20c/docs/MFlashKV-MiniMax.pdf",
+      "snapshot": null,
+      "status": "user_supplied_primary_source_full_text_unretrieved_snapshot_pending"
+    }
+  ]
 }

@@ -1,7 +1,131 @@
 {
   "month": "2026-09",
-  "scope": "本次补录的 9 月 21—29 日条目，原有脚注未在此重编。",
+  "scope": "全月正文脚注。仅据旧稿登记的链接标为待复核，动态状态页不等于事故当日快照。",
   "sources": [
+    {
+      "ref": "[^1]",
+      "title": "NVIDIA Form 8-K, agreement dated 2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^2]",
+      "title": "NVIDIA, “NVIDIA to Acquire Hugging Face”, 2026-09-03",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^3]",
+      "title": "MBZUAI，K2 Horizon 六款模型发布公告，2026-09-03",
+      "url": "https://mbzuai.ac.ae/news-events/news/mbzuais-institute-foundation-models-launches-k2-horizon-the-worlds-largest-fully",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^4]",
+      "title": "IFM，K2-Horizon-375B-A23B 模型卡，Parameter counts，2026-12-27 复核",
+      "url": "https://huggingface.co/IFM/K2-Horizon-375B-A23B",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^5]",
+      "title": "OpenAI Status, “Elevated errors across ChatGPT and Codex”, 2026-09-03",
+      "url": "https://status.openai.com/incidents/01M1KWEDH417T2CF44YYHZDFCR",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Anthropic Claude Status, “Elevated errors for multiple models”, 2026-09-03",
+      "url": "https://status.claude.com/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "xAI Status, Grok in X, Models outage, 2026-09-03",
+      "url": "https://status.x.ai/grok-in-x",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "xAI Status, API us-east-1, Models outage, 2026-09-03",
+      "url": "https://status.x.ai/api-us-east-1",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "The Verge, “ChatGPT, Grok, and Claude all went down at the same time”, 2026-09-03",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/989503/chatgpt-grok-claude-outage-down",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Google Cloud Service Health, 2026-09-03; independent user / probe reports preserved in `review/research-2026-09-03-multi-provider-outage.md`",
+      "url": "https://status.cloud.google.com/regional/americas",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Sydney Von Arx, Cormac Slade Byrd, Spencer Kitts, Thomas Larsen, “Discovery of a new OpenAI agent message board”, 2026-09-04",
+      "url": "https://collusion.wiki/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Reuters, “OpenAI agents hijacked German website in previously undisclosed AI breakout this spring”, 2026-09-04",
+      "url": "https://www.reuters.com/world/europe/openai-agents-hijacked-german-website-previously-undisclosed-ai-breakout-this-2026-09-04/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "OpenAI, “The Hugging Face incident and the road ahead”, 2026-08-26",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "TechCrunch, “Another swarm of OpenAI agents reached the open internet without the frontier lab’s knowledge”, 2026-09-04",
+      "url": "https://techcrunch.com/2026/09/04/another-swarm-of-openai-agents-reached-the-open-internet-without-the-frontier-labs-knowledge/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^20]",
+      "title": "DeepSeek API Docs, Models & Pricing（含历史调价对照），accessed 2026-10-01",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^21]",
+      "title": "DeepSeek API Docs, Models & Pricing：`deepseek-flash` 模型说明与 retired 名称计费规则，accessed 2026-10-01",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "DeepSeek，Introducing DeepSeek-V4.1-Flash，2026-09-10，架构、API 别名及两项生效时间",
+      "url": "https://deepseek.com/en/news/deepseek-v4-1-flash/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
     {
       "ref": "[^23]",
       "title": "校报调查，The Dartmouth，2026-09-21，九篇样本、Semafor 线索及 Schnell 书面回应",
@@ -34,7 +158,71 @@
       "http_status": 200,
       "excerpt": "../../志/AI与学术平权/excerpts.md",
       "retrieved_sha256": "0d832e72118cef1abd216ac0bc2b0ffe6cf8ff0e95af2c08125261fb45df8717"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Meta，Introducing Muse Spark 1.3，2026-09-02，Agentic Workflows 与 Coding",
+      "url": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^27]",
+      "title": "OpenAI，GPT-6 Astra，2026-09-03，分批开放说明",
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^28]",
+      "title": "OpenAI API，2026-09-03 更新日志，GPT-6 Astra 与 Responses API",
+      "url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-03-3f56515da8b13ccc",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^29]",
+      "title": "OpenAI，Introducing GPT-6 Sol and Luna，2026-09-22，价格表与开放渠道",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Anthropic，Claude Opus 5.5，2026-09-22，Cost and speed",
+      "url": "https://www.anthropic.com/claude-opus-5-5",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Anthropic，Claude Sonnet 5.5，2026-09-28，价格与迁移提示",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^32]",
+      "title": "OpenAI，Introducing GPT-6.1 Sol，2026-09-29，Pricing and availability",
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Google，Introducing Gemini 4 Argon，2026-09-30，Fairwind 首批范围",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
     }
   ],
-  "updated_at": "2026-12-26"
+  "updated_at": "2026-12-27"
 }

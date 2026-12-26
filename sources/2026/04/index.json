@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-27",
   "archive_note": "保留此前 DeepSeek V4 等已归档来源的事实背景；2026-08 Agent 主线再补订新增 x402、A2A、Agents SDK sandbox、Kimi Agent Swarm 等一手资料。新增活链 HTML snapshot 待补。",
   "sources": [
     {"ref":"[^1]","url":"https://deepseek.com/en/news/v4-preview/","title":"DeepSeek-V4 Preview: Entering the Era of Affordable Million-Token Context — DeepSeek","snapshot":null,"status":"live_verified_snapshot_pending"},
@@ -12,6 +12,8 @@
     {"ref":"[^7]","url":"https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol","title":"Launching the x402 Foundation — Linux Foundation","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^8]","url":"https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year","title":"A2A Protocol Surpasses 150 Organizations — Linux Foundation","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^9]","url":"https://openai.com/index/the-next-evolution-of-the-agents-sdk/","title":"The next evolution of the Agents SDK — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^10]","url":"https://www.kimi.com/en/help/agent/agent-swarm","title":"Agent Swarm Capabilities — Kimi Help Center","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {"ref":"[^10]","url":"https://www.kimi.com/en/help/agent/agent-swarm","title":"Agent Swarm Capabilities — Kimi Help Center","snapshot":null,"status":"live_verified_snapshot_pending"},
+    {"ref":"[^11]","title":"Meta，Introducing Muse Spark，2026-04-08，首发渠道与技术说明","url":"https://ai.meta.com/blog/introducing-model-meta-superintelligence-labs/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
+    {"ref":"[^12]","title":"Meta，Introducing Muse Glimmer，2026-08-10，权重许可","url":"https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"}
   ]
 }
