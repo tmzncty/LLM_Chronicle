@@ -49,7 +49,29 @@
       "url": "https://github.com/enjoy-digital/usb3_pipe",
       "snapshot": null,
       "status": "public_project_repository_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "调查报告，Dartmouth 咨询委员会，2026-10-27，导言、I 及调查发现 A.1–2，含当事人解释",
+      "url": "https://president.dartmouth.edu/sites/president/files/2026-10/Advisory%20Committee%20Report%20to%20President%202026-10-27.pdf",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "046960a0e410fdc14cc6afbd14c4b9b6bc6a13ea92a38bd82d29d1d529f9515d"
+    },
+    {
+      "ref": "[^9]",
+      "title": "校长公告，Dartmouth，An Update on the Provost Review，2026-10-28",
+      "url": "https://president.dartmouth.edu/news/2026/10/update-provost-review",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "9c754d9acd01ee27a1eaa68598ebf0bd89103fd6372ffd1342077f8142a68cb2"
     }
   ],
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-26"
 }

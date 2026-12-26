@@ -2149,6 +2149,76 @@
       "url": "https://www.morabitoig.com/news/new-york-data-center-moratorium-law-signed-chapter-595-2026",
       "snapshot": null,
       "status": "secondary_report_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^349]",
+      "title": "当事方报告，Blacklight，2026-12-10，筛查范围、判断限制及 16—18 日修订记录",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "46b0bdfd2b336e9b557468893db1694f3353e6e9cc43f45fb86d935f6ad1314f"
+    },
+    {
+      "ref": "[^350]",
+      "title": "媒体采访，STAT，2026-12-14，Derik Kauffman 的工作时间与使用工具",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "fc22f0ad79cb6440a8fde7e7744d225b043fc0642d529940cc38ac3d447ecc48"
+    },
+    {
+      "ref": "[^351]",
+      "title": "作者声明，华盛顿大学蛋白质设计研究所，David Baker，2026-12-12、14、17 三次说明",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "8b035c24b228efd8901f1da3e029ddddf7ff01296bb2b528673d118e2fdd45e0"
+    },
+    {
+      "ref": "[^352]",
+      "title": "原论文，Wang 等，Nature，2026-05-20，图 2 及 Source Data Figs. 2 and 4",
+      "url": "https://www.nature.com/articles/s41586-026-10464-0",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 503
+    },
+    {
+      "ref": "[^353]",
+      "title": "勘误，Nature，2026-06-09，Author Correction，作者姓氏拼写",
+      "url": "https://www.nature.com/articles/s41586-026-10763-6",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 503
+    },
+    {
+      "ref": "[^354]",
+      "title": "媒体采访，STAT，2026-12-17，Alexander Tsankov 对补充材料示意图的解释",
+      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "7fab1827684a8aa59d966bd9ab42d622e885ba388040c30c9f0fb4da86cde73b"
+    },
+    {
+      "ref": "[^355]",
+      "title": "“AI 平权的第一枪”与反查导师，2026-12-26 采录",
+      "url": null,
+      "local_note": "2026-12-26-academic-scrutiny.md",
+      "snapshot": null,
+      "status": "user_supplied_text_reviewed_original_provenance_unknown"
     }
   ],
   "updated_at": "2026-12-26"

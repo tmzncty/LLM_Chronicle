@@ -1,0 +1,254 @@
+{
+  "topic": "AI 与学术平权",
+  "updated_at": "2026-12-26",
+  "note": "http_status 记链接检查器的结果。正文按可读的网页、论文、书目及检索页核对。excerpt 为原文短摘，retrieved_sha256 对应本次取得的源文件字节，完整快照待归档。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "校报调查，The Dartmouth，2026-09-21，九篇样本、Semafor 线索及 Schnell 书面回应",
+      "url": "https://www.thedartmouth.com/article/2026/09/schnell-ai-writing",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "8490788d93ac17e43e1c11a1a36ef059c4847d0230efe0288b2c2dd7c959e327"
+    },
+    {
+      "ref": "[^2]",
+      "title": "校长公告，Dartmouth，A Review and a Community Conversation on AI，2026-09-25",
+      "url": "https://president.dartmouth.edu/news/2026/09/review-and-community-conversation-ai",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "f308411d33dc7c0a7b3833dd0f0fa77e28250c87bb0c03b0d4d6bfb07f9a0847"
+    },
+    {
+      "ref": "[^3]",
+      "title": "教学指引，The Dartmouth，2026-10-01，报道 9 月 29 日教学指引及院方对起草时间的说明",
+      "url": "https://www.thedartmouth.com/article/2026/10/hyde-dean-of-faculty-authorizes-professors-to-use-ai-detector-pangram-to-review-student-work",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "0d832e72118cef1abd216ac0bc2b0ffe6cf8ff0e95af2c08125261fb45df8717"
+    },
+    {
+      "ref": "[^4]",
+      "title": "调查报告，Dartmouth 咨询委员会，2026-10-27，导言、I 及调查发现 A.1–2，含当事人解释",
+      "url": "https://president.dartmouth.edu/sites/president/files/2026-10/Advisory%20Committee%20Report%20to%20President%202026-10-27.pdf",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "046960a0e410fdc14cc6afbd14c4b9b6bc6a13ea92a38bd82d29d1d529f9515d"
+    },
+    {
+      "ref": "[^5]",
+      "title": "校长公告，Dartmouth，An Update on the Provost Review，2026-10-28",
+      "url": "https://president.dartmouth.edu/news/2026/10/update-provost-review",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "9c754d9acd01ee27a1eaa68598ebf0bd89103fd6372ffd1342077f8142a68cb2"
+    },
+    {
+      "ref": "[^6]",
+      "title": "预印本，Sholto David，Toxicology Reports 图像复核，2023-09-10，摘要与利益披露，doi:10.1101/2023.09.03.556099",
+      "url": "https://www.biorxiv.org/content/10.1101/2023.09.03.556099v2",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200
+    },
+    {
+      "ref": "[^7]",
+      "title": "同期报道，人民网，2024-01-19，十一人联名及校方初步通报",
+      "url": "https://edu.people.com.cn/n1/2024/0119/c1006-40162225.html",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 503
+    },
+    {
+      "ref": "[^8]",
+      "title": "通报转述，人民网，2024-02-06，华中农业大学调查处理通报及学生安置",
+      "url": "https://edu.people.com.cn/n1/2024/0206/c1006-40174488.html",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 503
+    },
+    {
+      "ref": "[^9]",
+      "title": "人工复核，Graham Straus、Andy Hall，2026-01-09，Executive Summary 及选举数据核查",
+      "url": "https://andrewbenjaminhall.com/pdfs/Straus_Hall_Claude_Audit.pdf",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "f59ad27a3057062e3d74139aecb1573035116ddbd95cbe819cade041dc805373"
+    },
+    {
+      "ref": "[^10]",
+      "title": "研究论文，Zhang、Zhu，Economics Letters 269，113266，摘要及引言，doi:10.1016/j.econlet.2026.113266",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0165176526004623",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 403
+    },
+    {
+      "ref": "[^11]",
+      "title": "会议自述，ICLR 2026 程序主席，2026-03-31，Taking Actions on Hallucinated References",
+      "url": "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "9d38e5ecf11678a4946b5edc96f514207c0be65f5712cc387a0eaa3165def6b6"
+    },
+    {
+      "ref": "[^12]",
+      "title": "当事方报告，Blacklight，2026-12-10，筛查范围、判断限制及 16—18 日修订记录",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "46b0bdfd2b336e9b557468893db1694f3353e6e9cc43f45fb86d935f6ad1314f"
+    },
+    {
+      "ref": "[^13]",
+      "title": "媒体采访，STAT，2026-12-14，Derik Kauffman 的工作时间与使用工具",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "fc22f0ad79cb6440a8fde7e7744d225b043fc0642d529940cc38ac3d447ecc48"
+    },
+    {
+      "ref": "[^14]",
+      "title": "原论文，Wang 等，Nature，2026-05-20，图 2 及 Source Data Figs. 2 and 4",
+      "url": "https://www.nature.com/articles/s41586-026-10464-0",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 503
+    },
+    {
+      "ref": "[^15]",
+      "title": "勘误，Nature，2026-06-09，Author Correction，作者姓氏拼写",
+      "url": "https://www.nature.com/articles/s41586-026-10763-6",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 503
+    },
+    {
+      "ref": "[^16]",
+      "title": "作者声明，华盛顿大学蛋白质设计研究所，David Baker，2026-12-12、14、17 三次说明",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "8b035c24b228efd8901f1da3e029ddddf7ff01296bb2b528673d118e2fdd45e0"
+    },
+    {
+      "ref": "[^17]",
+      "title": "媒体采访，STAT，2026-12-17，Alexander Tsankov 对补充材料示意图的解释",
+      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "7fab1827684a8aa59d966bd9ab42d622e885ba388040c30c9f0fb4da86cde73b"
+    },
+    {
+      "ref": "[^18]",
+      "title": "独立试跑，LessWrong 试跑自述，SSCI 转载，2026-12-13，见中止试跑及逐项结果",
+      "url": "https://ssci.si/i/7a5cf3f889a9.html",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "2d57ff4fde7e6e09094b9f5790ba192118b8b4d01dd3e69b243d9c1b6004a493"
+    },
+    {
+      "ref": "[^19]",
+      "title": "采访报道，Quanta Magazine，2026-08-03，Problem 333、Problem 728 两节",
+      "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "ae164ad234d10f31e07931dfdb05a48ddec8b8d2e9aa2da2b00db28fcdd81f27"
+    },
+    {
+      "ref": "[^20]",
+      "title": "预印本，Nat Sothanaphan，Resolution of Erdős Problem #728，摘要与证明整理",
+      "url": "https://arxiv.org/abs/2601.07421",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "0df4b34058365866716e74d9e4e47562b09985d2a83cdc4796896fa7f47b2336"
+    },
+    {
+      "ref": "[^21]",
+      "title": "媒体报道，The Scientist，关于开放数据偏差、方法透明度与复核的争论",
+      "url": "https://www.the-scientist.com/a-startup-s-claim-that-500-papers-contain-random-data-divides-scientists-75411",
+      "snapshot": null,
+      "status": "web_source_reviewed_direct_fetch_failed_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 403
+    },
+    {
+      "ref": "[^22]",
+      "title": "作者目录，Andy Hall，论文目录，页首对勾说明及 2015 年与 Snyder 合写的论文",
+      "url": "https://www.andrewbenjaminhall.com/papers.html",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "424e60a0f27e6d5ed26a894c75f39645f5676317fc989da4fe8588eec78a83cf"
+    },
+    {
+      "ref": "[^23]",
+      "title": "作者自纠，Andy Hall，Known Errors in My Papers，Hall and Snyder (2015) 条",
+      "url": "https://www.andrewbenjaminhall.com/errors.html",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "excerpts.md",
+      "retrieved_sha256": "e3f2c5c2818c7201c34b7da55848bc80695ca8a4aa5265b214804ebd789d4d60"
+    },
+    {
+      "ref": "[^24]",
+      "title": "“AI 平权的第一枪”与反查导师，2026-12-26 采录",
+      "url": null,
+      "local_note": "../../2026/12/2026-12-26-academic-scrutiny.md",
+      "snapshot": null,
+      "status": "user_supplied_text_reviewed_original_provenance_unknown"
+    }
+  ]
+}

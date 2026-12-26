@@ -65,7 +65,16 @@
       "title": "The Verge - Character.AI's daily active users hit 3.5 million",
       "snapshot": null,
       "archived_at": "2026-06-09"
+    },
+    {
+      "ref": "[^18]",
+      "title": "“AI 平权的第一枪”与反查导师，2026-12-26 采录",
+      "url": null,
+      "local_note": "../../2026/12/2026-12-26-academic-scrutiny.md",
+      "snapshot": null,
+      "status": "user_supplied_text_reviewed_original_provenance_unknown"
     }
   ],
-  "note": "志类目。AI 孙燕姿条目因属于社区自发事件，最早系统性媒体报道较难界定单一条目；LoRA (ICLR 2022) 为学术论文，Civitai 为社区平台无正式公告；均通过 Wikipedia/社区讨论交叉验证。"
+  "note": "志类目。AI 孙燕姿条目因属于社区自发事件，最早系统性媒体报道较难界定单一条目；LoRA (ICLR 2022) 为学术论文，Civitai 为社区平台无正式公告；均通过 Wikipedia/社区讨论交叉验证。",
+  "updated_at": "2026-12-26"
 }

@@ -1,0 +1,40 @@
+{
+  "month": "2026-09",
+  "scope": "本次补录的 9 月 21—29 日条目，原有脚注未在此重编。",
+  "sources": [
+    {
+      "ref": "[^23]",
+      "title": "校报调查，The Dartmouth，2026-09-21，九篇样本、Semafor 线索及 Schnell 书面回应",
+      "url": "https://www.thedartmouth.com/article/2026/09/schnell-ai-writing",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "8490788d93ac17e43e1c11a1a36ef059c4847d0230efe0288b2c2dd7c959e327"
+    },
+    {
+      "ref": "[^24]",
+      "title": "校长公告，Dartmouth，A Review and a Community Conversation on AI，2026-09-25",
+      "url": "https://president.dartmouth.edu/news/2026/09/review-and-community-conversation-ai",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "f308411d33dc7c0a7b3833dd0f0fa77e28250c87bb0c03b0d4d6bfb07f9a0847"
+    },
+    {
+      "ref": "[^25]",
+      "title": "教学指引，The Dartmouth，2026-10-01，报道 9 月 29 日教学指引及院方对起草时间的说明",
+      "url": "https://www.thedartmouth.com/article/2026/10/hyde-dean-of-faculty-authorizes-professors-to-use-ai-detector-pangram-to-review-student-work",
+      "snapshot": null,
+      "status": "verified_excerpt_full_snapshot_pending",
+      "checked_at": "2026-12-26",
+      "http_status": 200,
+      "excerpt": "../../志/AI与学术平权/excerpts.md",
+      "retrieved_sha256": "0d832e72118cef1abd216ac0bc2b0ffe6cf8ff0e95af2c08125261fb45df8717"
+    }
+  ],
+  "updated_at": "2026-12-26"
+}
