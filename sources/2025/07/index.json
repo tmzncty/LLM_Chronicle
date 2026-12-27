@@ -1,10 +1,13 @@
 {
   "month": "2025-07",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-27",
   "archive_note": "重写本月为 ChatGPT Agent 主线，并校正旧稿将 Mistral Large 2 错记为 2025-07-24 的问题；官方实际发布日期为 2024-07-24。HTML snapshot 待本地归档。",
   "sources": [
     {"ref":"[^1]","url":"https://openai.com/index/introducing-chatgpt-agent/","title":"Introducing ChatGPT agent — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^2]","url":"https://help.openai.com/en/articles/11794368","title":"ChatGPT agent release notes — OpenAI Help Center","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://mistral.ai/news/mistral-large-2407/","title":"Large Enough / Mistral Large 2 — Mistral AI, 2024-07-24","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {"ref":"[^3]","url":"https://mistral.ai/news/mistral-large-2407/","title":"Large Enough / Mistral Large 2 — Mistral AI, 2024-07-24","snapshot":null,"status":"live_verified_snapshot_pending"},
+    {"ref":"[^4]","title":"Dean Peters，Vibe First, Validate Fast, Verify Fit，英文页署 2025 年 6 月","url":"https://deanpeters.substack.com/p/vibe-first-validate-fast-verify-fit","kind":"原文","checked_at":"2026-12-27","snapshot":null,"status":"reviewed_snapshot_pending"},
+    {"ref":"[^5]","title":"优普丰译，《先许愿，再快速验证，然后确认契合》，标题、译署及文首原文链接","url":"https://www.uperform.cn/%E5%85%88%E8%AE%B8%E6%84%BF%EF%BC%8C%E5%86%8D%E5%BF%AB%E9%80%9F%E9%AA%8C%E8%AF%81%EF%BC%8C%E7%84%B6%E5%90%8E%E7%A1%AE%E8%AE%A4%E5%A5%91%E5%90%88%E8%AE%B8%E6%84%BF%E5%BC%8F%E7%BC%96%E7%A0%81%EF%BC%88v/","kind":"译文","checked_at":"2026-12-27","snapshot":null,"status":"reviewed_snapshot_pending"},
+    {"ref":"[^6]","title":"优普丰，文章 9920，核对 date、modified、title.rendered 与 guid.rendered","url":"https://www.uperform.cn/wp-json/wp/v2/posts/9920","kind":"出版元数据","checked_at":"2026-12-27","snapshot":null,"status":"reviewed_snapshot_pending"}
   ]
 }

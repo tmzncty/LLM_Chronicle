@@ -1,0 +1,179 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.v2ex.com/t/1259414",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "6b73585016b337f36e25cda45e6593c44e7ade89f3bb04f0fb1b18696806eb28",
+    "excerpt": "不过这两个网站都没有上线",
+    "published_utc": "2026-11-24T05:04:55Z",
+    "reply": {
+      "floor": 6,
+      "text": "把一千块钱给我，我直接给你写两网站",
+      "time_utc": "2026-11-24T09:55:19Z"
+    }
+  },
+  {
+    "id": 2,
+    "url": "https://www.huxiu.com/article/1155380.html",
+    "retrieved": "2026-12-27",
+    "excerpt": "果然向AI许愿是有用的",
+    "method": "检索器全文核读后短摘，未留网页响应"
+  },
+  {
+    "id": 3,
+    "url": "https://simonwillison.net/2025/feb/6/andrej-karpathy/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "4a2d9d3c1509b8ca2711c34534db0edf50081c8d39ed01e03ace611d07076886",
+    "excerpt": "I don't read the diffs anymore",
+    "post_cited": "https://twitter.com/karpathy/status/1886192184808149383"
+  },
+  {
+    "id": 4,
+    "url": "https://simonwillison.net/2025/Mar/6/vibe-coding/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "8df76238919afdf7aefd9c706ee61a6401e37f8386b653a17a3eed9ab5dccc2b",
+    "excerpt": "reviewed, tested and understood"
+  },
+  {
+    "id": 5,
+    "url": "https://deanpeters.substack.com/p/vibe-first-validate-fast-verify-fit",
+    "retrieved": "2026-12-27",
+    "excerpt": "Vibe First, Validate Fast, Verify Fit",
+    "method": "检索器全文核读后短摘，未留网页响应"
+  },
+  {
+    "id": 6,
+    "url": "https://www.uperform.cn/%E5%85%88%E8%AE%B8%E6%84%BF%EF%BC%8C%E5%86%8D%E5%BF%AB%E9%80%9F%E9%AA%8C%E8%AF%81%EF%BC%8C%E7%84%B6%E5%90%8E%E7%A1%AE%E8%AE%A4%E5%A5%91%E5%90%88%E8%AE%B8%E6%84%BF%E5%BC%8F%E7%BC%96%E7%A0%81%EF%BC%88v/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "e6a854e0629c205ff6d40882e36ddbca00842c54bcce60c80668ac1b86d925ce",
+    "excerpt": "许愿式编码（Vibe Coding）",
+    "request_url": "https://www.uperform.cn/?p=9920"
+  },
+  {
+    "id": 7,
+    "url": "https://www.uperform.cn/wp-json/wp/v2/posts/9920",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "38adda52087bedf29deaf731ef9f4cd055d6385cd5f7446bb68cd05fca2e8f72",
+    "excerpt": "2025-07-10T19:56:04",
+    "metadata": {
+      "date": "2025-07-10T19:56:04",
+      "date_gmt": "2025-07-10T11:56:04",
+      "modified": "2025-09-02T15:30:51",
+      "modified_gmt": "2025-09-02T07:30:51",
+      "title": {
+        "rendered": "先许愿，再快速验证，然后确认契合|许愿式编码（Vibe Coding）"
+      },
+      "guid": {
+        "rendered": "https://www.uperform.cn/?p=9920"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "url": "https://www.sohu.com/a/1013063088_121620820",
+    "retrieved": "2026-12-27",
+    "excerpt": "手搓了二十多个版本",
+    "method": "检索器全文核读后短摘，未留网页响应"
+  },
+  {
+    "id": 9,
+    "url": "https://linux.do/t/topic/2981705",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "7ef3a602ca01ba6420fb633a044893b1ac72e26e235188db7f627d51a02a4a46",
+    "excerpt": "并非一轮直出",
+    "published_utc": "2026-10-04T04:56:57+00:00",
+    "modified_utc": "2026-10-06T17:53:14Z"
+  },
+  {
+    "id": 10,
+    "url": "https://linux.do/t/topic/2983691",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "eba23e32d677bdd04039d01f1ba5a02f4d8cf2c6fd65e439c3c34b4c113feff3",
+    "excerpt": "纯许愿式编程",
+    "published_utc": "2026-10-05T01:46:50+00:00",
+    "modified_utc": "2026-10-05T01:46:50Z"
+  },
+  {
+    "id": 11,
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261017/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "ce6d696b11fb25ba8a5a7ae78ec065ea59f97a1ce748539bf992f69c5f2e5055",
+    "excerpt": "许愿式编程一键成真"
+  },
+  {
+    "id": 12,
+    "url": "https://api-docs.deepseek.com/news/news261017/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "f99b7524b6a560852f922eee8769dd2c211636e804787bfd53d3e9cfc68ed448",
+    "excerpt": "Wish-Driven Programming Made Real"
+  },
+  {
+    "id": 13,
+    "url": "https://m.thepaper.cn/newsDetail_forward_34271084",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "fb441189d0706805db7021aeaa8157775b616ee05cae47274779b1c74fbb68dd",
+    "excerpt": "V4.1-Flash-1017"
+  },
+  {
+    "id": 14,
+    "url": "https://linux.do/t/topic/3069567",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "20641ec496f7565ce8105742ea41e68e6f879e501f2b766cc333e32477706278",
+    "excerpt": "施工前直接让codex审下方案"
+  },
+  {
+    "id": 15,
+    "url": "https://www.sina.cn/news/detail/5358581257602330.html",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "03671e2a594f89678fe9cbdf823cbe5844c69d9fffdd514bf56d1381048575c8",
+    "excerpt": "没有验收标准"
+  },
+  {
+    "id": 16,
+    "url": "https://www.v2ex.com/t/1259794",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "d492879e7b1782c97a9a003b30c7fe9a0cf03fbb416e3ff69c37fc7aea8efc04",
+    "excerpt": "这儿太拖了",
+    "published_utc": "2026-11-25T11:12:12Z",
+    "reply": {
+      "floor": 2,
+      "text": "给我整个涨粉 100 万的视频",
+      "time_utc": "2026-11-25T12:22:22Z"
+    }
+  },
+  {
+    "id": 17,
+    "url": "https://github.com/Innei/artideck",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "2507fcce4eec68f93d2a530accedd4f94b83b8720d8980f12fad2671efd70cf1",
+    "excerpt": "Formerly Ryugi"
+  },
+  {
+    "id": 18,
+    "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "c328335b5eb1605b95a958b6818f45bcfbfa94576039145ba8f0f99b488be8f1",
+    "excerpt": "Generation-then-comprehension"
+  },
+  {
+    "id": 19,
+    "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "5c699bb6e1a45e8448091b23f151119869c4e6c8b9590bf4a42ef0389107c432",
+    "excerpt": "许愿式编程持续强化"
+  },
+  {
+    "id": 20,
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "94ecc541450d3097b8345c8eb3a60abf39069f9c119633b975cd19989e0fdb9f",
+    "excerpt": "Vibe coding, leveled up"
+  },
+  {
+    "id": 21,
+    "url": "https://www.yangtse.com/news/ch/202612/t20261225_425942.html",
+    "retrieved": "2026-12-27",
+    "sha256_raw": "84d83db6cb31d5bd17ea9169c57c658d3f9e40001d4831cfcad5bb0c720d14b4",
+    "excerpt": "许个愿"
+  }
+]

@@ -3,7 +3,7 @@
 > 自动生成于 2026-12-27 | 维护：白面鸮（数据校验与格式合规）
 > 依据《体例》§6.4：纪传超过 20 篇后，应在根目录维护交叉引用索引。
 >
-> **统计**：编年 72 + 纪传 66 + 志 33 + 论 22 + 表 19 = **212 篇**
+> **统计**：编年 72 + 纪传 66 + 志 34 + 论 22 + 表 19 = **213 篇**
 
 ## 一、编年索引（72 篇）
 
@@ -60,12 +60,12 @@
 | 2024/11 | 推理、代码与 Agent 接口同时向前：R1-Lite、Qwen2.5-Coder 与 MCP | 见《志·AI Agent 生态》、见《表·Agent 发展大事表》、见《DeepSeek-R1 列传》、见《Qwen 世家》 |
 | 2024/12 | DeepSeek-V3：557.6 万美元真正说明了什么 | 见《DeepSeek 世家》、见《DeepSeek 本纪》、见《DeepSeek-R1 列传》、见《表·训练成本对比表》、见《表·开源模型许可证对照表》 |
 | 2025/01 | DeepSeek-R1 与 Kimi k1.5：推理模型的两条路线 | 见《Kimi 列传》、见《DeepSeek-R1 列传》、见《DeepSeek 世家》、见《DeepSeek 本纪》、见《编年·2024年12月》、见《表·训练成本对比表》、见《表·开源模型许可证对照表》 |
-| 2025/02 | 从“会思考”到“会完成任务”：Deep Research、Copilot Agent Mode、Claude Code 与 GPT-4.5 | 见《志·AI Agent 生态》、见《志·AI 编程助手》、见《Codex / GitHub Copilot 列传》、见《论·Agent 时代》 |
+| 2025/02 | 从“会思考”到“会完成任务”：Deep Research、Copilot Agent Mode、Claude Code 与 GPT-4.5 | 见《志·向 AI 许愿》、见《志·AI Agent 生态》、见《志·AI 编程助手》、见《Codex / GitHub Copilot 列传》、见《论·Agent 时代》 |
 | 2025/03 | Agent 从产品功能变成平台层：Bedrock Multi-Agent、Responses API / Agents SDK 与 Gemini 2.5 Pro | 见《志·AI Agent 生态》、见《论·Agent 时代》、见《Gemini 世家》、见《表·Agent 发展大事表》 |
 | 2025/04 | 模型竞争之外，Agent 开始互相说话：Llama 4、A2A / ADK、o3 与 Qwen3 | 见《志·AI Agent 生态》、见《表·Agent 发展大事表》、见《Qwen 世家》、见《Llama 世家》 |
 | 2025/05 | Coding Agent 获得自己的云电脑：Codex、Terminal-Bench、Remote MCP 与 Claude 4 | 见《志·AI Agent 生态》、见《志·AI 编程助手》、见《Codex / GitHub Copilot 列传》、见《表·Agent 发展大事表》 |
 | 2025/06 | 「Linear Transformer 世子之争」：Peng Bo vs Songlin Yang | 见《志·AI Agent 生态》、见《表·Agent 发展大事表》、见《论·后 Transformer》 |
-| 2025/07 | ChatGPT Agent：Research 与 Action 第一次在大众产品中合流 | 见《志·AI Agent 生态》、见《论·Agent 时代》、见《表·Agent 发展大事表》、见《志·AI 产品化演进》 |
+| 2025/07 | ChatGPT Agent：Research 与 Action 第一次在大众产品中合流 | 见《志·向 AI 许愿》、见《志·AI Agent 生态》、见《论·Agent 时代》、见《表·Agent 发展大事表》、见《志·AI 产品化演进》 |
 | 2025/08 | GPT-5：OpenAI 的第五代基座模型 | 见《GPT 世家》、见《GPT-4 列传》、见《Claude 世家》、见《Anthropic 本纪》、见《DeepSeek-R1 列传》、见《DeepSeek 世家》、见《DeepSeek 本纪》 |
 | 2025/09 | Anthropic 将中国列为受限地区 | 见《编年·2026年3月》、见《Claude 世家》、见《Anthropic 本纪》、见《DeepSeek 世家》、见《DeepSeek 本纪》 |
 | 2025/10 | Claude Haiku 4.5 与 Claude Code 网页版 | 见《Claude 世家》、见《Anthropic 本纪》 |
@@ -74,15 +74,15 @@
 | 2026/01 | Agent 获得桌面、任务中心、集群与“自己的机器”：Cowork、MCP Apps、Kimi Swarm 与 OpenClaw | 见《志·AI Agent 生态》、见《志·OpenClaw 与中国 Agent“龙虾潮”》、见《志·个人 Agent 生态与商业化》、见《表·Agent 发展大事表》 |
 | 2026/02 | Agent 任务成为“进程”，权限风险也随之暴露：Codex App、OpenClaw 安全警告与 GPT-5.3-Codex | 见《知识蒸馏与模型压缩》、见《志·OpenClaw 与中国 Agent“龙虾潮”》、见《志·AI Agent 生态》、见《Codex / GitHub Copilot 列传》、见《表·Agent 发展大事表》 |
 | 2026/03 | “养龙虾”：OpenClaw 引爆中国大众 Agent 产品潮 | 见《编年·2025年11月》、见《编年·2026年1月》、见《编年·2026年2月》、见《志·OpenClaw 与中国 Agent“龙虾潮”》、见《表·中国 OpenClaw“龙虾”生态对照表》、见《志·中国 Agent 生态与商业化》、见《志·个人 Agent 生态与商业化》、见《论·Agent 时代》 |
-| 2026/04 | 从“模型替代”到“工作系统”：Muse Spark、DeepSeek V4、Agent 协议栈、Claude Design 与 GPT-5.5 | 见《Gemma 列传》、见《志·互联网乐子理论》、见《Meta 本纪》、见《Llama 世家》、见《编年·2026年8月》、见《DeepSeek 世家》、见《GPT 世家》、见《Claude 世家》、见《Kimi 列传》、见《志·AI Agent 生态》、见《表·Agent 发展大事表》 |
+| 2026/04 | 从“模型替代”到“工作系统”：Muse Spark、DeepSeek V4、Agent 协议栈、Claude Design 与 GPT-5.5 | 见《Gemma 列传》、见《志·互联网乐子理论》、见《Meta 本纪》、见《Llama 世家》、见《编年·2026年8月》、见《志·向 AI 许愿》、见《DeepSeek 世家》、见《GPT 世家》、见《Claude 世家》、见《Kimi 列传》、见《志·AI Agent 生态》、见《表·Agent 发展大事表》 |
 | 2026/05 | Claude Mythos：一个不能公开发布的模型，和它引发的全球恐慌 | 见《志·借助 AI 跨行做研究》、见《编年·2026年6月》、见《编年·2026年9月》、见《志·中国 Agent 生态与商业化》、见《表·中国 Agent 产品与平台对照表》、见《GPT 世家》、见《Claude 世家》、见《Anthropic 本纪》、见《志·AI Agent 生态》 |
 | 2026/06 | Gemini 3 与 Mythos 5：两种统治，一种困境 | 见《编年·2025年12月》、见《编年·2026年5月》、见《编年·2026年9月》、见《编年·2026年1月》、见《志·借助 AI 跨行做研究》、见《GPT 世家》、见《GPT-4 列传》、见《Claude 世家》、见《Anthropic 本纪》 |
 | 2026/07 | 前沿能力开始分层：GPT-5.6、Kimi K3、Gemini 3.6、Claude Opus 5 与 DeepSeek V4-Flash | 见《志·中国 Agent 生态与商业化》、见《表·中国 Agent 产品与平台对照表》、见《编年·2026年12月》、见《GPT 世家》、见《Claude 世家》、见《DeepSeek 世家》、见《Kimi 列传》、见《Gemini 世家》、见《志·AI Agent 生态》、见《志·Agent 产品与商业化》 |
 | 2026/08 | 开放之后是部署：从 2.4T 权重到 Agent 商业化与物理世界 | 见《志·中国 Agent 生态与商业化》、见《表·中国 Agent 产品与平台对照表》、见《Qwen 世家》、见《DeepSeek 世家》、见《Kimi 列传》、见《GPT 世家》、见《Gemini 世家》、见《Claude 世家》、见《GLM 世家》、见《志·开源运动》、见《志·AI Agent 生态》、见《志·Agent 产品与商业化》、见《志·地缘与封锁》 |
 | 2026/09 | 9月2—3日：NVIDIA 与 Hugging Face 签署收购协议——开放模型分发层进入芯片巨头版图 | 见《编年·2026年5月》、见《编年·2026年6月》、见《志·AI 与学术平权》、见《志·互联网乐子理论》 |
-| 2026/10 | 10月6日：业余研究者提前登记下一轮卫星观测的检验规则 | 见《志·借助 AI 跨行做研究》、见《论·推理经济学》、见《志·AI 与学术平权》、见《编年·2026年12月》、见《志·Agent宣传、实测与可靠性》 |
-| 2026/11 | 11月3日：AMD Helios 首批客户工作负载 | 见《黄仁勋本纪》、见《NVIDIA 本纪》、见《志·借助 AI 跨行做研究》、见《编年·2026年12月》 |
-| 2026/12 | 12月1日：华盛顿 GTC，计算基础设施的分工扩大 | 见《编年·2026年7月》、见《NVIDIA 本纪》、见《论·推理经济学》、见《编年·2026年11月》、见《志·AI Agent 生态》、见《志·Agent记忆状态与可恢复性》、见《志·AI基础设施与芯片》、见《Amazon 本纪》、见《Qwen 世家》、见《志·Agent宣传、实测与可靠性》、见《志·AI 与学术平权》、见《志·借助 AI 跨行做研究》、见《志·Agent 宣传、实测与可靠性》、见《表·Agent 产品可靠性观察表》、见《表·Agent发展大事表》、见《编年·2026年10月》、见《志·社区文化》、见《论·Agent 时代》、见《论·工作流内化与工程适配层的历史消退》、见《论·人工智能时代的学术传播加速与知识认证机制变迁》、见《志·Agent 身份、权限与凭据治理》、见《表·Agent 发展大事表》、见《志·互联网乐子理论》 |
+| 2026/10 | 从试用到开放权重，谁能用上新模型？ | 见《志·借助 AI 跨行做研究》、见《论·推理经济学》、见《志·向 AI 许愿》、见《志·AI 与学术平权》、见《编年·2026年12月》、见《志·Agent宣传、实测与可靠性》 |
+| 2026/11 | 11月3日：AMD Helios 首批客户工作负载 | 见《黄仁勋本纪》、见《NVIDIA 本纪》、见《志·借助 AI 跨行做研究》、见《编年·2026年12月》、见《志·向 AI 许愿》 |
+| 2026/12 | 12月1日：华盛顿 GTC，计算基础设施的分工扩大 | 见《编年·2026年7月》、见《NVIDIA 本纪》、见《论·推理经济学》、见《编年·2026年11月》、见《志·AI Agent 生态》、见《志·Agent记忆状态与可恢复性》、见《志·AI基础设施与芯片》、见《Amazon 本纪》、见《Qwen 世家》、见《志·Agent宣传、实测与可靠性》、见《志·AI 与学术平权》、见《志·借助 AI 跨行做研究》、见《志·Agent 宣传、实测与可靠性》、见《表·Agent 产品可靠性观察表》、见《表·Agent发展大事表》、见《编年·2026年10月》、见《志·社区文化》、见《论·Agent 时代》、见《论·工作流内化与工程适配层的历史消退》、见《论·人工智能时代的学术传播加速与知识认证机制变迁》、见《志·Agent 身份、权限与凭据治理》、见《表·Agent 发展大事表》、见《志·互联网乐子理论》、见《志·向 AI 许愿》 |
 
 ## 二、纪传索引（66 篇）
 
@@ -167,7 +167,7 @@
 | Whisper | Whisper 列传 | — |
 | o1 | o1 列传 | 见《DeepSeek-R1 列传》 |
 
-## 三、志索引（33 篇）
+## 三、志索引（34 篇）
 
 | 条目 | 标题 | 关联纪传/编年/论 |
 |------|------|-------------------|
@@ -176,7 +176,7 @@
 | AI产品化演进 | AI 产品化演进 | — |
 | AI伦理与治理 | 志·AI伦理与治理 | 见《RLHF 列传》、见《Gemini 世家》 |
 | AI基础设施与芯片 | AI 基础设施与芯片 | 见《地缘与封锁》、见《算力变迁》、见《NVIDIA 本纪》 |
-| AI编程助手 | AI 编程助手生态志 | 见《Claude 世家》、见《Codex / GitHub Copilot 列传》、见《志·AI Agent 生态》、见《论·Agent 时代》 |
+| AI编程助手 | AI 编程助手生态志 | 见《Claude 世家》、见《志·向 AI 许愿》、见《Codex / GitHub Copilot 列传》、见《志·AI Agent 生态》、见《论·Agent 时代》 |
 | Agent产品与商业化 | Agent 产品与商业化 | 见《志·AI Agent 生态》、见《志·AI 编程助手》、见《志·AI 产品化演进》、见《论·Agent 时代》、见《论·推理经济学》、见《表·Agent 发展大事表》、见《表·Agent 主流产品与商业化对照表》 |
 | Agent宣传、实测与可靠性 | Agent 宣传、实测与可靠性 | 见《编年·2026年11月》、见《编年·2026年12月》、见《志·OpenClaw 与中国 Agent“龙虾潮”》、见《志·个人 Agent 生态与商业化》、见《志·中国 Agent 生态与商业化》、见《表·Agent 产品可靠性观察表》、见《表·Benchmark 速查》 |
 | Agent记忆状态与可恢复性 | Agent 记忆、状态与可恢复性 | 见《志·AI Agent 生态》、见《志·Agent 身份、权限与凭据治理》、见《志·Agent 宣传、实测与可靠性》、见《志·万物 Agent 化与知识库 Skill 热潮》、见《论·Agent 时代》 |
@@ -192,6 +192,7 @@
 | 前史 | 志·前史 | 见《编年·2017年6月》、见《Transformer 列传》、见《Attention 列传》 |
 | 参数竞赛 | 参数竞赛 | 见《志·推理优化》、见《论·Scaling Law 的终结与重生》、见《DeepSeek 世家》、见《Kimi 列传》、见《Qwen 世家》、见《GLM 世家》 |
 | 合成数据 | 合成数据 | 见《Chinchilla 列传》 |
+| 向AI许愿 | 向 AI 许愿 | 见《志·社区文化》、见《志·AI 编程助手》、见《志·借助 AI 跨行做研究》、见《论·打破与洗牌》、见《编年·2025年2月》、见《编年·2025年7月》、见《编年·2026年4月》、见《编年·2026年10月》、见《编年·2026年11月》、见《编年·2026年12月》 |
 | 地缘与封锁 | 地缘与封锁 | — |
 | 多模态融合 | 多模态融合 | 见《CLIP 列传》、见《Sora 列传》 |
 | 开源运动 | 开源运动 | 见《论·开源与闭源》、见《论·模型合并与开放权重的未来》、见《Qwen 世家》、见《DeepSeek 世家》、见《Kimi 列传》、见《编年·2026/08》 |
@@ -199,7 +200,7 @@
 | 数据之争 | 数据之争 | — |
 | 模型对齐技术演进 | 模型对齐技术演进 | 见《Claude 世家》、见《DeepSeek-R1 列传》、见《志·AI Agent 生态》、见《论·AI 安全与对齐》、见《志·AI 伦理与治理》 |
 | 版权与法律诉讼 | 版权与法律诉讼 | 见《数据之争》、见《开源运动》 |
-| 社区文化 | 社区文化 | 见《志·互联网乐子理论》、见《LoRA 列传》、见《Diffusion 列传》 |
+| 社区文化 | 社区文化 | 见《志·互联网乐子理论》、见《志·向 AI 许愿》、见《LoRA 列传》、见《Diffusion 列传》 |
 | 算力变迁 | 算力变迁 | — |
 | 评价基准演化 | 评价基准演化 | — |
 | 长上下文 | 长上下文技术志 | 见《Kimi 列传》、见《DeepSeek 世家》、见《Qwen 世家》、见《Gemini 世家》、见《志·推理优化》、见《志·AI Agent 生态》 |

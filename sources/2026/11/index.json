@@ -290,6 +290,33 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^40]",
+      "title": "V2EX，ofskos，编程小白的“宏愿”，2026-11-24，主帖及第 6 楼",
+      "url": "https://www.v2ex.com/t/1259414",
+      "kind": "使用者自述",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^41]",
+      "title": "V2EX，tukon479，《许愿式剪视频》，2026 年 11 月 25 日，主帖与第 2、3、8 楼",
+      "url": "https://www.v2ex.com/t/1259794",
+      "kind": "工具推广帖及安装反馈",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^42]",
+      "title": "Innei/artideck，原帖所链接的 Ryugi 仓库现址，README 的旧名、布局选择、批注与复核说明",
+      "url": "https://github.com/Innei/artideck",
+      "kind": "项目自述，核读时版本",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
     }
   ]
 }

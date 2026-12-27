@@ -2593,6 +2593,33 @@
       "checked_at": "2026-12-27",
       "snapshot": null,
       "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^373]",
+      "title": "DeepSeek，V4.1 Flash 进阶更新，2026-12-14，中文编程小节及第一个示例",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+      "kind": "厂商公告",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^374]",
+      "title": "DeepSeek，V4.1-Flash-1214，英文编程小节及其下两段",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "kind": "同一公告英文版",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^375]",
+      "title": "扬子晚报网，灵光“赛博许愿”，2026-12-25，活动日期、入口与职业方向示例",
+      "url": "https://www.yangtse.com/news/ch/202612/t20261225_425942.html",
+      "kind": "活动报道，非长期随访",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-27",
