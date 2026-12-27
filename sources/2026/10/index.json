@@ -237,6 +237,16 @@
       "checked_at": "2026-12-27",
       "snapshot": null,
       "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Matt Inglot，I Used GPT to Design a Feature Packed PCB and It Actually Worked，2026-10-26，见末节前两项实物问题",
+      "url": "https://mattinglot.substack.com/p/i-used-gpt-to-design-a-feature-packed",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "locator": "Suboptimal Pin Choice for Trigger 2",
+      "kind": "作者实物自测"
     }
   ],
   "updated_at": "2026-12-27"
