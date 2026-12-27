@@ -2709,6 +2709,141 @@
       "snapshot": "torchvision-resnet18.html",
       "archived_at": "2026-12-27",
       "status": "archived_html"
+    },
+    {
+      "ref": "[^385]",
+      "title": "NII LLMC，LLM-jp-4.2 8B 发布公告，2026-12-25",
+      "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+      "kind": "研究机构公告",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^386]",
+      "title": "NII LLMC，LLM-jp-4.2 技术博客，2026-12-25",
+      "url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+      "kind": "原始技术报告",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^387]",
+      "title": "LLM-jp 4.2 8B Thinking 模型卡",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+      "kind": "官方模型卡",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^388]",
+      "title": "LLM-jp 4.2 8B Thinking GGUF",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+      "kind": "官方量化权重",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^389]",
+      "title": "dev.ua，LLM-jp 4.2 8B，2026-12-27",
+      "url": "https://dev.ua/en/news/yaponiia-1798355114",
+      "kind": "媒体转述",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^390]",
+      "title": "Z.ai GLM-5.4 模型卡",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "kind": "官方模型卡",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^391]",
+      "title": "Z.ai GLM-5.4 LICENSE",
+      "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+      "kind": "官方许可证",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^392]",
+      "title": "Z.ai GLM-5.4 提交历史",
+      "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+      "kind": "官方仓库提交史",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^393]",
+      "title": "IT之家，智谱开放 GLM-5.4 权重，2026-12-23",
+      "url": "https://www.ithome.com/1/046/592.htm",
+      "kind": "同期媒体",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^394]",
+      "title": "Artificial Analysis，GLM-5.4 Max，2026-12-27 核读",
+      "url": "https://artificialanalysis.ai/models/glm-5-4",
+      "kind": "独立评测",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^395]",
+      "title": "智源社区转载，GLM-5.4 社区量化，2026-12-25",
+      "url": "https://hub.baai.ac.cn/view/61044",
+      "kind": "团队自测转述",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^396]",
+      "title": "虎嗅转载，GLM-5.4 的任务成本分析，2026-12-26",
+      "url": "https://www.huxiu.com/article/4917164.html",
+      "kind": "署名分析",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^397]",
+      "title": "OpenRouter，DeepSeek 1214 供应商价格表，2026-12-27 核读",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "kind": "渠道动态标价",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^398]",
+      "title": "TestingCatalog，Grok 4.8 发布前内部成绩披露，2026-12-27",
+      "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
+      "kind": "媒体转述社交平台，原帖未直接核读",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "secondary_report_original_unverified_snapshot_pending"
+    },
+    {
+      "ref": "[^399]",
+      "title": "Emergent，NII 模型发布与评测局限，2026-12-27",
+      "url": "https://emergent.sh/news/nii-releases-open-llm-jp-8b-thinking-model",
+      "kind": "媒体转述非独立复现",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-27",
