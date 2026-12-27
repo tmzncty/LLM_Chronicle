@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-26。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-27。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -35,6 +35,8 @@
 | OpenAI Sound（2026-12-23） | 付费 Work / Codex 逐步开放 | 文本生成音效、环境音、器乐和脚本语音 | [系统卡](https://deploymentsafety.openai.com/sound)、[帮助文档](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | 无公开 API、不能编辑录音或克隆声音；独立音质、误报及真实成本未测 | **项目编排不等于模型直接编辑音频** |
 | Ling-3.3-flash（2026-12-25） | MIT 开放权重 / 公共 API 渠道 | 多模态 Agent、工具调用、原生 1M | [AA](https://artificialanalysis.ai/models/ling-3-3-flash)：指数 41、每评测任务约 195K 输出 token；[模型卡](https://huggingface.co/inclusionAI/Ling-3.3-flash) | 改动 SkillsBench / Toolathlon 任务；[DeepInfra](https://deepinfra.com/inclusionAI/Ling-3.3-flash) FP4 仅 262K；未取得重复实测及单位成功任务实际成本 | **原生窗口、服务限制、评测 token 消耗与生产成本分开** |
 | Codex 节日刷新（2026-12-25—26） | 短期额度活动，第二次尚预告 | [帮助文档](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) 区分自动与可储存刷新 | [同期转述](https://aimodeldb.com/news/2026-12-openai-christmas-quota-resets)、[用户反馈](https://www.reddit.com/r/codex/comments/1ytjoex/great_timing_for_a_christmas_reset/) | 资格、传播、刷新与原周期关系不明；原帖未取；消耗变化未控制缓存及任务 | **刷新次数不等于可用计算增量或永久额度；社区个案非计费政策证明** |
+| LLM-jp-4.2 8B（2026-12-25） | Apache 2.0 研发权重 | 65K 文本、工具调用、软件修复强化学习 | [团队报告](https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/)：补丁提交66%→82%，中位数55→18行，非独立 | SWE Verified 参与检查点选择；8B专家无明确 Terminal-Bench 泛化增益、重复读取增加；量化未复测 | **轨迹改善非生产可靠性** |
+| DeepSeek 1214 多供应商（2026-12-27） | [OpenRouter 端点](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 同模型不同缓存读取价 | 当日渠道标价非实际账单 | 端点窗口、缓存有效期、并发、量化及工具兼容未验证 | **标价与命中率结合；模型页规格不代表全部端点** |
 
 ---
 
