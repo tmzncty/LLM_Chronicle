@@ -1,6 +1,6 @@
 {
   "entry": "表/Agent发展大事表",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-27",
   "archive_note": "本表来源与《志·AI Agent 生态》《志·OpenClaw 与中国 Agent 龙虾潮》《志·中国 Agent 生态与商业化》《志·个人 Agent 生态与商业化》交叉核验。新增活链 snapshot 待本地归档；Agent 能力声明与可靠性证据按凡例 v2.2 分层。",
   "sources_note": "详细逐条 URL 与证据状态见对应志的 sources 索引；本索引只保留表级主来源集合。",
   "primary_sources": [
@@ -28,7 +28,9 @@
     "https://www.tencent.com/zh-cn/%E8%85%BE%E8%AE%AF%E6%8E%A8%E5%87%BAqclaw%E6%B5%B7%E5%A4%96%E7%89%88%EF%BC%8C%E9%99%8D%E4%BD%8Eai%E6%99%BA%E8%83%BD%E4%BD%93%E9%83%A8%E7%BD%B2%E9%97%A8%E6%A7%9B/",
     "https://cloud.tencent.com/developer/techpedia/2613/20569",
     "https://www.tencent.com/zh-cn/tencent-cloud-debuts-productivity-agent-suite-creating-a-new-gateway-to-ai-for-users-and-enterprises/",
-    "https://www.reuters.com/technology/anthropic-unveils-new-framework-allowing-ai-agents-operate-physical-devices-2026-08-27/"
+    "https://www.reuters.com/technology/anthropic-unveils-new-framework-allowing-ai-agents-operate-physical-devices-2026-08-27/",
+    "https://trinkle23897.github.io/learning-beyond-gradients/",
+    "https://trinkle23897.github.io/beating-neural-nets/"
   ],
   "status": "live_verified_snapshot_pending"
 }

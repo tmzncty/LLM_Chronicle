@@ -68,6 +68,7 @@
 | 2026-04-20 | Agent Swarm | **Kimi K2.6** | Swarm 横向扩展；规模数字仍需和成本/实际 ROI 分开理解 | [^49] |
 | 2026-04-21 | Local-first Personal Agent / 中国 | **Tencent QClaw international beta** | OpenClaw 被包装成低部署门槛本机 Agent；支持 IM remote command 与 BYOK | [^62] |
 | 2026-04-29 | Personal Memory Agent / 中国 | **ima copilot** | 个人知识库、用户档案、长期记忆与 Skills 形成独立“知识 / 记忆层” | [^63] |
+| 2026-05-07 | 启发式学习 | **翁家翌让 Codex 改打砖块程序** | 看回放、改规则、重测。作者把 ImageNet 列为难题 | [^104] |
 | 2026-05-29 | AI Team Workspace / 中国 | **扣子 3.0** | 从 Bot/workflow builder 转向“一人+多 Agent / 多人+多 Agent”项目工作台 | [^57] |
 | 2026-06-05 | Personal Agent Suite / 中国 | **腾讯个人效率 Agent 矩阵** | QClaw、WorkBuddy、元宝、ima、腾讯文档与企业侧 WorkBuddy/ClawPro/ADP 分层 | [^64] |
 | 2026-07-01 | AgentOps Commercialization / 中国 | **Tencent Cloud ADP 工作台 / Claw 正式商用** | 任务运行时长进入正式计费 | [^58] |
@@ -105,6 +106,7 @@
 | 2026-12-23 | Runtime governance / incident response | **EIM-1 恢复决定** | 更严格条件下恢复内部使用；厂商称新检测措施已测试，仍缺独立验证 | [^94] |
 | 2026-12-24 | Agent training environment | **Hy4.1 flash / WorkBuddy** | 将办公任务执行环境纳入强化学习；独立重复可靠性待核 | [^95] |
 | 2026-12-24 | Agent governance / policy proposal | **印度 AI 监管咨询稿** | 将身份、授权、日志、人类确认及暂停纳入咨询；未生效 | [^96] |
+| 2026-12-24 | 算法设计 | **[再试 ImageNet](../编年/2026/12.md#12月24日让神经网络重做一道它赢过的题)** | 两轮四选一。程序用 Fisher 向量和岭回归，验证集首选命中 32,997 / 50,000。已复算记录，未重训 | [^105] |
 
 ---
 
@@ -276,3 +278,5 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^101]: OpenAI，Introducing GPT-6.2 Astra and Sol，2026-11-17，安全评估及定价。https://openai.com/index/introducing-gpt-6-2-astra-sol/
 [^102]: OpenAI，Control Room，工作负载跟踪与中断机制。https://openai.com/index/control-room/
 [^103]: 智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目。https://docs.bigmodel.cn/cn/update/new-releases
+[^104]: 翁家翌，Learning Beyond Gradients，2026-05-07，打砖块、程序迭代及 ImageNet 例子。https://trinkle23897.github.io/learning-beyond-gradients/
+[^105]: 翁家翌，Beating Neural Nets with Code，2026-12-24，图像分类、另四项视觉任务、附录 A.1 及 A.5。https://trinkle23897.github.io/beating-neural-nets/

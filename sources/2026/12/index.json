@@ -2620,6 +2620,95 @@
       "checked_at": "2026-12-27",
       "snapshot": null,
       "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^376]",
+      "title": "翁家翌，Beating Neural Nets with Code，2026-12-24，图像分类、另四项视觉任务、附录 A.1 及 A.5",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "401160c6949ef36368846451e1dd9c69a4454c72f0cc08bc5722e482b23221d2",
+      "snapshot": "weng-beating-neural-nets.html",
+      "archived_at": "2026-12-27",
+      "status": "archived_text_html"
+    },
+    {
+      "ref": "[^377]",
+      "title": "Russakovsky 等，ImageNet Large Scale Visual Recognition Challenge，第 18 页，2012 年图像分类前两名所用方法",
+      "url": "https://arxiv.org/pdf/1409.0575",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "b8643541df1b287cdb35bc70741fa7c330c3be517e48f6b20eba7e995ddc8199",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^378]",
+      "title": "翁家翌，Learning Beyond Gradients，2026-05-07，打砖块、程序迭代及 ImageNet 例子",
+      "url": "https://trinkle23897.github.io/learning-beyond-gradients/",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "5f1ae57ad948204fb1fdfb2ec95d86de441373a9ec7dfbbd1561986d5cfb6bfe",
+      "snapshot": "weng-learning-beyond-gradients.html",
+      "archived_at": "2026-12-27",
+      "status": "archived_text_html"
+    },
+    {
+      "ref": "[^379]",
+      "title": "翁家翌实验仓库，6.3 推理源码，见 score_ratio、rank 与 load",
+      "url": "https://github.com/Trinkle23897/beating-neural-nets/blob/aac624e3ac3682996f44d6da2a541bda2cda7ade/imagenet/6.3/model/model.py",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "975d91b0dd980d7c88977646cca1c3472d02c4d3d7b74466a359ad1ecd4c5f80",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "verification": "../../../review/2026-12-27-imagenet.md"
+    },
+    {
+      "ref": "[^380]",
+      "title": "同一仓库，官方验证集逐图记录，真值、前五名及单图耗时",
+      "url": "https://github.com/Trinkle23897/beating-neural-nets/blob/aac624e3ac3682996f44d6da2a541bda2cda7ade/imagenet/6.3/evaluation/valid.csv.gz",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "d50124143070eeaaa50f1eab10cd4530b8b8b52d9e88eb427d98928a9b9099e5",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "verification": "../../../review/2026-12-27-imagenet.md"
+    },
+    {
+      "ref": "[^381]",
+      "title": "同一仓库，类别编号与 WordNet 编号，283 对应 n02123394",
+      "url": "https://github.com/Trinkle23897/beating-neural-nets/blob/aac624e3ac3682996f44d6da2a541bda2cda7ade/imagenet/6.3/evaluation/classes.csv",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "ff6dbb373cdfe315d0ff43a4c4f7e9f40faf4ff5eff8e58f719d5d36d5de4699",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "verification": "../../../review/2026-12-27-imagenet.md"
+    },
+    {
+      "ref": "[^382]",
+      "title": "keras-vis，ImageNet 标签表，核对 n02123394 对应波斯猫",
+      "url": "https://github.com/raghakot/keras-vis/blob/e44aa334cc01416d9fe5d1c43e993456cec6d63b/resources/imagenet_class_index.json",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "a1e7a966a1f601d39e4b43e119b3e7dd4a2ad3ea08cf69847cbaf021013767bc",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "verification": "../../../review/2026-12-27-imagenet.md"
+    },
+    {
+      "ref": "[^383]",
+      "title": "TorchVision，AlexNet，IMAGENET1K_V1 准确率",
+      "url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.alexnet.html",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "c56eb06efaa3a3d0514f3200d680825602d3426eedd97f7f1f5884e9b6312e0a",
+      "snapshot": "torchvision-alexnet.html",
+      "archived_at": "2026-12-27",
+      "status": "archived_html"
+    },
+    {
+      "ref": "[^384]",
+      "title": "TorchVision，ResNet-18，IMAGENET1K_V1 准确率",
+      "url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html",
+      "checked_at": "2026-12-27",
+      "retrieved_sha256": "aec99666603c7e0059d6b6971f525ab4d1d6c2f263fc205012c94c3a58999eab",
+      "snapshot": "torchvision-resnet18.html",
+      "archived_at": "2026-12-27",
+      "status": "archived_html"
     }
   ],
   "updated_at": "2026-12-27",

@@ -1,0 +1,1892 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="https://trinkle23897.github.io/favicon.ico">
+  <link rel="alternate" type="application/rss+xml" title="n+e&#39;s blog" href="https://trinkle23897.github.io/feed.xml">
+  <title>Beating Neural Nets with Code</title>
+  <link rel="canonical" href="https://trinkle23897.github.io/beating-neural-nets/">
+<meta name="description" content="No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Beating Neural Nets with Code">
+<meta property="og:description" content="No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.">
+<meta property="og:url" content="https://trinkle23897.github.io/beating-neural-nets/">
+<meta property="og:image" content="https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg">
+<meta property="og:image:width" content="1774">
+<meta property="og:image:height" content="887">
+<meta property="og:image:alt" content="A smiling piece of code punches AlexNet and kicks Deep RL in one move.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@trinkle23897">
+<meta name="twitter:title" content="Beating Neural Nets with Code">
+<meta name="twitter:description" content="No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.">
+<meta name="twitter:image" content="https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg">
+<meta name="twitter:image:alt" content="A smiling piece of code punches AlexNet and kicks Deep RL in one move.">
+<meta name="author" content="Jiayi Weng">
+  
+  
+  
+  <noscript></noscript>
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
+  <header class="masthead">
+    <a class="brand" href="https://trinkle23897.github.io/" title="首页">n+e&#39;s blog</a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="https://trinkle23897.github.io/archive/" aria-label="Archive" title="Archive"></a>
+      <a href="https://trinkle23897.github.io/tags/" aria-label="Tags" title="Tags"></a>
+      <a href="https://trinkle23897.github.io/cv/" aria-label="About" title="About"></a>
+      <button id="find" aria-label="搜索文章" title="搜索文章 (/)"></button>
+      <button id="theme" aria-label="夜间模式" title="切换明暗模式"></button>
+    </nav>
+  </header>
+  <main id="main">
+
+<article class="lang-pane en" id="article-en" lang="en">
+  <header class="post-head">
+    <h1>Beating Neural Nets with Code</h1>
+    <button class="switch-language">
+      
+      <span class="zh" lang="en">English</span><span class="en" lang="zh-CN">中文</span>
+    </button>
+    <div class="meta">
+      <time datetime="2026-12-24">2026.12.24</time>
+      <a href="https://trinkle23897.github.io/tag/ai/" rel="tag">AI</a>
+      <span>34 min read</span>
+      <span class="views" hidden><span data-count="page_pv" data-unit="views"></span></span>
+    </div>
+  </header>
+  <nav class="toc" aria-labelledby="contents-en">
+    <div class="toc-heading">
+      <h2 id="contents-en">Contents</h2>
+      <a class="skip-toc" href="#en-body">Skip to text ↓</a>
+      <a class="switch-language" href="#zh" lang="zh-CN">中文</a>
+    </div>
+    <ul>
+<li class="toc-level-2"><a href="#en-hl">Heuristic Learning</a></li>
+<li class="toc-level-2"><a href="#en-why-nn">Why Not Just Write Code?</a></li>
+<li class="toc-level-2"><a href="#en-evidence">Some Evidence</a></li>
+<li class="toc-level-3"><a href="#en-control">Beating Deep RL on Atari and MuJoCo</a></li>
+<li class="toc-level-3"><a href="#en-imagenet">Beating AlexNet Without a Neural Net</a></li>
+<li class="toc-level-4"><a href="#en-imagenet-policy">What does 6.3 Astra’s ImageNet policy look like?</a></li>
+<li class="toc-level-4"><a href="#en-overfit">Does It Work Beyond ImageNet?</a></li>
+<li class="toc-level-3"><a href="#en-go">Beating the Teacher at Go in 2,000 Lines</a></li>
+<li class="toc-level-2"><a href="#en-thoughts">Some Thoughts</a></li>
+<li class="toc-level-3"><a href="#en-agi">Heuristic AGI</a></li>
+<li class="toc-level-3"><a href="#en-llms">Beyond Model, Neural Network and LLM</a></li>
+<li class="toc-level-3"><a href="#en-robotics">Robotics</a></li>
+<li class="toc-level-3"><a href="#en-rsi">Are we approaching RSI the right way?</a></li>
+<li class="toc-level-2"><a href="#en-disclaimer">Disclaimer</a></li>
+<li class="toc-level-2"><a href="#en-acknowledgments">Acknowledgments</a></li>
+<li class="toc-level-2"><a href="#en-citation">Citation</a></li>
+<li class="toc-level-2"><a href="#en-appendix">Appendix: Reproducing the Experiments</a></li>
+<li class="toc-level-3"><a href="#en-appendix-prompts">A.1 Prompts and skills</a></li>
+<li class="toc-level-3"><a href="#en-appendix-download">A.2 Get the code and weights</a></li>
+<li class="toc-level-3"><a href="#en-appendix-verify">A.3 Check the results on a laptop</a></li>
+<li class="toc-level-3"><a href="#en-appendix-control">A.4 Atari and MuJoCo</a></li>
+<li class="toc-level-3"><a href="#en-appendix-imagenet">A.5 ImageNet</a></li>
+<li class="toc-level-3"><a href="#en-appendix-go">A.6 19×19 Go</a></li>
+<li class="toc-level-3"><a href="#en-appendix-cifar100">A.7 CIFAR-100</a></li>
+<li class="toc-level-2"><a href="#en-comments">Comments</a></li>
+    </ul>
+  </nav>
+  <div class="prose" id="en-body">
+
+
+<p>Code was the first form of artificial intelligence. I think it’ll be the last, too.</p>
+<p></p>
+<p>Six months ago, in <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en">Learning Beyond Gradients</a> (LBG), I <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-section-6">wrote this about ImageNet</a>.</p>
+<blockquote>
+<p>With what I know today, I cannot imagine an agent writing pure Python code, without a neural network, to solve ImageNet.</p>
+</blockquote>
+<p>Six months later, 6.3 Astra wrote it.</p>
+<p>It got 66.0% top-1 accuracy on ImageNet, ahead of AlexNet at 56.5% and less than four percentage points shy of ResNet-18 at 69.8%. The classifier used no neural networks (NNs) or gradient descent at any point from training through inference.</p>
+<p>What had I measured six months ago? The limits of Heuristic Learning (HL), or the limits of the coding agents I had at the time? For that matter, do we need neural networks to build artificial general intelligence (AGI)?</p>
+<p>My guess is that neural networks may just be a stepping stone to AGI. Once we’ve built our first AGI with neural nets, I think we can have it use Heuristic Learning to build a Heuristic AGI that doesn’t rely on neural nets at all.</p>
+<p>Sounds a bit far-fetched. We can’t do that yet, but we can already get 6.3 Astra to write an ImageNet classifier that handily beats AlexNet without using neural nets or gradient descent.</p>
+<p>6.2 Astra and 6.3 Astra wrote all the code for the experiments below. I used the max setting for both, so you can reproduce these experiments yourself today.</p>
+<h2 id="en-hl"><a aria-label="Heuristic Learning" class="section-link" href="#en-hl">#</a>Heuristic Learning</h2>
+<p>Say I asked you to write a program to play <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-breakout">Breakout</a>. Where would you start?</p>
+
+<p>You might have the paddle chase the ball. A couple of games in, you’d notice something. The ball’s about to bounce off the wall. Why am I still chasing it? I could just work out where it’ll land and be there waiting. So you change a few lines of code and play a couple more games.</p>
+<p>The way you decide where to move the paddle is your policy. That whole process is <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en">Heuristic Learning</a>. With gradient descent, each update changes the weights of a neural network. With HL, the feedback can come from any form of intelligence. Each update changes the policy’s code directly.</p>
+<h2 id="en-why-nn"><a aria-label="Why Not Just Write Code?" class="section-link" href="#en-why-nn">#</a>Why Not Just Write Code?</h2>
+<p><a href="https://www.vals.ai/research/hand-built-language-model">Vals AI</a> had coding agents write code to build a neural net to solve a problem. My first thought was, why not just write code to solve the problem? Why bother with the neural net in the middle? And why do almost all of us doing AI research today instinctively assume that some problems can only be solved with neural nets?</p>
+<p>I sometimes think neural networks are a workaround for the scarcity of human intelligence.</p>
+<p>Ask someone whether there’s a cat in a photo. It might take them a second. Ask them to write a program that can do the same thing, and they might spend a lifetime on it.</p>
+<p>Neural networks are an extraordinarily economical way to use human intelligence. We collect a lot of judgments like that, write some high-level code, pick an architecture, and leave the rest to gradient descent. The idea is to fit the data with as little human intervention as possible.</p>
+<p>But what if we lived in a parallel universe with an unlimited supply of human intelligence? I could get a million photos labeled by asking a million people for a second apiece. Or I could ask each of those million people to spend a lifetime figuring out how to write that program, each from a different angle. The first is how we train neural nets. The second is HL.</p>
+<p>I don’t have a million research scientists at my disposal yet. But it’s pretty easy to open a few more Codex sessions. I expect the intelligence I get from Codex to grow exponentially and the cost of HL to fall just as fast. Eventually, I think we’ll be able to use HL to write a Heuristic AGI that dispenses with neural nets altogether.</p>
+<h2 id="en-evidence"><a aria-label="Some Evidence" class="section-link" href="#en-evidence">#</a>Some Evidence</h2>
+<p>Six months ago in LBG, I picked two examples to illustrate the limits of Heuristic Learning. I spent ages on Montezuma’s Revenge and topped out at 400. On ImageNet, I didn’t even know where to start. Six months later, I decided to give both another try.</p>
+<h3 id="en-control"><a aria-label="Beating Deep RL on Atari and MuJoCo" class="section-link" href="#en-control">#</a>Beating Deep RL on Atari and MuJoCo</h3>
+<p>Getting <a href="https://arxiv.org/abs/1312.5602">DQN</a> to play Atari was a landmark in AI.</p>
+<p>Back then, I was grinding through these tasks one at a time with GPT-5.4. This time I asked 6.3 Astra to tackle all <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/heuristic.py">104 Atari games</a> and <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py">11 MuJoCo tasks</a> in <a href="https://github.com/sail-sg/envpool/releases/tag/v1.4.0">EnvPool 1.4.0</a> in one go.</p>
+<p>In <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-montezuma">LBG</a>, I used Montezuma’s Revenge to illustrate the limits of heuristics. My best score back then was 400. This time I averaged 389,348. On the <a download="" href="results/atari57.csv">57 Atari games</a> I tested both times, I put today’s average up against my previous best. 53 wins, 2 ties, 2 losses.</p>
+<details>
+<summary>Atari results</summary>
+<div aria-label="Atari" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Atari</th>
+<th scope="col" style="text-align: right;"><a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-atari57">LBG best in batch</a></th>
+<th scope="col" style="text-align: right;">NN mean · <a href="https://proceedings.mlr.press/v119/badia20a.html">Agent57</a></th>
+<th scope="col" style="text-align: right;"><a href="https://github.com/sail-sg/envpool/pull/462#user-content-sota-scores">HL mean (6.3 Astra)</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Beam Rider</td>
+<td style="text-align: right;">4,834</td>
+<td style="text-align: right;"><strong>300,509.80</strong></td>
+<td style="text-align: right;">122,030</td>
+</tr>
+<tr>
+<td style="text-align: left;">Breakout</td>
+<td style="text-align: right;">435</td>
+<td style="text-align: right;">790.40</td>
+<td style="text-align: right;"><strong>864</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Enduro</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">2,367.71</td>
+<td style="text-align: right;"><strong>2,372</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Pong</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">20.67</td>
+<td style="text-align: right;"><strong>21</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Q*bert</td>
+<td style="text-align: right;">29,525</td>
+<td style="text-align: right;"><strong>580,328.14</strong></td>
+<td style="text-align: right;">146,528</td>
+</tr>
+<tr>
+<td style="text-align: left;">Seaquest</td>
+<td style="text-align: right;">760</td>
+<td style="text-align: right;"><strong>999,997.63</strong></td>
+<td style="text-align: right;">632,103</td>
+</tr>
+<tr>
+<td style="text-align: left;">Space Invaders</td>
+<td style="text-align: right;">2,270</td>
+<td style="text-align: right;">48,680.86</td>
+<td style="text-align: right;"><strong>70,345</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Montezuma’s Revenge</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">9,352.01</td>
+<td style="text-align: right;"><strong>389,348</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The first seven games come from the <a href="https://arxiv.org/pdf/1312.5602#page=6">2013 DQN paper</a>. I added the last one. Comparing mean scores with Agent57 across all 57 games, I got 19 wins, 1 tie and 37 losses.</p>
+<p><em>LBG reports the best score from the batch runs, excluding the separate Breakout experiment. Agent57 scores come from the <a href="https://proceedings.mlr.press/v119/badia20a/badia20a-supp.pdf#page=16">paper’s supplement</a>. HL uses grayscale frames and acts every four frames. I averaged <a download="" href="results/atari-openings.csv">31 starts</a> per game with sticky actions off and a limit of 108,000 frames. The opening conditions and preprocessing differ across the three columns.</em></p>
+<p>On the same 31 starts, a <a href="https://github.com/sail-sg/envpool/pull/462#user-content-raw-scores">policy that acts on every raw RGB frame</a> averaged 413,929 on Montezuma’s Revenge.</p>
+</details>
+<p>For each MuJoCo task, I ran a <a download="" href="results/mujoco11.csv">Minari neural policy</a> and the heuristic from the <a download="" href="results/mujoco-episodes.csv">same 256 starting states</a>. Going by mean return across the 11 tasks, the heuristics had 7 wins, 1 tie and 3 losses.</p>
+<details>
+<summary>MuJoCo results</summary>
+<div aria-label="MuJoCo v5" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">MuJoCo v5</th>
+<th scope="col" style="text-align: right;"><a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-ant-and-halfcheetah">LBG mean</a></th>
+<th scope="col" style="text-align: right;">NN mean</th>
+<th scope="col" style="text-align: right;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/README.md#gymnasium-mujoco">HL mean (6.3 Astra)</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L520">Ant</a></td>
+<td style="text-align: right;">6,006</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 5,829</td>
+<td style="text-align: right;"><strong>6,573</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L683">HalfCheetah</a></td>
+<td style="text-align: right;">11,837</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v119/kuznetsov20a.html">TQC</a> <strong>17,634</strong></td>
+<td style="text-align: right;">14,720</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L465">Hopper</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> <strong>4,108</strong></td>
+<td style="text-align: right;">3,794</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L39">Humanoid</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v119/kuznetsov20a.html">TQC</a> <strong>10,370</strong></td>
+<td style="text-align: right;">9,717</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L332">HumanoidStandup</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 391,702</td>
+<td style="text-align: right;"><strong>393,579</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L143">InvertedDoublePendulum</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 9,355.980</td>
+<td style="text-align: right;"><strong>9,359.875</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L131">InvertedPendulum</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 1,000</td>
+<td style="text-align: right;">1,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L224">Pusher</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> −24.847</td>
+<td style="text-align: right;"><strong>−24.747</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L158">Reacher</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> −3.297</td>
+<td style="text-align: right;"><strong>−3.290</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L193">Swimmer</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 316.08</td>
+<td style="text-align: right;"><strong>378.99</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L807">Walker2d</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 6,956</td>
+<td style="text-align: right;"><strong>7,406</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>LBG reported just Ant and HalfCheetah, each averaged over five episodes with online planning. On HalfCheetah I got 11,837 back then. This time I took out the extra simulator. The policy just looks at pose and velocity. I <a download="" href="results/halfcheetah.csv">ran it again</a> from <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-halfcheetah-staged-tree-mpc">the original five starts</a> and got <strong>14,921</strong>. The 14,720 in the table is the average over 256 episodes.</p>
+</details>
+<p>Each task has its own policy. I call all of them the same way.</p>
+<pre><code class="language-python">action = policy(obs, step)
+</code></pre>
+<p>The policy sees the public observation and the step count. It can keep its own history. It can’t peek inside <code>env</code>, never calls a neural network and doesn’t use a single token at runtime.</p>
+<p>At least I’d managed to score 400 points on Montezuma’s Revenge six months ago. With ImageNet, I didn’t even know where to start.</p>
+<h3 id="en-imagenet"><a aria-label="Beating AlexNet Without a Neural Net" class="section-link" href="#en-imagenet">#</a>Beating AlexNet Without a Neural Net</h3>
+<p>I opened two fresh sessions, one with 6.2 Astra and one with 6.3 Astra. I asked them to start from scratch on <a href="https://arxiv.org/abs/1409.0575">ImageNet-1K</a> and get the highest top-1 accuracy they could. Their programs couldn’t use neural nets, pretrained features or gradient descent, even during training. I left the choice of algorithm up to them. Both picked <a href="https://link.springer.com/article/10.1007/s11263-013-0636-x">Fisher vectors</a> to extract features and <a href="https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf">ridge regression</a> for classification.</p>
+<p>How far did Fisher vectors get you in the 2012 ImageNet competition? I <a href="https://arxiv.org/pdf/1409.0575#page=18">looked it up</a>. ISI paired Fisher vectors with a classifier trained using a <a href="https://www.jmlr.org/papers/v7/crammer06a.html">passive-aggressive algorithm</a>. It came in second, behind only <a href="https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html">AlexNet</a>. Somehow both neural nets had the same idea. Give the runner-up a different classifier and a rematch with the champion.</p>
+<p>I ran two rounds of selection starting from an earlier version of 6.3’s code. In each round I gave the same code to four fresh sessions and compared their revisions by top-1 accuracy on 16,000 development images. All four sessions in round two started from the winner of round one.</p>
+<p>I retrained the winner of round two on the full training set. It scored 66.0% top-1 on the official validation set. I didn’t spend much time tuning all the details. I think HL can do a lot better.</p>
+<h4 id="en-imagenet-policy"><a aria-label="What does 6.3 Astra’s ImageNet policy look like?" class="section-link" href="#en-imagenet-policy">#</a>What does 6.3 Astra’s ImageNet policy look like?</h4>
+<p class="diagram"></p>
+<p>The inference code 6.3 wrote comes to 237 lines of Python. How does it recognize a Persian cat?</p>
+<p>It resizes the photo to nine different scales, works out colors and edge directions from the pixels, then measures how the patches differ from 992 common patterns learned from the training set. That turns a photo into 239,072 numbers, or one Fisher vector.</p>
+<p>A weighted sum of those numbers gives us the Persian cat score. Where do the weights come from? Give every Persian cat in the training set a 1 and everything else a 0. With ridge regression we can solve directly for the weights of all 1,000 classes at once, without gradient descent. Here’s the pseudocode.</p>
+<pre><code class="language-python"># X holds features, Y labels
+# D sets the penalty
+W = solve(X.T @ X + D, X.T @ Y)
+scores = x @ W  # new photo x
+</code></pre>
+<p>We could take the top five and call it a day. But 6.3 came up with a neat heuristic for double-checking the top 25.</p>
+<p>Say Persian cat makes the top 25. If I cover up its score, can you still tell it’s a Persian cat just by looking at the scores of 512 other classes?</p>
+<p>Which 512? Take all the Persian cats in the training set and see which other classes score highest on average.</p>
+<pre><code class="language-python"># S holds training image scores
+other = {}
+for c in range(1000):
+    mask = Y[:, c] == 1
+    avg = S[mask].mean(0)
+    avg[c] = -float("inf")
+    _, other[c] = avg.topk(512)
+</code></pre>
+<p>I dumped the row for Persian cat. The first four entries were Angora rabbit, Pomeranian, Pekingese and hamster. I had to get to number five to find a cat.</p>
+<p>So if the picture looks a lot like a rabbit, should the Persian cat score go up or down?</p>
+<p>Suppose real Persian cats tend to score high on both rabbit and Pomeranian, while false alarms tend to score high on rabbit alone. Next time both scores are high, give Persian cat a boost. If only rabbit scores high, lower the Persian cat score.</p>
+<p>The program uses all 512 scores together to decide whether the pattern looks more like a real Persian cat or a past false alarm. After adjusting the top 25, it picks the top five out of all 1,000 classes.</p>
+<p>6.3 wrote the code for double-checking a prediction. The program learned from ImageNet that it helps to check for rabbits when you’re trying to spot a Persian cat.</p>
+<div aria-label="ImageNet-1K" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">ImageNet-1K</th>
+<th scope="col" style="text-align: right;">Top-1</th>
+<th scope="col" style="text-align: right;">Top-5</th>
+<th scope="col" style="text-align: right;">Weights (MiB)</th>
+<th scope="col" style="text-align: right;">H200 single-image p95 (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html">AlexNet</a> · <a href="https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.alexnet.html">TorchVision</a></td>
+<td style="text-align: right;">56.5%</td>
+<td style="text-align: right;">79.1%</td>
+<td style="text-align: right;">233.09</td>
+<td style="text-align: right;">17.38</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL (6.2 Astra)</td>
+<td style="text-align: right;">59.3%</td>
+<td style="text-align: right;">79.5%</td>
+<td style="text-align: right;">62.28</td>
+<td style="text-align: right;">21.54</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL (6.3 Astra)</td>
+<td style="text-align: right;">66.0%</td>
+<td style="text-align: right;">83.9%</td>
+<td style="text-align: right;">62.18</td>
+<td style="text-align: right;">20.77</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/abs/1512.03385">ResNet-18</a> · <a href="https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html">TorchVision</a></td>
+<td style="text-align: right;">69.8%</td>
+<td style="text-align: right;">89.1%</td>
+<td style="text-align: right;">44.66</td>
+<td style="text-align: right;">20.98</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both HL policies beat AlexNet on both top-1 and top-5.</p>
+<h4 id="en-overfit"><a aria-label="Does It Work Beyond ImageNet?" class="section-link" href="#en-overfit">#</a>Does It Work Beyond ImageNet?</h4>
+<p>Could Fisher + ridge be a trick that only works on ImageNet? I tested 6.3’s code against convolutional neural networks (CNNs) on four more vision tasks. Both sides trained from scratch on the same data.</p>
+<div aria-label="Task" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Task</th>
+<th scope="col" style="text-align: left;">Metric</th>
+<th scope="col" style="text-align: right;">Fisher + ridge</th>
+<th scope="col" style="text-align: right;">CNN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/zalandoresearch/fashion-mnist">Fashion-MNIST</a> · Clothing classification</td>
+<td style="text-align: left;">Accuracy ↑</td>
+<td style="text-align: right;">93.61%</td>
+<td style="text-align: right;">94.77%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/brendenlake/omniglot">Omniglot</a> · One-shot character recognition (20-way)</td>
+<td style="text-align: left;">Accuracy ↑</td>
+<td style="text-align: right;">90.00%</td>
+<td style="text-align: right;">93.25%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://mi.eng.cam.ac.uk/research/projects/VideoRec/CamVid/">CamVid</a> · Street segmentation (unseen video)</td>
+<td style="text-align: left;">mIoU ↑</td>
+<td style="text-align: right;">45.1</td>
+<td style="text-align: right;">55.2</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html">NYU Depth V2</a> · Monocular depth</td>
+<td style="text-align: left;">Mean per-image RMSE (m) ↓</td>
+<td style="text-align: right;">0.83</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+</tbody>
+</table></div>
+<p>Six months ago, I put “I cannot imagine” in writing. This time I’ll make a prediction you can hold me to.</p>
+<p>Replace 6.3 Astra with the next generation and start from scratch again. My bet is that the resulting policy will beat TorchVision’s ResNet-18 at 69.8% top-1 on ImageNet-1K, still without neural networks or gradient descent. I think it’ll beat CNNs on other vision tasks too.</p>
+<h3 id="en-go"><a aria-label="Beating the Teacher at Go in 2,000 Lines" class="section-link" href="#en-go">#</a>Beating the Teacher at Go in 2,000 Lines</h3>
+<p><a href="https://www.nature.com/articles/nature16961">AlphaGo</a> was a landmark in AI.</p>
+<p>I had 6.3 Astra (max) play 32 games of 19×19 Go against a decent Go engine, <a href="https://pachi.or.cz/">Pachi 500</a>. Every turn I sent it the board and asked for a coordinate. Two days later, it had six wins and 26 losses.</p>
+<p>What if I had it write a program from scratch to play in its place? Even worse. The first version won just one game in 512 against the same Pachi.</p>
+<p>In <a href="https://www.nature.com/articles/nature24270">AlphaGo Zero</a>, the neural net has two jobs. The policy tells Monte Carlo tree search (MCTS) which moves to explore first. The value estimates how likely the player is to win from the current position. The program plays itself using MCTS, then trains the network on the search results at each move and the eventual outcome of the game.</p>
+<p>What if we kept MCTS and self-play, took out just the neural net, and tried HL?</p>
+<p>The heuristic player 6.3 wrote scores moves with tables of local patterns and decision trees. To judge the position, it quickly plays out continuations for both sides and counts the area each controls. It remembers what it took all that searching to figure out. The next time, it’s a reflex. Say the program keeps giving a move a low score in a certain shape. Every time it actually reads out the position, though, it likes the move. So it uses its self-play records to bump up the score. The move it had to think so hard to find last time is now the first one it considers.</p>
+<p>The heuristic player trains only on its own games, without a neural net or gradient descent. At the end of each round it plays 32 games apiece against Pachi 500, GNU Go 10 and KataGo S65M. All 6.3 gets back is one win rate per opponent. It never sees the moves from any of those 96 games. With those three numbers and the self-play records, 6.3 edits the code and decides which version to keep.</p>
+<p>I gave 6.2 Astra the same prompt. Both ran for 300 iterations. Blue and orange show the win rates of the programs written by 6.3 and 6.2. The dashed purple line shows 6.3 playing directly.</p>
+<figure class="go-figure" data-metric="wins">
+<div class="go-chart" hidden="" lang="en">
+<div class="go-header">
+<b>19×19 Go <span>· Win rate</span></b>
+<div aria-label="Opponent" class="opponents" role="group"></div>
+</div>
+<div class="go-key">
+<span class="blue">6.3 Astra policy<b></b></span>
+<span class="orange">6.2 Astra policy<b></b></span>
+<span class="direct">6.3 Astra direct <b></b></span>
+</div>
+<div class="go-plot">
+<div aria-valuemax="300" aria-valuemin="0" aria-valuenow="100" class="inspect" role="slider" tabindex="0">
+<div class="go-axis go-y"></div>
+
+<div class="go-axis go-x"></div>
+<output hidden=""><div><b></b><span class="blue">6.3 Astra <strong></strong></span>
+<span class="orange">6.2 Astra <strong></strong></span></div><i class="blue"></i><i class="orange"></i></output>
+</div>
+</div>
+<div aria-live="polite" class="go-test">
+<b>Held-out test</b>
+<span class="blue">6.3 <strong></strong> <small></small></span>
+<span class="orange">6.2 <strong></strong> <small></small></span>
+</div>
+</div>
+<figcaption hidden="">Faint lines show 32-game rounds. Bold lines average the last 10 rounds. Pick an opponent, then tap or hover for wins.</figcaption>
+</figure>
+<p>The 6.3 program played 36,000 games against itself. I picked the version to keep, switched 6.3 off, and played another 512 games against Pachi. This time the program won 384. That’s 75%.</p>
+<p>Including MCTS, the player is about 2,000 lines of C++. What it learned from self-play fits in a 34.9 MiB file. It stores move scores for different shapes, how to answer the previous move, and trees and tables for estimating who will own each point.</p>
+<p>How about the other opponents? Once the selections were final, I tested the first and selected versions of both players independently, 512 games per matchup. Each cell shows the win rate (wins/games).</p>
+<div aria-label="19×19 player" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">19×19 player</th>
+<th scope="col" style="text-align: right;">Pachi 500</th>
+<th scope="col" style="text-align: right;"><a href="https://www.gnu.org/software/gnugo/">GNU Go</a> 10</th>
+<th scope="col" style="text-align: right;"><a href="https://github.com/lightvector/KataGo">KataGo</a> S65M (1 visit)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6.2 Astra · Initial</td>
+<td style="text-align: right;">0% (0/512)</td>
+<td style="text-align: right;">0% (0/512)</td>
+<td style="text-align: right;">0% (0/512)</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.2 Astra · Selected</td>
+<td style="text-align: right;">15.6% (80/512)</td>
+<td style="text-align: right;">15.8% (81/512)</td>
+<td style="text-align: right;">0.6% (3/512)</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · Initial</td>
+<td style="text-align: right;">0.2% (1/512)</td>
+<td style="text-align: right;">0.6% (3/512)</td>
+<td style="text-align: right;">0.2% (1/512)</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · Selected</td>
+<td style="text-align: right;"><strong>75.0%</strong> (384/512)</td>
+<td style="text-align: right;"><strong>54.5%</strong> (279/512)</td>
+<td style="text-align: right;"><strong>12.5%</strong> (64/512)</td>
+</tr>
+</tbody>
+</table></div>
+<p>What does that work out to in Elo? I used two versions of <a href="https://github.com/leela-zero/leela-zero">Leela Zero</a> to <a href="#en-appendix-elo">rate the three opponents</a>, then worked backward from the win rates. Across all three, 6.3 Astra scored about 920 Elo playing directly. The program it wrote scored about 1,290 on the held-out test.</p>
+<figure class="go-figure" data-metric="elo" id="en-go-elo">
+<div class="go-chart" hidden="" lang="en">
+<div class="go-header">
+<b>19×19 Go <span>· Elo</span></b>
+<div aria-label="Opponent" class="opponents" role="group"></div>
+</div>
+
+<div class="go-plot">
+<div aria-valuemax="300" aria-valuemin="0" aria-valuenow="100" class="inspect" role="slider" tabindex="0">
+<div class="go-axis go-y"></div>
+
+<div class="go-axis go-x"></div>
+<output hidden=""><div><b></b><span class="blue">6.3 Astra <strong></strong></span>
+<span class="orange">6.2 Astra <strong></strong></span></div><i class="blue"></i><i class="orange"></i></output>
+</div>
+</div>
+<div class="go-key">
+<span class="blue">6.3 Astra policy<b></b></span>
+<span class="orange">6.2 Astra policy<b></b></span>
+<span class="direct">6.3 Astra direct <b></b></span>
+</div>
+</div>
+<figcaption hidden="">Curves use the last 10 iterations, with gaps for all wins or all losses. The legend shows the selected policies’ held-out ratings and 6.3 Astra’s direct rating.</figcaption>
+</figure>
+<p>I bet that with the next model running HL from scratch, we’ll get a player with much higher win rates against all three opponents in fewer than 300 iterations, maybe even a 5000 Elo player.</p>
+<h2 id="en-thoughts"><a aria-label="Some Thoughts" class="section-link" href="#en-thoughts">#</a>Some Thoughts</h2>
+<p>I went back to <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-section-6">LBG</a> and read the sentence right before the one I quoted at the top of this post.</p>
+<blockquote>
+<p>It is bounded by what code can express, especially in complex perception and long-horizon generalization.</p>
+</blockquote>
+<p>Come to think of it, how did I get from “I can’t imagine a coding agent writing this” to “code can’t express this”? As far as I can tell, Python hasn’t gotten any more expressive in the last six months.</p>
+<p>On Atari and MuJoCo, when the environment was simple enough and the agent writing the policy made good use of the feedback, we could sometimes get to a perfect score in an hour just by iterating on the code.</p>
+<p>ImageNet suggests that as the agents writing the code get smarter, we can start to solve problems I’d thought would be really hard to tackle with heuristics.</p>
+<p>Go was more interesting. When I spent 6.3 Astra’s tokens on picking moves, it won 18.75% of its games against Pachi. When I spent them on improving a Go policy, I ended up with a program that won 75% of its games against Pachi and didn’t need a single token to play.</p>
+<p>So how far can Heuristic Learning go?</p>
+<h3 id="en-agi"><a aria-label="Heuristic AGI" class="section-link" href="#en-agi">#</a>Heuristic AGI</h3>
+<p>Back to that parallel universe.</p>
+<p>If I really had a million research scientists at my disposal, why would I stop at getting a computer to recognize cats?</p>
+<p>Could I just ask them to figure out how to build AGI?</p>
+<p>People in that universe could spend as much intelligence as they wanted searching the discrete space of programs, testing, modifying, and combining different ways to solve a problem.</p>
+<p>I think there’s a good chance people in that universe would build an enormous expert system from scratch and get to AGI without using a single neural network. Let’s call it Heuristic AGI.</p>
+<h3 id="en-llms"><a aria-label="Beyond Model, Neural Network and LLM" class="section-link" href="#en-llms">#</a>Beyond Model, Neural Network and LLM</h3>
+<p>For starters, what’s a model?</p>
+<p>I reported a model size of 62.2 MiB for the ImageNet classifier and 34.9 MiB for the Go player. Suppose I hardcode one of the classifier’s weights or the score for a particular Go shape. Did I just make the model smaller? What if I turn all the decision trees into if-else statements?</p>
+<p>So the code is part of the model too. A CNN learns its weights, but I’ve already written some of the rules into the architecture before training even starts. We usually call this kind of heuristic an inductive bias.</p>
+<p>If I knew how to write all the rules in code, I could just build a Heuristic AGI.</p>
+<p>Now flip that around. If we think of an AGI as a program that knows all the rules, how does that change the way we look at what we’re doing in machine learning today?</p>
+<ul>
+<li>Pretraining extracts rules from a mountain of data and sees how many we can cram into a neural net.</li>
+<li>Architecture search looks for a way to represent those rules that makes them easier to learn from data and lets us fit more of them into a network of the same size.</li>
+<li>Scaling laws make me wonder what else scales with compute. My guess is the number of rules a network learns. If we plotted that count against compute and zoomed in, I’d expect to see a staircase. There are just so many rules that the loss curve looks continuous.</li>
+<li>RL finds useful rules by trial and error and writes them into the policy.</li>
+<li>Distillation teaches a smaller model the rules a larger model learned. If the smaller model’s architecture can’t express some of those rules, there’s an error you can’t train away.</li>
+</ul>
+<p>We can take this a step further and look at prompts, skills, and model weights the same way. Say I want Codex to run the tests after every code change. I can put that rule in the prompt, write it into a skill, or use RL to train it into the model’s weights. I’d expect the same behavior in all three cases.</p>
+<p>If you follow this line of reasoning, RL as a Service makes little sense for a mature AGI. It should be able to work out the rules it needs from the context I give it for a particular task. If I give the network the same information and still have to fine-tune it with RL before it knows what to do, I’d say it still has some rules left to learn. It’s some way off AGI.</p>
+<p><span id="en-how-small"></span>
+And why is there still so much room to compress neural nets? My guess is that there’s a lot of redundancy in how today’s architectures represent a set of rules. With a different architecture, <a href="https://arxiv.org/abs/1602.07360">SqueezeNet</a> got about the same accuracy as AlexNet with just 1/50 as many parameters. More recently, <a href="https://wenhaochai.com/blogs/swe-pretrain.html">Wenhao Chai</a> trained a model from scratch with just tens of millions of parameters, and it could already solve a few problems on SWE-bench Verified. A change in architecture might let us express the same rules with just a few percent of the original parameters.</p>
+<p>What if we dropped the requirement that it be a neural net at all? Suppose we wrote a program from scratch and used HL to keep testing and refactoring it until we found the shortest way to express those rules. In principle, we’d have a minimal representation of intelligence. It might be surprisingly small and run on about as much power as the human brain.</p>
+<p><span id="en-cifar100"></span>Inspired by <a href="https://x.com/DmitryRybin1/status/2136751578006909082">Dmitry</a>, I used HL to write a <a href="https://www.cs.toronto.edu/~kriz/cifar.html">CIFAR-100</a> classifier. With no imports or kernel ridge regression, <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100/no-imports#results-without-reference-photos">1.62 MB</a> of code and learned rules got 72.07% top-1 test accuracy, beating <a href="https://arxiv.org/pdf/1910.10699#page=6">ResNet-20</a>’s 69.06%. A version that keeps the training images took <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100/no-imports#results-that-require-the-training-photos">79.93 MB</a> and got 79.66%, just 1.49 percentage points shy of <a href="https://arxiv.org/pdf/1605.07146#page=10">Wide ResNet-28-10 with dropout</a> from 2016.</p>
+<p><a href="cifar100/no-imports/results/published.svg"></a></p>
+<details>
+<summary>CIFAR-100 results</summary>
+<div aria-label="CIFAR-100" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;"><a href="#en-appendix-cifar100">CIFAR-100</a></th>
+<th scope="col" style="text-align: right;">Val Top-1</th>
+<th scope="col" style="text-align: right;">Test Top-1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/python/triples.py">758 B</a></td>
+<td style="text-align: right;">12.30%</td>
+<td style="text-align: right;">11.90%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/wasm/predict.c">1,696 B</a></td>
+<td style="text-align: right;">21.88%</td>
+<td style="text-align: right;">21.85%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/python/patches.py">4,079 B</a></td>
+<td style="text-align: right;">31.36%</td>
+<td style="text-align: right;">31.99%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/python/cooccur.py">16,380 B</a></td>
+<td style="text-align: right;">42.24%</td>
+<td style="text-align: right;">43.47%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/pairs.s">21,192 B</a></td>
+<td style="text-align: right;">48.12%</td>
+<td style="text-align: right;">50.09%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/pairs.s">69,240 B</a></td>
+<td style="text-align: right;">54.44%</td>
+<td style="text-align: right;">56.96%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/1910.10699#page=6">ResNet-20</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">69.06%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/rules.c">1,624,148 B</a></td>
+<td style="text-align: right;">72.02%</td>
+<td style="text-align: right;">72.07%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/1603.05027#page=10">ResNet-164</a> · Pre-activation</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">75.67%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/photos.c">79,925,292 B</a></td>
+<td style="text-align: right;">79.32%</td>
+<td style="text-align: right;">79.66%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/1605.07146#page=10">Wide ResNet-28-10</a> · Dropout</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">81.15%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/2010.01412#page=6">Wide ResNet-28-10</a> · AutoAugment + SAM</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">87.2%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/2010.01412#page=6">PyramidNet + ShakeDrop</a> · AutoAugment + SAM</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">89.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The version that stores training images takes 71,921,900 bytes for validation and 79,925,292 bytes for the test.</p>
+</details>
+<h3 id="en-robotics"><a aria-label="Robotics" class="section-link" href="#en-robotics">#</a>Robotics</h3>
+<p>Six months ago, I suggested in <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-section-6">LBG</a> that a robot could accumulate experience through hierarchical HL, then periodically train that experience back into a neural network. Now, if I already have a piece of code that solves the problem perfectly well, why would I go train a neural net to approximate it? The robot could use HL to write a policy on the fly. If it runs into the same problem again, it can reuse the solution. It’s a cache that saves intelligence.</p>
+<p>We could write code with HL to solve all 11 MuJoCo tasks above. As frontier models get smarter, a controller that takes an hour to write today might take a minute. A generation later, it might take a second to write a better one.</p>
+<p>Suppose that works. A robot sees a flight of stairs with uneven steps. In the ten seconds it takes to walk over, it writes a policy and tries it a few times in a simulator. When it first saw the stairs, it didn’t know how to climb them. By the time it gets there, it does. Next time it sees a similar staircase, it can just reuse the policy.</p>
+<p>Seen this way, a reflex might just be a cache for intelligence.</p>
+<h3 id="en-rsi"><a aria-label="Are we approaching RSI the right way?" class="section-link" href="#en-rsi">#</a>Are we approaching RSI the right way?</h3>
+<p>By <a href="https://www.sciencedirect.com/science/article/pii/S0065245808604180">recursive self-improvement (RSI)</a>, I mean AI finding better architectures and algorithms to improve itself. Suppose we’ve built the first generation of AGI and we ask it to do the research to build the second. Will the second generation still be a neural network?</p>
+<p>My biggest problem with using neural nets for RSI is how long each iteration takes. You find a problem, collect data, run experiments, see if your idea works, then scale it up to a frontier model. There’s no way to do all that in a few seconds. Some ideas take a whole new pretraining run just to test.</p>
+<p>With a Heuristic AGI, in principle I could look at the code that handles the problem, fix the part that’s wrong, and run a regression test. Sometimes that whole iteration might take a few seconds. It could also support continual learning without catastrophic forgetting. I’d change just the behavior I wanted to fix and use tests to check that everything else still worked as before.</p>
+<p>If I could formalize how a Heuristic AGI behaves, I could explain why it did something and check whether it followed the rules I gave it, which should make it easier to align.</p>
+<p>Of course, we might stick with neural nets all the way. Start with a simple <a href="https://arxiv.org/abs/1706.03762">Transformer</a> and keep doing architecture search. The architecture gets more complex and more efficient at extracting rules from data. Maybe the architecture itself eventually encodes so many rules that the thing works at random initialization, with no training at all. Haven’t we just built one enormous Heuristic AGI by hand?</p>
+<p></p>
+<p>Earlier, when I was trying to work out whether Heuristic AGI was feasible, I imagined a parallel universe with an unlimited supply of human intelligence. But if we actually train a neural net to the point of AGI, the number of copies I can put to work on research at the same time will pretty much depend on how much compute I have. With enough compute, I’d have a pretty good approximation of that parallel universe.</p>
+<p>So why not have the first neural AGI build us a Heuristic AGI from scratch? If that works, we can use code to improve code from then on.</p>
+<p>Neural networks are the best way to build AGI today because we don’t have AGI yet.</p>
+<h2 id="en-disclaimer"><a aria-label="Disclaimer" class="section-link" href="#en-disclaimer">#</a>Disclaimer</h2>
+<p>These are my personal views. They do not represent my employer’s position. This article is unrelated to any specific company project, product plan, or internal work.</p>
+<h2 id="en-acknowledgments"><a aria-label="Acknowledgments" class="section-link" href="#en-acknowledgments">#</a>Acknowledgments</h2>
+<p>Many of the ideas here grew out of everyday conversations with <a href="https://github.com/wangsiping97">Siping Wang</a>. Thank you, Siping.</p>
+<p>Thanks to <a href="https://tairanhe.com/">Tairan He</a>, <a href="https://zhaochenyang20.github.io/Chayenne/">Chenyang Zhao</a>, <a href="https://www.linkedin.com/in/zhezheng-luo-707394231">Zhezheng Luo</a>, <a href="https://ljsthu.github.io/">Jiashuo Liu</a>, and <a href="https://luchengthu.github.io/">Cheng Lu</a> for the feedback.</p>
+<h2 id="en-citation"><a aria-label="Citation" class="section-link" href="#en-citation">#</a>Citation</h2>
+<p>To cite this post in LaTeX, you can use the following BibTeX entry.</p>
+<pre><code class="language-bibtex">@misc{weng2026beating_neural_networks_with_code,
+  title = {{Beating Neural Nets with Code}},
+  author = {Weng, Jiayi},
+  year = {2026},
+  month = dec,
+  howpublished = {\url{https://trinkle23897.github.io/beating-neural-nets/}},
+  note = {Blog post}
+}
+</code></pre>
+<h2 id="en-appendix"><a aria-label="Appendix: Reproducing the Experiments" class="section-link" href="#en-appendix" id="en-reproduce">#</a>Appendix: Reproducing the Experiments</h2>
+<p>You can check the ImageNet and CIFAR-100 scores and replay all 6,144 Go test games on a laptop. The <a href="https://github.com/Trinkle23897/beating-neural-nets">repository</a> includes the code, weights and experiment records.</p>
+<p>Start with the data for <a download="" href="results/atari57.csv">Atari</a>, <a download="" href="results/mujoco11.csv">MuJoCo</a>, <a download="" href="four-cv-tasks/scores.csv">four more vision tasks</a>, <a download="" href="cifar100/no-imports/results/predictions.csv.gz">CIFAR-100</a> and <a download="" href="results/go.csv">Go</a>. Individual ImageNet predictions and Go game records are linked below.</p>
+<h3 id="en-appendix-prompts"><a aria-label="A.1 Prompts and skills" class="section-link" href="#en-appendix-prompts">#</a>A.1 Prompts and skills</h3>
+<p>To have Astra write a new program, start a separate session for each letter. 6.3 Astra wrote the initial ImageNet classifier from scratch. Z won the first round and became the starting point for the second. U won the second round and scored 66.0% in the article.</p>
+<div aria-label="Experiment" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Experiment</th>
+<th scope="col" style="text-align: left;">Prompt</th>
+<th scope="col" style="text-align: left;">Skill</th>
+<th scope="col" style="text-align: left;">Other inputs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">ImageNet 6.2 Astra · 59.3%</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.2/prompt.txt">From scratch</a></td>
+<td style="text-align: left;">None</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.2/task.md">task.md</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">ImageNet 6.3 Astra · Seed</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/seed.md">From scratch</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/original/explore-policy/SKILL.md">Original</a></td>
+<td style="text-align: left;"><a href="https://raw.githubusercontent.com/Trinkle23897/learning-beyond-gradients/01505855120ba5fe801fc0f701b42b7c4594ff81/learning-beyond-gradient.md">Full LBG</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · Round 1</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/base.md">W, Z</a> / <a href="prompts/imagenet/6.3/extended.md">X, Y</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/original/explore-policy/SKILL.md">Original</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/round-1/task.md">task.md</a> · <a href="prompts/imagenet/6.3/lbg.md">LBG excerpt</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · Round 2</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/base.md">S, T</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/original/explore-policy/SKILL.md">Original</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/round-2/task.md">task.md</a> · <a href="prompts/imagenet/6.3/lbg.md">LBG excerpt</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · Round 2</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/revised.md">R, U</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/revised/explore-policy/SKILL.md">Revised</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/round-2/task.md">task.md</a> · <a href="prompts/imagenet/6.3/lbg.md">LBG excerpt</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">19×19 Go · Both versions</td>
+<td style="text-align: left;"><a href="prompts/go/prompt.txt">From scratch</a></td>
+<td style="text-align: left;"><a href="prompts/go/skill.md">skill.md</a></td>
+<td style="text-align: left;"><a href="prompts/go/API.md">API.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The Go prompt, all skills and the LBG readings are the original Chinese inputs. The longer ImageNet prompts and task files retain the search instructions, constraints and deliverables with machine and scheduling details removed. The Go API describes the public runner. See <a href="#en-appendix-imagenet">ImageNet</a> and <a href="#en-appendix-go">Go</a> for the setup. A new search can produce a different program. To verify the published scores, <a href="#en-appendix-verify">check the recorded results</a>.</p>
+<h3 id="en-appendix-download"><a aria-label="A.2 Get the code and weights" class="section-link" href="#en-appendix-download">#</a>A.2 Get the code and weights</h3>
+<p>The <a href="https://github.com/Trinkle23897/beating-neural-nets">repository</a> uses <a href="https://git-lfs.com/">Git LFS</a> for weights, prediction arrays and self-play training data. Install Git and Git LFS first. Access is required while the repository is private.</p>
+<pre><code class="language-sh">git lfs install
+git clone https://github.com/Trinkle23897/beating-neural-nets.git
+cd beating-neural-nets
+git lfs pull
+</code></pre>
+<p>To check just the reported numbers, prefix the clone command with <code>GIT_LFS_SKIP_SMUDGE=1</code> and skip the last line. Run <code>git lfs pull</code> later when you need the models.</p>
+<p>Run the commands below from the repository root. Use Linux, Bash and Python 3.12 with separate environments for each experiment. Supply your own datasets, game ROMs and third-party engines.</p>
+<h3 id="en-appendix-verify"><a aria-label="A.3 Check the results on a laptop" class="section-link" href="#en-appendix-verify">#</a>A.3 Check the results on a laptop</h3>
+<p>The first two commands use only the Python standard library. The second checks the legality of the moves and independently scores completed games. Install NumPy and Matplotlib to redraw the plots.</p>
+<pre><code class="language-sh">python3 verify.py
+python3 go/replay.py
+python3 -m pip install numpy matplotlib
+python3 figures/plot.py
+</code></pre>
+<p>The verifier recomputes <a download="" href="results/atari57.csv">Atari 57</a> means from the individual games, compares them with LBG and Agent57, and recomputes the <a download="" href="results/mujoco11.csv">11 MuJoCo comparisons</a> from <a download="" href="results/mujoco-episodes.csv">2,816 episodes</a>. It checks the earlier CIFAR-100 KRR scripts against their sizes and checksums and tallies the predictions for each image. It also recomputes ImageNet accuracy and latency per image, reads the four CV tasks from their summary, and checks every point and denominator in the <a download="" href="results/go.csv">Go results</a>. Pull the LFS files to verify all four CV tasks directly from the predictions. The plot script writes three figures to <code>runs/</code>.</p>
+<h3 id="en-appendix-control"><a aria-label="A.4 Atari and MuJoCo" class="section-link" href="#en-appendix-control">#</a>A.4 Atari and MuJoCo</h3>
+<p><a href="https://arxiv.org/abs/2206.10558">EnvPool</a> <a href="https://pypi.org/project/envpool/1.4.0/">1.4.0</a> ships the <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/heuristic.py">104 Atari policies</a> and <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py">11 MuJoCo policies</a> used here. Each policy can remember its own history and receives only the public observation and step count at runtime. LBG used <a href="https://github.com/Trinkle23897/learning-beyond-gradients/blob/720eee2ea26ab72183c0f3614bd97439c0879b75/README.md?plain=1#L88">EnvPool 1.1.1</a>.</p>
+<h4 id="en-appendix-atari"><a aria-label="Atari" class="section-link" href="#en-appendix-atari">#</a>Atari</h4>
+<pre><code class="language-sh">python3 -m pip install envpool==1.4.0 numpy==2.2.6 gymnasium==1.2.3 ale-py==0.11.2 opencv-python-headless==4.12.0.88
+python3 env/atari.py Breakout --noops 0
+python3 env/atari.py DoubleDunk
+python3 env/atari.py all57
+</code></pre>
+<p>The script loads the players from <code>envpool.atari.heuristic</code>. Gymnasium and ALE handle resets and scoring.</p>
+<p>Breakout scores 864 with no wait. Double Dunk averages about 23.4 across 31 starts. The <a href="figures/breakout.mp4">Breakout clip</a> comes from an 864-point game with <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/_paddle.py#L169">the same player</a> and a default reset (seed 743563, one frame of FIRE).</p>
+<p>For the table, the discrete controller waits 0 through 30 frames with no automatic FIRE and no sticky actions. It takes one action every four frames given four 84 × 84 grayscale frames. The 108,000-frame cap includes the opening wait. LBG reported the best score in the batch run. Agent57 scores come from the <a href="https://proceedings.mlr.press/v119/badia20a/badia20a-supp.pdf#page=16">paper supplement</a>. The opening and preprocessing protocols differ across sources.</p>
+<p>The <a download="" href="results/atari57.csv">57-game table</a> uses the discrete joystick means in the NOOP openings column of <a href="https://github.com/sail-sg/envpool/pull/462#user-content-sota-scores">PR #462</a>. The script looks up the seed for each opening. There are 31 starts for each of 104 NoFrameskip and eight Raw players, <a download="" href="results/atari-openings.csv">3,472 games in all</a>. See the <a href="https://github.com/sail-sg/envpool/pull/462#issuecomment-8087040439">original episode returns</a> and <a href="https://github.com/sail-sg/envpool/pull/462#user-content-score-versions">revisions used for scoring</a>. Some openings were also used during tuning. Some policies drew on <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/atari_sources.md">walkthroughs or emulator internals</a> during development.</p>
+<p>Run <code>python3 env/atari.py MontezumaRevenge</code> for the <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/_pyramid.py#L34">grayscale player</a> (mean 389,348). Add <code>--raw</code> for a decision on every RGB frame (mean 413,929). In a <a href="https://github.com/sail-sg/envpool/pull/462#user-content-montezuma-at-the-papers-time-limit">separate test with a 400,000-frame cap and 25% sticky actions</a>, the grayscale player averaged 15,973.</p>
+<p>The same Centipede policy averaged 91,188 originally and 94,979 on a rerun with NumPy 2.3.5. The <a href="https://github.com/sail-sg/envpool/pull/462#user-content-across-machines">OpenBLAS kernel</a> can affect which way the player moves even on identical frames. The table uses the PR measurements.</p>
+<p>With zero NOOPs, Seaquest scored 615,070 on Linux x86-64 and 569,800 on macOS arm64. At frame 9,544, one pixel on the edge of the submarine had a gray value of exactly 161.5 after resizing. OpenCV returned 161 on Linux and 162 on macOS. <a href="https://github.com/sail-sg/envpool/pull/462#issuecomment-8088625760">Changing that one pixel for a single frame</a> reproduced both scores on the same Linux machine. The player scored 45,270 more points when it mistook an enemy submarine for its own.</p>
+<h4 id="en-appendix-mujoco"><a aria-label="MuJoCo" class="section-link" href="#en-appendix-mujoco">#</a>MuJoCo</h4>
+<p>For the <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/README.md#gymnasium-mujoco">11-task table</a>, use Linux x86-64, Python 3.12 and the MuJoCo 3.11.0 simulator bundled with EnvPool 1.4.0. Each task uses the v5 defaults and seeds 60,040,000 through 60,040,255, including failures.</p>
+<pre><code class="language-sh">python3 -m pip install envpool==1.4.0 numpy==2.2.6 gymnasium==1.2.3
+export NPY_DISABLE_CPU_FEATURES=AVX512F
+python3 env/mujoco_eval.py all11
+</code></pre>
+<div aria-label="Policy" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Policy</th>
+<th scope="col" style="text-align: left;">Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L520">Ant-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Ant-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L683">HalfCheetah-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py HalfCheetah-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L465">Hopper-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Hopper-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L39">Humanoid-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Humanoid-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L332">HumanoidStandup-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py HumanoidStandup-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L143">InvertedDoublePendulum-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py InvertedDoublePendulum-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L131">InvertedPendulum-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py InvertedPendulum-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L224">Pusher-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Pusher-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L158">Reacher-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Reacher-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L193">Swimmer-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Swimmer-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L807">Walker2d-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Walker2d-v5</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>On the same machine, Ant averaged 6,546.49 by default and 6,572.79 with AVX-512 disabled in NumPy. With that setting, the return, step count and outcome matched the original records for all <a download="" href="results/mujoco-episodes.csv">2,816 episodes</a>.</p>
+<p>The NN column comes from <a href="https://github.com/sail-sg/envpool/pull/461">PR #461</a>. Add <code>--nn</code> to download the pinned <a download="" href="results/mujoco11.csv">Minari checkpoints</a> and rerun them on the same starts with deterministic actions. The HumanoidStandup network uses only the first 45 observation entries.</p>
+<pre><code class="language-sh">python3 -m pip install stable-baselines3 sb3-contrib huggingface-hub
+NPY_DISABLE_CPU_FEATURES=AVX512F python3 env/mujoco_eval.py all11 --nn
+</code></pre>
+<p>The developers studied reference gaits and used <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/README.md#gymnasium-mujoco">trajectory fitting, evolutionary search and policy gradients</a> to tune the controllers. Some HumanoidStandup starts were used to select the controller. The <a href="https://github.com/sail-sg/envpool/pull/461">768 extra starts</a> compare the old and new controllers. The gains over SAC on Pusher and Reacher were both within two paired standard errors.</p>
+<p>A separate <a download="" href="results/halfcheetah.csv">five-start HalfCheetah experiment</a> compares the <a href="https://github.com/Trinkle23897/learning-beyond-gradients/blob/720eee2ea26ab72183c0f3614bd97439c0879b75/mujoco/halfcheetah/heuristic_halfcheetah_v5.py">original LBG controller</a> with the one in <code>envpool.mujoco.gym.heuristic</code>. Both run in Gymnasium with seeds 100–104 and a 1,000-step limit.</p>
+<pre><code class="language-sh">python3 -m pip install envpool==1.4.0 numpy==2.2.6 'gymnasium[mujoco]==1.2.3' mujoco==3.6.0
+python3 env/halfcheetah.py
+</code></pre>
+<p>The new controller averaged 14,921.29 on both macOS arm64 and Linux x86-64. The old controller without planning averaged 4,785.30 in the archived macOS run and 3,976.97 in the Linux replay. The 11,837 quoted in the article came from <a href="https://trinkle23897.github.io/learning-beyond-gradients/#en-halfcheetah-staged-tree-mpc">LBG with online planning</a>.</p>
+<h3 id="en-appendix-imagenet"><a aria-label="A.5 ImageNet" class="section-link" href="#en-appendix-imagenet">#</a>A.5 ImageNet</h3>
+<details>
+<summary>What goes into a fresh ImageNet search?</summary>
+<p>Start with an empty workspace for each session. Send the <a href="#en-appendix-prompts">prompt for that run</a>, put its companion files in the workspace root and save the skill as <code>explore-policy/SKILL.md</code>. Keep the full repository, other candidates and validation images outside the workspace.</p>
+<ul>
+<li>6.2 received the prompt, <code>task.md</code> and development data, with an optional reader in <code>imagenet/6.2/training/dataio.py</code>. It received no LBG reading or search skill.</li>
+<li>The initial 6.3 run read all of <code>learning-beyond-gradient.md</code> and used a separate split of 1,265,167 fit and 16,000 dev images. The two rounds reused source code, refitted the starting program on a new split and used only the excerpt in <code>lbg.md</code>.</li>
+<li>Start four independent sessions per round. Each gets the same seed code in <code>seed/</code>. Round two also gets the winner of round one in <code>start/</code>. Prepare the starting model and dev predictions as described in that round’s <code>task.md</code>. Freeze all four submissions. Rank by dev Top-1 hits, breaking ties by Top-5 hits and then alphabetically. Release the extra 20,000 training images only after selection.</li>
+</ul>
+<p>Use these commands for 6.2 or the two 6.3 rounds. Give each session access only to its own <code>data/</code> output. For the full refit, omit <code>--development</code> and choose a fresh output directory.</p>
+<pre><code class="language-sh">python3 imagenet/prepare.py 6.2 train run62/data --development
+python3 imagenet/prepare.py 6.3 train run63/data --development
+</code></pre>
+<p>The archive omits the initial 6.3 split, some round-one helpers and intermediate caches. To start at Z, take <code>start/</code>, <code>seed/</code> and <code>starter.npz</code> from <code>imagenet/6.3/training/</code>. Put the development <code>data/</code> in a writable copy of <code>start/</code> and rebuild the caches in the order listed in the second <code>task.md</code>. The refit commands below work directly with the selected program.</p>
+</details>
+<p>Download the per-image labels, ranks and latencies for <a download="" href="imagenet/6.2/evaluation/valid.csv.gz">6.2 Astra</a> and <a download="" href="imagenet/6.3/evaluation/valid.csv.gz">6.3 Astra</a>, the <a download="" href="imagenet/6.3/evaluation/classes.csv">class mapping</a> or the <a download="" href="results/torchvision.csv.gz">TorchVision timings</a>.</p>
+<p>Both full fits used all 1,281,167 training images and seed 0. During development, 1,245,167 images were used for fitting, 16,000 for selection and 20,000 reserved until the full fit. The 6.3 run started from an earlier implementation and selected one of four candidates in each of two rounds. The 6.2 release includes the fix for memory use. Development weights are under <code>training/choice/</code>. Use <code>model/</code> for the final results.</p>
+<h4 id="en-appendix-inference"><a aria-label="Inference and timing" class="section-link" href="#en-appendix-inference">#</a>Inference and timing</h4>
+<p>Use CUDA-enabled PyTorch, Triton, NumPy and Pillow. Reference versions include Python 3.12, CUDA 13, PyTorch 2.11, NumPy 2.3.5 and Pillow 12. Install matching TorchVision for the neural baselines. Supply one photo or put the 50,000 original validation JPEGs under <code>val/</code>, preserving filenames and bytes.</p>
+<pre><code class="language-sh">python3 imagenet/evaluate.py 6.3 photo.jpg
+python3 imagenet/evaluate.py 6.3 val --save predictions63.csv
+python3 imagenet/evaluate.py 6.2 val --save predictions62.csv
+python3 imagenet/evaluate.py alexnet val
+python3 imagenet/evaluate.py resnet18 val
+</code></pre>
+<p>The zero-based class IDs follow sorted WNIDs in each model’s <code>evaluation/classes.csv</code>. The separate ImageNetV2 Matched Frequency predictions are excluded from the article’s 50,000-image validation scores. The 6.3 model gets 32,997 images right at Top-1 and 41,948 at Top-5.</p>
+<p>Weight sizes count deployed parameter files in MiB, with 1,048,576 bytes per MiB. P95 was measured on H200 after warmup, one image at a time. The timer starts with decoded RGB on CPU and stops after the top five predictions return to CPU, including preprocessing and synchronization. Latency depends on the hardware and software stack. The article uses TorchVision’s V1 accuracy for AlexNet and ResNet-18 and measured latencies for both.</p>
+<h4 id="en-appendix-training"><a aria-label="Refit from the training images" class="section-link" href="#en-appendix-training">#</a>Refit from the training images</h4>
+<p>Arrange <a href="https://www.image-net.org/challenges/LSVRC/2012/">ImageNet-1K</a> as <code>train/n01440764/n01440764_10026.JPEG</code> and so on. Choose one of the commands below and a new output directory. The fitting code uses two visible CUDA devices. Allow several hundred GB for image shards and intermediate features.</p>
+<pre><code class="language-sh">bash imagenet/refit.sh 6.3 train work63
+bash imagenet/refit.sh 6.2 train work62
+</code></pre>
+<p>The packer checks every JPEG’s SHA-256 and writes 1,000 images per shard in the original order. The refit re-extracts features with the selected dictionaries, fits the classifier and quantizes it. It does not repeat model selection. Each recipe is in <code>training/freeze.md</code>. To evaluate new weights, run <code>python3 imagenet/evaluate.py 6.3 val --weights work63/submission</code> or substitute 6.2 and its output folder. Byte-level checks on some caches can fail across numerical libraries or hardware.</p>
+<h4 id="en-appendix-beyond-imagenet"><a aria-label="Beyond ImageNet" class="section-link" href="#en-appendix-beyond-imagenet">#</a>Beyond ImageNet</h4>
+<p><a download="" href="four-cv-tasks/scores.csv">All scores</a> come from a separate 6.3 implementation written from scratch. Each task gets a new dictionary and classifier. Only NumPy is needed to check the archived predictions.</p>
+<pre><code class="language-sh">python3 -m pip install numpy
+python3 four-cv-tasks/verify.py
+</code></pre>
+<p>Fashion-MNIST uses 10,000 test images. Omniglot uses 20 episodes of 20-way one-shot recognition. Both methods can use labels for the background alphabets. CamVid uses 171 frames from Seq05VD, a video unseen in training. NYU Depth V2 uses 654 test images, filled depth, the Eigen crop and the mean of per-image RMSE.</p>
+<p>For training, place the archive files specified in <code>four-cv-tasks/sources.json</code> under <code>datasets/</code>. That file lists the URLs and checksums. Install PyTorch, NumPy and OpenCV. Choose the relevant lines below and use a fresh copy for each new run. Dense prediction can use hundreds of GB of scratch space. Predictions and training code are included. CNN checkpoints are not included.</p>
+<pre><code class="language-sh">export TASK_DATA="$PWD/datasets"
+bash four-cv-tasks/train.sh fashion
+bash four-cv-tasks/train.sh omni
+bash four-cv-tasks/train.sh camvid
+bash four-cv-tasks/train.sh nyu
+</code></pre>
+<h3 id="en-appendix-go"><a aria-label="A.6 19×19 Go" class="section-link" href="#en-appendix-go">#</a>A.6 19×19 Go</h3>
+<details>
+<summary>How do I run 300 rounds and return just three win rates?</summary>
+<p>Give 6.2 Astra and 6.3 Astra separate sessions with the <a href="#en-appendix-prompts">same prompt and skill</a>. Copy the three files from <code>prompts/go/</code> plus <code>api.h</code>, <code>board.h</code>, <code>main.cc</code>, <code>fit.cc</code> and <code>Makefile</code> from <code>go/</code>. Each author can inspect and train on its own self-play games only.</p>
+<p>Run the evaluator separately with all three opponents installed as described below. For example, score the first 6.3 player at round 0. Supply the current player and optional state for rounds 1 through 300. Return only the three win rates printed by each command. Run <code>final</code> once the author has selected a version.</p>
+<pre><code class="language-sh">python3 go/feedback.py 6.3 0 candidate/player
+python3 go/feedback.py 6.3 1 candidate/player --policy candidate/state.bin
+python3 go/feedback.py 6.3 final selected/player --policy selected/state.bin
+</code></pre>
+<p>Each opponent plays 16 paired seeds per round, one game per color, for 32 games. Final evaluation uses 256 separate pairs for 512 games. The script reports rates only. The operator is responsible for isolating the workspaces and permissions.</p>
+</details>
+<p>Use C++17, Make and Python 3.12. Build the players, ask the selected 6.3 player for a GTP move and generate a self-play game. The short self-play example caps search at 64 visits for a quick test.</p>
+<pre><code class="language-sh">make -C go -j4
+printf 'genmove B\nstats\nquit\n' | go/6.3/selected/player --policy go/6.3/selected/policy.bin --seed 789692860 --visits 3072
+go/6.3/selected/player --policy go/6.3/selected/policy.bin --selfplay 1 --seed 17 --visits 64 &gt; game.txt
+</code></pre>
+<p><code>start/</code> is the initial player and <code>selected/</code> is the chosen player. The 6.2 selection is iteration 127. The 6.3 selection is the version at iteration 300, first seen at 227. The held-out row labeled 300 marks the end of selection. Each <code>lineage.csv</code> identifies code and weights by SHA-256. The source revisions are in <code>revisions.tar.xz</code>. Ready-to-play configurations cover the initial and selected players.</p>
+<h4 id="en-appendix-matches"><a aria-label="Play against the external engines" class="section-link" href="#en-appendix-matches">#</a>Play against the external engines</h4>
+<div aria-label="Game records" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Game records</th>
+<th scope="col" style="text-align: left;">Initial</th>
+<th scope="col" style="text-align: left;">Selected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6.2 Astra</td>
+<td style="text-align: left;"><a download="" href="go/6.2/cold.csv.gz">1,536 games</a></td>
+<td style="text-align: left;"><a download="" href="go/6.2/endpoint.csv.gz">1,536 games</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra</td>
+<td style="text-align: left;"><a download="" href="go/6.3/cold.csv.gz">1,536 games</a></td>
+<td style="text-align: left;"><a download="" href="go/6.3/endpoint.csv.gz">1,536 games</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each development round used 32 games against each opponent. The coding agent received only the three win rates. On the win-rate chart, faint lines show individual rounds. The heavier lines average up to ten recent rounds, with the initial player plotted separately. Diamonds show 512 new games. <a download="" href="results/go-direct.csv">6.3 Astra playing directly</a> won 6/32 against Pachi, 6/32 against GNU Go and 0/32 against KataGo. Only aggregate counts are available for direct play.</p>
+<p>Install the desired engine on PATH. Use <a href="https://pachi.or.cz/">Pachi</a> 12.90 without DCNN and with its data files, <a href="https://www.gnu.org/software/gnugo/">GNU Go</a> 3.8, or <a href="https://github.com/lightvector/KataGo">KataGo</a> 1.18.1 with <a href="https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-b6c96-s65341184-d9428755.txt.gz">S65M</a> and <code>go/kata.cfg</code>. Reference hashes are in <code>go/opponents.sha256</code>. Each pair swaps colors.</p>
+<pre><code class="language-sh">python3 go/match.py 6.3 selected pachi
+python3 go/match.py 6.2 start gnu
+python3 go/match.py 6.3 selected kata --network kata1-b6c96-s65341184-d9428755.txt.gz
+python3 go/match.py 6.3 selected pachi --pairs 256 &gt; matches.jsonl
+</code></pre>
+<p>The board is 19×19 with 7.5 komi, area scoring, positional superko and no suicide. Two consecutive passes end a game, with a limit of 1,536 plies. Each player has at most 3,072 visits per move against Pachi 500, GNU Go level 10 or KataGo at one visit. Each matchup uses 256 seeds, once per color. Unfinished games and disagreements about the winner stay in the denominator and count as zero wins. Engine builds and floating-point differences can change fresh games.</p>
+<h4 id="en-appendix-elo"><a aria-label="Estimating Elo" class="section-link" href="#en-appendix-elo">#</a>Estimating Elo</h4>
+<p><a download="" href="results/go-elo.csv">Curve data and test results</a> · <a download="" href="go/leela.csv.gz">Leela Zero calibration and test games</a> · <a href="go/elo.py">Rating script</a></p>
+<p>I used two Leela Zero 0.17 networks from Go AI Ratings as references, <a href="https://github.com/breakwa11/GoAIRatings/blob/5ad7e97cb08229633224742afc3f953e1756ff8f/cross/LZ17%20043%200.1k.md">#43</a> (1,418) and <a href="https://github.com/breakwa11/GoAIRatings/blob/5ad7e97cb08229633224742afc3f953e1756ff8f/cross/LZ17%20057%200.1k.md">#57</a> (1,837). Pachi and GNU Go played 256 games each against each reference, and KataGo played 64 against each. Their estimated ratings were 1,216 for Pachi 500, 1,163 for GNU Go 10 and 1,612 for KataGo S65M. The GNU Go calibration also required capturing dead stones and disabled resignation, but omitted the final test’s <code>--play-out-aftermath</code>. All 14 unfinished games stayed in the denominator.</p>
+<p>A player rated R is expected to win a fraction <code>1 / (1 + 10^((A − R) / 400))</code> against an opponent rated A. For multiple opponents, find the R that makes the average of those probabilities match the observed win rate. These are performance ratings against a particular set of opponents. Changing the opponents can change the estimate.</p>
+<p>Each point pools wins and games over the last ten iterations, using fewer at the start and keeping iteration 0 separate. A sweep in either direction has no finite estimate and leaves a gap. The separate final test uses 1,536 games across the three opponents. Direct play by 6.3 Astra uses just 96.</p>
+<pre><code class="language-sh">mkdir -p runs
+python3 go/elo.py &gt; runs/go-elo.csv
+diff -u results/go-elo.csv runs/go-elo.csv
+</code></pre>
+<p>After selection, each program played 64 games against each Leela Zero network. The last column uses only those 128 games.</p>
+<div aria-label="Selected player" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Selected player</th>
+<th scope="col" style="text-align: right;">Leela Zero #43</th>
+<th scope="col" style="text-align: right;">Leela Zero #57</th>
+<th scope="col" style="text-align: right;">Combined Elo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6.3 Astra</td>
+<td style="text-align: right;">21/64</td>
+<td style="text-align: right;">10/64</td>
+<td style="text-align: right;">1,364</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.2 Astra</td>
+<td style="text-align: right;">2/64</td>
+<td style="text-align: right;">3/64</td>
+<td style="text-align: right;">972</td>
+</tr>
+</tbody>
+</table></div>
+<p>Install <code>leelaz</code> from <a href="https://github.com/leela-zero/leela-zero/releases/tag/v0.17">Leela Zero 0.17</a> and save the weights as <a href="https://zero.sjeng.org/networks/7fcf3c160712c9b83837688171d623a269b0485702a04d821afb5ed31ac09a98.gz">L43.gz</a> and <a href="https://zero.sjeng.org/networks/c83e1b6e0ffbf8e684f2d8f6261853f14c553b29ee0e70ff6c34e87d28009c43.gz">L57.gz</a>. Use 100 playouts per move, one CPU thread and default resignation for Leela Zero. The programs share the same seeds and switch colors. Substitute <code>6.2</code> for <code>6.3</code> to test the other program.</p>
+<pre><code class="language-sh">python3 go/match.py 6.3 selected lz43 --network L43.gz --pairs 32
+python3 go/match.py 6.3 selected lz57 --network L57.gz --pairs 32
+</code></pre>
+<h4 id="en-appendix-refit"><a aria-label="Repeat the last fitted update" class="section-link" href="#en-appendix-refit">#</a>Repeat the last fitted update</h4>
+<p>Install xz and compile the Go code first. These commands refit from 4,290 and 13,312 self-play games respectively and compare the output bytes with the selected weights. Use a 64-bit little-endian system, preferably Linux x86-64 and GCC.</p>
+<pre><code class="language-sh">bash go/refit.sh 6.3 policy63.bin
+bash go/refit.sh 6.2 policy62.bin
+</code></pre>
+<p>Each refit starts from the weights immediately before that update. It does not repeat the coding and selection decisions across all 300 rounds. To check the win rates alone, run <code>python3 go/replay.py</code>.</p>
+<h3 id="en-appendix-cifar100"><a aria-label="A.7 CIFAR-100" class="section-link" href="#en-appendix-cifar100">#</a>A.7 CIFAR-100</h3>
+<p>Validation holds out the last 50 training images per class. For the official test, each classifier fits on all 50,000 training images and scores 10,000 test images. I used the validation split for tuning. The earlier <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100#a-760-byte-training-recipe">KRR experiment</a> used the same test set.</p>
+<p>Byte counts in the <a href="#en-cifar100">table</a> include all files used for inference, excluding the OS and runtime. The 79.93 MB version stores the training images. With 45,000 training images it takes 71.92 MB. It computes pairwise image similarities at runtime and used 41.2 GiB of RAM at peak on the full test.</p>
+<p>Run <code>cifar100/no-imports/run check</code> from the repository root to recount every HL score and byte total from the records. To rerun the 1.62 MB row, I used Linux with Intel AMX, GCC 13.3 and binutils 2.42. Unpack the <a href="https://www.cs.toronto.edu/~kriz/cifar.html">CIFAR-100 Python archive</a> and run the following from the repository root.</p>
+<pre><code class="language-sh">run=$PWD/cifar100/no-imports/run
+cd "$(mktemp -d)"
+"$run" data test /path/to/cifar-100-python
+"$run" check rules
+</code></pre>
+<p>Expect 1,624,148 bytes and 7,207 correct predictions. Add <code>--fit</code> to train from scratch.</p>
+<p><a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100/no-imports">Source, requirements and other versions</a> · <a download="" href="cifar100/no-imports/results/predictions.csv.gz">Per-image predictions</a> · <a href="cifar100/no-imports/results/payloads.tsv">File sizes and checksums</a></p>
+<p>The neural network sizes in the chart estimate FP32 weights alone, using the parameter counts for the 100-class versions of <a href="https://github.com/HobbitLong/RepDistiller/blob/master/models/resnet.py">ResNet-20</a>, <a href="https://arxiv.org/pdf/1603.05027#page=14">ResNet-164</a>, <a href="https://github.com/szagoruyko/wide-residual-networks/blob/master/models/wide-resnet.lua">Wide ResNet</a> and the <a href="https://github.com/google-research/sam/tree/main/sam_jax/models">SAM models</a>. The two Wide ResNets differ slightly in size because the original uses 1×1 projections on shortcuts that change width and the SAM implementation uses zero padding.</p>
+<nav aria-label="Continue reading" class="adjacent">
+<a href="https://trinkle23897.github.io/learning-beyond-gradients/#en" rel="prev"><small>← Previous post</small> Learning Beyond Gradients</a>
+</nav>
+<h2 id="en-comments"><a aria-label="Comments" class="section-link" href="#en-comments">#</a>Comments</h2>
+<div class="comments" lang="en"><div role="status"><noscript>Enable JavaScript to view comments.</noscript></div></div>
+  </div>
+</article>
+
+<article class="lang-pane zh" id="article-zh" lang="zh-CN">
+  <header class="post-head">
+    <h1>Beating Neural Nets with Code</h1>
+    <button class="switch-language">
+      
+      <span class="zh" lang="en">English</span><span class="en" lang="zh-CN">中文</span>
+    </button>
+    <div class="meta">
+      <time datetime="2026-12-24">2026.12.24</time>
+      <a href="https://trinkle23897.github.io/tag/ai/" rel="tag">AI</a>
+      <span>约 26 分钟</span>
+      <span class="views" hidden><span data-count="page_pv" data-unit="次阅读"></span></span>
+    </div>
+  </header>
+  <nav class="toc" aria-labelledby="contents-zh">
+    <div class="toc-heading">
+      <h2 id="contents-zh">文章目录</h2>
+      <a class="skip-toc" href="#zh-body">跳到正文 ↓</a>
+      <a class="switch-language" href="#en" lang="en">English</a>
+    </div>
+    <ul>
+<li class="toc-level-2"><a href="#zh-hl">Heuristic Learning</a></li>
+<li class="toc-level-2"><a href="#zh-why-nn">Why Not Just Write Code?</a></li>
+<li class="toc-level-2"><a href="#zh-evidence">Some Evidence</a></li>
+<li class="toc-level-3"><a href="#zh-control">Beating Deep RL on Atari and MuJoCo</a></li>
+<li class="toc-level-3"><a href="#zh-imagenet">Beating AlexNet Without a Neural Net</a></li>
+<li class="toc-level-4"><a href="#zh-imagenet-policy">6.3 写的 ImageNet policy 长啥样？</a></li>
+<li class="toc-level-4"><a href="#zh-overfit">Does It Work Beyond ImageNet?</a></li>
+<li class="toc-level-3"><a href="#zh-go">Beating the Teacher at Go in 2,000 Lines</a></li>
+<li class="toc-level-2"><a href="#zh-thoughts">Some Thoughts</a></li>
+<li class="toc-level-3"><a href="#zh-agi">Heuristic AGI</a></li>
+<li class="toc-level-3"><a href="#zh-llms">Beyond Model, Neural Network and LLM</a></li>
+<li class="toc-level-3"><a href="#zh-robotics">Robotics</a></li>
+<li class="toc-level-3"><a href="#zh-rsi">当前的 RSI 路线是正确的吗？</a></li>
+<li class="toc-level-2"><a href="#zh-disclaimer">免责声明</a></li>
+<li class="toc-level-2"><a href="#zh-acknowledgments">致谢</a></li>
+<li class="toc-level-2"><a href="#zh-citation">引用</a></li>
+<li class="toc-level-2"><a href="#zh-appendix">附录：实验复现</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-prompts">A.1 Prompt 和 skill</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-download">A.2 获取代码和权重</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-verify">A.3 在笔记本上核对分数</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-control">A.4 Atari 和 MuJoCo</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-imagenet">A.5 ImageNet</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-go">A.6 十九路围棋</a></li>
+<li class="toc-level-3"><a href="#zh-appendix-cifar100">A.7 CIFAR-100</a></li>
+<li class="toc-level-2"><a href="#zh-comments">评论</a></li>
+    </ul>
+  </nav>
+  <div class="prose" id="zh-body">
+
+
+<p>Code 是人工智能最早的形式，而人工智能也终将回归到 code。</p>
+<p></p>
+<p>半年前，我在 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh">Learning Beyond Gradients</a>（LBG）里专门<a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-section-6">提过 ImageNet</a>。</p>
+<blockquote>
+<p>在我目前认知范围内，我想不出有个 agent 能搓出一个纯 Python code、不用神经网络去解决 ImageNet。</p>
+</blockquote>
+<p>半年后，6.3 Astra 写出来了。</p>
+<p>ImageNet Top-1 66.0%，超过了 AlexNet 的 56.5%，离 ResNet-18 的 69.8% 还差不到 4 个百分点。这个分类器从头到尾都没用神经网络（NN），也没用梯度下降。</p>
+<p>这让我开始怀疑，半年前我测到的究竟是 Heuristic Learning 的上限，还是当时 coding agent 的上限？更进一步，神经网络真的是构成通用人工智能（AGI）的必要条件吗？</p>
+<p>我觉得神经网络可能只是实现通用人工智能的一个中间态。假如我们有了第一代 NN AGI，那么我们完全可以让它通过 Heuristic Learning，手搓一个不依赖任何神经网络的 Heuristic AGI 出来。</p>
+<p>听起来有点天方夜谭。虽然今天还不能用这么做，但是现在其实已经可以用 6.3 Astra 手搓一个 ImageNet 分类器，不用任何神经网络和梯度下降就可以暴打 AlexNet。</p>
+<p>以下实验代码均由 6.2 Astra 和 6.3 Astra 生成，均用 max 档，意味着大家现在就可以复现。</p>
+<h2 id="zh-hl"><a aria-label="Heuristic Learning" class="section-link" href="#zh-hl">#</a>Heuristic Learning</h2>
+<p>比如让你写个程序玩<a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-breakout">打砖块游戏</a>，你会怎么写？</p>
+
+<p>一个简单的策略是先让挡板追着球跑。然后玩两把发现不对：球都撞墙弹回来了，为啥还追它？不如算算它会落在哪儿，提前过去等着。于是改了几行代码，又玩了两把。</p>
+<p>接球的办法就是 policy，整个过程就叫 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh">Heuristic Learning</a>（HL）。用梯度下降训练一个 policy，每一步更新的是神经网络的权重。用 HL 训练一个 policy，一次更新是由任何形式的智能提供反馈，直接修改 policy 本身的代码。</p>
+<h2 id="zh-why-nn"><a aria-label="Why Not Just Write Code?" class="section-link" href="#zh-why-nn">#</a>Why Not Just Write Code?</h2>
+<p><a href="https://www.vals.ai/research/hand-built-language-model">Vals AI</a> 让 coding agent 写代码生成一个 NN 来解决问题。我看完的第一反应是，为啥不直接写代码解决问题，而是还要绕一层不必要的 NN？为什么几乎当前所有 AI researchers 都会下意识地有这种思维惯性，认为有些任务只能用 NN 解决？</p>
+<p>我觉得 NN 可能是人类智力稀缺条件下的一个 workaround。</p>
+<p>让一个人判断一张照片里有没有猫，可能只需要一秒钟。让他写一个能认猫的程序，可能够他研究一辈子。</p>
+<p>神经网络提供了一种非常经济地使用人类智力的方式。我们只需要收集大量这样的判断，写一些比较粗粒度的代码，定义好网络结构，剩下的事情就可以交给梯度下降了。整个过程是以最小化人类操作数为目的，达成拟合目标。</p>
+<p>但假如我们生活在一个拥有无限人类智力的平行宇宙呢？我既可以找 100 万个人，每人花一秒钟，帮我标注 100 万张图片；也可以让这 100 万个人每人花一辈子，从不同的角度研究怎么把这个程序写出来。前者是 NN 的路径，后者是 HL 的路径。</p>
+<p>虽然现在还没有 100 万个 research scientist 可以用，但是多开几个 Codex 会话倒是挺容易的，并且随着时间的推移，Codex提供的智能水平会不断指数上升，也就意味着 HL 的成本会指数下降，直到有一天 HL 可以彻底替代 NN 写出来一个 Heuristic AGI。</p>
+<h2 id="zh-evidence"><a aria-label="Some Evidence" class="section-link" href="#zh-evidence">#</a>Some Evidence</h2>
+<p>半年前我在 LBG 里专门举了两个例子来说明 Heuristic Learning 的局限性：一个是 Montezuma’s Revenge，折腾了半天，最高打了 400 分；另一个是 ImageNet，我连怎么下手都没想出来。半年过去了，我决定都再试一次。</p>
+<h3 id="zh-control"><a aria-label="Beating Deep RL on Atari and MuJoCo" class="section-link" href="#zh-control">#</a>Beating Deep RL on Atari and MuJoCo</h3>
+<p>用 <a href="https://arxiv.org/abs/1312.5602">DQN</a> 玩 Atari 游戏是一项划时代的工作。</p>
+<p>之前我用 GPT-5.4 做这些任务，还得一个个费劲地啃。这次我直接让 6.3 Astra 把 <a href="https://github.com/sail-sg/envpool/releases/tag/v1.4.0">EnvPool 1.4.0</a> 里的 <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/heuristic.py">104 款 Atari 游戏</a>和 <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py">11 个 MuJoCo 任务</a>都平推了一遍。</p>
+<p>我在 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-montezuma">LBG</a> 里专门拿 Montezuma’s Revenge 来讲 heuristic 的局限。当时最高打了 400 分，这次平均打了 389,348 分。只看两次都测过的 <a download="" href="results/atari57.csv">57 款 Atari 游戏</a>，拿今天的平均分去打半年前的最高分，53 胜 2 平 2 负。</p>
+<details>
+<summary>Atari 实验结果</summary>
+<div aria-label="Atari" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">Atari</th>
+<th scope="col" style="text-align: right;"><a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-atari57">LBG 批量最高分</a></th>
+<th scope="col" style="text-align: right;">NN 均分 · <a href="https://proceedings.mlr.press/v119/badia20a.html">Agent57</a></th>
+<th scope="col" style="text-align: right;"><a href="https://github.com/sail-sg/envpool/pull/462#user-content-sota-scores">HL 均分（6.3 Astra）</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Beam Rider</td>
+<td style="text-align: right;">4,834</td>
+<td style="text-align: right;"><strong>300,509.80</strong></td>
+<td style="text-align: right;">122,030</td>
+</tr>
+<tr>
+<td style="text-align: left;">Breakout</td>
+<td style="text-align: right;">435</td>
+<td style="text-align: right;">790.40</td>
+<td style="text-align: right;"><strong>864</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Enduro</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">2,367.71</td>
+<td style="text-align: right;"><strong>2,372</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Pong</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">20.67</td>
+<td style="text-align: right;"><strong>21</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Q*bert</td>
+<td style="text-align: right;">29,525</td>
+<td style="text-align: right;"><strong>580,328.14</strong></td>
+<td style="text-align: right;">146,528</td>
+</tr>
+<tr>
+<td style="text-align: left;">Seaquest</td>
+<td style="text-align: right;">760</td>
+<td style="text-align: right;"><strong>999,997.63</strong></td>
+<td style="text-align: right;">632,103</td>
+</tr>
+<tr>
+<td style="text-align: left;">Space Invaders</td>
+<td style="text-align: right;">2,270</td>
+<td style="text-align: right;">48,680.86</td>
+<td style="text-align: right;"><strong>70,345</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Montezuma’s Revenge</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">9,352.01</td>
+<td style="text-align: right;"><strong>389,348</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>前 7 款是 <a href="https://arxiv.org/pdf/1312.5602#page=6">2013 年那篇 DQN 论文</a>选的。最后一款是我加的。拿全部 57 款的均分和 Agent57 比，19 胜 1 平 37 负。</p>
+<p><em>LBG 取批量实验最高分，不含单独调试打砖块的成绩。Agent57 取自<a href="https://proceedings.mlr.press/v119/badia20a/badia20a-supp.pdf#page=16">论文附录</a>。HL 用灰度图，每 4 帧做一次决策，关闭 sticky actions，每局最多 108,000 帧，取 <a download="" href="results/atari-openings.csv">31 种开局</a>的均分。三组实验的开局和预处理有差异。</em></p>
+<p>同样是这 31 种开局，如果让 policy <a href="https://github.com/sail-sg/envpool/pull/462#user-content-raw-scores">看原始 RGB 画面，每帧做一次决策</a>，Montezuma’s Revenge 的均分能到 413,929。</p>
+</details>
+<p>到了 MuJoCo，我让 <a download="" href="results/mujoco11.csv">Minari 的 NN</a> 和 heuristic 从<a download="" href="results/mujoco-episodes.csv">相同的 256 个起点</a>各跑一遍。按平均回报算，11 个任务里，heuristic 7 胜 1 平 3 负。</p>
+<details>
+<summary>MuJoCo 实验结果</summary>
+<div aria-label="MuJoCo v5" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">MuJoCo v5</th>
+<th scope="col" style="text-align: right;"><a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-ant-halfcheetah">LBG 均分</a></th>
+<th scope="col" style="text-align: right;">NN 均分</th>
+<th scope="col" style="text-align: right;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/README.md#gymnasium-mujoco">HL 均分（6.3 Astra）</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L520">Ant</a></td>
+<td style="text-align: right;">6,006</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 5,829</td>
+<td style="text-align: right;"><strong>6,573</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L683">HalfCheetah</a></td>
+<td style="text-align: right;">11,837</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v119/kuznetsov20a.html">TQC</a> <strong>17,634</strong></td>
+<td style="text-align: right;">14,720</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L465">Hopper</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> <strong>4,108</strong></td>
+<td style="text-align: right;">3,794</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L39">Humanoid</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v119/kuznetsov20a.html">TQC</a> <strong>10,370</strong></td>
+<td style="text-align: right;">9,717</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L332">HumanoidStandup</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 391,702</td>
+<td style="text-align: right;"><strong>393,579</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L143">InvertedDoublePendulum</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 9,355.980</td>
+<td style="text-align: right;"><strong>9,359.875</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L131">InvertedPendulum</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 1,000</td>
+<td style="text-align: right;">1,000</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L224">Pusher</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> −24.847</td>
+<td style="text-align: right;"><strong>−24.747</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L158">Reacher</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> −3.297</td>
+<td style="text-align: right;"><strong>−3.290</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L193">Swimmer</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 316.08</td>
+<td style="text-align: right;"><strong>378.99</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L807">Walker2d</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><a href="https://proceedings.mlr.press/v80/haarnoja18b.html">SAC</a> 6,956</td>
+<td style="text-align: right;"><strong>7,406</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>LBG 只报过 Ant 和 HalfCheetah，都是带在线规划的 5 局均分。HalfCheetah 当时是 11,837 分。这次拿掉额外的模拟器，只看姿态和速度，回到 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-halfcheetah-staged-tree-mpc">LBG 的 5 个起点</a>上<a download="" href="results/halfcheetah.csv">单独复测</a>，均分 <strong>14,921</strong>。表里的 14,720 是 256 局的均分。</p>
+</details>
+<p>每个任务都有自己的 policy，调用起来都是同一行。</p>
+<pre><code class="language-python">action = policy(obs, step)
+</code></pre>
+<p>policy 只看公开的观测和当前步数，可以自己记历史。它读不到 <code>env</code> 的内部状态，不调用 NN，运行时连一个 token 都不用。</p>
+<p>不过，Montezuma’s Revenge 我半年前好歹还打了 400 分。ImageNet 我当时连怎么下手都想不出来。</p>
+<h3 id="zh-imagenet"><a aria-label="Beating AlexNet Without a Neural Net" class="section-link" href="#zh-imagenet">#</a>Beating AlexNet Without a Neural Net</h3>
+<p>这次我给 6.2 Astra 和 6.3 Astra 各开了个新会话，让它们从零做 <a href="https://arxiv.org/abs/1409.0575">ImageNet-1K</a> 分类，Top-1 越高越好。交出来的程序从训练到推理都不能用 NN、预训练特征或梯度下降。我没指定算法，结果它俩都选了 <a href="https://link.springer.com/article/10.1007/s11263-013-0636-x">Fisher Vector</a> 来提特征，用 <a href="https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf">ridge regression</a> 来分类。</p>
+<p>这招放在 2012 年的 ImageNet 比赛里，能拿第几？我翻了下<a href="https://arxiv.org/pdf/1409.0575#page=18">比赛记录</a>。那年 ISI 用 Fisher Vector 提特征，用 <a href="https://www.jmlr.org/papers/v7/crammer06a.html">Passive-Aggressive 算法</a> 训练分类器，拿了第二。排在它前面的只有 <a href="https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html">AlexNet</a>。这俩神经网络居然想到一块儿去了，给当年的亚军换个分类器，再去打当年的冠军。</p>
+<p>我拿 6.3 早先写的代码做了两轮四选一。每轮开 4 个新会话，让它们各改一版，拿开发集里的 16,000 张图比 Top-1。第一轮谁赢，第二轮就都从它那版接着改。</p>
+<p>最后用完整训练集把第二轮胜出的那版重新训了一遍，在官方验证集上跑出了开头的 66.0%。我没有仔细调各种东西，相信 HL 的实力应该远不止于此。</p>
+<h4 id="zh-imagenet-policy"><a aria-label="6.3 写的 ImageNet policy 长啥样？" class="section-link" href="#zh-imagenet-policy">#</a>6.3 写的 ImageNet policy 长啥样？</h4>
+<p class="diagram"></p>
+<p>整个推理过程一共 237 行 Python。拿波斯猫举个例子。</p>
+<p>程序把照片缩放到 9 个尺寸，从像素算出颜色和边缘方向，再统计各个图块跟训练集里学到的 992 种常见图案的差异。这样一张照片就变成了 239,072 个数，也就是 Fisher Vector。</p>
+<p>把这些数加权求和，就有了波斯猫的分数。权重哪来的？训练集里波斯猫标 1，其他标 0。用 ridge regression 可以把 1,000 个类别的权重一起直接解出来，而不是用梯度下降。伪代码如下：</p>
+<pre><code class="language-python"># X 是训练图的特征，Y 是标签
+# D 是正则项，x 是新图的特征
+W = solve(X.T @ X + D, X.T @ Y)
+scores = x @ W
+</code></pre>
+<p>到这里就可以取 Top-5 了。但 6.3 还写了个挺有意思的 heuristic。</p>
+<p>假如波斯猫进了前 25，盖住它自己的分数，光看另外 512 个类别的分数，还能认出波斯猫吗？</p>
+<p>哪 512 个？拿训练集里所有波斯猫的照片，挑出除它自己以外平均分最高的 512 类。</p>
+<pre><code class="language-python"># S 是训练图在各个类别上的分数
+other = {}
+for c in range(1000):
+    mask = Y[:, c] == 1
+    avg = S[mask].mean(0)
+    avg[c] = -float("inf")
+    _, other[c] = avg.topk(512)
+</code></pre>
+<p>我把波斯猫这一行 dump 出来看了一眼，前四名居然是安哥拉兔、博美、京巴和仓鼠。第五名才是猫。</p>
+<p>那越像兔子，波斯猫应该加分还是扣分？</p>
+<p>打个比方。假如程序看到真波斯猫时，往往觉得既像兔子又像博美，认错时却只觉得像兔子，那下次两项一起高就给波斯猫加分，只有兔子高就扣分。</p>
+<p>实际程序把 512 个分数放在一起，算这次更像真波斯猫还是更像以前的误报。给前 25 名调完分，再从全部 1,000 类里取 Top-5。</p>
+<p>6.3 写的是怎么复查。至于认波斯猫得看它像不像兔子，这事是程序自己从 ImageNet 里学出来的。</p>
+<div aria-label="ImageNet-1K" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">ImageNet-1K</th>
+<th scope="col" style="text-align: right;">Top-1</th>
+<th scope="col" style="text-align: right;">Top-5</th>
+<th scope="col" style="text-align: right;">权重文件（MiB）</th>
+<th scope="col" style="text-align: right;">H200 单图 P95（ms）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html">AlexNet</a> · <a href="https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.alexnet.html">TorchVision</a></td>
+<td style="text-align: right;">56.5%</td>
+<td style="text-align: right;">79.1%</td>
+<td style="text-align: right;">233.09</td>
+<td style="text-align: right;">17.38</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL（6.2 Astra）</td>
+<td style="text-align: right;">59.3%</td>
+<td style="text-align: right;">79.5%</td>
+<td style="text-align: right;">62.28</td>
+<td style="text-align: right;">21.54</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL（6.3 Astra）</td>
+<td style="text-align: right;">66.0%</td>
+<td style="text-align: right;">83.9%</td>
+<td style="text-align: right;">62.18</td>
+<td style="text-align: right;">20.77</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/abs/1512.03385">ResNet-18</a> · <a href="https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html">TorchVision</a></td>
+<td style="text-align: right;">69.8%</td>
+<td style="text-align: right;">89.1%</td>
+<td style="text-align: right;">44.66</td>
+<td style="text-align: right;">20.98</td>
+</tr>
+</tbody>
+</table></div>
+<p>表里两版 HL policy 的 Top-1 和 Top-5 都超过了 AlexNet。</p>
+<h4 id="zh-overfit"><a aria-label="Does It Work Beyond ImageNet?" class="section-link" href="#zh-overfit">#</a>Does It Work Beyond ImageNet?</h4>
+<p>这套 Fisher + ridge 会不会只在 ImageNet 上 work？我拿 6.3 写的代码和卷积神经网络（CNN）比了 4 个 CV 任务。两边用同一批数据，都从零开始训。</p>
+<div aria-label="任务" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">任务</th>
+<th scope="col" style="text-align: left;">指标</th>
+<th scope="col" style="text-align: right;">Fisher + ridge</th>
+<th scope="col" style="text-align: right;">CNN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/zalandoresearch/fashion-mnist">Fashion-MNIST</a> · 服饰分类</td>
+<td style="text-align: left;">准确率 ↑</td>
+<td style="text-align: right;">93.61%</td>
+<td style="text-align: right;">94.77%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/brendenlake/omniglot">Omniglot</a> · 单样本识字（20 选 1）</td>
+<td style="text-align: left;">准确率 ↑</td>
+<td style="text-align: right;">90.00%</td>
+<td style="text-align: right;">93.25%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://mi.eng.cam.ac.uk/research/projects/VideoRec/CamVid/">CamVid</a> · 街景分割（未见视频）</td>
+<td style="text-align: left;">mIoU ↑</td>
+<td style="text-align: right;">45.1</td>
+<td style="text-align: right;">55.2</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html">NYU Depth V2</a> · 单目深度估计</td>
+<td style="text-align: left;">逐图 RMSE 均值（米）↓</td>
+<td style="text-align: right;">0.83</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+</tbody>
+</table></div>
+<p>半年前我在 LBG 里留了句「我想不出」，这次干脆留个可以被打脸的预测：</p>
+<p>把 6.3 Astra 换成下一代模型，照样从零开始。我猜最后留下的 policy 依然不用 NN、不用梯度下降，ImageNet-1K 的 Top-1 就能超过 TorchVision 版 ResNet-18 的 69.8%，并且在其他 CV 任务上能超过 CNN。</p>
+<h3 id="zh-go"><a aria-label="Beating the Teacher at Go in 2,000 Lines" class="section-link" href="#zh-go">#</a>Beating the Teacher at Go in 2,000 Lines</h3>
+<p><a href="https://www.nature.com/articles/nature16961">AlphaGo</a> 是一项划时代的工作。</p>
+<p>我让 6.3 Astra (max) 跟一个还算可以的围棋 AI <a href="https://pachi.or.cz/">Pachi 500</a> 下了 32 盘十九路围棋。每一手都把棋盘发给它，让它回一个坐标。6 胜 26 负，花了一共两天时间。</p>
+<p>那让它从零写个程序替自己下呢？更惨。第一版跟同一档 Pachi 下了 512 盘，只赢了 1 盘。</p>
+<p><a href="https://www.nature.com/articles/nature24270">AlphaGo Zero</a> 里，NN 负责两件事。policy 告诉蒙特卡洛树搜索（MCTS）优先算哪几手，value 估计当前局面有多大胜算。棋手在 MCTS 的指导下跟自己下棋，再拿每一步的搜索结果和最后的输赢训练 NN。</p>
+<p>如果把 MCTS 和 self-play 都留下，单把 NN 拿掉，换成 HL 呢？</p>
+<p>6.3 写的 Heuristic 棋手用棋形统计表和决策树给落点打分。想知道局面好不好，就快速模拟双方接下来怎么走，再数子估分。它把搜索时好不容易算出来的结论记下来，变成下次的条件反射。比如，碰到某种棋形，程序一开始总给某一手打低分，仔细一算却又总觉得这手棋值得下。程序就根据这些自弈记录调高它的分数。上次想了半天才找到的好棋，成了下次的第一反应。</p>
+<p>Heuristic 棋手只用自弈棋谱训练，全程不用 NN 和梯度下降，只改代码，每一轮自行决定如何晋级。每轮结束，我让 Heuristic 棋手和外部固定对手 Pachi 500 / GNU Go 10 / KataGo S65M 各下 32 盘。6.3 能拿到的外部反馈只有对这三个对手的胜率，这 96 盘棋的棋谱它一盘都看不到，它拿着这三个数回去看自弈棋谱、改代码。</p>
+<p>我给 6.2 Astra 也发了同一份 prompt，两边各跑 300 轮，蓝线和橙线分别是 6.3 和 6.2 写的棋手，紫红色虚线是 6.3 Astra 裸下。</p>
+<figure class="go-figure" data-metric="wins">
+<div class="go-chart" hidden="" lang="en">
+<div class="go-header">
+<b>19×19 Go <span>· Win rate</span></b>
+<div aria-label="Opponent" class="opponents" role="group"></div>
+</div>
+<div class="go-key">
+<span class="blue">6.3 Astra policy<b></b></span>
+<span class="orange">6.2 Astra policy<b></b></span>
+<span class="direct">6.3 Astra direct <b></b></span>
+</div>
+<div class="go-plot">
+<div aria-valuemax="300" aria-valuemin="0" aria-valuenow="100" class="inspect" role="slider" tabindex="0">
+<div class="go-axis go-y"></div>
+
+<div class="go-axis go-x"></div>
+<output hidden=""><div><b></b><span class="blue">6.3 Astra <strong></strong></span>
+<span class="orange">6.2 Astra <strong></strong></span></div><i class="blue"></i><i class="orange"></i></output>
+</div>
+</div>
+<div aria-live="polite" class="go-test">
+<b>Held-out test</b>
+<span class="blue">6.3 <strong></strong> <small></small></span>
+<span class="orange">6.2 <strong></strong> <small></small></span>
+</div>
+</div>
+<figcaption hidden="">浅色线是每轮 32 盘的胜率，粗线是最近 10 轮的均值。点对手名切换，点曲线看胜局数。</figcaption>
+</figure>
+<p>6.3 这边一共下了 36,000 盘自弈。选好版本，关掉 6.3，再跟 Pachi 下 512 盘。这次赢了 384 盘，胜率 75%。</p>
+<p>连 MCTS 算在内，棋手的代码一共约 2,000 行 C++。自弈学到的东西存在一份 34.9 MiB 的文件里，包括不同棋形下各个落点的分数、怎么应对上一手的统计，以及用来判断每块地最后归谁的决策树和统计表。</p>
+<p>换个对手呢？选好版本后，我把两边的首版和终版都拿去独立测试，跟三个对手各下 512 盘。表里是胜率（胜局数/总局数）。</p>
+<div aria-label="十九路棋手" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">十九路棋手</th>
+<th scope="col" style="text-align: right;">Pachi 500</th>
+<th scope="col" style="text-align: right;"><a href="https://www.gnu.org/software/gnugo/">GNU Go</a> 10</th>
+<th scope="col" style="text-align: right;"><a href="https://github.com/lightvector/KataGo">KataGo</a> S65M（1 visit）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6.2 Astra · 首版</td>
+<td style="text-align: right;">0%（0/512）</td>
+<td style="text-align: right;">0%（0/512）</td>
+<td style="text-align: right;">0%（0/512）</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.2 Astra · 终版</td>
+<td style="text-align: right;">15.6%（80/512）</td>
+<td style="text-align: right;">15.8%（81/512）</td>
+<td style="text-align: right;">0.6%（3/512）</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · 首版</td>
+<td style="text-align: right;">0.2%（1/512）</td>
+<td style="text-align: right;">0.6%（3/512）</td>
+<td style="text-align: right;">0.2%（1/512）</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · 终版</td>
+<td style="text-align: right;"><strong>75.0%</strong>（384/512）</td>
+<td style="text-align: right;"><strong>54.5%</strong>（279/512）</td>
+<td style="text-align: right;"><strong>12.5%</strong>（64/512）</td>
+</tr>
+</tbody>
+</table></div>
+<p>这大概是多少 Elo？我拿两档 <a href="https://github.com/leela-zero/leela-zero">Leela Zero</a> 给这三个对手<a href="#zh-appendix-elo">估了个分</a>，再用胜率倒推。按这三个对手的战绩算，6.3 Astra 裸下大概 920 分，它写的棋手大概 1,290 分。</p>
+<figure class="go-figure" data-metric="elo" id="zh-go-elo">
+<div class="go-chart" hidden="" lang="en">
+<div class="go-header">
+<b>19×19 Go <span>· Elo</span></b>
+<div aria-label="Opponent" class="opponents" role="group"></div>
+</div>
+
+<div class="go-plot">
+<div aria-valuemax="300" aria-valuemin="0" aria-valuenow="100" class="inspect" role="slider" tabindex="0">
+<div class="go-axis go-y"></div>
+
+<div class="go-axis go-x"></div>
+<output hidden=""><div><b></b><span class="blue">6.3 Astra <strong></strong></span>
+<span class="orange">6.2 Astra <strong></strong></span></div><i class="blue"></i><i class="orange"></i></output>
+</div>
+</div>
+<div class="go-key">
+<span class="blue">6.3 Astra policy<b></b></span>
+<span class="orange">6.2 Astra policy<b></b></span>
+<span class="direct">6.3 Astra direct <b></b></span>
+</div>
+</div>
+<figcaption hidden="">曲线按最近 10 轮估分，全负或全胜时留空。图例里的分数来自终版独立测试和 6.3 Astra 裸下的战绩。</figcaption>
+</figure>
+<p>我猜换成下一代模型，用 HL 从 0 开始训，应该用不了 300 轮就能把对这三个对手的胜率再往上提一大截，搞不好 Elo 能直接上 5000。</p>
+<h2 id="zh-thoughts"><a aria-label="Some Thoughts" class="section-link" href="#zh-thoughts">#</a>Some Thoughts</h2>
+<p>我重新翻了一下 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-section-6">LBG</a>，本文开头引用的那句话前面还有一句。</p>
+<blockquote>
+<p>它受制于代码的表达能力，比如复杂感知和长程泛化。</p>
+</blockquote>
+<p>仔细想想，我当时怎么拿一个 coding agent 写不出来的例子，去论证 code 的表达能力有问题呢？这半年 Python 的表达能力好像并没有什么变化。</p>
+<p>Atari 和 MuJoCo 的实验告诉我们，如果 env 足够简单，外部智能提供的反馈足够有效，我们甚至可以在一个小时内用代码迭代出一个拿满分的 policy。</p>
+<p>ImageNet 的实验告诉我们，随着外部智能水平的提升，原来觉得很难用 heuristic 解决的问题，也开始可以被解决了。</p>
+<p>围棋实验更有意思。同样是烧 6.3 Astra 的 token，让它自己去下棋，对 Pachi 的胜率只有 18.75%。让它去迭代一个下棋的 policy，迭代完了连 token 都不用烧了，胜率反而有 75%。</p>
+<p>那么 Heuristic Learning 的上限究竟在哪里？</p>
+<h3 id="zh-agi"><a aria-label="Heuristic AGI" class="section-link" href="#zh-agi">#</a>Heuristic AGI</h3>
+<p>回到前面那个平行宇宙。</p>
+<p>假如我真的有 100 万个 research scientist 可以用，我为啥只让他们研究怎么认猫？</p>
+<p>我能不能直接让他们研究怎么造 AGI？</p>
+<p>这个宇宙里的人可以投入任意多的智能，直接在程序构成的离散空间里搜索、验证、修改、组合各种解决问题的方法。</p>
+<p>我觉得在这样的一个平行宇宙里，他们很有可能真的会从 0 开始手搓一个巨大无比的专家系统，实现一个完全不依赖 NN 的 AGI。姑且把它叫做 Heuristic AGI。</p>
+<h3 id="zh-llms"><a aria-label="Beyond Model, Neural Network and LLM" class="section-link" href="#zh-llms">#</a>Beyond Model, Neural Network and LLM</h3>
+<p>首先一个问题，什么是 model？</p>
+<p>比如前面实验里，ImageNet 分类器有 62.2 MiB，Heuristic 棋手的 model size 是 34.9 MiB。假如我把里面某个权重和棋形对应的分数拿出来，直接 hardcode 到代码里面，那么这个 model 就变小了吗？假如我把所有的决策树都展开成 if-else 写到代码里呢？</p>
+<p>所以 code 也是 model。比如 CNN 里面，weight 是学出来的，有些 rule 在我手搓网络结构的时候就已经写进去了。这种 heuristic 大家一般管它叫 inductive bias。</p>
+<p>假如我知道怎么把所有的 rule 都写进 code 里面，那我就可以直接手搓一个 Heuristic AGI 了。</p>
+<p>反过来，假如我们把一个 AGI 理解为一个掌握了所有 rule 的程序，那么可以尝试用这个视角重新理解一下目前大家在做的事情：</p>
+<ul>
+<li>Pretraining 相当于从海量数据中抽取 rule，往 NN 里面塞，看看能塞进去多少。</li>
+<li>Architecture search 相当于给这些 rule 找一个合适的表示方式，让同一个规模的 NN 能容纳更多的 rule，并且更容易从数据里面提取这些 rule。</li>
+<li>Scaling law 里面，除了算力，还有什么在 scale？我猜是 NN 学会的 rule 的个数。把这个数画出来，放大了看应该是一级一级的台阶。只不过 rule 实在太多了，反映在 loss 上就像一条连续的曲线。</li>
+<li>RL 相当于在不断试错的过程中发现一些很有用的 rule，再把它们写进 policy 里面。</li>
+<li>Distillation 相当于把大模型学到的 rule 教给小模型。如果有些 rule 小模型的结构本身就表达不出来，那么这部分误差怎么训也消不掉。</li>
+</ul>
+<p>更进一步，prompt、skills 和模型权重也可以统一起来看：比如我想让 Codex 每次改完代码都跑一遍测试。这条 rule 可以写进 prompt，写进 skill，也可以用 RL 训进 weight 里，他们的执行效果应该是一样的。</p>
+<p>按这个思路推下去，RL as a Service 是个伪命题。一个成熟的 AGI 理论上应该有能力自己从 customized context 里面提取出解决问题所需要的 rule。如果我把同样的信息提供给它，它却一定要经过 RL finetune 才能学会怎么做，那么我会觉得这个 NN 的那套 rule 还没 train 到位，离 AGI 还有距离。</p>
+<p><span id="zh-how-small"></span>
+以及为什么 NN 还能被压缩？我猜是因为用当前的 NN 结构去表示一套 rule，本身就有大量的冗余。比如 <a href="https://arxiv.org/abs/1602.07360">SqueezeNet</a> 换了个 arch，用 AlexNet 1/50 的参数就达到了相近的准确率。最近 <a href="https://wenhaochai.com/blogs/swe-pretrain.html">Wenhao Chai</a> 甚至从 0 开始训了一个几十 M 参数的 model，就已经能解出一些 SWE-bench Verified 的题目了。换一个 arch，同样的一堆 rule 可能只需要原来几十分之一的参数就能表示。</p>
+<p>那假如连 NN 这个限制都去掉呢？假如我们可以从 0 开始手搓一个 code，用 HL 的方式以 test + 重构的方法，能最小化表示这些 rule set 的话，那么理论上我们可以得到智能的最小表示，也许可能非常小，和人脑功耗差不多。</p>
+<p><span id="zh-cifar100"></span>受 <a href="https://x.com/DmitryRybin1/status/2136751578006909082">Dmitry</a> 启发，我用 HL 写了个 <a href="https://www.cs.toronto.edu/~kriz/cifar.html">CIFAR-100</a> 分类器。没 import 任何东西，也没用 kernel ridge regression。连程序带学出来的 rule 一共才 <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100/no-imports#results-without-reference-photos">1.62 MB</a>，在测试集上居然跑到了 72.07%，比 <a href="https://arxiv.org/pdf/1910.10699#page=6">ResNet-20</a> 的 69.06% 还高。另一版把训练图片也存了下来，一共 <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100/no-imports#results-that-require-the-training-photos">79.93 MB</a>，跑到了 79.66%，只比 <a href="https://arxiv.org/pdf/1605.07146#page=10">2016 年的 Wide ResNet-28-10</a> 低 1.49 个百分点。</p>
+<p><a href="cifar100/no-imports/results/published.svg"></a></p>
+<details>
+<summary>CIFAR-100 实验结果</summary>
+<div aria-label="CIFAR-100" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;"><a href="#zh-appendix-cifar100">CIFAR-100</a></th>
+<th scope="col" style="text-align: right;">Val Top-1</th>
+<th scope="col" style="text-align: right;">Test Top-1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/python/triples.py">758 B</a></td>
+<td style="text-align: right;">12.30%</td>
+<td style="text-align: right;">11.90%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/wasm/predict.c">1,696 B</a></td>
+<td style="text-align: right;">21.88%</td>
+<td style="text-align: right;">21.85%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/python/patches.py">4,079 B</a></td>
+<td style="text-align: right;">31.36%</td>
+<td style="text-align: right;">31.99%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/python/cooccur.py">16,380 B</a></td>
+<td style="text-align: right;">42.24%</td>
+<td style="text-align: right;">43.47%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/pairs.s">21,192 B</a></td>
+<td style="text-align: right;">48.12%</td>
+<td style="text-align: right;">50.09%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/pairs.s">69,240 B</a></td>
+<td style="text-align: right;">54.44%</td>
+<td style="text-align: right;">56.96%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/1910.10699#page=6">ResNet-20</a></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">69.06%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/rules.c">1,624,148 B</a></td>
+<td style="text-align: right;">72.02%</td>
+<td style="text-align: right;">72.07%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/1603.05027#page=10">ResNet-164</a> · Pre-activation</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">75.67%</td>
+</tr>
+<tr>
+<td style="text-align: left;">HL · <a href="https://github.com/Trinkle23897/beating-neural-nets/blob/main/cifar100/no-imports/native/photos.c">79,925,292 B</a></td>
+<td style="text-align: right;">79.32%</td>
+<td style="text-align: right;">79.66%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/1605.07146#page=10">Wide ResNet-28-10</a> · Dropout</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">81.15%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/2010.01412#page=6">Wide ResNet-28-10</a> · AutoAugment + SAM</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">87.2%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://arxiv.org/pdf/2010.01412#page=6">PyramidNet + ShakeDrop</a> · AutoAugment + SAM</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">89.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>存训练图片那版，跑验证集用 71,921,900 字节，跑测试集用 79,925,292 字节。</p>
+</details>
+<h3 id="zh-robotics"><a aria-label="Robotics" class="section-link" href="#zh-robotics">#</a>Robotics</h3>
+<p>半年前我在 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-section-6">LBG</a> 里设想，机器人可以先用 hierarchical HL 积累经验，再定期把这些经验训回 NN 里。现在，假如我已经有一段代码可以很好地解决这个问题了，我为啥还要再训一个 NN 去拟合这段代码？机器人可以用 HL 动态生成代码策略来解决问题。如果下次遇到相同的问题，就复用之前的解法，相当于有了一个 cache，可以节约智能。</p>
+<p>前面 11 个 MuJoCo 任务，都可以用 HL 生成代码直接解决。我相信，随着前沿模型的智能水平提升，今天要花一个小时才能写出来的控制策略，以后可能只需要一分钟。再下一代，可能只需要一秒钟就能生成一个更好的控制策略。</p>
+<p>如果上述情况可以实现，那么遇到一个新的场景，比如一段台阶高低不一的楼梯，机器人可以在走过去的十秒钟里写好一个 policy，再在模拟器里试几遍。刚看见这段楼梯的时候还不会上，走到跟前就会了。下次遇到类似的楼梯，直接复用这个 policy 就行了。</p>
+<p>从这个角度来看，条件反射可能就是智能的 cache。</p>
+<h3 id="zh-rsi"><a aria-label="当前的 RSI 路线是正确的吗？" class="section-link" href="#zh-rsi">#</a>当前的 RSI 路线是正确的吗？</h3>
+<p>我理解的 <a href="https://www.sciencedirect.com/science/article/pii/S0065245808604180">recursive self-improvement（RSI）</a>，就是让 AI 自己发现更合适的结构和算法来改进自己。假如我们已经有了第一代 AGI，让它去做 research，研究怎么造第二代 AGI，那么第二代 AGI 还会是 NN 吗？</p>
+<p>我觉得用 NN 做 RSI 最大的问题是迭代一次实在是太慢了。发现一个问题，收集数据，做实验，验证想法，再把这个想法 scale up 到 frontier model 上面，完全无法以秒级别来迭代。有些想法甚至需要重新跑一遍 pretraining 才能验证。</p>
+<p>如果是一个 Heuristic AGI，理论上我可以直接去看解决这个问题的代码是怎么写的，哪里写得不对就改哪里，跑一下 regression test，可能几秒钟就完成了一次迭代。并且它还支持 continual learning，因为只需要修改特定的行为，其他无关行为可以使用 test 来确保依然保持不变，不会发生灾难性遗忘。</p>
+<p>假如能把 Heuristic AGI 的行为 formalize，我既能解释它为啥这么做，也能验证它有没有遵守我定的 rule，align 起来应该也容易不少。</p>
+<p>当然也有可能我们一直沿着 NN 这条路做下去。从一个很简单的 <a href="https://arxiv.org/abs/1706.03762">Transformer</a> 开始，不断做 architecture search，结构越来越复杂，从数据里提取 rule 的效率越来越高。说不定到最后，光是结构本身就包含了足够多的 rule，连训练都省了，随机初始化就能 work。这不也相当于手搓了一个巨大的 Heuristic AGI 吗？</p>
+<p></p>
+<p>前面在讨论 Heuristic AGI 的可行性的时候，我假设了一个拥有无限人类智力的平行宇宙。其实假如我们真的用 NN 训练出来了一个 AGI，那么我能同时让多少个 AGI 帮我做 research，基本上就取决于我有多少算力了。如果算力足够的话，这个平行宇宙好像就近似实现了。</p>
+<p>既然如此，那为啥不直接让第一代 NN AGI 帮我们手搓一个 Heuristic AGI 出来？如果这件事情可以 work 的话，那么接下来就可以直接用 code 迭代 code 了。</p>
+<p>用神经网络造 AGI 是今天的最优解，是因为我们手上还没有 AGI。</p>
+<h2 id="zh-disclaimer"><a aria-label="免责声明" class="section-link" href="#zh-disclaimer">#</a>免责声明</h2>
+<p>本文仅代表个人观点，不代表公司立场。文中讨论与任何公司具体项目、产品规划或内部工作无关。</p>
+<h2 id="zh-acknowledgments"><a aria-label="致谢" class="section-link" href="#zh-acknowledgments">#</a>致谢</h2>
+<p>感谢 <a href="https://github.com/wangsiping97">Siping Wang</a>，本文的很多灵感都来自我们平时的讨论。</p>
+<p>感谢 <a href="https://tairanhe.com/">Tairan He</a>、<a href="https://zhaochenyang20.github.io/Chayenne/">Chenyang Zhao</a>、<a href="https://www.linkedin.com/in/zhezheng-luo-707394231">Zhezheng Luo</a>、<a href="https://ljsthu.github.io/">Jiashuo Liu</a> 和 <a href="https://luchengthu.github.io/">Cheng Lu</a> 的反馈。</p>
+<h2 id="zh-citation"><a aria-label="引用" class="section-link" href="#zh-citation">#</a>引用</h2>
+<p>如果需要在 LaTeX 里引用这篇文章，可以用下面的 BibTeX。</p>
+<pre><code class="language-bibtex">@misc{weng2026beating_neural_networks_with_code,
+  title = {{Beating Neural Nets with Code}},
+  author = {Weng, Jiayi},
+  year = {2026},
+  month = dec,
+  howpublished = {\url{https://trinkle23897.github.io/beating-neural-nets/}},
+  note = {Blog post}
+}
+</code></pre>
+<h2 id="zh-appendix"><a aria-label="附录：实验复现" class="section-link" href="#zh-appendix" id="zh-reproduce">#</a>附录：实验复现</h2>
+<p>用一台普通笔记本就能核对 ImageNet 和 CIFAR-100 的分数，也能把围棋的 6,144 盘测试棋逐盘回放一遍。代码、权重和实验记录都在<a href="https://github.com/Trinkle23897/beating-neural-nets">仓库</a>里。</p>
+<p>只想看看数据，可以直接查 <a download="" href="results/atari57.csv">57 款 Atari</a>、<a download="" href="results/mujoco11.csv">11 项 MuJoCo</a>、<a download="" href="four-cv-tasks/scores.csv">四个视觉任务</a>、<a download="" href="cifar100/no-imports/results/predictions.csv.gz">CIFAR-100 逐图预测</a>和<a download="" href="results/go.csv">围棋逐轮胜率</a>。下面也有两版 ImageNet 的逐图预测和围棋的测试棋谱。</p>
+<h3 id="zh-appendix-prompts"><a aria-label="A.1 Prompt 和 skill" class="section-link" href="#zh-appendix-prompts">#</a>A.1 Prompt 和 skill</h3>
+<p>想让 Astra 重新写一遍程序，按下表给它文件。每个字母代表一次独立会话。6.3 Astra 从零写了第一版 ImageNet 分类器。第一轮四选一，Z 胜出。第二轮从 Z 接着改，胜出的 U 就是正文里 Top-1 达到 66.0% 的那版。</p>
+<div aria-label="实验" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">实验</th>
+<th scope="col" style="text-align: left;">Prompt</th>
+<th scope="col" style="text-align: left;">Skill</th>
+<th scope="col" style="text-align: left;">配套文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">ImageNet 6.2 Astra · 59.3%</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.2/prompt.txt">从零开始</a></td>
+<td style="text-align: left;">没用 skill</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.2/task.md">task.md</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">ImageNet 6.3 Astra · 起点</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/seed.md">从零开始</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/original/explore-policy/SKILL.md">原版</a></td>
+<td style="text-align: left;"><a href="https://raw.githubusercontent.com/Trinkle23897/learning-beyond-gradients/01505855120ba5fe801fc0f701b42b7c4594ff81/learning-beyond-gradient.md">LBG 全文</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · 第一轮</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/base.md">W、Z</a> / <a href="prompts/imagenet/6.3/extended.md">X、Y</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/original/explore-policy/SKILL.md">原版</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/round-1/task.md">task.md</a> · <a href="prompts/imagenet/6.3/lbg.md">LBG 节选</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · 第二轮</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/base.md">S、T</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/original/explore-policy/SKILL.md">原版</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/round-2/task.md">task.md</a> · <a href="prompts/imagenet/6.3/lbg.md">LBG 节选</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra · 第二轮</td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/revised.md">R、U</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/revised/explore-policy/SKILL.md">修订版</a></td>
+<td style="text-align: left;"><a href="prompts/imagenet/6.3/round-2/task.md">task.md</a> · <a href="prompts/imagenet/6.3/lbg.md">LBG 节选</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">十九路围棋 · 两版共用</td>
+<td style="text-align: left;"><a href="prompts/go/prompt.txt">从零开始</a></td>
+<td style="text-align: left;"><a href="prompts/go/skill.md">skill.md</a></td>
+<td style="text-align: left;"><a href="prompts/go/API.md">API.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>围棋的 prompt、所有 skill 和 LBG 阅读材料都保留原文。ImageNet 的长 prompt 和任务说明保留了方法、限制和交付要求，删去了机器配置和调度细节。围棋的 API 按仓库里的接口重写。具体步骤见 <a href="#zh-appendix-imagenet">ImageNet</a> 和<a href="#zh-appendix-go">围棋</a>。每次生成的程序可能不同。如果只想<a href="#zh-appendix-verify">核对分数</a>，不用重跑 HL。</p>
+<h3 id="zh-appendix-download"><a aria-label="A.2 获取代码和权重" class="section-link" href="#zh-appendix-download">#</a>A.2 获取代码和权重</h3>
+<p><a href="https://github.com/Trinkle23897/beating-neural-nets">仓库</a>用 <a href="https://git-lfs.com/">Git LFS</a> 管理权重、预测数组和自弈训练数据。先安装 Git 和 Git LFS，再执行下面的命令。私有仓库需要访问权限。</p>
+<pre><code class="language-sh">git lfs install
+git clone https://github.com/Trinkle23897/beating-neural-nets.git
+cd beating-neural-nets
+git lfs pull
+</code></pre>
+<p>如果只想核对分数，在 clone 命令前加 <code>GIT_LFS_SKIP_SMUDGE=1</code>，跳过最后一行即可。需要运行模型时再执行 <code>git lfs pull</code>。</p>
+<p>下面的命令都从仓库根目录执行，建议用 Linux、Bash 和 Python 3.12。各组实验单独建虚拟环境。数据集原图、游戏 ROM 和第三方对手需另备。</p>
+<h3 id="zh-appendix-verify"><a aria-label="A.3 在笔记本上核对分数" class="section-link" href="#zh-appendix-verify">#</a>A.3 在笔记本上核对分数</h3>
+<p>只用 Python 标准库。第二条命令会独立检查落子是否合法，重算终局得分。重新画图需要 NumPy 和 Matplotlib。</p>
+<pre><code class="language-sh">python3 verify.py
+python3 go/replay.py
+python3 -m pip install numpy matplotlib
+python3 figures/plot.py
+</code></pre>
+<p><code>verify.py</code> 从逐局成绩重算 <a download="" href="results/atari57.csv">57 款 Atari</a> 的均分，分别和 LBG、Agent57 比较，再从 <a download="" href="results/mujoco-episodes.csv">2,816 局记录</a>重算 <a download="" href="results/mujoco11.csv">11 项 MuJoCo</a> 的均分和胜平负。ImageNet 的准确率和延迟从逐图记录重算。之前的 CIFAR-100 KRR 实验会逐张重算准确率，核对源码长度和校验值。四项视觉任务在这里读取汇总结果，拉取 LFS 文件后可以从预测重新算。围棋核对 <a download="" href="results/go.csv">完整曲线</a>的每个点和表里每个分母。重画的三张图在 <code>runs/</code> 下。</p>
+<h3 id="zh-appendix-control"><a aria-label="A.4 Atari 和 MuJoCo" class="section-link" href="#zh-appendix-control">#</a>A.4 Atari 和 MuJoCo</h3>
+<p><a href="https://arxiv.org/abs/2206.10558">EnvPool</a> <a href="https://pypi.org/project/envpool/1.4.0/">1.4.0</a> 收录了本文的 <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/heuristic.py">104 个 Atari 策略</a>和 <a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py">11 个 MuJoCo 策略</a>。每个策略都能记历史，运行时只接收公开观测和步数。LBG 的实验用的是 <a href="https://github.com/Trinkle23897/learning-beyond-gradients/blob/720eee2ea26ab72183c0f3614bd97439c0879b75/README.md?plain=1#L88">EnvPool 1.1.1</a>。</p>
+<h4 id="zh-appendix-atari"><a aria-label="Atari" class="section-link" href="#zh-appendix-atari">#</a>Atari</h4>
+<pre><code class="language-sh">python3 -m pip install envpool==1.4.0 numpy==2.2.6 gymnasium==1.2.3 ale-py==0.11.2 opencv-python-headless==4.12.0.88
+python3 env/atari.py Breakout --noops 0
+python3 env/atari.py DoubleDunk
+python3 env/atari.py all57
+</code></pre>
+<p>脚本从 <code>envpool.atari.heuristic</code> 加载策略，Gymnasium 和 ALE 负责开局和计分。</p>
+<p>Breakout 零等待开局应得 864 分，Double Dunk 的 31 种开局均分约 23.4。正文的<a href="figures/breakout.mp4">打砖块录像</a>用的是<a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/_paddle.py#L169">同一个策略</a>，默认开局（种子 743563，先按一帧 FIRE），也拿了 864 分。</p>
+<p>表里每局先等 0 到 30 帧，不自动按 FIRE，关闭 sticky actions。每局最多 108,000 帧，含开局等待。策略每 4 帧根据 4 张 84 × 84 灰度图选一次离散动作。LBG 取批量实验最高分，Agent57 取<a href="https://proceedings.mlr.press/v119/badia20a/badia20a-supp.pdf#page=16">论文附录</a>。三个来源的开局和预处理有差别。</p>
+<p><a download="" href="results/atari57.csv">57 款游戏的对比表</a>取 <a href="https://github.com/sail-sg/envpool/pull/462#user-content-sota-scores">PR #462</a> 中 NOOP openings 一列的离散动作均分。脚本按等待帧数查找开局种子。104 款 NoFrameskip 和 8 款 Raw 各跑 31 局，<a download="" href="results/atari-openings.csv">共 3,472 局</a>。PR 里也能查到<a href="https://github.com/sail-sg/envpool/pull/462#issuecomment-8087040439">原始分数和种子</a>以及<a href="https://github.com/sail-sg/envpool/pull/462#user-content-score-versions">各游戏实测时的代码版本</a>。部分开局也用于调试，部分策略在开发时参考了<a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/atari_sources.md">游戏攻略或模拟器内部信息</a>。</p>
+<p>运行 <code>python3 env/atari.py MontezumaRevenge</code> 可复测<a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/atari/_pyramid.py#L34">灰度版</a>，均分 389,348。加上 <code>--raw</code>，每帧都看原始 RGB 画面并做决策，均分 413,929。另一次测试把<a href="https://github.com/sail-sg/envpool/pull/462#user-content-montezuma-at-the-papers-time-limit">上限改成 400,000 帧，开启 25% sticky actions</a>，灰度版均分只有 15,973。</p>
+<p>Centipede 用同一策略复测（NumPy 2.3.5），均分从 91,188 变成了 94,979。<a href="https://github.com/sail-sg/envpool/pull/462#user-content-across-machines">OpenBLAS 内核的差异</a>会影响它在同一帧画面里往左走还是往右走。表里统一用 PR 的实测值。</p>
+<p>Seaquest 零等待开局，Linux x86-64 上得了 615,070 分，macOS arm64 上得了 569,800 分。第 9,544 帧，潜艇边缘有个像素，缩放后的灰度值正好是 161.5。OpenCV 在 Linux 上算出来是 161，在 macOS 上是 162。<a href="https://github.com/sail-sg/envpool/pull/462#issuecomment-8088625760">只在这一帧改这一个像素</a>，就能在同一台 Linux 机器上跑出这两个分数。多拿 45,270 分的那局，策略反倒把敌艇认成了自己。</p>
+<h4 id="zh-appendix-mujoco"><a aria-label="MuJoCo" class="section-link" href="#zh-appendix-mujoco">#</a>MuJoCo</h4>
+<p><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/README.md#gymnasium-mujoco">11 项主表</a>用 Linux x86-64、Python 3.12 和 EnvPool 1.4.0 自带的 MuJoCo 3.11.0。每项都用 v5 默认设置，从种子 60,040,000 跑到 60,040,255，失败局也算。</p>
+<pre><code class="language-sh">python3 -m pip install envpool==1.4.0 numpy==2.2.6 gymnasium==1.2.3
+export NPY_DISABLE_CPU_FEATURES=AVX512F
+python3 env/mujoco_eval.py all11
+</code></pre>
+<div aria-label="策略源码" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">策略源码</th>
+<th scope="col" style="text-align: left;">单项复现命令</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L520">Ant-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Ant-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L683">HalfCheetah-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py HalfCheetah-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L465">Hopper-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Hopper-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L39">Humanoid-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Humanoid-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L332">HumanoidStandup-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py HumanoidStandup-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L143">InvertedDoublePendulum-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py InvertedDoublePendulum-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L131">InvertedPendulum-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py InvertedPendulum-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L224">Pusher-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Pusher-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L158">Reacher-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Reacher-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L193">Swimmer-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Swimmer-v5</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://github.com/sail-sg/envpool/blob/v1.4.0/envpool/mujoco/gym/heuristic.py#L807">Walker2d-v5</a></td>
+<td style="text-align: left;"><code>python3 env/mujoco_eval.py Walker2d-v5</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>在同一台机器上，Ant 默认跑出 6,546.49，关掉 NumPy 的 AVX-512 后是表里的 6,572.79。这时 11 项任务的 <a download="" href="results/mujoco-episodes.csv">2,816 局</a>都能逐局对上原始记录，包括回报、步数和结束状态。</p>
+<p>NN 一列沿用 <a href="https://github.com/sail-sg/envpool/pull/461">PR #461</a> 的结果。加 <code>--nn</code> 会下载表里指定版本的 <a download="" href="results/mujoco11.csv">Minari checkpoint</a>，用相同的起点和确定性动作复测。HumanoidStandup 的 NN 只看前 45 个观测量。</p>
+<pre><code class="language-sh">python3 -m pip install stable-baselines3 sb3-contrib huggingface-hub
+NPY_DISABLE_CPU_FEATURES=AVX512F python3 env/mujoco_eval.py all11 --nn
+</code></pre>
+<p>开发这些策略时参考过已有的步态，也用过<a href="https://github.com/sail-sg/envpool/blob/v1.4.0/examples/heuristic/README.md#gymnasium-mujoco">轨迹拟合、进化搜索和策略梯度</a>调参。HumanoidStandup 的部分起点也用来挑过策略。<a href="https://github.com/sail-sg/envpool/pull/461">另外 768 局</a>比的是新旧策略。Pusher 和 Reacher 领先 SAC 的幅度都在两个配对标准误以内。</p>
+<p>另有<a download="" href="results/halfcheetah.csv">五局 HalfCheetah 对照</a>，用 Gymnasium 跑 <a href="https://github.com/Trinkle23897/learning-beyond-gradients/blob/720eee2ea26ab72183c0f3614bd97439c0879b75/mujoco/halfcheetah/heuristic_halfcheetah_v5.py">LBG 的旧策略</a>和 <code>envpool.mujoco.gym.heuristic</code> 里的新版。种子 100 到 104，每局最多 1,000 步。</p>
+<pre><code class="language-sh">python3 -m pip install envpool==1.4.0 numpy==2.2.6 'gymnasium[mujoco]==1.2.3' mujoco==3.6.0
+python3 env/halfcheetah.py
+</code></pre>
+<p>新版在 macOS arm64 和 Linux x86-64 上的均分都是 14,921.29。旧版去掉规划后，原表记录的是 macOS 上的 4,785.30，Linux 上复测为 3,976.97。正文的 11,837 来自 <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh-halfcheetah-staged-tree-mpc">LBG 带在线规划的版本</a>。</p>
+<h3 id="zh-appendix-imagenet"><a aria-label="A.5 ImageNet" class="section-link" href="#zh-appendix-imagenet">#</a>A.5 ImageNet</h3>
+<details>
+<summary>想重新跑 HL，给 Astra 哪些文件？</summary>
+<p>每个会话用一个空目录。把<a href="#zh-appendix-prompts">表中</a>对应的 prompt 发给 Astra，配套文件放在根目录，skill 放在 <code>explore-policy/SKILL.md</code>。不要把整个仓库、别组的输出或验证集交给它。</p>
+<ul>
+<li>6.2 只给题目、<code>task.md</code> 和开发数据，可附上 <code>imagenet/6.2/training/dataio.py</code>。不提供 LBG 或探索 skill。</li>
+<li>6.3 的第一版读的是 <code>learning-beyond-gradient.md</code> 全文。那次单独划分了 1,265,167 张 fit 和 16,000 张 dev。后两轮沿用源码，换了数据划分，重新拟合起点。两轮都只读 <code>lbg.md</code> 节选。</li>
+<li>每轮开四个独立会话。第一轮给同一份起点源码 <code>seed/</code>，第二轮再给第一轮胜出的 <code>start/</code>。先按当轮 <code>task.md</code> 准备起点和开发集预测。四份程序都定稿后，按 dev 上 Top-1 命中数选，平手再看 Top-5，仍平手按字母顺序。选完才能加入另外 20,000 张训练图。</li>
+</ul>
+<p>以下命令给 6.2 或 6.3 后两轮准备开发数据。只给各自的会话提供对应的 <code>data/</code>。准备全量重训数据时去掉 <code>--development</code>，另选一个新目录。</p>
+<pre><code class="language-sh">python3 imagenet/prepare.py 6.2 train run62/data --development
+python3 imagenet/prepare.py 6.3 train run63/data --development
+</code></pre>
+<p>仓库里没有 6.3 第一版的数据划分、第一轮的部分辅助脚本和中间缓存。想直接从第二轮起点 Z 开始，用 <code>imagenet/6.3/training/</code> 下的 <code>start/</code>、<code>seed/</code> 和 <code>starter.npz</code>。在 <code>start/</code> 的可写副本里放入开发数据 <code>data/</code>，按第二轮 <code>task.md</code> 的顺序重建缓存。下面的重训命令可以直接使用入选程序。</p>
+</details>
+<p>逐图记录包括真值、前五个预测和单图耗时。下载 <a download="" href="imagenet/6.2/evaluation/valid.csv.gz">6.2 Astra</a>、<a download="" href="imagenet/6.3/evaluation/valid.csv.gz">6.3 Astra</a>、<a download="" href="imagenet/6.3/evaluation/classes.csv">类别对照表</a>或 <a download="" href="results/torchvision.csv.gz">TorchVision 的计时记录</a>。</p>
+<p>两版最终均使用 1,281,167 张训练图，种子 0。开发阶段用 1,245,167 张拟合，16,000 张选型，另外 20,000 张留到最后。6.3 从已有版本继续做了两轮四选一，再用全部训练图拟合。6.2 采用修复内存占用后的程序。程序目录里的 <code>choice/</code> 对应开发阶段，最终推理用 <code>model/</code>。</p>
+<h4 id="zh-appendix-inference"><a aria-label="推理和计时" class="section-link" href="#zh-appendix-inference">#</a>推理和计时</h4>
+<p>准备支持 CUDA 的 PyTorch、Triton、NumPy、Pillow。参考版本为 Python 3.12、CUDA 13、PyTorch 2.11、NumPy 2.3.5、Pillow 12。NN 对照另外需要匹配的 TorchVision。把一张照片放在 <code>photo.jpg</code>，或把官方验证图放在 <code>val/</code> 下，保留 JPEG 文件名和原始字节。</p>
+<pre><code class="language-sh">python3 imagenet/evaluate.py 6.3 photo.jpg
+python3 imagenet/evaluate.py 6.3 val --save predictions63.csv
+python3 imagenet/evaluate.py 6.2 val --save predictions62.csv
+python3 imagenet/evaluate.py alexnet val
+python3 imagenet/evaluate.py resnet18 val
+</code></pre>
+<p>类别编号从 0 开始，按 WNID 排序，映射见各自的 <code>evaluation/classes.csv</code>。另外还保留了 ImageNetV2 Matched Frequency 的结果，单独计分。正文只用官方验证集 50,000 张。6.3 的 Top-1 命中 32,997 张，Top-5 命中 41,948 张。</p>
+<p>权重按部署参数文件字节数除以 1,048,576 计算。P95 在 H200 上逐张测量，预热后从 CPU 已解码的 RGB 开始，到 CPU 拿到前五个类别为止，含预处理和同步。机器和软件版本会影响延迟。AlexNet 和 ResNet-18 的正文准确率来自 TorchVision V1，延迟来自实测。</p>
+<h4 id="zh-appendix-training"><a aria-label="从原图重新拟合" class="section-link" href="#zh-appendix-training">#</a>从原图重新拟合</h4>
+<p>将 <a href="https://www.image-net.org/challenges/LSVRC/2012/">ImageNet-1K</a> 训练集按 <code>train/n01440764/n01440764_10026.JPEG</code> 这样的结构解压。两条命令任选其一，输出目录必须尚不存在。脚本使用两张可见 CUDA 设备，需为分片和中间特征准备数百 GB 空间。</p>
+<pre><code class="language-sh">bash imagenet/refit.sh 6.3 train work63
+bash imagenet/refit.sh 6.2 train work62
+</code></pre>
+<p>打包器逐张校验 SHA-256，按原顺序每千张写一片。代码使用选定的视觉词典重新提取特征、拟合并量化分类器，不重复开发阶段的选型。训练细节见各版 <code>training/freeze.md</code>。新模型在 <code>work63/submission/</code> 或 <code>work62/submission/</code>。配合推理包，使用 <code>python3 imagenet/evaluate.py 6.3 val --weights work63/submission</code> 测试。部分缓存有逐字节校验，数值库或硬件差异可能导致校验失败。</p>
+<h4 id="zh-appendix-beyond-imagenet"><a aria-label="ImageNet 之外的四项视觉任务" class="section-link" href="#zh-appendix-beyond-imagenet">#</a>ImageNet 之外的四项视觉任务</h4>
+<p><a download="" href="four-cv-tasks/scores.csv">查看全部分数</a>。这里沿用 6.3 另一版从零实现的方法，各任务重新学习字典和分类器。核验只需 NumPy。</p>
+<pre><code class="language-sh">python3 -m pip install numpy
+python3 four-cv-tasks/verify.py
+</code></pre>
+<p>Fashion-MNIST 用 10,000 张测试图。Omniglot 测 20 轮，每轮 20 选 1，两种方法都可用训练字母表的标签。CamVid 取训练时没见过的 Seq05VD 视频，共 171 帧。NYU Depth V2 用 654 张测试图、填补深度和 Eigen 裁剪，先逐图算 RMSE 再取平均。</p>
+<p>重训时，按 <code>four-cv-tasks/sources.json</code> 的链接和校验值准备所需数据集的原始压缩文件，放进 <code>datasets/</code>。安装 PyTorch、NumPy 和 OpenCV。在没有旧训练输出的目录中，运行所需的行。密集预测的中间特征会占用数百 GB。仓库保留预测和训练代码，没有 CNN 检查点。</p>
+<pre><code class="language-sh">export TASK_DATA="$PWD/datasets"
+bash four-cv-tasks/train.sh fashion
+bash four-cv-tasks/train.sh omni
+bash four-cv-tasks/train.sh camvid
+bash four-cv-tasks/train.sh nyu
+</code></pre>
+<h3 id="zh-appendix-go"><a aria-label="A.6 十九路围棋" class="section-link" href="#zh-appendix-go">#</a>A.6 十九路围棋</h3>
+<details>
+<summary>想从零跑 300 轮，怎么只把三个胜率告诉 Astra？</summary>
+<p>给 6.2 Astra 和 6.3 Astra 各开一个独立会话，使用<a href="#zh-appendix-prompts">同一份 prompt 和 skill</a>。给它 <code>prompts/go/</code> 的三个文件和 <code>go/</code> 下的 <code>api.h</code>、<code>board.h</code>、<code>main.cc</code>、<code>fit.cc</code>、<code>Makefile</code>。自弈棋谱可以看，训练也只能用自己的自弈棋谱。</p>
+<p>评测在独立目录执行。先按下文装好三个对手。以 6.3 为例，首版测第 0 轮，随后每轮换上当前棋手和可选权重，把轮号递增到 300。只把命令输出的三个胜率发回去。选定版本后才能运行 <code>final</code>。</p>
+<pre><code class="language-sh">python3 go/feedback.py 6.3 0 candidate/player
+python3 go/feedback.py 6.3 1 candidate/player --policy candidate/state.bin
+python3 go/feedback.py 6.3 final selected/player --policy selected/state.bin
+</code></pre>
+<p>每轮每个对手 16 组种子，交换黑白，共 32 盘。终测另用 256 组，共 512 盘。脚本只汇总胜率，目录和权限隔离由评测方负责。</p>
+</details>
+<p>使用 C++17、Make 和 Python 3.12。先编译，给 6.3 入选版发一条 GTP 指令，再让它自弈一局。自弈示例把搜索上限降到了 64，方便快速试跑。</p>
+<pre><code class="language-sh">make -C go -j4
+printf 'genmove B\nstats\nquit\n' | go/6.3/selected/player --policy go/6.3/selected/policy.bin --seed 789692860 --visits 3072
+go/6.3/selected/player --policy go/6.3/selected/policy.bin --selfplay 1 --seed 17 --visits 64 &gt; game.txt
+</code></pre>
+<p><code>start/</code> 是首版，<code>selected/</code> 是入选版。6.2 选中第 127 轮。6.3 选中第 300 轮的版本，它最早在第 227 轮出现。表里的 300 表示选型完成。每版的 <code>lineage.csv</code> 把每轮的源代码和权重对应到 SHA-256，<code>revisions.tar.xz</code> 保存历次源码。只提供首版和入选版可直接对弈的配置。</p>
+<h4 id="zh-appendix-matches"><a aria-label="换对手测一遍" class="section-link" href="#zh-appendix-matches">#</a>换对手测一遍</h4>
+<div aria-label="测试棋谱" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">测试棋谱</th>
+<th scope="col" style="text-align: left;">首版</th>
+<th scope="col" style="text-align: left;">入选版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6.2 Astra</td>
+<td style="text-align: left;"><a download="" href="go/6.2/cold.csv.gz">1,536 盘</a></td>
+<td style="text-align: left;"><a download="" href="go/6.2/endpoint.csv.gz">1,536 盘</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">6.3 Astra</td>
+<td style="text-align: left;"><a download="" href="go/6.3/cold.csv.gz">1,536 盘</a></td>
+<td style="text-align: left;"><a download="" href="go/6.3/endpoint.csv.gz">1,536 盘</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>开发阶段每轮对每个对手下 32 盘，写代码的模型只看到三个胜率。胜率图上的细线是逐轮成绩，粗线取最近十轮均值，首版单列。菱形标出另外 512 盘独立测试的胜率。<a download="" href="results/go-direct.csv">6.3 Astra 裸下</a>对 Pachi、GNU Go 和 KataGo 分别赢了 6/32、6/32 和 0/32，只保留了汇总数字。</p>
+<p>把 <a href="https://pachi.or.cz/">Pachi</a> 12.90 无 DCNN 版及其数据文件、<a href="https://www.gnu.org/software/gnugo/">GNU Go</a> 3.8 或 <a href="https://github.com/lightvector/KataGo">KataGo</a> 1.18.1 安装好，确保相应命令在 PATH 中。KataGo 用 <a href="https://media.katagotraining.org/uploaded/networks/models/kata1/kata1-b6c96-s65341184-d9428755.txt.gz">S65M</a> 和 <code>go/kata.cfg</code>。原文件校验值见 <code>go/opponents.sha256</code>。默认下两盘，交换黑白。</p>
+<pre><code class="language-sh">python3 go/match.py 6.3 selected pachi
+python3 go/match.py 6.2 start gnu
+python3 go/match.py 6.3 selected kata --network kata1-b6c96-s65341184-d9428755.txt.gz
+python3 go/match.py 6.3 selected pachi --pairs 256 &gt; matches.jsonl
+</code></pre>
+<p>十九路，贴 7.5 子，数子法，全局同形禁着，禁止自杀。双方连续停一手结束，上限 1,536 手。每手最多 3,072 次搜索，对手分别为 Pachi 500、GNU Go 10、KataGo 1 visit。每组 256 个种子，每个种子各执黑白一次。胜负判断不一致或未完成的棋计入分母，不计胜。程序版本和浮点实现会影响新对局。</p>
+<h4 id="zh-appendix-elo"><a aria-label="Elo 是怎么算的？" class="section-link" href="#zh-appendix-elo">#</a>Elo 是怎么算的？</h4>
+<p><a download="" href="results/go-elo.csv">逐轮 Elo 和独立测试</a> · <a download="" href="go/leela.csv.gz">Leela Zero 标定赛和补测棋谱</a> · <a href="go/elo.py">估分脚本</a></p>
+<p>我用 Go AI Ratings 上的两档 Leela Zero 0.17 当参照，<a href="https://github.com/breakwa11/GoAIRatings/blob/5ad7e97cb08229633224742afc3f953e1756ff8f/cross/LZ17%20043%200.1k.md">#43</a>（1,418 分）和 <a href="https://github.com/breakwa11/GoAIRatings/blob/5ad7e97cb08229633224742afc3f953e1756ff8f/cross/LZ17%20057%200.1k.md">#57</a>（1,837 分）。Pachi 和 GNU Go 对这两档各下 256 盘，KataGo 各下 64 盘。用实战胜率反推，Pachi 500 约 1,216 分，GNU Go 10 约 1,163 分，KataGo S65M 约 1,612 分。给 GNU Go 估分时，和终测一样要求提净死子、禁止认输，但没开 <code>--play-out-aftermath</code>。14 盘未完成的对局也计入分母。</p>
+<p>棋手的分数为 R，对手为 A，预期胜率为 <code>1 / (1 + 10^((A − R) / 400))</code>。同时对几家估分时，找一个 R，让对各家的预期胜率取平均后等于实际总胜率。图里的 Elo 是对这组对手的表现分，换一组对手可能会变。</p>
+<p>每个点合并最近 10 轮的胜局和盘数再估分。前 9 轮有几轮算几轮，第 0 轮单列。全胜或全负无法得到有限的估计，留空。终测单独算，三家合计 1,536 盘。6.3 Astra 裸下只有 96 盘。</p>
+<pre><code class="language-sh">mkdir -p runs
+python3 go/elo.py &gt; runs/go-elo.csv
+diff -u results/go-elo.csv runs/go-elo.csv
+</code></pre>
+<p>两版棋手定稿后，分别跟两档 Leela Zero 各下了 64 盘。最后一列只用这 128 盘估分。</p>
+<div aria-label="终版" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col" style="text-align: left;">终版</th>
+<th scope="col" style="text-align: right;">Leela Zero #43</th>
+<th scope="col" style="text-align: right;">Leela Zero #57</th>
+<th scope="col" style="text-align: right;">合计 Elo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">6.3 Astra</td>
+<td style="text-align: right;">21/64</td>
+<td style="text-align: right;">10/64</td>
+<td style="text-align: right;">1,364</td>
+</tr>
+<tr>
+<td style="text-align: left;">6.2 Astra</td>
+<td style="text-align: right;">2/64</td>
+<td style="text-align: right;">3/64</td>
+<td style="text-align: right;">972</td>
+</tr>
+</tbody>
+</table></div>
+<p>用 <a href="https://github.com/leela-zero/leela-zero/releases/tag/v0.17">Leela Zero 0.17</a> 的 <code>leelaz</code>，把权重保存为 <a href="https://zero.sjeng.org/networks/7fcf3c160712c9b83837688171d623a269b0485702a04d821afb5ed31ac09a98.gz">L43.gz</a> 和 <a href="https://zero.sjeng.org/networks/c83e1b6e0ffbf8e684f2d8f6261853f14c553b29ee0e70ff6c34e87d28009c43.gz">L57.gz</a>。每手 100 次模拟，单线程，CPU，允许 Leela Zero 按默认设置认输。两版用相同种子交换黑白。测另一版，把下面的 <code>6.3</code> 改成 <code>6.2</code>。</p>
+<pre><code class="language-sh">python3 go/match.py 6.3 selected lz43 --network L43.gz --pairs 32
+python3 go/match.py 6.3 selected lz57 --network L57.gz --pairs 32
+</code></pre>
+<h4 id="zh-appendix-refit"><a aria-label="重做最后一次拟合" class="section-link" href="#zh-appendix-refit">#</a>重做最后一次拟合</h4>
+<p>安装 xz 并按上面的方法编译。两条命令分别回放入选版本最后一次更新用到的 4,290 和 13,312 盘自弈数据，比较新旧权重的字节。用 64 位小端系统，建议 Linux x86-64 配 GCC。</p>
+<pre><code class="language-sh">bash go/refit.sh 6.3 policy63.bin
+bash go/refit.sh 6.2 policy62.bin
+</code></pre>
+<p>这一步从该次更新前的权重开始。300 轮里每次改代码、挑版本的决策没有自动重演。只想核对正文胜率，直接运行 <code>python3 go/replay.py</code> 即可。</p>
+<h3 id="zh-appendix-cifar100"><a aria-label="A.7 CIFAR-100" class="section-link" href="#zh-appendix-cifar100">#</a>A.7 CIFAR-100</h3>
+<p>验证时从训练集每类留出最后 50 张，测试时用全部 5 万张重新拟合，再对官方 1 万张测试图打分。验证集用来调过参，之前的 <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100#a-760-byte-training-recipe">KRR 实验</a>也用过同一个测试集。</p>
+<p><a href="#zh-cifar100">表中</a>的字节数包含推理用到的程序和数据，不含操作系统和运行时。79.93 MB 那版把训练图片也存了下来，验证时只存 45,000 张，大小是 71.92 MB。这版运行时会算图片两两之间的相似度，完整测试的峰值内存是 41.2 GiB。</p>
+<p>在仓库根目录跑 <code>cifar100/no-imports/run check</code> 就能从记录里重算整张表的 HL 分数和字节数。复现 1.62 MB 这一行，我用的是支持 Intel AMX 的 Linux 机器、GCC 13.3 和 binutils 2.42。下载并解压 <a href="https://www.cs.toronto.edu/~kriz/cifar.html">CIFAR-100 Python 版</a>，从仓库根目录运行下面的命令。</p>
+<pre><code class="language-sh">run=$PWD/cifar100/no-imports/run
+cd "$(mktemp -d)"
+"$run" data test /path/to/cifar-100-python
+"$run" check rules
+</code></pre>
+<p>应该输出 1,624,148 字节，认对 7,207 张。加上 <code>--fit</code> 可以从头训练。</p>
+<p><a href="https://github.com/Trinkle23897/beating-neural-nets/tree/main/cifar100/no-imports">源码、运行环境和其他版本</a> · <a download="" href="cifar100/no-imports/results/predictions.csv.gz">逐图预测</a> · <a href="cifar100/no-imports/results/payloads.tsv">逐文件大小和校验值</a></p>
+<p>对照图中神经网络只算 FP32 权重，参数量按 <a href="https://github.com/HobbitLong/RepDistiller/blob/master/models/resnet.py">ResNet-20</a>、<a href="https://arxiv.org/pdf/1603.05027#page=14">ResNet-164</a>、<a href="https://github.com/szagoruyko/wide-residual-networks/blob/master/models/wide-resnet.lua">Wide ResNet</a> 和 <a href="https://github.com/google-research/sam/tree/main/sam_jax/models">SAM</a> 的 100 类模型结构估算。两版 Wide ResNet 的参数量略有差异，原版用 1×1 卷积给捷径升维，SAM 版补零。</p>
+<nav aria-label="继续阅读" class="adjacent">
+<a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh" rel="prev"><small>← 上一篇</small> Learning Beyond Gradients</a>
+</nav>
+<h2 id="zh-comments"><a aria-label="评论" class="section-link" href="#zh-comments">#</a>评论</h2>
+<div class="comments" lang="zh"><div role="status"><noscript>启用 JavaScript 查看评论。</noscript></div></div>
+  </div>
+</article>
+
+  </main>
+  <footer>
+    <span>Copyleft 0202 · n+e&#39;s blog
+      <span class="views" hidden><span data-count="site_uv"></span> <span class="zh">位访客</span><span class="en">visitors</span> · <span data-count="site_pv"></span> <span class="zh">次浏览</span><span class="en">views</span></span>
+    </span>
+    <a href="https://github.com/Trinkle23897">GitHub</a>
+    <a href="https://x.com/trinkle23897">Twitter</a>
+    <a href="mailto:trinkle23897@gmail.com"><span class="zh">邮件</span><span class="en">Email</span></a>
+    <a href="https://trinkle23897.github.io/feed.xml">RSS</a>
+    <a href="#top"><span class="zh">回到顶部</span><span class="en">Back to top</span> ↑</a>
+  </footer>
+  <dialog aria-label="搜索文章">
+    <form method="dialog">
+      
+      <input type="text" inputmode="search" placeholder="搜索标题和正文" aria-label="搜索标题和正文" autofocus>
+      <button aria-label="关闭搜索"></button>
+    </form>
+    <div class="results" aria-live="polite"></div>
+  </dialog>
+
+  
+  
+  
+  
+</body>
+</html>
