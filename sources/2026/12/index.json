@@ -2941,6 +2941,16 @@
       "snapshot": null,
       "status": "local_note",
       "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-27-pocket-kvm.md"
+    },
+    {
+      "ref": "[^408]",
+      "title": "Pocket KVM 五套试制手记，丙、丁节",
+      "local_note": "2026-12-27-pocket-kvm.md",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "当事人回顾及项目时间表，与第 407 注同源",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
     }
   ],
   "updated_at": "2026-12-27",

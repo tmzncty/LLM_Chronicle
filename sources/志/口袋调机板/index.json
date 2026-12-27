@@ -1,0 +1,161 @@
+{
+  "topic": "口袋调机板",
+  "updated_at": "2026-12-27",
+  "scope": "前六注指向同一份当事人摘记的不同段落。产品说明只用来核对已有功能，不表示编者逐款购买、实测或确认当日成交价。",
+  "archive_note": "网页核读后保留可定位的短摘和本次取得的原始响应摘要，开源说明保留固定提交及文件标识。网页全文 snapshot pending。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Pocket KVM 五套试制手记，丙节，12 月 18 日凌晨最初的谈话",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "编者及参与设计的助手所记，非独立测评",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Pocket KVM 五套试制手记，丙节，26 日重提旧方案与 27 日凌晨补述的现场情形",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "编者及参与设计的助手所记，非独立测评",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Pocket KVM 五套试制手记，丙节，27 日的成品价格、借鉴、无线与固定方式，兼见甲节",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "编者及参与设计的助手所记，非独立测评",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Pocket KVM 五套试制手记，丁节，工程记录的先后及各版取舍",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "编者及参与设计的助手所记，非独立测评",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Pocket KVM 五套试制手记，戊节，E16 参考程序的七次模拟请求",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "编者及参与设计的助手所记，非独立测评",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Pocket KVM 五套试制手记，甲、乙、己节，就绪模拟和分期费用复算",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "编者及参与设计的助手所记，非独立测评",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^7]",
+      "title": "JetKVM 0.5.12 更新记录，2026-12-10，AI 操作及手机输入",
+      "url": "https://jetkvm.com/changelog/jetkvm-0.5.12",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "MCP for AI agents",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "8ecb1dd046c47569b2500edb6049d0d064ae14c5c16c786997d073024e1725ee"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Sipeed，NanoKVM Cube MCP 功能，页面更新历史 2026-08-19",
+      "url": "https://wiki.sipeed.com/hardware/zh/kvm/NanoKVM/mcp.html",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "查看并控制被控设备",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "076b73de2048b775d297f76c322ddb0291221ee5fdcdbede6270b02db75aafa9"
+    },
+    {
+      "ref": "[^9]",
+      "title": "JetKVM，原版、Mini 和 Mini W 的首次连接步骤",
+      "url": "https://jetkvm.com/docs/getting-started/quick-start",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "Join your Wi-Fi",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "f6cf330b3f8b6cc332c26bb96ec5fb8e95af6bf8d247fa8657959483137f9170"
+    },
+    {
+      "ref": "[^10]",
+      "title": "JetKVM，挂载安装镜像与进入启动菜单",
+      "url": "https://jetkvm.com/docs/peripheral-devices/mount-drive",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "JetKVM mounts ISO and IMG files",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "2c9546c932a3ec8517e6fc5d1d2b58545574d6203d977b8b02d73a1955d2c20f"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Sipeed，NanoKVM，网口、TF 卡与 Full 版电源控制",
+      "url": "https://wiki.sipeed.com/hardware/zh/kvm/NanoKVM/introduction.html",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "挂载为一个U盘设备",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "a29d8750cbb09f7a2897f21b27e6657cd636a7d63163e8862add7716e83b665a"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Sipeed，NanoKVM-USB，电脑直连、图像采集和 USB-A 切换",
+      "url": "https://wiki.sipeed.com/hardware/en/kvm/NanoKVM_USB/introduction.html",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "switching between HOST and TARGET",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "e1cf7be7219c0bc12da0f8b26017e3368ab45d703b20dce46bc30f270e9341c5"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Toby Chui，DezKVM-Go，使用方法及装配用料，核对项目当时所据版本",
+      "url": "https://github.com/tobychui/DezKVM-Go/blob/11960dc386ead01c93603bd18c74ae92df907115/README.md",
+      "kind": "开源作者项目说明，固定版本",
+      "checked_at": "2026-12-27",
+      "locator": "MS2109 HDMI capture card",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "git_blob": "1bf035638c50072f75308f9f21b9431439b6c119"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Sipeed，NanoKVM 快速上手，KVM-B 与电源键接线",
+      "url": "https://wiki.sipeed.com/hardware/zh/kvm/NanoKVM/quick_start.html",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "KVM-B 板和 NanoKVM 的 ATX 接口",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "b5a7fc239daeb82816f0339b1547977306c7026ec998a72c40be95cde7735152"
+    },
+    {
+      "ref": "[^15]",
+      "title": "JetKVM，Agents and API，控制端连接与权限",
+      "url": "https://jetkvm.com/docs/using-jetkvm/agents-and-api",
+      "kind": "厂商产品文档",
+      "checked_at": "2026-12-27",
+      "locator": "The agent connects directly to JetKVM",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "sha256_raw": "0457e5ce1eef1d21dd30e8ef80e11038b264e2e7b4058233b4edada973bce0d6"
+    }
+  ]
+}
