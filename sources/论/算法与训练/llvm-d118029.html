@@ -1,0 +1,1885 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>LLVM D118029</title><body><p><a href="https://reviews.llvm.org/D118029">LLVM D118029</a> · 2026-12-27 · Text snapshot</p><pre style="white-space:pre-wrap">⚙ D118029 Introduce branchless sorting functions for sort3, sort4 and sort5.
+Page MenuHomePhabricator
+This is an archive of the discontinued LLVM Phabricator instance.
+Paths
+Table of Contentst
+-
+libcxx/
+-
+benchmarks/
+6/7
+algorithms.bench.cpp
+-
+include/__algorithm/
+-
+__algorithm/
+20/33
+sort.h
+-
+test/
+-
+libcxx/algorithms/
+-
+algorithms/
+2/2
+robust_against_copying_comparators.pass.cpp
+-
+std/algorithms/alg.sorting/alg.sort/sort/
+-
+algorithms/
+-
+alg.sorting/
+-
+alg.sort/
+-
+sort/
+5/5
+sort.pass.cpp
+Hide Panelf
+Keyboard Reference?
+Differential  D118029
+Introduce branchless sorting functions for sort3, sort4 and sort5.
+ClosedPublic
+Authored by marcogelmi on Jan 24 2022, 3:50 AM.
+Download Raw Diff
+Details
+Reviewers
+jdoerfert
+minjaehwang
+ldionne
+philnik Group Reviewers
+Restricted Project Commits rG194d1965d2c8: Introduce branchless sorting functions for sort3, sort4 and sort5.
+Summary
+We are introducing branchless variants for sort3, sort4 and sort5.
+These sorting functions have been generated using Reinforcement
+Learning and aim to replace sort3, sort4 and __sort5 variants
+for integral types.
+The libc++ benchmarks were run on isolated machines for Skylake, ARM and
+AMD architectures and achieve statistically significant improvement in
+sorting random integers on test cases from sort1 to sort262144 for
+uint32 and uint64.
+A full performance overview for Intel Skylake, AMD and Arm can be
+found here: https://bit.ly/3AtesYf
+Diff Detail
+Repository rG LLVM Github Monorepo
+Event Timeline
+marcogelmi created this revision.Jan 24 2022, 3:50 AM
+Herald added a subscriber: kristof.beyls.  ·  View Herald TranscriptJan 24 2022, 3:50 AM
+marcogelmi requested review of this revision.Jan 24 2022, 3:50 AM
+Herald added a project: Restricted Project.  ·  View Herald TranscriptJan 24 2022, 3:50 AM
+Herald added a reviewer: Restricted Project.  ·  View Herald Transcript
+Herald added a subscriber: libcxx-commits.  ·  View Herald Transcript
+Harbormaster completed remote builds in B145197: Diff 402459.Jan 24 2022, 4:06 AM
+philnik requested changes to this revision.Jan 24 2022, 4:12 AM
+philnik added a subscriber: philnik.Comment Actions
+A few points right now:
+(1) Please use using x = . It&#x27;s a clang extension in C++03, so we can use it.
+(2) __magic_swap is a really bad name. Please change that to something more meaningful.
+(3) Don&#x27;t qualify any type traits with _VSTD::.
+(4) You can&#x27;t use enable_if_t. Use __enable_if_t instead.
+I&#x27;ll have a closer look later.
+This revision now requires changes to proceed.Jan 24 2022, 4:12 AM
+marcogelmi updated this revision to Diff 402485.Jan 24 2022, 5:29 AMComment Actions
+fix initial style issues
+Harbormaster completed remote builds in B145215: Diff 402485.Jan 24 2022, 7:52 AM
+andreamichi added a subscriber: andreamichi.Jan 26 2022, 4:16 AM
+marcogelmi added a comment.Jan 26 2022, 8:08 AMComment Actions
+@philnik just wondering whether you had a chance to look at the new changes we have made to the patch?
+philnik added a comment.Jan 26 2022, 11:11 AMComment Actions
+I&#x27;m guessing all the ternaries are making the compiler generate cmovs?
+I noticed that the benchmarks for size 4 are generally pretty bad. Do you know if anything can be done there?
+I haven&#x27;t yet looked at the logic itself very closely.
+libcxx/include/__algorithm/sort.h
+152
+Ditto below
+160
+Is there a reason you restricted this to integrals? Does it pessimize some code? I guessing at least all primitive types should be allowed. I haven&#x27;t benchmarked, but looking at code generation it seems floating points should also benefit from this change.
+• Quuxplusone added a subscriber: • Quuxplusone.Jan 26 2022, 11:18 AMComment Actions
+I noticed that the benchmarks for size 4 are generally pretty bad. Do you know if anything can be done there?
+I noticed this also, but assume that we don&#x27;t really care about the performance of std::sort on arrays of size 4 (or less). ;) If we&#x27;re trading some perf on unrealistically small arrays, for better perf on large arrays, that sounds like a good tradeoff to me.
+But I, also, have not particularly reviewed this code. Just glanced briefly.
+libcxx/include/__algorithm/sort.h
+152
+And vice versa, _VSTD::__sort3_internal. All function calls (that take arguments of user-defined types, anyway) need qualification specifically so that you don&#x27;t get ADL. Type/variable/concept/... names don&#x27;t need qualification because they never do ADL.
+Also, almost certainly _VSTD::__sort3_internal&lt;_Compare&gt;, right? We should have a test for &quot;no unnecessary copies of predicates&quot; that catches this, and if it&#x27;s not failing on this PR then it needs a bit of investigation why not.
+160
+is_scalar might be relevant.
+marcogelmi updated this revision to Diff 404904.Feb 1 2022, 6:04 AMComment Actions
+use is_arithmetic instead of is_integral
+marcogelmi added a comment.Edited · Feb 1 2022, 6:08 AMComment Actions
+I&#x27;m guessing all the ternaries are making the compiler generate cmovs?
+yes that&#x27;s correct
+I noticed that the benchmarks for size 4 are generally pretty bad. Do you know if anything can be done there?
+Random 4 is actually very good. It&#x27;s bad for deterministic orderings because the benchmark just keeps on calling sort4 with the same ordering over and over again, so the branch predictor has a very easy job. I suspect this type of data pattern is not very realistic.
+marcogelmi marked an inline comment as done.Feb 1 2022, 6:15 AM
+marcogelmi added inline comments.
+libcxx/include/__algorithm/sort.h
+152
+sorry what line of code is this referring to? I thought I used _VSTD::__sort3_internal&lt;_Compare&gt; everywhere I&#x27;m calling it.
+160
+this relies on cmovs, on larger data types it could pessimize the code if it compiles to extra copies instead, or not compile at all if it&#x27;s not trivially copyable.
+160
+switched to is_arithmetic and added benchmarks here: https://bit.ly/3rgv2r9
+philnik added a comment.Feb 1 2022, 6:45 AMComment Actions
+Random 4 is actually very good. It&#x27;s bad for deterministic orderings because the benchmark just keeps on calling sort4 with the same ordering over and over again, so the branch predictor has a very easy job. I suspect this type of data pattern is not very realistic.
+Ok, that makes sense.
+I checked the sorting logic now and that part LGTM. Now the only question is which types should be allowed.
+libcxx/include/__algorithm/sort.h
+160
+Could we generalize it to something like sizeof(typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type) &lt;= sizeof(size_t) &amp;&amp; is_trivially_copyable_v&lt;typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type&gt;? I&#x27;m assuming here that sizeof(size_t) is less than or equal to the word size. This would allow this optimization to be performed on something like std::optional&lt;int&gt;. Could you check if that still yields a performance improvement? std::optional doesn&#x27;t have a trivial comparison operator, so it might be interesting.
+Harbormaster completed remote builds in B146881: Diff 404904.Feb 1 2022, 10:15 AM
+marcogelmi added inline comments.Feb 2 2022, 9:33 AM
+libcxx/include/__algorithm/sort.h
+160
+so I tried testing it on optional&lt;int&gt; and the results are underwhelming (pretty much equivalent on intel skylake and actually slower on ARM - see below).
+I think this is because the compiler doesn&#x27;t generate conditional moves, see https://godbolt.org/z/o6648s6f1
+I wonder if there is a way to ensure it&#x27;s enabled only for types for which conditional moves will be generated...
+Results on ARM:
+name                            old cpu/op  new cpu/op  delta
+BM_Sort_optional_Random_1       4.02ns ± 0%  4.01ns ± 1%   -0.36%   (p=0.000 n=99+98)
+BM_Sort_optional_Random_3       5.33ns ± 0%  5.46ns ± 0%   +2.42%   (p=0.000 n=94+93)
+BM_Sort_optional_Random_4       5.39ns ± 0%  6.17ns ± 0%  +14.45%   (p=0.000 n=99+99)
+BM_Sort_optional_Random_5       6.47ns ± 0%  7.35ns ± 0%  +13.54%   (p=0.000 n=99+98)
+BM_Sort_optional_Random_16      10.2ns ± 1%  10.8ns ± 2%   +5.74%  (p=0.000 n=95+100)
+philnik accepted this revision as: philnik.Feb 2 2022, 10:45 AMComment Actions
+I don&#x27;t see a way to force clang to generate the cmovs, so I&#x27;m OK with the patch % nit. I&#x27;d like @ldionne to have a look too, since I don&#x27;t know if the want the new functions to be part of the ABI or not. I&#x27;d say we don&#x27;t, but that&#x27;s not my decision to make.
+libcxx/benchmarks/algorithms.bench.cpp
+27–28
+marcogelmi updated this revision to Diff 405556.Feb 3 2022, 2:35 AMComment Actions
+fix whitespace
+marcogelmi marked an inline comment as done.Feb 3 2022, 2:36 AM
+Harbormaster completed remote builds in B147330: Diff 405556.Feb 3 2022, 4:58 AM
+marcogelmi added a comment.Feb 7 2022, 3:21 AMComment Actions
+hi @ldionne I was wondering if you had a chance to look at this?
+ldionne requested changes to this revision.Feb 7 2022, 12:58 PMComment Actions
+Thanks for the patch. So, to summarize, these ternary conditionals generate cmov instead of normal branches when the types involved are arithmetic, right? And that&#x27;s basically where the improvements come from.
+This looks sensible to me, the benchmarks show a fairly consistent improvement for the sizes that we care most about.
+libcxx/include/__algorithm/sort.h
+128
+Also, does the inline make a difference in your benchmarks? If not, I&#x27;d drop it, because they are semantically equivalent (templates have inline semantics by default).
+This comment applies below in several places too.
+201
+Instead, would it be possible to put the enable_if_t on __sort5 directly, and then only add one overload of __sort5 for when is_arithmetic is true? This would avoid introducing a new layer of complexity like __sort5_internal. This applies elsewhere too.
+This revision now requires changes to proceed.Feb 7 2022, 12:58 PM
+marcogelmi added a comment.Feb 9 2022, 3:49 AMComment Actions
+thanks for the review!
+libcxx/include/__algorithm/sort.h
+128
+Removing the inline seems to negatively affect the performance for some combinations of tests and architectures. Would it be ok to keep the inline for extra safety?
+201
+unfortunately the original version of __sortN also returns the number of swaps, while the new one doesn&#x27;t, so we need both versions
+ldionne added inline comments.Feb 10 2022, 7:26 AM
+libcxx/include/__algorithm/sort.h
+128
+Can you share those numbers? IMO that&#x27;s a LLVM bug, since we like to say that inline doesn&#x27;t have any impact on the codegen. But yeah, at the end of the day, if it makes a positive difference we should keep it.
+201
+Right -- that actually highlights the problem I have with the name chosen (__sort5_internal). There&#x27;s nothing &quot;internal&quot; about that version of __sort5. Instead, we could rename it to __sort5_maybe_branchless? It&#x27;s not great, but at least it explains what it does.
+marcogelmi updated this revision to Diff 407569.Feb 10 2022, 9:24 AMComment Actions
+rename sortN_internal to sortN_maybe_branchless
+marcogelmi updated this revision to Diff 407588.Feb 10 2022, 9:46 AMComment Actions
+rename sortN_internal to sortN_maybe_branchless
+use _LIBCPP_HIDE_FROM_ABI
+marcogelmi marked an inline comment as done.Feb 10 2022, 9:51 AM
+marcogelmi added inline comments.
+libcxx/include/__algorithm/sort.h
+128
+sure, here they are: https://bit.ly/34Q6z3q
+• Quuxplusone added inline comments.Feb 10 2022, 10:53 AM
+libcxx/include/__algorithm/sort.h
+134
+Either call _VSTD::__cond_swap&lt;_Compare&gt;(...) below, or (less good IMHO) change it up here to take _Compare&amp; instead of _Compare. Otherwise we end up making copies of the predicate — and I would have expected that to fail libcxx/test/libcxx/algorithms/robust_against_copying_comparators.pass.cpp! Could you also find out why that test isn&#x27;t failing, and add a regression test to it? (I imagine it&#x27;s just not taking the offending codepath because of the shape of the input data values, so adding a few extra test cases of the correct shape will solve the problem.)
+Ditto __partially_sorted_swap.
+187–191
+Nit: It&#x27;s more libc++ style to use enable_if_t&lt;&gt;* = nullptr than return type SFINAE; I&#x27;d say the advantages are readability and that return type SFINAE greatly increases the length of the mangled name while an extra void* type parameter doesn&#x27;t so much.
+Drive-by s/typename/class/ and whitespace.
+Likewise below.
+Harbormaster completed remote builds in B148782: Diff 407588.Feb 10 2022, 1:36 PM
+marcogelmi updated this revision to Diff 407847.Feb 11 2022, 4:59 AMComment Actions
+add regression test for comparator copies of ints
+Herald added a subscriber: mgrang.  ·  View Herald TranscriptFeb 11 2022, 4:59 AM
+Harbormaster completed remote builds in B148960: Diff 407847.Feb 11 2022, 5:14 AM
+marcogelmi updated this revision to Diff 407882.Feb 11 2022, 7:57 AMComment Actions
+fix template issues
+marcogelmi updated this revision to Diff 407883.Feb 11 2022, 8:02 AMComment Actions
+additional fixes for missing temmplates
+Harbormaster completed remote builds in B148988: Diff 407883.Feb 11 2022, 8:18 AM
+marcogelmi updated this revision to Diff 407919.Feb 11 2022, 9:33 AMComment Actions
+fix c++03 test
+Harbormaster completed remote builds in B149008: Diff 407919.Feb 11 2022, 9:55 AM
+marcogelmi marked an inline comment as done.Feb 11 2022, 11:19 AM
+marcogelmi added inline comments.
+libcxx/include/__algorithm/sort.h
+187–191
+I&#x27;m not entirely sure why, but this seems to be failing for the c++03 build (it works fine for the others):, e.g. https://reviews.llvm.org/harbormaster/unit/view/2520185/
+candidate template ignored: substitution failure [with _Compare = std::__debug_less&lt;NonConstArgCmp&gt;, _RandomAccessIterator = int *]: non-type template argument does not refer to any declaration
+inline _LIBCPP_HIDE_FROM_ABI void __sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2,
+marcogelmi updated this revision to Diff 407968.Feb 11 2022, 11:23 AMComment Actions
+revert small, unintended test change
+Harbormaster completed remote builds in B149040: Diff 407968.Feb 11 2022, 1:19 PM
+• Quuxplusone added inline comments.Feb 11 2022, 1:22 PM
+libcxx/benchmarks/algorithms.bench.cpp
+27–28
+It might be (long past) time to change this to simply
+using Types = std::tuple&lt;
+uint32_t, uint64_t, std::pair&lt;uint32_t, uint64_t&gt;, std::tuple&lt;uint32_t, uint64_t, uint32_t&gt;,
+std::string, float
+&gt;;
+template&lt;class V&gt;
+using Value = std::tuple_element_t&lt;(int)V(), Types&gt;;
+libcxx/include/__algorithm/sort.h
+152
+sorry what line of code is this referring to?
+My best guess is that I misread line 153
+__sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+as a function call. :) No action required.
+160
+FWIW, I think it would be worth pulling out the condition into a named trait, like
+template&lt;class _Tp&gt;
+using __use_branchless_sort = bool_constant&lt;
+sizeof(_Tp) &lt;= sizeof(void*) &amp;&amp; is_scalar&lt;_Tp&gt;::value
+&gt;;
+All this focus on value_type has recently made me paranoid about vector&lt;bool&gt; and proxy iterators in general. I see your __partially_sorted_swap doing like 13 calls to operator*; are we sure that&#x27;s still going to be efficient when the _RandomAccessIterator in question is an arbitrarily complicated Ranges thing? (We don&#x27;t support ranges::sort yet, but it would be unfortunate if we poured all this effort into std::sort and then had to re-evaluate the entire thing for ranges::sort.)
+Do you actually have a use-case for arbitrary random-access iterators? Could we limit this to contiguous iterators?
+template&lt;class _Iter, class _Tp = typename iterator_traits&lt;_Iter&gt;::value_type&gt;
+using __use_branchless_sort = bool_constant&lt;
+__is_cpp17_contiguous_iterator&lt;_Iter&gt; &amp;&amp;
+sizeof(_Tp) &lt;= sizeof(void*) &amp;&amp; is_scalar&lt;_Tp&gt;::value
+&gt;;
+Also note I keep trying to expand arithmetic to scalar. :)
+187–191
+Yuck, I see that on Godbolt (C++03 is unhappy with giving a non-type template parameter a default value). So I guess the return type SFINAE is fine.
+libcxx/test/libcxx/algorithms/robust_against_copying_comparators.pass.cpp
+192
+IIUC, what you&#x27;ve done here is just add a call to std::sort with value_type=int, which triggers your new thing, specifically because your new thing is constrained to arithmetic value_types instead of (as I keep trying to drive-by it into) scalar value_types. (Pointer types are scalar but not arithmetic.)
+Is this the only change that was needed in order to trigger your comparator-copying codepath?
+If so, I&#x27;d slightly rather see you just expand your new thing to include scalar types!
+I don&#x27;t really object to the idea of templatizing the whole thing on T and testing with different Ts; but it feels like a lot of churn if the only culprit was arithmetic/scalar, and also I&#x27;m skeptical that that was the only culprit here.
+I had thought that the problem was more about the shape of the input data — I mean, notice that is_sorted(first, last) is already true going into this call.
+In particular, if we now know that there are different codepaths taken for arrays of length 3, 4, 5, then shouldn&#x27;t we be testing here
+(void)std::sort(first, first+3, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, first+4, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, first+5, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, last, Less(&amp;copies)); assert(copies == 0);
+?
+marcogelmi updated this revision to Diff 408449.Feb 14 2022, 9:16 AMComment Actions
+address style comments, use named trait
+Harbormaster completed remote builds in B149407: Diff 408449.Feb 14 2022, 9:39 AM
+marcogelmi marked 5 inline comments as done.Feb 14 2022, 9:40 AMComment Actions
+Thanks for the suggestions.
+Regarding is_scalar vs is_arithmetic: expanding to is_scalar would include pointer types (which are likely to have a custom comparator) so we would have to test whether our changes provide similar improvements when you have a complex custom comparator. This is also not trivial to do with the current test setup.
+Can we therefore first submit this CL and then look into the feasibility of incorporating those additional types into our setup?
+libcxx/benchmarks/algorithms.bench.cpp
+27–28
+note that I&#x27;m using clang-format and it&#x27;s changing the format slightly. Also, I had to change to a plain enum
+libcxx/test/libcxx/algorithms/robust_against_copying_comparators.pass.cpp
+192
+yes this is triggered by int specifically because void* is not included by is_arithmetic
+the reason why this is triggered even if the shape of the data is of length 10 is because there is a base case (insertion_sort_3) which calls __sort3 once and is invoked when 5 &lt; size &lt;= 30.
+Anyway, I&#x27;ve added the test cases you recommended.
+marcogelmi marked 2 inline comments as done.Feb 15 2022, 2:06 AM
+marcogelmi added inline comments.
+libcxx/include/__algorithm/sort.h
+127
+bool_constant seems to need &gt;= c++14, any suggestion on how to make this work for c++03?
+philnik added inline comments.Feb 15 2022, 2:09 AM
+libcxx/include/__algorithm/sort.h
+127
+use _LIBCPP_BOOL_CONSTANT
+marcogelmi updated this revision to Diff 408777.Feb 15 2022, 2:16 AMComment Actions
+use _LIBCPP_BOOL_CONSTANT instead of bool_constant
+Harbormaster completed remote builds in B149634: Diff 408777.Feb 15 2022, 2:28 AM
+marcogelmi updated this revision to Diff 409628.Feb 17 2022, 6:37 AMComment Actions
+rebase to head
+Harbormaster completed remote builds in B150222: Diff 409628.Feb 17 2022, 7:32 AM
+marcogelmi added a comment.Feb 21 2022, 3:46 AMComment Actions
+hi @Quuxplusone, @ldionne just pinging this thread: what do you think of the current state of the diff?
+• Quuxplusone added a comment.Feb 21 2022, 11:06 AMComment Actions
+FWIW, I have no strong desire to be obstructionist, and I definitely don&#x27;t think we should abandon this direction, but I have one bad and one good(?) reason I think we should hold this PR in suspended animation for a while longer:
+Bad: I&#x27;m still uncomfortable with the invasiveness of the changes to robust_against_copying_comparators.pass.cpp.
+Good(?): Very soon now we&#x27;re going to have to implement ranges::sort, which innovates in a bunch of different directions — we&#x27;re going to have to deal with sentinels as well as iterators, and we&#x27;re going to have to replace __c(*x, *y) with invoke(__c, invoke(__p, *x), invoke(__p, *y), and so on. I feel like it would be a good idea to get that stuff out of the way first, and then revisit algorithmic changes like this PR, rather than vice versa. Unfortunately I have no particular estimate of when ranges::sort will get done; @philnik might have a long-range plan to share, but being as we&#x27;re still down in the foothills of ranges::min_element etc., personally I&#x27;d predict it&#x27;ll be a couple months at least.
+Anyway, @ldionne will be the ultimate arbiter (but IIRC he&#x27;s on vacation this week).
+I&#x27;ll also keep recommending that you replace is_arithmetic with is_scalar, until you actually do it! or explain why not. :)
+libcxx/benchmarks/algorithms.bench.cpp
+27–28
+For my curiosity, why did you have to change to a plain enum? (All else being equal, we should prefer enum class, but if it really technically doesn&#x27;t work, then I don&#x27;t imagine it&#x27;s a big deal.)
+philnik added a comment.Feb 21 2022, 12:34 PMComment Actions
+In D118029#3335871, @Quuxplusone wrote:
+FWIW, I have no strong desire to be obstructionist, and I definitely don&#x27;t think we should abandon this direction, but I have one bad and one good(?) reason I think we should hold this PR in suspended animation for a while longer:
+Bad: I&#x27;m still uncomfortable with the invasiveness of the changes to robust_against_copying_comparators.pass.cpp.
+Good(?): Very soon now we&#x27;re going to have to implement ranges::sort, which innovates in a bunch of different directions — we&#x27;re going to have to deal with sentinels as well as iterators, and we&#x27;re going to have to replace __c(*x, *y) with invoke(__c, invoke(__p, *x), invoke(__p, *y), and so on. I feel like it would be a good idea to get that stuff out of the way first, and then revisit algorithmic changes like this PR, rather than vice versa. Unfortunately I have no particular estimate of when ranges::sort will get done; @philnik might have a long-range plan to share, but being as we&#x27;re still down in the foothills of ranges::min_element etc., personally I&#x27;d predict it&#x27;ll be a couple months at least.
+Anyway, @ldionne will be the ultimate arbiter (but IIRC he&#x27;s on vacation this week).
+I&#x27;ll also keep recommending that you replace is_arithmetic with is_scalar, until you actually do it! or explain why not. :)
+I think ranges::sort is one of the last algorithms on the list. Unlike the ones I&#x27;m working on currently, the most naive implementation isn&#x27;t the fastest. So it will be much more work, and even the ones currently under review take a long time, since we don&#x27;t have many copy/paste-able tests currently. Assuming we will get faster I&#x27;d guess the earliest I would start to implement sort is in 4-6 months. I wouldn&#x27;t be surprised if sort alone will be under review for a few months.
+marcogelmi marked an inline comment as done.Feb 22 2022, 2:53 AMComment Actions
+In D118029#3335871, @Quuxplusone wrote:
+FWIW, I have no strong desire to be obstructionist, and I definitely don&#x27;t think we should abandon this direction, but I have one bad and one good(?) reason I think we should hold this PR in suspended animation for a while longer:
+Bad: I&#x27;m still uncomfortable with the invasiveness of the changes to robust_against_copying_comparators.pass.cpp.
+Good(?): Very soon now we&#x27;re going to have to implement ranges::sort, which innovates in a bunch of different directions — we&#x27;re going to have to deal with sentinels as well as iterators, and we&#x27;re going to have to replace __c(*x, *y) with invoke(__c, invoke(__p, *x), invoke(__p, *y), and so on. I feel like it would be a good idea to get that stuff out of the way first, and then revisit algorithmic changes like this PR, rather than vice versa. Unfortunately I have no particular estimate of when ranges::sort will get done; @philnik might have a long-range plan to share, but being as we&#x27;re still down in the foothills of ranges::min_element etc., personally I&#x27;d predict it&#x27;ll be a couple months at least.
+Anyway, @ldionne will be the ultimate arbiter (but IIRC he&#x27;s on vacation this week).
+I&#x27;ll also keep recommending that you replace is_arithmetic with is_scalar, until you actually do it! or explain why not. :)
+Regarding is_arithmetic vs is_scalar: expanding to is_scalar would include pointer types (which are likely to have a custom comparator) so we would have to test whether our changes provide similar improvements when you have a complex custom comparator. This is also not trivial to do with the current test setup. Can we therefore first submit this CL and then look into the feasibility of incorporating those additional types into our setup?
+libcxx/benchmarks/algorithms.bench.cpp
+27–28
+this is just because we need to cast it to int to index into the Types tuple and that&#x27;s more tricky with an enum class.
+• Quuxplusone added inline comments.Feb 24 2022, 4:02 PM
+libcxx/benchmarks/algorithms.bench.cpp
+27–28
+Ahhh, I see now. There&#x27;s a pair of parens missing from my original code:
+using Value = std::tuple_element_t&lt;(int)V(), Types&gt;;
+should have been either
+using Value = std::tuple_element_t&lt;(int)V()(), Types&gt;;  // or, better,
+using Value = std::tuple_element_t&lt;(int)V::value, Types&gt;;
+Use either of those instead, please. (Preferably the latter.)
+libcxx/include/__algorithm/sort.h
+160
+Regarding is_arithmetic vs is_scalar: expanding to is_scalar would include pointer types (which are likely to have a custom comparator) so we would have to test whether our changes provide similar improvements when you have a complex custom comparator.
+Hmm. IOW, you&#x27;re saying that you expect this optimization to perform well on simple predicates like
+int is[1000];
+Widget *ps[1000];
+std::sort(is, is+1000, std::less&lt;&gt;);  // A
+std::sort(ps, ps+1000, std::less&lt;&gt;);  // B
+but poorly on complicated predicates like
+Widget ws[10];
+std::sort(is, is+1000, [&amp;](int i, int j) { return ws[i] &lt; ws[j]; });  // C
+std::sort(ps, ps+1000, [](auto *pi, auto *pj) { return *pi &lt; *pj; });  // D
+That is, you expect that this optimization, applied across the board, would measurably speed up A and B, but measurably slow down C and D.  And you expect that &quot;pointer-ness&quot; correlates heavily with &quot;complicated-predicate-ness,&quot; so A is relatively much more common than C but B is much less common than D.  So, your patch intentionally applies only to A and C, and excludes B and D.  Is that all correct?
+I do still think it&#x27;d be interesting to find out whether this patch slows down C and D.
+daniel.mankowitz added a subscriber: daniel.mankowitz.Mar 2 2022, 11:10 AM
+Herald added a project: Restricted Project.  ·  View Herald TranscriptMar 2 2022, 11:10 AM
+marcogelmi updated this revision to Diff 413004.Mar 4 2022, 7:25 AM
+marcogelmi marked an inline comment as done.Comment Actions
+revert to using enum class in tests
+marcogelmi marked an inline comment as done.Mar 4 2022, 7:33 AM
+marcogelmi added inline comments.
+libcxx/include/__algorithm/sort.h
+160
+You are correct. Our patch applies to A and B and we are pretty certain that our changes will slow down C and D, because our branchless version calls the comparator more times in the average case. This is why we have limited ourselves to A and B. Note that our patch not only applies to ints but also has similar performance improvements for floats. @ldionne it would be great to get your thoughts on the patch as to whether we can submit as is? Thanks in advance.
+Harbormaster completed remote builds in B152589: Diff 413004.Mar 4 2022, 10:02 AM
+marcogelmi added a comment.Mar 21 2022, 6:24 AMComment Actions
+hi @ldionne just wondering if you had time to review the latest changes? do you think it can be submitted as is? thanks again!
+ldionne added a comment.Mar 23 2022, 1:42 PMComment Actions
+Thanks for the ping! I still have some comments, I&#x27;m still trying to make sure I understand all the implications of this change since std::sort is such an important (and non-trivial as we can see) algorithm!
+libcxx/benchmarks/algorithms.bench.cpp
+27
+libcxx/include/__algorithm/sort.h
+118
+Commenting here for lack of better place: With this patch, I think we need to add tests for std::sort for a random access but non-contiguous range, otherwise we may end up testing. And for sorting on non arithmetic types, too. It looks like our std::sort tests might be lacking quite a bit, now that I look at them.
+127
+I would just go for integral_constant&lt;bool, EXPR&gt;. I actually had to look up _LIBCPP_BOOL_CONSTANT, and IMO it does not pull its weight. I&#x27;ll upload a patch to remove it and we can discuss its fate there.
+154–155
+We usually use the following idiom for SFINAE (this is supported in C++03 as a Clang extension):
+template &lt;class _Compare, class _RandomAccessIterator, __enable_if_t&lt;
+__use_branchless_sort&lt;_RandomAccessIterator&gt;::value
+&gt;* = 0&gt;
+inline _LIBCPP_HIDE_FROM_ABI
+void __sort3_maybe_branchless(...) { ... }
+It has the benefit that the return type is not hidden in the __enable_if_t.
+160
+Let me just try to state this in the most naive way possible to make sure I&#x27;m on the same page as you folks:
+Basically, you assume that sorts on arithmetic types over contiguous ranges will not be using complicated comparators, and that you&#x27;ll save more by avoiding branches and performing more calls to compare than reducing the number of calls to compare but having more branches. However, if we have a contiguous range of arithmetic types but the compare is extremely expensive, this optimization will actually be a pessimization over the naive approach. Is that correct?
+If that is correct, then basically in an ideal world, what you&#x27;d want would be to enable this optimization only when you know that the cost of the comparator is negligible compared to the cost of branching, since that&#x27;s what you&#x27;re reducing with your approach. Of course, that is difficult if not impossible to tell. One approach would be to enable this optimization only when the comparator is something trivial like std::less and friends, but IDK if that would prevent this optimization in too many cases.
+marcogelmi updated this revision to Diff 419140.Mar 30 2022, 7:53 AMComment Actions
+Enable branchless sort for simple comparators only. Increase test coverage.
+Harbormaster completed remote builds in B156956: Diff 419140.Mar 30 2022, 8:08 AM
+marcogelmi updated this revision to Diff 419160.Mar 30 2022, 8:33 AMComment Actions
+fix test errors for c++03
+Harbormaster completed remote builds in B156971: Diff 419160.Mar 30 2022, 10:49 AM
+marcogelmi marked an inline comment as done.Mar 31 2022, 5:01 AMComment Actions
+Thanks for your in-depth feedback!
+libcxx/include/__algorithm/sort.h
+118
+I&#x27;ve added tests for non-contiguous iterators (using a std::deque&lt;int&gt;) and non-arithmetic types (using a std::pair&lt;int, int&gt;). Let me know if there are other tests I&#x27;m missing. I&#x27;ve also added more checks using std::is_permutation because the current tests only check for std::is_sorted
+154–155
+this was mentioned by another reviewer but if I try using this idiom I get failures for c++03:
+candidate template ignored: substitution failure [with _Compare = std::__debug_less&lt;NonConstArgCmp&gt;, _RandomAccessIterator = int *]: non-type template argument does not refer to any declaration
+inline _LIBCPP_HIDE_FROM_ABI void __sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2,
+160
+Yes your understanding is correct. After discussing your feedback amongst ourselves, we think that you had a great suggestion to enable our patch for simple comparators.
+Note that I&#x27;ve had to enable it for __less&lt;_Tp&gt;&amp; because that seems to be the default when nothing is passed in. Also, the comparator seems to be transformed into a reference using __comp_ref_type so that&#x27;s why it&#x27;s templated on the reference type.
+philnik mentioned this in D122780: Modify std::sort: add BlockQuickSort partitioning algorithm for arithmetic types.Mar 31 2022, 11:12 AM
+ldionne accepted this revision.Apr 6 2022, 10:45 AMComment Actions
+Thanks a lot! I think this is now a no-brainer since we&#x27;ve made this more conservative (it only triggers on a few comparators that we know are going to benefit from it).
+Please ship this once you&#x27;ve addressed my comments and the CI is passing. If you need help committing this, please provide Author Name &lt;email@domain&gt; and we can commit it on your behalf. Thanks again for the patch and for your patience+collaboration going through the review!
+libcxx/test/std/algorithms/alg.sorting/alg.sort/sort/sort.pass.cpp
+52–56
+Instead of specializing the function template, can you instead add an overload?
+inline void set_value(std::pair&lt;int, int&gt;&amp; dest, int value)
+{
+dest.first = value;
+dest.second = value;
+}
+74
+Please don&#x27;t use reserved identifiers in the tests. This should be class Constainer instead of class _Container.
+98
+Same comment, overload instead of specialization please :-)
+113
+Should be Iter, not _Iter.
+We only use _Foo and __foo in the source code of the library itself because it ensures that no users can possibly define a macro with a name that conflicts with our identifiers. Inside our test code, this isn&#x27;t needed (or desirable since it obscures everything).
+137
+I like that we&#x27;re adding this coverage!
+This revision is now accepted and ready to land.Apr 6 2022, 10:45 AM
+marcogelmi updated this revision to Diff 421157.Apr 7 2022, 4:22 AMComment Actions
+address review comments on tests style
+Harbormaster completed remote builds in B158448: Diff 421157.Apr 7 2022, 7:18 AM
+marcogelmi marked 4 inline comments as done.Apr 7 2022, 7:22 AMComment Actions
+Thanks everyone for your comments and improvements to this patch!
+I don&#x27;t think I have committer rights so if you could commit this on my behalf that would be great. The attribution should be: Marco Gelmi &lt;marcogelmi@deepmind.com&gt;
+Thanks again!
+Closed by commit rG194d1965d2c8: Introduce branchless sorting functions for sort3, sort4 and sort5. (authored by marcogelmi, committed by philnik).  ·  Explain WhyApr 8 2022, 12:05 AM
+This revision was automatically updated to reflect the committed changes.
+philnik added a commit: rG194d1965d2c8: Introduce branchless sorting functions for sort3, sort4 and sort5..
+itypedef added a subscriber: itypedef.May 11 2022, 7:13 AM
+broshear added a subscriber: broshear.Oct 12 2022, 8:09 AM
+m4ph3w added a subscriber: m4ph3w.Jun 15 2023, 5:55 AM
+Sdopn added a subscriber: Sdopn.Jul 14 2023, 2:48 AM
+Revision Contents
+Files
+History
+Commits
+PathSize
+libcxx/
+benchmarks/
+algorithms.bench.cpp22 lines
+include/
+__algorithm/
+sort.h122 lines
+test/
+libcxx/
+algorithms/
+robust_against_copying_comparators.pass.cpp191 lines
+std/
+algorithms/
+alg.sorting/
+alg.sort/
+sort/
+sort.pass.cpp191 lines
+DiffIDBaseDescriptionCreatedLintUnit
+BaseBase
+Diff 1402459b6a41fdJan 24 2022, 3:50 AM
+★
+★
+Diff 2402485b6a41fdfix initial style issuesJan 24 2022, 5:29 AM
+★
+★
+Diff 3404904b6a41fduse is_arithmetic instead of is_integralFeb 1 2022, 6:04 AM
+★
+★
+Diff 4405556b6a41fdfix whitespaceFeb 3 2022, 2:35 AM
+★
+★
+Diff 5407569b6a41fdrename __sortN_internal to __sortN_maybe_branchlessFeb 10 2022, 9:24 AM
+★
+★
+Diff 6407588b6a41fd- rename sortN_internal to sortN_maybe_branchlessFeb 10 2022, 9:46 AM
+★
+★
+Diff 7407847b6a41fdadd regression test for comparator copies of intsFeb 11 2022, 4:59 AM
+★
+★
+Diff 8407882b6a41fdfix template issuesFeb 11 2022, 7:57 AM
+★
+★
+Diff 9407883b6a41fdadditional fixes for missing temmplatesFeb 11 2022, 8:02 AM
+★
+★
+Diff 10407919b6a41fdfix c++03 testFeb 11 2022, 9:33 AM
+★
+★
+Diff 11407968b6a41fdrevert small, unintended test changeFeb 11 2022, 11:23 AM
+★
+★
+Diff 12408449b6a41fdaddress style comments, use named traitFeb 14 2022, 9:16 AM
+★
+★
+Diff 13408777b6a41fduse _LIBCPP_BOOL_CONSTANT instead of bool_constantFeb 15 2022, 2:16 AM
+★
+★
+Diff 14409628be77aferebase to headFeb 17 2022, 6:37 AM
+★
+★
+Diff 15413004ffca16crevert to using enum class in testsMar 4 2022, 7:25 AM
+★
+★
+Diff 1641914065b1b3bEnable branchless sort for simple comparators only. Increase test coverage.Mar 30 2022, 7:53 AM
+★
+★
+Diff 1741916065b1b3bfix test errors for c++03Mar 30 2022, 8:33 AM
+★
+★
+Diff 184211577d8a06eaddress review comments on tests styleApr 7 2022, 4:22 AM
+★
+★
+Diff 19421427bf2dc4brG194d1965d2c841fa81e107d19e27fae1467e7f11Apr 8 2022, 12:00 AM
+★
+★
+Diff 421427
+libcxx/benchmarks/algorithms.bench.cpp
+#include &lt;algorithm&gt;
+#include &lt;algorithm&gt;
+#include &lt;cstdint&gt;
+#include &lt;cstdint&gt;
+#include &lt;map&gt;
+#include &lt;map&gt;
+#include &lt;random&gt;
+#include &lt;random&gt;
+#include &lt;string&gt;
+#include &lt;string&gt;
+#include &lt;utility&gt;
+#include &lt;utility&gt;
+#include &lt;vector&gt;
+#include &lt;vector&gt;
+#include &quot;CartesianBenchmarks.h&quot;
+#include &quot;CartesianBenchmarks.h&quot;
+#include &quot;GenerateInput.h&quot;
+#include &quot;GenerateInput.h&quot;
+#include &quot;benchmark/benchmark.h&quot;
+#include &quot;benchmark/benchmark.h&quot;
+#include &quot;test_macros.h&quot;
+#include &quot;test_macros.h&quot;
+namespace {
+namespace {
+enum class ValueType { Uint32, Uint64, Pair, Tuple, String };
+enum class ValueType { Uint32, Uint64, Pair, Tuple, String, Float };
+struct AllValueTypes : EnumValuesAsTuple&lt;AllValueTypes, ValueType, 5&gt; {
+struct AllValueTypes : EnumValuesAsTuple&lt;AllValueTypes, ValueType, 6&gt; {
+static constexpr const char* Names[] = {
+static constexpr const char* Names[] = {&quot;uint32&quot;, &quot;uint64&quot;, &quot;pair&lt;uint32, uint32&gt;&quot;, &quot;tuple&lt;uint32, uint64, uint32&gt;&quot;,
+&quot;uint32&quot;, &quot;uint64&quot;, &quot;pair&lt;uint32, uint32&gt;&quot;,
+&quot;string&quot;, &quot;float&quot;};
+&quot;tuple&lt;uint32, uint64, uint32&gt;&quot;, &quot;string&quot;};
+};
+};
+using Types = std::tuple&lt; uint32_t, uint64_t, std::pair&lt;uint32_t, uint32_t&gt;, std::tuple&lt;uint32_t, uint64_t, uint32_t&gt;,
+std::string, float &gt;;
+template &lt;class V&gt;
+template &lt;class V&gt;
+using Value = std::conditional_t&lt;
+using Value = std::tuple_element_t&lt;(int)V::value, Types&gt;;
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+template &lt;class V&gt;
+- using Value = std::tuple_element_t&lt;(int)V::value, Types&gt;;
++ using Value = std::tuple_element_t&lt;static_cast&lt;int&gt;(V::value), Types&gt;;
+enum class Order {
+ldionne:
+V() == ValueType::Uint32, uint32_t,
+std::conditional_t&lt;
+V() == ValueType::Uint64, uint64_t,
+std::conditional_t&lt;
+V() == ValueType::Pair, std::pair&lt;uint32_t, uint32_t&gt;,
+std::conditional_t&lt;V() == ValueType::Tuple,
+std::tuple&lt;uint32_t, uint64_t, uint32_t&gt;,
+std::string&gt; &gt; &gt; &gt;;
+philnikUnsubmitted
+DoneReplyInline Actions
+V() == ValueType::Pair, std::pair&lt;uint32_t, uint32_t&gt;,
+-             std::conditional_t&lt; V() == ValueType::Tuple, std::tuple&lt;uint32_t, uint64_t, uint32_t&gt;,
+-                                 std::conditional_t&lt; V() == ValueType::String, std::string, float&gt; &gt; &gt; &gt; &gt;;
++             std::conditional_t&lt;V() == ValueType::Tuple, std::tuple&lt;uint32_t, uint64_t, uint32_t&gt;,
++                                std::conditional_t&lt; V() == ValueType::String, std::string, float&gt; &gt; &gt; &gt; &gt;;
+enum class Order {
+philnik:
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+It might be (long past) time to change this to simply
+using Types = std::tuple&lt;
+uint32_t, uint64_t, std::pair&lt;uint32_t, uint64_t&gt;, std::tuple&lt;uint32_t, uint64_t, uint32_t&gt;,
+std::string, float
+&gt;;
+template&lt;class V&gt;
+using Value = std::tuple_element_t&lt;(int)V(), Types&gt;;
+Quuxplusone: It might be (long past) time to change this to simply
+```
+using Types = std::tuple&lt;…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+note that I&#x27;m using clang-format and it&#x27;s changing the format slightly. Also, I had to change to a plain enum
+marcogelmi: note that I&#x27;m using clang-format and it&#x27;s changing the format slightly. Also, I had to change…
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+For my curiosity, why did you have to change to a plain enum? (All else being equal, we should prefer enum class, but if it really technically doesn&#x27;t work, then I don&#x27;t imagine it&#x27;s a big deal.)
+Quuxplusone: For my curiosity, why did you have to change to a plain enum? (All else being equal, we should…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+this is just because we need to cast it to int to index into the Types tuple and that&#x27;s more tricky with an enum class.
+marcogelmi: this is just because we need to cast it to `int` to index into the `Types` tuple and that&#x27;s…
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+Ahhh, I see now. There&#x27;s a pair of parens missing from my original code:
+using Value = std::tuple_element_t&lt;(int)V(), Types&gt;;
+should have been either
+using Value = std::tuple_element_t&lt;(int)V()(), Types&gt;;  // or, better,
+using Value = std::tuple_element_t&lt;(int)V::value, Types&gt;;
+Use either of those instead, please. (Preferably the latter.)
+Quuxplusone: Ahhh, I see now. There&#x27;s a pair of parens missing from my original code:
+```
+using Value = std…
+enum class Order {
+enum class Order {
+Random,
+Random,
+Ascending,
+Ascending,
+Descending,
+Descending,
+SingleElement,
+SingleElement,
+PipeOrgan,
+PipeOrgan,
+Heap,
+Heap,
+QuickSortAdversary,
+QuickSortAdversary,
+▲ Show 20 Lines • Show All 344 Lines • Show Last 20 Lines
+libcxx/include/__algorithm/sort.h
+Show First 20 Lines • Show All 109 Lines • ▼ Show 20 Lines    if (__c(*__x5, *__x4))
+++__r;
+++__r;
+if (__c(*__x3, *__x2))
+if (__c(*__x3, *__x2))
+{
+{
+swap(*__x2, *__x3);
+swap(*__x2, *__x3);
+++__r;
+++__r;
+if (__c(*__x2, *__x1))
+if (__c(*__x2, *__x1))
+{
+{
+swap(*__x1, *__x2);
+swap(*__x1, *__x2);
+++__r;
+++__r;
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+Commenting here for lack of better place: With this patch, I think we need to add tests for std::sort for a random access but non-contiguous range, otherwise we may end up testing. And for sorting on non arithmetic types, too. It looks like our std::sort tests might be lacking quite a bit, now that I look at them.
+ldionne: Commenting here for lack of better place: With this patch, I think we need to add tests for…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+I&#x27;ve added tests for non-contiguous iterators (using a std::deque&lt;int&gt;) and non-arithmetic types (using a std::pair&lt;int, int&gt;). Let me know if there are other tests I&#x27;m missing. I&#x27;ve also added more checks using std::is_permutation because the current tests only check for std::is_sorted
+marcogelmi: I&#x27;ve added tests for non-contiguous iterators (using a `std::deque&lt;int&gt;`) and non-arithmetic…
+}
+}
+}
+}
+}
+}
+}
+}
+return __r;
+return __r;
+}
+}
+template &lt;class _Tp&gt;
+struct __is_simple_comparator : false_type {};
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+bool_constant seems to need &gt;= c++14, any suggestion on how to make this work for c++03?
+marcogelmi: bool_constant seems to need &gt;= c++14, any suggestion on how to make this work for c++03?
+philnikUnsubmitted
+Not DoneReplyInline Actions
+use _LIBCPP_BOOL_CONSTANT
+philnik: use `_LIBCPP_BOOL_CONSTANT`
+ldionneUnsubmitted
+DoneReplyInline Actions
+I would just go for integral_constant&lt;bool, EXPR&gt;. I actually had to look up _LIBCPP_BOOL_CONSTANT, and IMO it does not pull its weight. I&#x27;ll upload a patch to remove it and we can discuss its fate there.
+ldionne: I would just go for `integral_constant&lt;bool, EXPR&gt;`. I actually had to look up…
+template &lt;class _Tp&gt;
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+template &lt;typename _Compare, typename _RandomAccessIterator&gt;
+- inline _LIBCPP_HIDDEN void __cond_swap(_RandomAccessIterator __x, _RandomAccessIterator __y, _Compare __c) {
++ inline _LIBCPP_HIDE_FROM_ABI void __cond_swap(_RandomAccessIterator __x, _RandomAccessIterator __y, _Compare __c) {
+using value_type = typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type;
+Also, does the inline make a difference in your benchmarks? If not, I&#x27;d drop it, because they are semantically equivalent (templates have inline semantics by default).
+This comment applies below in several places too.
+ldionne: Also, does the `inline` make a difference in your benchmarks? If not, I&#x27;d drop it, because they…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+Removing the inline seems to negatively affect the performance for some combinations of tests and architectures. Would it be ok to keep the inline for extra safety?
+marcogelmi: Removing the inline seems to negatively affect the performance for some combinations of tests…
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+Can you share those numbers? IMO that&#x27;s a LLVM bug, since we like to say that inline doesn&#x27;t have any impact on the codegen. But yeah, at the end of the day, if it makes a positive difference we should keep it.
+ldionne: Can you share those numbers? IMO that&#x27;s a LLVM bug, since we like to say that `inline` doesn&#x27;t…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+sure, here they are: https://bit.ly/34Q6z3q
+marcogelmi: sure, here they are: https://bit.ly/34Q6z3q
+struct __is_simple_comparator&lt;__less&lt;_Tp&gt;&amp;&gt; : true_type {};
+template &lt;class _Tp&gt;
+struct __is_simple_comparator&lt;less&lt;_Tp&gt;&amp;&gt; : true_type {};
+template &lt;class _Tp&gt;
+struct __is_simple_comparator&lt;greater&lt;_Tp&gt;&amp;&gt; : true_type {};
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+Either call _VSTD::__cond_swap&lt;_Compare&gt;(...) below, or (less good IMHO) change it up here to take _Compare&amp; instead of _Compare. Otherwise we end up making copies of the predicate — and I would have expected that to fail libcxx/test/libcxx/algorithms/robust_against_copying_comparators.pass.cpp! Could you also find out why that test isn&#x27;t failing, and add a regression test to it? (I imagine it&#x27;s just not taking the offending codepath because of the shape of the input data values, so adding a few extra test cases of the correct shape will solve the problem.)
+Ditto __partially_sorted_swap.
+Quuxplusone: Either call `_VSTD::__cond_swap&lt;_Compare&gt;(...)` below, or (less good IMHO) change it up here to…
+template &lt;class _Compare, class _Iter, class _Tp = typename iterator_traits&lt;_Iter&gt;::value_type&gt;
+using __use_branchless_sort =
+integral_constant&lt;bool, __is_cpp17_contiguous_iterator&lt;_Iter&gt;::value &amp;&amp; sizeof(_Tp) &lt;= sizeof(void*) &amp;&amp;
+is_arithmetic&lt;_Tp&gt;::value &amp;&amp; __is_simple_comparator&lt;_Compare&gt;::value&gt;;
+// Ensures that __c(*__x, *__y) is true by swapping *__x and *__y if necessary.
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI void __cond_swap(_RandomAccessIterator __x, _RandomAccessIterator __y, _Compare __c) {
+using value_type = typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type;
+bool __r = __c(*__x, *__y);
+value_type __tmp = __r ? *__x : *__y;
+*__y = __r ? *__y : *__x;
+*__x = __tmp;
+}
+// Ensures that *__x, *__y and *__z are ordered according to the comparator __c,
+// under the assumption that *__y and *__z are already ordered.
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+philnikUnsubmitted
+DoneReplyInline Actions
+inline _LIBCPP_HIDDEN
+-     __enable_if_t&lt;_VSTD::is_integral&lt; typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type&gt;::value, void&gt;
++     __enable_if_t&lt;is_integral&lt;typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type&gt;::value, void&gt;
+__sort3_internal(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3, _Compare __c) {
+Ditto below
+philnik: Ditto below
+QuuxplusoneUnsubmitted
+Not DoneReplyInline Actions
+And vice versa, _VSTD::__sort3_internal. All function calls (that take arguments of user-defined types, anyway) need qualification specifically so that you don&#x27;t get ADL. Type/variable/concept/... names don&#x27;t need qualification because they never do ADL.
+Also, almost certainly _VSTD::__sort3_internal&lt;_Compare&gt;, right? We should have a test for &quot;no unnecessary copies of predicates&quot; that catches this, and if it&#x27;s not failing on this PR then it needs a bit of investigation why not.
+Quuxplusone: And vice versa, `_VSTD::__sort3_internal`. All function calls (that take arguments of user…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+sorry what line of code is this referring to? I thought I used _VSTD::__sort3_internal&lt;_Compare&gt; everywhere I&#x27;m calling it.
+marcogelmi: sorry what line of code is this referring to? I thought I used _VSTD…
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+sorry what line of code is this referring to?
+My best guess is that I misread line 153
+__sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+as a function call. :) No action required.
+Quuxplusone: &gt; sorry what line of code is this referring to?
+My best guess is that I misread line 153
+```…
+inline _LIBCPP_HIDE_FROM_ABI void __partially_sorted_swap(_RandomAccessIterator __x, _RandomAccessIterator __y,
+_RandomAccessIterator __z, _Compare __c) {
+using value_type = typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type;
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+We usually use the following idiom for SFINAE (this is supported in C++03 as a Clang extension):
+template &lt;class _Compare, class _RandomAccessIterator, __enable_if_t&lt;
+__use_branchless_sort&lt;_RandomAccessIterator&gt;::value
+&gt;* = 0&gt;
+inline _LIBCPP_HIDE_FROM_ABI
+void __sort3_maybe_branchless(...) { ... }
+It has the benefit that the return type is not hidden in the __enable_if_t.
+ldionne: We usually use the following idiom for SFINAE (this is supported in C++03 as a Clang extension)…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+this was mentioned by another reviewer but if I try using this idiom I get failures for c++03:
+candidate template ignored: substitution failure [with _Compare = std::__debug_less&lt;NonConstArgCmp&gt;, _RandomAccessIterator = int *]: non-type template argument does not refer to any declaration
+inline _LIBCPP_HIDE_FROM_ABI void __sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2,
+marcogelmi: this was mentioned by another reviewer but if I try using this idiom I get failures for c++03…
+bool __r = __c(*__z, *__x);
+value_type __tmp = __r ? *__z : *__x;
+*__z = __r ? *__x : *__z;
+__r = __c(__tmp, *__y);
+*__x = __r ? *__x : *__y;
+philnikUnsubmitted
+Not DoneReplyInline Actions
+Is there a reason you restricted this to integrals? Does it pessimize some code? I guessing at least all primitive types should be allowed. I haven&#x27;t benchmarked, but looking at code generation it seems floating points should also benefit from this change.
+philnik: Is there a reason you restricted this to integrals? Does it pessimize some code? I guessing at…
+QuuxplusoneUnsubmitted
+Not DoneReplyInline Actions
+is_scalar might be relevant.
+Quuxplusone: `is_scalar` might be relevant.
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+switched to is_arithmetic and added benchmarks here: https://bit.ly/3rgv2r9
+marcogelmi: switched to is_arithmetic and added benchmarks here: https://bit.ly/3rgv2r9
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+this relies on cmovs, on larger data types it could pessimize the code if it compiles to extra copies instead, or not compile at all if it&#x27;s not trivially copyable.
+marcogelmi: this relies on cmovs, on larger data types it could pessimize the code if it compiles to extra…
+philnikUnsubmitted
+Not DoneReplyInline Actions
+Could we generalize it to something like sizeof(typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type) &lt;= sizeof(size_t) &amp;&amp; is_trivially_copyable_v&lt;typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type&gt;? I&#x27;m assuming here that sizeof(size_t) is less than or equal to the word size. This would allow this optimization to be performed on something like std::optional&lt;int&gt;. Could you check if that still yields a performance improvement? std::optional doesn&#x27;t have a trivial comparison operator, so it might be interesting.
+philnik: Could we generalize it to something like `sizeof(typename…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+so I tried testing it on optional&lt;int&gt; and the results are underwhelming (pretty much equivalent on intel skylake and actually slower on ARM - see below).
+I think this is because the compiler doesn&#x27;t generate conditional moves, see https://godbolt.org/z/o6648s6f1
+I wonder if there is a way to ensure it&#x27;s enabled only for types for which conditional moves will be generated...
+Results on ARM:
+name                            old cpu/op  new cpu/op  delta
+BM_Sort_optional_Random_1       4.02ns ± 0%  4.01ns ± 1%   -0.36%   (p=0.000 n=99+98)
+BM_Sort_optional_Random_3       5.33ns ± 0%  5.46ns ± 0%   +2.42%   (p=0.000 n=94+93)
+BM_Sort_optional_Random_4       5.39ns ± 0%  6.17ns ± 0%  +14.45%   (p=0.000 n=99+99)
+BM_Sort_optional_Random_5       6.47ns ± 0%  7.35ns ± 0%  +13.54%   (p=0.000 n=99+98)
+BM_Sort_optional_Random_16      10.2ns ± 1%  10.8ns ± 2%   +5.74%  (p=0.000 n=95+100)
+marcogelmi: so I tried testing it on `optional&lt;int&gt;` and the results are underwhelming (pretty much…
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+FWIW, I think it would be worth pulling out the condition into a named trait, like
+template&lt;class _Tp&gt;
+using __use_branchless_sort = bool_constant&lt;
+sizeof(_Tp) &lt;= sizeof(void*) &amp;&amp; is_scalar&lt;_Tp&gt;::value
+&gt;;
+All this focus on value_type has recently made me paranoid about vector&lt;bool&gt; and proxy iterators in general. I see your __partially_sorted_swap doing like 13 calls to operator*; are we sure that&#x27;s still going to be efficient when the _RandomAccessIterator in question is an arbitrarily complicated Ranges thing? (We don&#x27;t support ranges::sort yet, but it would be unfortunate if we poured all this effort into std::sort and then had to re-evaluate the entire thing for ranges::sort.)
+Do you actually have a use-case for arbitrary random-access iterators? Could we limit this to contiguous iterators?
+template&lt;class _Iter, class _Tp = typename iterator_traits&lt;_Iter&gt;::value_type&gt;
+using __use_branchless_sort = bool_constant&lt;
+__is_cpp17_contiguous_iterator&lt;_Iter&gt; &amp;&amp;
+sizeof(_Tp) &lt;= sizeof(void*) &amp;&amp; is_scalar&lt;_Tp&gt;::value
+&gt;;
+Also note I keep trying to expand arithmetic to scalar. :)
+Quuxplusone: FWIW, I think it would be worth pulling out the condition into a named trait, like
+```…
+QuuxplusoneUnsubmitted
+Not DoneReplyInline Actions
+Regarding is_arithmetic vs is_scalar: expanding to is_scalar would include pointer types (which are likely to have a custom comparator) so we would have to test whether our changes provide similar improvements when you have a complex custom comparator.
+Hmm. IOW, you&#x27;re saying that you expect this optimization to perform well on simple predicates like
+int is[1000];
+Widget *ps[1000];
+std::sort(is, is+1000, std::less&lt;&gt;);  // A
+std::sort(ps, ps+1000, std::less&lt;&gt;);  // B
+but poorly on complicated predicates like
+Widget ws[10];
+std::sort(is, is+1000, [&amp;](int i, int j) { return ws[i] &lt; ws[j]; });  // C
+std::sort(ps, ps+1000, [](auto *pi, auto *pj) { return *pi &lt; *pj; });  // D
+That is, you expect that this optimization, applied across the board, would measurably speed up A and B, but measurably slow down C and D.  And you expect that &quot;pointer-ness&quot; correlates heavily with &quot;complicated-predicate-ness,&quot; so A is relatively much more common than C but B is much less common than D.  So, your patch intentionally applies only to A and C, and excludes B and D.  Is that all correct?
+I do still think it&#x27;d be interesting to find out whether this patch slows down C and D.
+Quuxplusone: &gt; Regarding `is_arithmetic` vs `is_scalar`: expanding to `is_scalar` would include pointer…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+You are correct. Our patch applies to A and B and we are pretty certain that our changes will slow down C and D, because our branchless version calls the comparator more times in the average case. This is why we have limited ourselves to A and B. Note that our patch not only applies to ints but also has similar performance improvements for floats. @ldionne it would be great to get your thoughts on the patch as to whether we can submit as is? Thanks in advance.
+marcogelmi: You are correct. Our patch applies to A and B and we are pretty certain that our changes will…
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+Let me just try to state this in the most naive way possible to make sure I&#x27;m on the same page as you folks:
+Basically, you assume that sorts on arithmetic types over contiguous ranges will not be using complicated comparators, and that you&#x27;ll save more by avoiding branches and performing more calls to compare than reducing the number of calls to compare but having more branches. However, if we have a contiguous range of arithmetic types but the compare is extremely expensive, this optimization will actually be a pessimization over the naive approach. Is that correct?
+If that is correct, then basically in an ideal world, what you&#x27;d want would be to enable this optimization only when you know that the cost of the comparator is negligible compared to the cost of branching, since that&#x27;s what you&#x27;re reducing with your approach. Of course, that is difficult if not impossible to tell. One approach would be to enable this optimization only when the comparator is something trivial like std::less and friends, but IDK if that would prevent this optimization in too many cases.
+ldionne: Let me just try to state this in the most naive way possible to make sure I&#x27;m on the same page…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+Yes your understanding is correct. After discussing your feedback amongst ourselves, we think that you had a great suggestion to enable our patch for simple comparators.
+Note that I&#x27;ve had to enable it for __less&lt;_Tp&gt;&amp; because that seems to be the default when nothing is passed in. Also, the comparator seems to be transformed into a reference using __comp_ref_type so that&#x27;s why it&#x27;s templated on the reference type.
+marcogelmi: Yes your understanding is correct. After discussing your feedback amongst ourselves, we think…
+*__y = __r ? *__y : __tmp;
+}
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI __enable_if_t&lt;__use_branchless_sort&lt;_Compare, _RandomAccessIterator&gt;::value, void&gt;
+__sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+_Compare __c) {
+_VSTD::__cond_swap&lt;_Compare&gt;(__x2, __x3, __c);
+_VSTD::__partially_sorted_swap&lt;_Compare&gt;(__x1, __x2, __x3, __c);
+}
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI __enable_if_t&lt;!__use_branchless_sort&lt;_Compare, _RandomAccessIterator&gt;::value, void&gt;
+__sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+_Compare __c) {
+_VSTD::__sort3&lt;_Compare&gt;(__x1, __x2, __x3, __c);
+}
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI __enable_if_t&lt;__use_branchless_sort&lt;_Compare, _RandomAccessIterator&gt;::value, void&gt;
+__sort4_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+_RandomAccessIterator __x4, _Compare __c) {
+_VSTD::__cond_swap&lt;_Compare&gt;(__x1, __x3, __c);
+_VSTD::__cond_swap&lt;_Compare&gt;(__x2, __x4, __c);
+_VSTD::__cond_swap&lt;_Compare&gt;(__x1, __x2, __c);
+_VSTD::__cond_swap&lt;_Compare&gt;(__x3, __x4, __c);
+_VSTD::__cond_swap&lt;_Compare&gt;(__x2, __x3, __c);
+}
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI __enable_if_t&lt;!__use_branchless_sort&lt;_Compare, _RandomAccessIterator&gt;::value, void&gt;
+QuuxplusoneUnsubmitted
+Not DoneReplyInline Actions
+_VSTD::__sort4(__x1, __x2, __x3, __x4, __c);
+}
+- template &lt;typename _Compare, typename _RandomAccessIterator&gt;
++ template &lt;class _Compare, class _RandomAccessIterator,
++           __enable_if_t&lt;is_arithmetic&lt;typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type&gt;::value&gt;* = nullptr&gt;
+inline _LIBCPP_HIDE_FROM_ABI
+-     __enable_if_t&lt;is_arithmetic&lt;typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type&gt;::value, void&gt;
+-     __sort5_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+-                              _RandomAccessIterator __x4, _RandomAccessIterator __x5, _Compare __c) {
++ void __sort5_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
++                               _RandomAccessIterator __x4, _RandomAccessIterator __x5, _Compare __c) {
+_VSTD::__cond_swap(__x1, __x2, __c);
+Nit: It&#x27;s more libc++ style to use enable_if_t&lt;&gt;* = nullptr than return type SFINAE; I&#x27;d say the advantages are readability and that return type SFINAE greatly increases the length of the mangled name while an extra void* type parameter doesn&#x27;t so much.
+Drive-by s/typename/class/ and whitespace.
+Likewise below.
+Quuxplusone: Nit: It&#x27;s more libc++ style to use `enable_if_t&lt;&gt;* = nullptr` than return type SFINAE; I&#x27;d say…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+I&#x27;m not entirely sure why, but this seems to be failing for the c++03 build (it works fine for the others):, e.g. https://reviews.llvm.org/harbormaster/unit/view/2520185/
+candidate template ignored: substitution failure [with _Compare = std::__debug_less&lt;NonConstArgCmp&gt;, _RandomAccessIterator = int *]: non-type template argument does not refer to any declaration
+inline _LIBCPP_HIDE_FROM_ABI void __sort3_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2,
+marcogelmi: I&#x27;m not entirely sure why, but this seems to be failing for the c++03 build (it works fine for…
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+Yuck, I see that on Godbolt (C++03 is unhappy with giving a non-type template parameter a default value). So I guess the return type SFINAE is fine.
+Quuxplusone: Yuck, I see that on Godbolt (C++03 is unhappy with giving a non-type template parameter a…
+__sort4_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+_RandomAccessIterator __x4, _Compare __c) {
+_VSTD::__sort4&lt;_Compare&gt;(__x1, __x2, __x3, __x4, __c);
+}
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI __enable_if_t&lt;__use_branchless_sort&lt;_Compare, _RandomAccessIterator&gt;::value, void&gt;
+__sort5_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+_RandomAccessIterator __x4, _RandomAccessIterator __x5, _Compare __c) {
+_VSTD::__cond_swap&lt;_Compare&gt;(__x1, __x2, __c);
+ldionneUnsubmitted
+Not DoneReplyInline Actions
+Instead, would it be possible to put the enable_if_t on __sort5 directly, and then only add one overload of __sort5 for when is_arithmetic is true? This would avoid introducing a new layer of complexity like __sort5_internal. This applies elsewhere too.
+ldionne: Instead, would it be possible to put the `enable_if_t` on `__sort5` directly, and then only add…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+unfortunately the original version of __sortN also returns the number of swaps, while the new one doesn&#x27;t, so we need both versions
+marcogelmi: unfortunately the original version of __sortN also returns the number of swaps, while the new…
+ldionneUnsubmitted
+DoneReplyInline Actions
+Right -- that actually highlights the problem I have with the name chosen (__sort5_internal). There&#x27;s nothing &quot;internal&quot; about that version of __sort5. Instead, we could rename it to __sort5_maybe_branchless? It&#x27;s not great, but at least it explains what it does.
+ldionne: Right -- that actually highlights the problem I have with the name chosen (`__sort5_internal`).
+_VSTD::__cond_swap&lt;_Compare&gt;(__x4, __x5, __c);
+_VSTD::__partially_sorted_swap&lt;_Compare&gt;(__x3, __x4, __x5, __c);
+_VSTD::__cond_swap&lt;_Compare&gt;(__x2, __x5, __c);
+_VSTD::__partially_sorted_swap&lt;_Compare&gt;(__x1, __x3, __x4, __c);
+_VSTD::__partially_sorted_swap&lt;_Compare&gt;(__x2, __x3, __x4, __c);
+}
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+inline _LIBCPP_HIDE_FROM_ABI __enable_if_t&lt;!__use_branchless_sort&lt;_Compare, _RandomAccessIterator&gt;::value, void&gt;
+__sort5_maybe_branchless(_RandomAccessIterator __x1, _RandomAccessIterator __x2, _RandomAccessIterator __x3,
+_RandomAccessIterator __x4, _RandomAccessIterator __x5, _Compare __c) {
+_VSTD::__sort5&lt;_Compare&gt;(__x1, __x2, __x3, __x4, __x5, __c);
+}
+// Assumes size &gt; 0
+// Assumes size &gt; 0
+template &lt;class _Compare, class _BidirectionalIterator&gt;
+template &lt;class _Compare, class _BidirectionalIterator&gt;
+_LIBCPP_CONSTEXPR_AFTER_CXX11 void
+_LIBCPP_CONSTEXPR_AFTER_CXX11 void
+__selection_sort(_BidirectionalIterator __first, _BidirectionalIterator __last, _Compare __comp)
+__selection_sort(_BidirectionalIterator __first, _BidirectionalIterator __last, _Compare __comp)
+{
+{
+_BidirectionalIterator __lm1 = __last;
+_BidirectionalIterator __lm1 = __last;
+for (--__lm1; __first != __lm1; ++__first)
+for (--__lm1; __first != __lm1; ++__first)
+{
+{
+Show All 24 Lines
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+template &lt;class _Compare, class _RandomAccessIterator&gt;
+void
+void
+__insertion_sort_3(_RandomAccessIterator __first, _RandomAccessIterator __last, _Compare __comp)
+__insertion_sort_3(_RandomAccessIterator __first, _RandomAccessIterator __last, _Compare __comp)
+{
+{
+typedef typename iterator_traits&lt;_RandomAccessIterator&gt;::difference_type difference_type;
+typedef typename iterator_traits&lt;_RandomAccessIterator&gt;::difference_type difference_type;
+typedef typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type value_type;
+typedef typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type value_type;
+_RandomAccessIterator __j = __first+difference_type(2);
+_RandomAccessIterator __j = __first+difference_type(2);
+_VSTD::__sort3&lt;_Compare&gt;(__first, __first+difference_type(1), __j, __comp);
+_VSTD::__sort3_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), __j, __comp);
+for (_RandomAccessIterator __i = __j+difference_type(1); __i != __last; ++__i)
+for (_RandomAccessIterator __i = __j+difference_type(1); __i != __last; ++__i)
+{
+{
+if (__comp(*__i, *__j))
+if (__comp(*__i, *__j))
+{
+{
+value_type __t(_VSTD::move(*__i));
+value_type __t(_VSTD::move(*__i));
+_RandomAccessIterator __k = __j;
+_RandomAccessIterator __k = __j;
+__j = __i;
+__j = __i;
+do
+do
+Show All 17 Lines__insertion_sort_incomplete(_RandomAccessIterator __first, _RandomAccessIterator __last, _Compare __comp)
+case 0:
+case 0:
+case 1:
+case 1:
+return true;
+return true;
+case 2:
+case 2:
+if (__comp(*--__last, *__first))
+if (__comp(*--__last, *__first))
+swap(*__first, *__last);
+swap(*__first, *__last);
+return true;
+return true;
+case 3:
+case 3:
+_VSTD::__sort3&lt;_Compare&gt;(__first, __first+difference_type(1), --__last, __comp);
+_VSTD::__sort3_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), --__last, __comp);
+return true;
+return true;
+case 4:
+case 4:
+_VSTD::__sort4&lt;_Compare&gt;(__first, __first+difference_type(1), __first+difference_type(2), --__last, __comp);
+_VSTD::__sort4_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), __first + difference_type(2),
+--__last, __comp);
+return true;
+return true;
+case 5:
+case 5:
+_VSTD::__sort5&lt;_Compare&gt;(__first, __first+difference_type(1), __first+difference_type(2), __first+difference_type(3), --__last, __comp);
+_VSTD::__sort5_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), __first + difference_type(2),
+__first + difference_type(3), --__last, __comp);
+return true;
+return true;
+}
+}
+typedef typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type value_type;
+typedef typename iterator_traits&lt;_RandomAccessIterator&gt;::value_type value_type;
+_RandomAccessIterator __j = __first+difference_type(2);
+_RandomAccessIterator __j = __first+difference_type(2);
+_VSTD::__sort3&lt;_Compare&gt;(__first, __first+difference_type(1), __j, __comp);
+_VSTD::__sort3_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), __j, __comp);
+const unsigned __limit = 8;
+const unsigned __limit = 8;
+unsigned __count = 0;
+unsigned __count = 0;
+for (_RandomAccessIterator __i = __j+difference_type(1); __i != __last; ++__i)
+for (_RandomAccessIterator __i = __j+difference_type(1); __i != __last; ++__i)
+{
+{
+if (__comp(*__i, *__j))
+if (__comp(*__i, *__j))
+{
+{
+value_type __t(_VSTD::move(*__i));
+value_type __t(_VSTD::move(*__i));
+_RandomAccessIterator __k = __j;
+_RandomAccessIterator __k = __j;
+▲ Show 20 Lines • Show All 65 Lines • ▼ Show 20 Lines    __restart:
+case 0:
+case 0:
+case 1:
+case 1:
+return;
+return;
+case 2:
+case 2:
+if (__comp(*--__last, *__first))
+if (__comp(*--__last, *__first))
+swap(*__first, *__last);
+swap(*__first, *__last);
+return;
+return;
+case 3:
+case 3:
+_VSTD::__sort3&lt;_Compare&gt;(__first, __first+difference_type(1), --__last, __comp);
+_VSTD::__sort3_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), --__last, __comp);
+return;
+return;
+case 4:
+case 4:
+_VSTD::__sort4&lt;_Compare&gt;(__first, __first+difference_type(1), __first+difference_type(2), --__last, __comp);
+_VSTD::__sort4_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), __first + difference_type(2),
+--__last, __comp);
+return;
+return;
+case 5:
+case 5:
+_VSTD::__sort5&lt;_Compare&gt;(__first, __first+difference_type(1), __first+difference_type(2), __first+difference_type(3), --__last, __comp);
+_VSTD::__sort5_maybe_branchless&lt;_Compare&gt;(__first, __first + difference_type(1), __first + difference_type(2),
+__first + difference_type(3), --__last, __comp);
+return;
+return;
+}
+}
+if (__len &lt;= __limit)
+if (__len &lt;= __limit)
+{
+{
+_VSTD::__insertion_sort_3&lt;_Compare&gt;(__first, __last, __comp);
+_VSTD::__insertion_sort_3&lt;_Compare&gt;(__first, __last, __comp);
+return;
+return;
+}
+}
+// __len &gt; 5
+// __len &gt; 5
+if (__depth == 0)
+if (__depth == 0)
+▲ Show 20 Lines • Show All 248 Lines • Show Last 20 Lines
+libcxx/test/libcxx/algorithms/robust_against_copying_comparators.pass.cpp
+Show All 9 Lines
+#include &lt;algorithm&gt;
+#include &lt;algorithm&gt;
+#include &lt;cassert&gt;
+#include &lt;cassert&gt;
+#include &lt;compare&gt;
+#include &lt;compare&gt;
+#include &lt;cstddef&gt;
+#include &lt;cstddef&gt;
+#include &quot;test_macros.h&quot;
+#include &quot;test_macros.h&quot;
+template &lt;class T&gt;
+struct Less {
+struct Less {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit Less(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit Less(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 Less(const Less&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 Less(const Less&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 Less&amp; operator=(const Less&amp;) = default;
+TEST_CONSTEXPR_CXX14 Less&amp; operator=(const Less&amp;) = default;
+TEST_CONSTEXPR bool operator()(void*, void*) const { return false; }
+TEST_CONSTEXPR bool operator()(T, T) const { return false; }
+};
+};
+template &lt;class T&gt;
+struct Equal {
+struct Equal {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit Equal(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit Equal(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 Equal(const Equal&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 Equal(const Equal&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 Equal&amp; operator=(const Equal&amp;) = default;
+TEST_CONSTEXPR_CXX14 Equal&amp; operator=(const Equal&amp;) = default;
+TEST_CONSTEXPR bool operator()(void*, void*) const { return true; }
+TEST_CONSTEXPR bool operator()(T, T) const { return true; }
+};
+};
+template &lt;class T&gt;
+struct UnaryVoid {
+struct UnaryVoid {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit UnaryVoid(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit UnaryVoid(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 UnaryVoid(const UnaryVoid&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 UnaryVoid(const UnaryVoid&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 UnaryVoid&amp; operator=(const UnaryVoid&amp;) = default;
+TEST_CONSTEXPR_CXX14 UnaryVoid&amp; operator=(const UnaryVoid&amp;) = default;
+TEST_CONSTEXPR_CXX14 void operator()(void*) const {}
+TEST_CONSTEXPR_CXX14 void operator()(T) const {}
+};
+};
+template &lt;class T&gt;
+struct UnaryTrue {
+struct UnaryTrue {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit UnaryTrue(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit UnaryTrue(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 UnaryTrue(const UnaryTrue&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 UnaryTrue(const UnaryTrue&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 UnaryTrue&amp; operator=(const UnaryTrue&amp;) = default;
+TEST_CONSTEXPR_CXX14 UnaryTrue&amp; operator=(const UnaryTrue&amp;) = default;
+TEST_CONSTEXPR bool operator()(void*) const { return true; }
+TEST_CONSTEXPR bool operator()(T) const { return true; }
+};
+};
+template &lt;class T&gt;
+struct NullaryValue {
+struct NullaryValue {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit NullaryValue(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit NullaryValue(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 NullaryValue(const NullaryValue&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 NullaryValue(const NullaryValue&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 NullaryValue&amp; operator=(const NullaryValue&amp;) = default;
+TEST_CONSTEXPR_CXX14 NullaryValue&amp; operator=(const NullaryValue&amp;) = default;
+TEST_CONSTEXPR std::nullptr_t operator()() const { return nullptr; }
+TEST_CONSTEXPR T operator()() const { return 0; }
+};
+};
+template &lt;class T&gt;
+struct UnaryTransform {
+struct UnaryTransform {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit UnaryTransform(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit UnaryTransform(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 UnaryTransform(const UnaryTransform&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 UnaryTransform(const UnaryTransform&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 UnaryTransform&amp; operator=(const UnaryTransform&amp;) = default;
+TEST_CONSTEXPR_CXX14 UnaryTransform&amp; operator=(const UnaryTransform&amp;) = default;
+TEST_CONSTEXPR std::nullptr_t operator()(void*) const { return nullptr; }
+TEST_CONSTEXPR T operator()(T) const { return 0; }
+};
+};
+template &lt;class T&gt;
+struct BinaryTransform {
+struct BinaryTransform {
+int *copies_;
+int *copies_;
+TEST_CONSTEXPR explicit BinaryTransform(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR explicit BinaryTransform(int *copies) : copies_(copies) {}
+TEST_CONSTEXPR_CXX14 BinaryTransform(const BinaryTransform&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 BinaryTransform(const BinaryTransform&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+TEST_CONSTEXPR_CXX14 BinaryTransform&amp; operator=(const BinaryTransform&amp;) = default;
+TEST_CONSTEXPR_CXX14 BinaryTransform&amp; operator=(const BinaryTransform&amp;) = default;
+TEST_CONSTEXPR std::nullptr_t operator()(void*, void*) const { return nullptr; }
+TEST_CONSTEXPR T operator()(T, T) const { return 0; }
+};
+};
+#if TEST_STD_VER &gt; 17
+#if TEST_STD_VER &gt; 17
+struct ThreeWay {
+struct ThreeWay {
+int *copies_;
+int *copies_;
+constexpr explicit ThreeWay(int *copies) : copies_(copies) {}
+constexpr explicit ThreeWay(int *copies) : copies_(copies) {}
+constexpr ThreeWay(const ThreeWay&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+constexpr ThreeWay(const ThreeWay&amp; rhs) : copies_(rhs.copies_) { *copies_ += 1; }
+constexpr ThreeWay&amp; operator=(const ThreeWay&amp;) = default;
+constexpr ThreeWay&amp; operator=(const ThreeWay&amp;) = default;
+constexpr std::strong_ordering operator()(void*, void*) const { return std::strong_ordering::equal; }
+constexpr std::strong_ordering operator()(void*, void*) const { return std::strong_ordering::equal; }
+};
+};
+#endif
+#endif
+template &lt;class T&gt;
+TEST_CONSTEXPR_CXX20 bool all_the_algorithms()
+TEST_CONSTEXPR_CXX20 bool all_the_algorithms()
+{
+{
+void *a[10] = {};
+T a[10] = {};
+void *b[10] = {};
+T b[10] = {};
+void **first = a;
+T *first = a;
+void **mid = a+5;
+T *mid = a+5;
+void **last = a+10;
+T *last = a+10;
+void **first2 = b;
+T *first2 = b;
+void **mid2 = b+5;
+T *mid2 = b+5;
+void **last2 = b+10;
+T *last2 = b+10;
+void *value = nullptr;
+T value = 0;
+int count = 1;
+int count = 1;
+int copies = 0;
+int copies = 0;
+(void)std::adjacent_find(first, last, Equal(&amp;copies)); assert(copies == 0);
+(void)std::adjacent_find(first, last, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt;= 11
+#if TEST_STD_VER &gt;= 11
+(void)std::all_of(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::all_of(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::any_of(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::any_of(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::binary_search(first, last, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::binary_search(first, last, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt; 17
+#if TEST_STD_VER &gt; 17
+(void)std::clamp(value, value, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::clamp(value, value, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::count_if(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::count_if(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::copy_if(first, last, first2, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::copy_if(first, last, first2, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::equal(first, last, first2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::equal(first, last, first2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt; 11
+#if TEST_STD_VER &gt; 11
+(void)std::equal(first, last, first2, last2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::equal(first, last, first2, last2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::equal_range(first, last, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::equal_range(first, last, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::find_end(first, last, first2, mid2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::find_end(first, last, first2, mid2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+//(void)std::find_first_of(first, last, first2, last2, Equal(&amp;copies)); assert(copies == 0);
+//(void)std::find_first_of(first, last, first2, last2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::find_if(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::find_if(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::find_if_not(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::find_if_not(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::for_each(first, last, UnaryVoid(&amp;copies)); assert(copies == 1); copies = 0;
+(void)std::for_each(first, last, UnaryVoid&lt;T&gt;(&amp;copies)); assert(copies == 1); copies = 0;
+#if TEST_STD_VER &gt; 14
+#if TEST_STD_VER &gt; 14
+(void)std::for_each_n(first, count, UnaryVoid(&amp;copies)); assert(copies == 0);
+(void)std::for_each_n(first, count, UnaryVoid&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::generate(first, last, NullaryValue(&amp;copies)); assert(copies == 0);
+(void)std::generate(first, last, NullaryValue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::generate_n(first, count, NullaryValue(&amp;copies)); assert(copies == 0);
+(void)std::generate_n(first, count, NullaryValue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::includes(first, last, first2, last2, Less(&amp;copies)); assert(copies == 0);
+(void)std::includes(first, last, first2, last2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::is_heap(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::is_heap(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::is_heap_until(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::is_heap_until(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::is_partitioned(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::is_partitioned(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::is_permutation(first, last, first2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::is_permutation(first, last, first2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt; 11
+#if TEST_STD_VER &gt; 11
+(void)std::is_permutation(first, last, first2, last2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::is_permutation(first, last, first2, last2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::is_sorted(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::is_sorted(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::is_sorted_until(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::is_sorted_until(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+if (!TEST_IS_CONSTANT_EVALUATED) { (void)std::inplace_merge(first, mid, last, Less(&amp;copies)); assert(copies == 0); }
+if (!TEST_IS_CONSTANT_EVALUATED) { (void)std::inplace_merge(first, mid, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0); }
+(void)std::lexicographical_compare(first, last, first2, last2, Less(&amp;copies)); assert(copies == 0);
+(void)std::lexicographical_compare(first, last, first2, last2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt; 17
+#if TEST_STD_VER &gt; 17
+//(void)std::lexicographical_compare_three_way(first, last, first2, last2, ThreeWay(&amp;copies)); assert(copies == 0);
+//(void)std::lexicographical_compare_three_way(first, last, first2, last2, ThreeWay(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::lower_bound(first, last, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::lower_bound(first, last, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::make_heap(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::make_heap(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::max(value, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::max(value, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt;= 11
+#if TEST_STD_VER &gt;= 11
+(void)std::max({ value, value }, Less(&amp;copies)); assert(copies == 0);
+(void)std::max({ value, value }, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::max_element(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::max_element(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::merge(first, mid, mid, last, first2, Less(&amp;copies)); assert(copies == 0);
+(void)std::merge(first, mid, mid, last, first2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::min(value, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::min(value, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt;= 11
+#if TEST_STD_VER &gt;= 11
+(void)std::min({ value, value }, Less(&amp;copies)); assert(copies == 0);
+(void)std::min({ value, value }, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::min_element(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::min_element(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::minmax(value, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::minmax(value, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt;= 11
+#if TEST_STD_VER &gt;= 11
+(void)std::minmax({ value, value }, Less(&amp;copies)); assert(copies == 0);
+(void)std::minmax({ value, value }, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::minmax_element(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::minmax_element(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::mismatch(first, last, first2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::mismatch(first, last, first2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt; 11
+#if TEST_STD_VER &gt; 11
+(void)std::mismatch(first, last, first2, last2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::mismatch(first, last, first2, last2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::next_permutation(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::next_permutation(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#if TEST_STD_VER &gt;= 11
+#if TEST_STD_VER &gt;= 11
+(void)std::none_of(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::none_of(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+#endif
+#endif
+(void)std::nth_element(first, mid, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::nth_element(first, mid, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::partial_sort(first, mid, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::partial_sort(first, mid, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::partial_sort_copy(first, last, first2, mid2, Less(&amp;copies)); assert(copies == 0);
+(void)std::partial_sort_copy(first, last, first2, mid2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::partition(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::partition(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::partition_copy(first, last, first2, last2, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::partition_copy(first, last, first2, last2, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::partition_point(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::partition_point(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::pop_heap(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::pop_heap(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::prev_permutation(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::prev_permutation(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::push_heap(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::push_heap(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::remove_copy_if(first, last, first2, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::remove_copy_if(first, last, first2, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::remove_if(first, last, UnaryTrue(&amp;copies)); assert(copies == 0);
+(void)std::remove_if(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::replace_copy_if(first, last, first2, UnaryTrue(&amp;copies), value); assert(copies == 0);
+(void)std::replace_copy_if(first, last, first2, UnaryTrue&lt;T&gt;(&amp;copies), value); assert(copies == 0);
+(void)std::replace_if(first, last, UnaryTrue(&amp;copies), value); assert(copies == 0);
+(void)std::replace_if(first, last, UnaryTrue&lt;T&gt;(&amp;copies), value); assert(copies == 0);
+(void)std::search(first, last, first2, mid2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::search(first, last, first2, mid2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::search_n(first, last, count, value, Equal(&amp;copies)); assert(copies == 0);
+(void)std::search_n(first, last, count, value, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::set_difference(first, mid, mid, last, first2, Less(&amp;copies)); assert(copies == 0);
+(void)std::set_difference(first, mid, mid, last, first2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::set_intersection(first, mid, mid, last, first2, Less(&amp;copies)); assert(copies == 0);
+(void)std::set_intersection(first, mid, mid, last, first2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::set_symmetric_difference(first, mid, mid, last, first2, Less(&amp;copies)); assert(copies == 0);
+(void)std::set_symmetric_difference(first, mid, mid, last, first2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::set_union(first, mid, mid, last, first2, Less(&amp;copies)); assert(copies == 0);
+(void)std::set_union(first, mid, mid, last, first2, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, first+3, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+QuuxplusoneUnsubmitted
+DoneReplyInline Actions
+IIUC, what you&#x27;ve done here is just add a call to std::sort with value_type=int, which triggers your new thing, specifically because your new thing is constrained to arithmetic value_types instead of (as I keep trying to drive-by it into) scalar value_types. (Pointer types are scalar but not arithmetic.)
+Is this the only change that was needed in order to trigger your comparator-copying codepath?
+If so, I&#x27;d slightly rather see you just expand your new thing to include scalar types!
+I don&#x27;t really object to the idea of templatizing the whole thing on T and testing with different Ts; but it feels like a lot of churn if the only culprit was arithmetic/scalar, and also I&#x27;m skeptical that that was the only culprit here.
+I had thought that the problem was more about the shape of the input data — I mean, notice that is_sorted(first, last) is already true going into this call.
+In particular, if we now know that there are different codepaths taken for arrays of length 3, 4, 5, then shouldn&#x27;t we be testing here
+(void)std::sort(first, first+3, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, first+4, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, first+5, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, last, Less(&amp;copies)); assert(copies == 0);
+?
+Quuxplusone: IIUC, what you&#x27;ve done here is just add a call to `std::sort` with `value_type=int`, which…
+marcogelmiAuthorUnsubmitted
+DoneReplyInline Actions
+yes this is triggered by int specifically because void* is not included by is_arithmetic
+the reason why this is triggered even if the shape of the data is of length 10 is because there is a base case (insertion_sort_3) which calls __sort3 once and is invoked when 5 &lt; size &lt;= 30.
+Anyway, I&#x27;ve added the test cases you recommended.
+marcogelmi: yes this is triggered by `int` specifically because `void*` is not included by `is_arithmetic`…
+(void)std::sort_heap(first, last, Less(&amp;copies)); assert(copies == 0);
+(void)std::sort(first, first+4, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+if (!TEST_IS_CONSTANT_EVALUATED) { (void)std::stable_partition(first, last, UnaryTrue(&amp;copies)); assert(copies == 0); }
+(void)std::sort(first, first+5, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+if (!TEST_IS_CONSTANT_EVALUATED) { (void)std::stable_sort(first, last, Less(&amp;copies)); assert(copies == 0); }
+(void)std::sort(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::transform(first, last, first2, UnaryTransform(&amp;copies)); assert(copies == 0);
+(void)std::sort_heap(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::transform(first, mid, mid, first2, BinaryTransform(&amp;copies)); assert(copies == 0);
+if (!TEST_IS_CONSTANT_EVALUATED) { (void)std::stable_partition(first, last, UnaryTrue&lt;T&gt;(&amp;copies)); assert(copies == 0); }
+(void)std::unique(first, last, Equal(&amp;copies)); assert(copies == 0);
+if (!TEST_IS_CONSTANT_EVALUATED) { (void)std::stable_sort(first, last, Less&lt;T&gt;(&amp;copies)); assert(copies == 0); }
+(void)std::unique_copy(first, last, first2, Equal(&amp;copies)); assert(copies == 0);
+(void)std::transform(first, last, first2, UnaryTransform&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::upper_bound(first, last, value, Less(&amp;copies)); assert(copies == 0);
+(void)std::transform(first, mid, mid, first2, BinaryTransform&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::unique(first, last, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::unique_copy(first, last, first2, Equal&lt;T&gt;(&amp;copies)); assert(copies == 0);
+(void)std::upper_bound(first, last, value, Less&lt;T&gt;(&amp;copies)); assert(copies == 0);
+return true;
+return true;
+}
+}
+int main(int, char**)
+int main(int, char**)
+{
+{
+all_the_algorithms();
+all_the_algorithms&lt;void*&gt;();
+all_the_algorithms&lt;int&gt;();
+#if TEST_STD_VER &gt; 17
+#if TEST_STD_VER &gt; 17
+static_assert(all_the_algorithms());
+static_assert(all_the_algorithms&lt;void*&gt;());
+static_assert(all_the_algorithms&lt;int&gt;());
+#endif
+#endif
+return 0;
+return 0;
+}
+}
+libcxx/test/std/algorithms/alg.sorting/alg.sort/sort/sort.pass.cpp
+Show All 13 Lines
+//   void
+//   void
+//   sort(Iter first, Iter last);
+//   sort(Iter first, Iter last);
+#include &lt;algorithm&gt;
+#include &lt;algorithm&gt;
+#include &lt;iterator&gt;
+#include &lt;iterator&gt;
+#include &lt;numeric&gt;
+#include &lt;numeric&gt;
+#include &lt;random&gt;
+#include &lt;random&gt;
+#include &lt;cassert&gt;
+#include &lt;cassert&gt;
+#include &lt;vector&gt;
+#include &lt;deque&gt;
+#include &quot;test_macros.h&quot;
+#include &quot;test_macros.h&quot;
+std::mt19937 randomness;
+std::mt19937 randomness;
+template &lt;class RI&gt;
+template &lt;class Container, class RI&gt;
+void
+void
+test_sort_helper(RI f, RI l)
+test_sort_helper(RI f, RI l)
+{
+{
+typedef typename std::iterator_traits&lt;RI&gt;::value_type value_type;
+typedef typename std::iterator_traits&lt;RI&gt;::difference_type difference_type;
+if (f != l)
+if (f != l)
+{
+{
+difference_type len = l - f;
+Container save(l - f);
+value_type* save(new value_type[len]);
+do
+do
+{
+{
+std::copy(f, l, save);
+std::copy(f, l, save.begin());
+std::sort(save, save+len);
+std::sort(save.begin(), save.end());
+assert(std::is_sorted(save, save+len));
+assert(std::is_sorted(save.begin(), save.end()));
+assert(std::is_permutation(save.begin(), save.end(), f));
+} while (std::next_permutation(f, l));
+} while (std::next_permutation(f, l));
+delete [] save;
+}
+}
+}
+}
+template &lt;class RI&gt;
+template &lt;class T&gt;
+void set_value(T&amp; dest, int value)
+{
+dest = value;
+}
+inline void set_value(std::pair&lt;int, int&gt;&amp; dest, int value)
+{
+dest.first = value;
+dest.second = value;
+}
+ldionneUnsubmitted
+DoneReplyInline Actions
+Instead of specializing the function template, can you instead add an overload?
+inline void set_value(std::pair&lt;int, int&gt;&amp; dest, int value)
+{
+dest.first = value;
+dest.second = value;
+}
+ldionne: Instead of specializing the function template, can you instead add an overload?
+```
+inline…
+template &lt;class Container, class RI&gt;
+void
+void
+test_sort_driver_driver(RI f, RI l, int start, RI real_last)
+test_sort_driver_driver(RI f, RI l, int start, RI real_last)
+{
+{
+for (RI i = l; i &gt; f + start;)
+for (RI i = l; i &gt; f + start;)
+{
+{
+*--i = start;
+set_value(*--i, start);
+if (f == i)
+if (f == i)
+{
+{
+test_sort_helper(f, real_last);
+test_sort_helper&lt;Container&gt;(f, real_last);
+}
+}
+if (start &gt; 0)
+if (start &gt; 0)
+test_sort_driver_driver(f, i, start-1, real_last);
+test_sort_driver_driver&lt;Container&gt;(f, i, start-1, real_last);
+}
+}
+}
+}
+template &lt;class RI&gt;
+template &lt;class Container, class RI&gt;
+ldionneUnsubmitted
+DoneReplyInline Actions
+Please don&#x27;t use reserved identifiers in the tests. This should be class Constainer instead of class _Container.
+ldionne: Please don&#x27;t use reserved identifiers in the tests. This should be `class Constainer` instead…
+void
+void
+test_sort_driver(RI f, RI l, int start)
+test_sort_driver(RI f, RI l, int start)
+{
+{
+test_sort_driver_driver(f, l, start, l);
+test_sort_driver_driver&lt;Container&gt;(f, l, start, l);
+}
+}
+template &lt;int sa&gt;
+template &lt;class Container, int sa&gt;
+void
+void
+test_sort_()
+test_sort_()
+{
+{
+int ia[sa];
+Container ia(sa);
+for (int i = 0; i &lt; sa; ++i)
+for (int i = 0; i &lt; sa; ++i)
+{
+{
+test_sort_driver(ia, ia+sa, i);
+test_sort_driver&lt;Container&gt;(ia.begin(), ia.end(), i);
+}
+}
+template &lt;class T&gt;
+T increment_or_reset(T value, int max_value)
+{
+return value == max_value - 1 ? 0 : value + 1;
+}
+}
+inline std::pair&lt;int, int&gt; increment_or_reset(std::pair&lt;int, int&gt; value,
+ldionneUnsubmitted
+DoneReplyInline Actions
+Same comment, overload instead of specialization please :-)
+ldionne: Same comment, overload instead of specialization please :-)
+int max_value)
+{
+int new_value = value.first + 1;
+if (new_value == max_value)
+{
+new_value = 0;
+}
+return std::make_pair(new_value, new_value);
+}
+}
+template &lt;class Container&gt;
+void
+void
+test_larger_sorts(int N, int M)
+test_larger_sorts(int N, int M)
+{
+{
+using Iter = typename Container::iterator;
+ldionneUnsubmitted
+DoneReplyInline Actions
+Should be Iter, not _Iter.
+We only use _Foo and __foo in the source code of the library itself because it ensures that no users can possibly define a macro with a name that conflicts with our identifiers. Inside our test code, this isn&#x27;t needed (or desirable since it obscures everything).
+ldionne: Should be `Iter`, not `_Iter`.
+We only use `_Foo` and `__foo` in the source code of the…
+using ValueType = typename Container::value_type;
+assert(N != 0);
+assert(N != 0);
+assert(M != 0);
+assert(M != 0);
+// create array length N filled with M different numbers
+// create container of length N filled with M different objects
+int* array = new int[N];
+Container array(N);
+int x = 0;
+ValueType x = ValueType();
+for (int i = 0; i &lt; N; ++i)
+for (int i = 0; i &lt; N; ++i)
+{
+{
+array[i] = x;
+array[i] = x;
+if (++x == M)
+x = increment_or_reset(x, M);
+x = 0;
+}
+}
+Container original = array;
+Iter iter = array.begin();
+Iter original_iter = original.begin();
+// test saw tooth pattern
+// test saw tooth pattern
+std::sort(array, array+N);
+std::sort(iter, iter+N);
+assert(std::is_sorted(array, array+N));
+assert(std::is_sorted(iter, iter+N));
+assert(std::is_permutation(iter, iter+N, original_iter));
+// test random pattern
+// test random pattern
+std::shuffle(array, array+N, randomness);
+std::shuffle(iter, iter+N, randomness);
+std::sort(array, array+N);
+std::sort(iter, iter+N);
+assert(std::is_sorted(array, array+N));
+assert(std::is_sorted(iter, iter+N));
+assert(std::is_permutation(iter, iter+N, original_iter));
+ldionneUnsubmitted
+DoneReplyInline Actions
+I like that we&#x27;re adding this coverage!
+ldionne: I like that we&#x27;re adding this coverage!
+// test sorted pattern
+// test sorted pattern
+std::sort(array, array+N);
+std::sort(iter, iter+N);
+assert(std::is_sorted(array, array+N));
+assert(std::is_sorted(iter, iter+N));
+assert(std::is_permutation(iter, iter+N, original_iter));
+// test reverse sorted pattern
+// test reverse sorted pattern
+std::reverse(array, array+N);
+std::reverse(iter, iter+N);
+std::sort(array, array+N);
+std::sort(iter, iter+N);
+assert(std::is_sorted(array, array+N));
+assert(std::is_sorted(iter, iter+N));
+assert(std::is_permutation(iter, iter+N, original_iter));
+// test swap ranges 2 pattern
+// test swap ranges 2 pattern
+std::swap_ranges(array, array+N/2, array+N/2);
+std::swap_ranges(iter, iter+N/2, iter+N/2);
+std::sort(array, array+N);
+std::sort(iter, iter+N);
+assert(std::is_sorted(array, array+N));
+assert(std::is_sorted(iter, iter+N));
+assert(std::is_permutation(iter, iter+N, original_iter));
+// test reverse swap ranges 2 pattern
+// test reverse swap ranges 2 pattern
+std::reverse(array, array+N);
+std::reverse(iter, iter+N);
+std::swap_ranges(array, array+N/2, array+N/2);
+std::swap_ranges(iter, iter+N/2, iter+N/2);
+std::sort(array, array+N);
+std::sort(iter, iter+N);
+assert(std::is_sorted(array, array+N));
+assert(std::is_sorted(iter, iter+N));
+delete [] array;
+assert(std::is_permutation(iter, iter+N, original_iter));
+}
+}
+template &lt;class Container&gt;
+void
+void
+test_larger_sorts(int N)
+test_larger_sorts(int N)
+{
+{
+test_larger_sorts(N, 1);
+test_larger_sorts&lt;Container&gt;(N, 1);
+test_larger_sorts(N, 2);
+test_larger_sorts&lt;Container&gt;(N, 2);
+test_larger_sorts(N, 3);
+test_larger_sorts&lt;Container&gt;(N, 3);
+test_larger_sorts(N, N/2-1);
+test_larger_sorts&lt;Container&gt;(N, N/2-1);
+test_larger_sorts(N, N/2);
+test_larger_sorts&lt;Container&gt;(N, N/2);
+test_larger_sorts(N, N/2+1);
+test_larger_sorts&lt;Container&gt;(N, N/2+1);
+test_larger_sorts(N, N-2);
+test_larger_sorts&lt;Container&gt;(N, N-2);
+test_larger_sorts(N, N-1);
+test_larger_sorts&lt;Container&gt;(N, N-1);
+test_larger_sorts(N, N);
+test_larger_sorts&lt;Container&gt;(N, N);
+}
+}
+void
+void
+test_pointer_sort()
+test_pointer_sort()
+{
+{
+static const int array_size = 10;
+static const int array_size = 10;
+const int v[array_size] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
+const int v[array_size] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
+const int *pv[array_size];
+const int *pv[array_size];
+▲ Show 20 Lines • Show All 58 Lines • ▼ Show 20 Linesvoid test_adversarial_quicksort(int N) {
+std::iota(ascVals.begin(), ascVals.end(), 0);
+std::iota(ascVals.begin(), ascVals.end(), 0);
+std::vector&lt;int&gt; V;
+std::vector&lt;int&gt; V;
+AdversaryComparator comp(N, V);
+AdversaryComparator comp(N, V);
+std::sort(ascVals.begin(), ascVals.end(), comp);
+std::sort(ascVals.begin(), ascVals.end(), comp);
+std::sort(V.begin(), V.end());
+std::sort(V.begin(), V.end());
+assert(std::is_sorted(V.begin(), V.end()));
+assert(std::is_sorted(V.begin(), V.end()));
+}
+}
+int main(int, char**)
+template &lt;class Container&gt;
+void run_sort_tests()
+{
+{
+// test null range
+// test null range
+int d = 0;
+using ValueType = typename Container::value_type;
+ValueType d = ValueType();
+std::sort(&amp;d, &amp;d);
+std::sort(&amp;d, &amp;d);
+// exhaustively test all possibilities up to length 8
+// exhaustively test all possibilities up to length 8
+test_sort_&lt;1&gt;();
+test_sort_&lt;Container, 1&gt;();
+test_sort_&lt;2&gt;();
+test_sort_&lt;Container, 2&gt;();
+test_sort_&lt;3&gt;();
+test_sort_&lt;Container, 3&gt;();
+test_sort_&lt;4&gt;();
+test_sort_&lt;Container, 4&gt;();
+test_sort_&lt;5&gt;();
+test_sort_&lt;Container, 5&gt;();
+test_sort_&lt;6&gt;();
+test_sort_&lt;Container, 6&gt;();
+test_sort_&lt;7&gt;();
+test_sort_&lt;Container, 7&gt;();
+test_sort_&lt;8&gt;();
+test_sort_&lt;Container, 8&gt;();
+test_larger_sorts(256);
+test_larger_sorts&lt;Container&gt;(256);
+test_larger_sorts(257);
+test_larger_sorts&lt;Container&gt;(257);
+test_larger_sorts(499);
+test_larger_sorts&lt;Container&gt;(499);
+test_larger_sorts(500);
+test_larger_sorts&lt;Container&gt;(500);
+test_larger_sorts(997);
+test_larger_sorts&lt;Container&gt;(997);
+test_larger_sorts(1000);
+test_larger_sorts&lt;Container&gt;(1000);
+test_larger_sorts(1009);
+test_larger_sorts&lt;Container&gt;(1009);
+}
+int main(int, char**)
+{
+// test various combinations of contiguous/non-contiguous containers with
+// arithmetic/non-arithmetic types
+run_sort_tests&lt;std::vector&lt;int&gt; &gt;();
+run_sort_tests&lt;std::deque&lt;int&gt; &gt;();
+run_sort_tests&lt;std::vector&lt;std::pair&lt;int, int&gt; &gt; &gt;();
+test_pointer_sort();
+test_pointer_sort();
+test_adversarial_quicksort(1 &lt;&lt; 20);
+test_adversarial_quicksort(1 &lt;&lt; 20);
+return 0;
+return 0;
+}
+}</pre></body></html>

@@ -1,0 +1,98 @@
+{
+  "topic": "算法与训练",
+  "updated_at": "2026-12-27",
+  "note": "脚注编号对应正文。论文原件只登记定位与下载文件校验值。翁家翌两文复用十二月的文字快照。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Yann LeCun 等，Backpropagation Applied to Handwritten Zip Code Recognition，Neural Computation 1(4)，1989",
+      "url": "https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf",
+      "locator": "第 541—545 页及第 547 页，§2.1、§2.2、§3.2、第一层参数和测试错误分析。",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "378c00b2b3e2f461b79848ef88f671eefdf1dcfde28ad945d15751bccc91fff1"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Jeff Donahue 等，DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition，ICML，2014",
+      "url": "https://proceedings.mlr.press/v32/donahue14.pdf",
+      "locator": "§4.3，图 6、表 2 及表后关于固定卷积层的说明。",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "13a5b73215154442f1560bce4ba29100d6ffedc058618f2f0cb2ae892d7fa952"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Danny Hernandez、Tom B. Brown，Measuring the Algorithmic Efficiency of Neural Networks，2020",
+      "url": "https://arxiv.org/pdf/2005.04305",
+      "locator": "第 4 页关于前五名的门槛，§4.1、图 3、第 8 页脚注 2、第 9 页表 1 与附录 B。",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "fa6e166c32a9cd2606e403eab1152eec4e602800193ee022192c9f35fc82122c"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Marco Gelmi 等，LLVM D118029，Introduce branchless sorting functions for sort3, sort4 and sort5，2022",
+      "url": "https://reviews.llvm.org/D118029",
+      "locator": "检索 extremely expensive，再看 Diff 16、Diff 19 与提交 194d1965d2c8。",
+      "checked_at": "2026-12-27",
+      "snapshot": "llvm-d118029.html",
+      "status": "archived_text_html",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "8380a0ec3b68fd5d0ec2704da77c30f691976464316c8e69eafc0fbceb1301f3",
+      "archived_at": "2026-12-27"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Daniel J. Mankowitz 等，Faster sorting algorithms discovered using deep reinforcement learning，Nature，2023",
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/faster-sorting.pdf",
+      "locator": "表 1a 的 Sort 5 行与 Libc++ sort patch 小节，DOI 10.1038/s41586-023-06004-9。",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "4b991d29e570924c8bd93684137b0ca6065970627f18e444444bafed9d814d1f"
+    },
+    {
+      "ref": "[^6]",
+      "title": "翁家翌，Learning Beyond Gradients，2026-05-07",
+      "url": "https://trinkle23897.github.io/learning-beyond-gradients/",
+      "locator": "The Anomaly、Heuristic Learning、The Next Paradigm? 三节。",
+      "checked_at": "2026-12-27",
+      "snapshot": "../../2026/12/weng-learning-beyond-gradients.html",
+      "status": "archived_text_html",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "5f1ae57ad948204fb1fdfb2ec95d86de441373a9ec7dfbbd1561986d5cfb6bfe",
+      "archived_at": "2026-12-27"
+    },
+    {
+      "ref": "[^7]",
+      "title": "翁家翌，Beating Neural Nets with Code，2026-12-24",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "locator": "图像分类和四项迁移试验，附录 A.1、A.5。",
+      "checked_at": "2026-12-27",
+      "snapshot": "../../2026/12/weng-beating-neural-nets.html",
+      "status": "archived_text_html",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "401160c6949ef36368846451e1dd9c69a4454c72f0cc08bc5722e482b23221d2",
+      "archived_at": "2026-12-27"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Olga Russakovsky 等，ImageNet Large Scale Visual Recognition Challenge，2014 年预印本",
+      "url": "https://arxiv.org/pdf/1409.0575",
+      "locator": "第 18 页，2012 年图像分类第二名 ISI 所用方法。",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_full_snapshot_pending",
+      "excerpt": "核对说明.md",
+      "retrieved_sha256": "b8643541df1b287cdb35bc70741fa7c330c3be517e48f6b20eba7e995ddc8199"
+    }
+  ]
+}
