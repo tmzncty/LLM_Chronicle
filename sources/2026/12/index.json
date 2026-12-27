@@ -2951,9 +2951,18 @@
       "checked_at": "2026-12-27",
       "snapshot": null,
       "status": "local_note"
+    },
+    {
+      "ref": "[^409]",
+      "title": "编者与墨鸢，Nova 自我改进手记，2026 年 12 月 28 日",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-28-nova-rsi.md",
+      "kind": "当事人转录、代码核读与版本比较",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
     }
   ],
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "previous_citations": [
     {
       "ref": "[^59]",

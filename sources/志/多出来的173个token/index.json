@@ -1,0 +1,43 @@
+{
+  "topic": "多出来的 173 个 token",
+  "updated_at": "2026-12-28",
+  "scope": "四注指向同一手记的不同节次。私有仓库的改动据提交核读，部署经过据当事人转录。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "甲　编者的回忆、问话与命名",
+      "local_note": "../../2026/12/2026-12-28-nova-rsi.md",
+      "kind": "当事人谈话",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^2]",
+      "title": "乙　中途超限、P3 代码与模拟测试",
+      "local_note": "../../2026/12/2026-12-28-nova-rsi.md",
+      "kind": "工程记录与当事人摘记",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^3]",
+      "title": "丙　新一轮超限及 P4 修复",
+      "local_note": "../../2026/12/2026-12-28-nova-rsi.md",
+      "kind": "工程记录与当事人摘记",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^4]",
+      "title": "丁　服务重启、版本和角色分工",
+      "local_note": "../../2026/12/2026-12-28-nova-rsi.md",
+      "kind": "工程记录与当事人摘记",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
+    }
+  ]
+}
