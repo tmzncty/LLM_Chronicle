@@ -2931,6 +2931,16 @@
       "locator": "Holiday Schedule of New Year",
       "kind": "厂商动态目录",
       "sha256_raw": "985bbb22ab506f8d18dcb62c8f3f44dcfdeff7299e4840e0357301020c57600e"
+    },
+    {
+      "ref": "[^407]",
+      "title": "Pocket KVM 五套试制手记，甲、乙两节",
+      "local_note": "2026-12-27-pocket-kvm.md",
+      "kind": "当事人记录，模拟结果及条件预算",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-27-pocket-kvm.md"
     }
   ],
   "updated_at": "2026-12-27",

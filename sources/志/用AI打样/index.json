@@ -229,6 +229,24 @@
       "locator": "3.07",
       "kind": "厂商公开说明",
       "sha256_raw": "4b00b9e5d583491caa5138817a82532527e08b6d5dff60b361be1629e4593de5"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Pocket KVM 五套试制手记，甲节，使用设想、光驱模拟和手焊约定",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "当事人记录，模拟结果及条件预算",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Pocket KVM 五套试制手记，乙节，三款芯片到仓价及保护芯片数量假设",
+      "local_note": "../../2026/12/2026-12-27-pocket-kvm.md",
+      "kind": "当事人记录，模拟结果及条件预算",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "local_note"
     }
   ]
 }
