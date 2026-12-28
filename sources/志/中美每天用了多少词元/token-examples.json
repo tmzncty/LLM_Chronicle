@@ -1,0 +1,265 @@
+{
+  "tiktoken": "0.14.0",
+  "samples": [
+    {
+      "encoding": "cl100k_base",
+      "text": "词元",
+      "count": 3,
+      "ids": [
+        6744,
+        235,
+        24186
+      ],
+      "hex_bytes": [
+        "e8 af",
+        "8d",
+        "e5 85 83"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "猫",
+      "count": 3,
+      "ids": [
+        163,
+        234,
+        104
+      ],
+      "hex_bytes": [
+        "e7",
+        "8c",
+        "ab"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "喵",
+      "count": 2,
+      "ids": [
+        83601,
+        113
+      ],
+      "hex_bytes": [
+        "e5 96",
+        "b5"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "葡萄",
+      "count": 5,
+      "ids": [
+        164,
+        239,
+        94,
+        81180,
+        226
+      ],
+      "hex_bytes": [
+        "e8",
+        "91",
+        "a1",
+        "e8 90",
+        "84"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "中华人民共和国",
+      "count": 7,
+      "ids": [
+        16325,
+        86461,
+        17792,
+        70821,
+        55999,
+        34208,
+        29504
+      ],
+      "hex_bytes": [
+        "e4 b8 ad",
+        "e5 8d 8e",
+        "e4 ba ba",
+        "e6 b0 91",
+        "e5 85 b1",
+        "e5 92 8c",
+        "e5 9b bd"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "，",
+      "count": 1,
+      "ids": [
+        3922
+      ],
+      "hex_bytes": [
+        "ef bc 8c"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "   ",
+      "count": 1,
+      "ids": [
+        262
+      ],
+      "hex_bytes": [
+        "20 20 20"
+      ]
+    },
+    {
+      "encoding": "cl100k_base",
+      "text": "日均词元调用量超过1200万亿",
+      "count": 15,
+      "ids": [
+        9080,
+        28638,
+        229,
+        6744,
+        235,
+        24186,
+        48972,
+        11883,
+        33857,
+        72404,
+        39282,
+        4364,
+        15,
+        32307,
+        54456
+      ],
+      "hex_bytes": [
+        "e6 97 a5",
+        "e5 9d",
+        "87",
+        "e8 af",
+        "8d",
+        "e5 85 83",
+        "e8 b0 83",
+        "e7 94 a8",
+        "e9 87 8f",
+        "e8 b6 85",
+        "e8 bf 87",
+        "31 32 30",
+        "30",
+        "e4 b8 87",
+        "e4 ba bf"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "词元",
+      "count": 2,
+      "ids": [
+        31892,
+        6753
+      ],
+      "hex_bytes": [
+        "e8 af 8d",
+        "e5 85 83"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "猫",
+      "count": 1,
+      "ids": [
+        48091
+      ],
+      "hex_bytes": [
+        "e7 8c ab"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "喵",
+      "count": 2,
+      "ids": [
+        12621,
+        113
+      ],
+      "hex_bytes": [
+        "e5 96",
+        "b5"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "葡萄",
+      "count": 2,
+      "ids": [
+        55120,
+        142702
+      ],
+      "hex_bytes": [
+        "e8 91 a1",
+        "e8 90 84"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "中华人民共和国",
+      "count": 1,
+      "ids": [
+        155245
+      ],
+      "hex_bytes": [
+        "e4 b8 ad e5 8d 8e e4 ba ba e6 b0 91 e5 85 b1 e5 92 8c e5 9b bd"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "，",
+      "count": 1,
+      "ids": [
+        979
+      ],
+      "hex_bytes": [
+        "ef bc 8c"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "   ",
+      "count": 1,
+      "ids": [
+        271
+      ],
+      "hex_bytes": [
+        "20 20 20"
+      ]
+    },
+    {
+      "encoding": "o200k_base",
+      "text": "日均词元调用量超过1200万亿",
+      "count": 11,
+      "ids": [
+        2292,
+        34535,
+        31892,
+        6753,
+        127587,
+        13323,
+        78790,
+        6106,
+        15,
+        6848,
+        14332
+      ],
+      "hex_bytes": [
+        "e6 97 a5",
+        "e5 9d 87",
+        "e8 af 8d",
+        "e5 85 83",
+        "e8 b0 83 e7 94 a8",
+        "e9 87 8f",
+        "e8 b6 85 e8 bf 87",
+        "31 32 30",
+        "30",
+        "e4 b8 87",
+        "e4 ba bf"
+      ]
+    }
+  ]
+}

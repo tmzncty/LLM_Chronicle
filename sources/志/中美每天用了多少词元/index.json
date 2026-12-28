@@ -139,6 +139,44 @@
       "archived_at": "2026-12-28",
       "method": "网页下载正文",
       "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^16]",
+      "title": "国家数据局转载新华社，2026-03-25，《Token中文名定了！》",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/0325/20260325113132934906079_pc.html",
+      "snapshot": "token-name.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^17]",
+      "title": "OpenAI，tiktoken 源码，encode_ordinary 与 decode_single_token_bytes",
+      "url": "https://github.com/openai/tiktoken/blob/main/tiktoken/core.py",
+      "snapshot": "token-core.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^18]",
+      "title": "《孔子学院》2022 年第 2 期，《汉语的构词法与构形法》，单纯词举例，第 27 页",
+      "url": "https://sisuci.shisu.edu.cn/_upload/article/files/ae/37/399b347c4686aa0e8cc1af11cbe4/216517cb-2f2f-4461-8d68-f65bc7001bb3.pdf#page=15",
+      "snapshot": "token-morph.html",
+      "archived_at": "2026-12-28",
+      "method": "PDF 第 15 页，印本第 27 页",
+      "status": "text_excerpt_archived",
+      "sha256_original": "a72ffd929e38247e40282e549926fc2ce34c54d4a5d4debc20713efd56445cda"
+    },
+    {
+      "ref": "[^19]",
+      "title": "OpenAI，GPT-Realtime-2.1 mini 模型说明，音频与图像计量",
+      "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
+      "snapshot": "token-media.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
     }
-  ]
+  ],
+  "title": "中美每天用了多少 Token"
 }
