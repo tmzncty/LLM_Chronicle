@@ -1,0 +1,156 @@
+{
+  "entry": "志/谁能答应卖这批芯片",
+  "updated_at": "2026-12-28",
+  "archive_note": "以国会送呈本为准，PDF 以印刷页码定位。快照只取关联原句，合并空白。哈希对应本次取得的 PDF 原文件。两篇媒体报道已核读，抓取遇到访问限制，未存验证页。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "S.6088，国会送呈总统文本（ENR），§§1–7",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "kind": "美国政府出版局",
+      "checked_at": "2026-12-28",
+      "snapshot": "govinfo-s6088.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^2]",
+      "title": "众议院辩论，2026-12-21，H8129–H8131，Meeks、Huizenga 发言",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+      "kind": "国会记录",
+      "checked_at": "2026-12-28",
+      "snapshot": "govinfo-debate.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^3]",
+      "title": "众议院外委会主席 Mast 说明，2026-12-21，OVERWATCH 部分",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+      "kind": "立法者说明",
+      "checked_at": "2026-12-28",
+      "snapshot": "house-mast.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^4]",
+      "title": "特朗普公开帖文，2026-12-27",
+      "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "kind": "本人表态",
+      "checked_at": "2026-12-28",
+      "snapshot": "truthsocial-trump.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^5]",
+      "title": "商务部就美拟签署法案答记者问，2026-12-25",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+      "kind": "中国商务部",
+      "checked_at": "2026-12-28",
+      "snapshot": "mofcom-response.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Axios 引述白宫以总统名义发给议员的信息，2026-12-27",
+      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "kind": "媒体取得的非公开信息",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "media_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "BIS，2026-00789，2026-01-15，H200 等产品许可审查和第 748 部分附录 2",
+      "url": "https://www.federalregister.gov/documents/full_text/html/2026/01/15/2026-00789.html",
+      "kind": "美国联邦公报",
+      "checked_at": "2026-12-28",
+      "snapshot": "fr-january.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^8]",
+      "title": "BIS，2026-23529，2026-11-19，数据中心最终用途规则，§744.24",
+      "url": "https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html",
+      "kind": "美国联邦公报",
+      "checked_at": "2026-12-28",
+      "snapshot": "fr-november.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^9]",
+      "title": "H.R.6875，2025-12-18 众议院提出本（IH），AI OVERWATCH Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6875ih/xhtml/BILLS-119hr6875ih.html",
+      "kind": "美国政府出版局",
+      "checked_at": "2026-12-28",
+      "snapshot": "govinfo-overwatch.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^10]",
+      "title": "10 U.S.C. §4872(f)(2)，第 3 节引用的国家定义",
+      "url": "https://uscode.house.gov/us/usc/t10/s4872/",
+      "kind": "美国法典",
+      "checked_at": "2026-12-28",
+      "snapshot": "usc-4872.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^11]",
+      "title": "50 U.S.C. §4819(c)(1)(A)，原民事罚款公式",
+      "url": "https://uscode.house.gov/us/usc/t50/s4819/",
+      "kind": "美国法典",
+      "checked_at": "2026-12-28",
+      "snapshot": "usc-4819.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Reuters，特朗普称允许法案在没有总统签名的情况下成为法律，2026-12-27",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "kind": "媒体报道",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "media_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "中国商务部，吉隆坡经贸磋商联合安排延期，2026-12-24",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html",
+      "kind": "中国商务部",
+      "checked_at": "2026-12-28",
+      "snapshot": "mofcom-truce.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^14]",
+      "title": "NVIDIA，HGX H200、B200、B300 参考架构，表 1，单 GPU 带宽",
+      "url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+      "kind": "厂商规格",
+      "checked_at": "2026-12-28",
+      "snapshot": "nvidia-hgx.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^15]",
+      "title": "S.6088，送呈本 PDF，印刷页码",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+      "kind": "美国政府出版局，同第 1 注",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "official_pdf_verified_by_page_snapshot_pending",
+      "pages": 36,
+      "sha256": "3208ea0aa99ed0724ed432de73f2ebeaebae62a6f3b8cc55af510b235e719e9d"
+    }
+  ]
+}
