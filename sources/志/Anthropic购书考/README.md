@@ -21,3 +21,28 @@
 [韩国中央日报英文版](https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754)所列三组，合计 7 + 8 + 16 = 31 票。165,690 + 122,155 + 563,143 = 850,988 公斤。公斤数乘 1,000 再除以假定的单册克重。所得仅供量级比较。300、400、500 克是三个假设，不是对书重抽样后得出的置信区间。
 
 [ImportGenius 收货人页](https://www.importgenius.com/importers/qumpus-inc-dba-better-world-books)查 Qumpus, Inc. DBA Better World Books，发货人 United Distribution Co., Ltd.。CSV 摘取公开显示的五票，按到港日排序。CTN 是箱。前四票在旧调查时间内，不能再加。只把最后一票加到旧数，563,143 + 19,796 = 582,939 公斤，16 + 1 = 17 票，同该网页的供应商汇总相合。未逐票看到其余十二票，也未据此更新日本、韩国两路。按 400 克换算，582,939 ÷ 0.4 ÷ 10,000 = 145.73475 万册。此处没有按语种或最终使用人作分摊。
+
+## 从采购到实收
+
+2026 年 12 月 28 日续查。能把具体版本接到这桩交易上的关键材料，是带订单或批次标识的逐书记录。以下按业务过程排列。表中“未见”均限于本次查到的公开副本。
+
+| 要找的原件 | 已读的原件或线索 | 缺口 |
+| --- | --- | --- |
+| BWB 选书附件 | [560-33 第 2 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.33.pdf#page=2)，2024-07-08 邮件 ANT_BARTZ_000034918。原件说明见 560-11 第 24 段。 | 只有邮件与表名残段。未见书单行。 |
+| BWB 库存筛选表 | [560-20 第 3 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.20.pdf#page=3)，ANT_BARTZ_000004587–8。 | 买方筛选依据和表名残段可见，未见原 Excel。不能把预留货按现货入账。 |
+| 台湾第二单、第四单 | [560-23 第 4、2 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.23.pdf#page=4)。分别找 9 月 18 日的去漫画后最终书目、11 月 27 日所提的第四单审批稿及后续签单。 | 两单处在不同阶段，第一份表即使找到也不能代用。未见第四单的成交书目、装箱单及与提单号的对应。 |
+| 收货核对表 | [554-22 第 4 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.554.22.pdf#page=4)，证言原页 191–192，尤其第 192 页第 5–8 行。 | 有流程证言，未见能联回台湾订单的实收表。 |
+| 扫描交件目录 | [560-21 第 5–6 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.21.pdf#page=5)，记录书号、书名、作者，拟按处理日期交付。 | 第 6 页的书名只是文件命名示例。申请核对时只需批次、书号、题名和完成日期，无须取得书的正文。 |
+| 书库及模型所用书目 | [560-13 第 11 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.13.pdf#page=11)、[560-12 第 11 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.12.pdf#page=11)、[556-2 第 3 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.556.2.pdf#page=3)、[562-41 第 45 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.562.41.pdf#page=45)。 | 已知书目报告编号，未见逐行公开文件。即使命中书名，仍须凭订单或实收批次认定供货渠道。 |
+
+对公开 PDF 560-33、560-20、560-23 逐页查看，并用 Poppler 的 pdfdetach -list 检查内嵌文件、pdfinfo -url 检查链接注释。三份文件的内嵌文件数均为零，均未列出 URL 注释。该检查不能说明原始邮件没有附件，也不能说明诉讼双方没有收到过原表。
+
+## 九个书号怎样查
+
+[逐条结果与原始链接](书号核对.csv)分为九条编者选样和两条对照。选样覆盖史部、集部整理和现代文献学研究，特取两组同名异版。这里只查书目线索。选样不代表采购构成，不据此判断哪一本已绝版。
+
+1. 以书目所列的十三位 ISBN 试查联合发行公开商品页的 stk_c 参数和 BWB 商品详情页。早期版本采用目录换算出的十三位号码，不能据此断言原书印有该号。未把同书其他版、拆零册或旧书号当作命中。
+2. 以联合发行《古文創發與文學轉化》和 BWB 的 Pride and Prejudice 分别验证两种地址能显示对应标题。同一天，九个试查书号在联合发行均返回“該產品找不到”，在 BWB 均显示“404 Page not found”。包括对照在内，二十个页面的 HTTP 状态都是 200。
+3. 这是对当前公开单品页的抽查。历史下架、其他商品编码、未公开的批量采购、经销商临时调货均可能不留这种页面。即使某天同号重新上架，也仅能证明当时有商品记录。未用和解网站的电子书名单填补纸书采购记录。
+
+另查 [560-35 第 3 页](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.35.pdf#page=3)及 560-11 第 26 段。三张仓库照片在证物说明中列为 IMG_1459、IMG_1455、IMG_1451，文件名均位于 World of Books 参访消息下。不能凭照片给 BWB 或台湾订单补录书名。

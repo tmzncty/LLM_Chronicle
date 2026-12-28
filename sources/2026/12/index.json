@@ -3226,6 +3226,28 @@
       "snapshot": "../../志/Anthropic购书考/bills.html",
       "status": "text_excerpt_archived",
       "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^437]",
+      "title": "Bartz v. Anthropic，卷宗 560-33，Tom Turvey 致 Biran Shah 的 BWB 订单邮件，2024-07-08",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.33.pdf",
+      "locator": "第 2 页，第 1、5 项及文件名残段，ANT_BARTZ_000034918",
+      "checked_at": "2026-12-28",
+      "snapshot": "../../志/Anthropic购书考/560.33.html",
+      "status": "text_excerpt_archived",
+      "sha256": "1b06abf5fbcc1690fd5c3fa95ffabbd915dfa0ca6359da2f396b358563110073",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^438]",
+      "title": "Bartz v. Anthropic，卷宗 560-13，Anthropic 对原告第二组书面问题的第二次补答，2025-03-20",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.13.pdf",
+      "locator": "第 11 页第 1–23 行，核对第 11 问与补答题号",
+      "checked_at": "2026-12-28",
+      "snapshot": "../../志/Anthropic购书考/560.13.html",
+      "status": "text_excerpt_archived",
+      "sha256": "5bf9246a451af4e652aadcfd3c5d477edca16bfbb7f15310b30432cf9f542126",
+      "archived_at": "2026-12-28"
     }
   ],
   "updated_at": "2026-12-28",
