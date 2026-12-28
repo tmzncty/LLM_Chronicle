@@ -175,5 +175,77 @@
     "retrieved": "2026-12-27",
     "sha256_raw": "84d83db6cb31d5bd17ea9169c57c658d3f9e40001d4831cfcad5bb0c720d14b4",
     "excerpt": "许个愿"
+  },
+  {
+    "id": 24,
+    "url": "https://linux.do/t/topic/3039933",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "2008777bec467378d0293a066c01bca21ea3c80cd45f4314f785377d065d1f2b",
+    "excerpt": "我只在额度用不完的时候开goal",
+    "note": "原页面的时间标签依次为 2026-10-18T06:42:08Z 与 2026-10-18T06:42:35Z。前一人写明事先定计划，后一人谈余量，时差 27 秒。未将两位的动机与工作内容合并。"
+  },
+  {
+    "id": 25,
+    "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "aad3a0135e0acc1bfe6d20e28afacda9a4821a80676a6dbb6d49f923b3ed1f45",
+    "excerpt": "More exploration and iteration",
+    "note": "PDF 第 11 页图 4C、42 页图 S7A、59 页表 S2。初分 963 人，按图 S16 排除对照组 1 条重复及 2 条未确认随访同意的记录，余 400 对 560。计数结局有 338 加 452 份。调整后新开题增幅 13.6%，Holm 校正 p 为 0.010。论文流转量增幅估计 3.5%，p 为 0.502。2.22 × 0.136 × 100 约为 30.2，按对照均值示意，非实际增量总数。图 4C 三个终点约 9.5%、16.5%、34.5%，按图估读。图 S7A 的 13%、8%、7% 为回答中出现的主题，允许多标，未给联合人数。"
+  },
+  {
+    "id": 26,
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "67e0b12db4820e1e0598d97d5e40ef653e88edce8eb51a2f2942a92abef5b107",
+    "excerpt": "14% more empirical research projects",
+    "note": "3 月发放，半年后随访。赠送包括教程。46% 与 27% 是定期使用编程助手，非让机器独立选题。发布页将 13.6% 取整为 14%。"
+  },
+  {
+    "id": 27,
+    "url": "https://www.linkedin.com/pulse/agent-loops-optimize-while-i-sleep-welcome-era-chris-schuermyer-oyzgc",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "5bac2ce503f95c703a710d54e3806e5c542dfe5b0b81a433e84be04850fcce56",
+    "excerpt": "67 experiments. 10 improvements.",
+    "note": "作者回顾订阅触限、换模型与本地分工。过去每周可做次数是估计，周末记录并非同条件的前后试验。"
+  },
+  {
+    "id": 28,
+    "url": "https://clauday.com/article/51e13079-5dff-48da-b143-44b12b50e71c",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "d3dbd049121019b214bc5134bd938086630582e71e33bf87f0f7636e2bc63db9",
+    "excerpt": "leftover weekly Codex tokens",
+    "note": "摘报转述当周剩余额度的用法，所指 X 帖号 2048706563343310862。未按执行成功计。"
+  },
+  {
+    "id": 29,
+    "url": "https://clauday.com/article/c67ece68-a3e5-4924-9cbc-56aceb70f6ed",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "61429cabd46d24387077c99047f13d508101eea8395899d4010ada05813fbed6",
+    "excerpt": "profile the app until it hits 120fps",
+    "note": "第 26 条所指 X 帖号 2097054832603304102。建议在重置前安排多轮尝试。"
+  },
+  {
+    "id": 30,
+    "url": "https://clauday.com/zh/article/40ce8268-42b0-4c2a-b876-046dfd91b7ba",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "4a4729389992b3fdef0157db92c3bd798f7800cb94dfddb63b3701a91799690d",
+    "excerpt": "30 个 UI 变体",
+    "note": "第 49 条所指 X 帖号同为 2097054832603304102。两天的摘报互相去重。"
+  },
+  {
+    "id": 31,
+    "url": "https://huuhka.net/hill-climbing-a-ui-with-coding-agents/",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "bc2a8723745188e66c0c007f4057e0d9ea634aab355c5c261fff47a59468a9c5",
+    "excerpt": "Round 10 ranked higher in 13 of 18",
+    "note": "标价折算约 1,540 美元，订阅覆盖大部。三人各排六个画面的不同版本，不是十八位受试者。"
+  },
+  {
+    "id": 32,
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "retrieved": "2026-12-28",
+    "sha256_raw": "835a61000b984032e9de7760c73d77033e6e464baccfdf32f2a4126636b0cce9",
+    "excerpt": "78% of Analyze tasks",
+    "note": "10 月分析、设计、决策任务达到 AL4 或以上的比例约 78%、32%、14%。机构用内部文档和通信重建工作，未校准，不是研究人员比例。"
   }
 ]

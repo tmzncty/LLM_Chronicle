@@ -1,8 +1,8 @@
 {
   "topic": "向 AI 许愿",
   "updated_at": "2026-12-28",
-  "scope": "按正文脚注排列。同一公告的不同语言、同一帖的转述分别登记，不作独立验证。费用、工时与操作由作者自述。未重跑模型或核查个人账单。第 22、23 注同出一份当事人手记，工程记录可核改动，不能独立验证编者的用量感受。",
-  "archive_note": "保留定位短摘及可核对的日期字段，非整页快照。sha256_raw 是当次 curl 所获响应正文的摘要，动态页面重取可能不同。全页 snapshot pending。",
+  "scope": "按正文脚注排列。同一公告的不同语言、同一帖的转述分别登记，不作独立验证。费用、工时与操作由作者自述。未重跑模型或核查个人账单。第 22、23 注同出一份当事人手记，工程记录可核改动，不能独立验证编者的用量感受。第 24 至 32 注核对实验、人物自述及摘报。按账号、帖子与研究分别去重。",
+  "archive_note": "保留定位短摘及可核对的日期字段，非整页快照。sha256_raw 是当次 curl 所获响应正文的摘要，动态页面重取可能不同。全页 snapshot pending。第 24 至 32 注已另存带核对记录的 HTML 短摘。",
   "sources": [
     {
       "ref": "[^1]",
@@ -210,6 +210,96 @@
       "checked_at": "2026-12-28",
       "snapshot": null,
       "status": "local_note"
+    },
+    {
+      "ref": "[^24]",
+      "title": "LINUX DO，dateamayuri，《佬友们做科研，觉得goal模式有帮助吗》，2026-10-18，主帖和第 6、7 楼",
+      "url": "https://linux.do/t/topic/3039933",
+      "kind": "公开论坛，自述分人计",
+      "checked_at": "2026-12-28",
+      "snapshot": "linuxdo-research-goal.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Lyttelton、Massenkoff、Wilmers，Coding agents in the social sciences，2026 年 12 月，图 1、4C、S7A、S16，表 S2 及附录方法",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "kind": "按院系随机的实地试验工作论文，图 4C 约数据图读出",
+      "checked_at": "2026-12-28",
+      "snapshot": "anthropic-social-science-paper.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Anthropic，Can coding agents accelerate social science?，2026-12-07",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "kind": "作者发布页，与工作论文同源",
+      "checked_at": "2026-12-28",
+      "snapshot": "anthropic-social-science-rct.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Chris Schuermyer，Agent loops that optimize while I sleep，2026-04-20，开头及第 2、5、6 节",
+      "url": "https://www.linkedin.com/pulse/agent-loops-optimize-while-i-sleep-welcome-era-chris-schuermyer-oyzgc",
+      "kind": "个人项目自述，未见完整实验账本",
+      "checked_at": "2026-12-28",
+      "snapshot": "linkedin-schuermyer-loops.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Clauday，Loop Daily，2026-04-29，第 1 条，@NicolasZu",
+      "url": "https://clauday.com/article/51e13079-5dff-48da-b143-44b12b50e71c",
+      "kind": "二手摘要，未独立取得原帖",
+      "checked_at": "2026-12-28",
+      "snapshot": "clauday-april29.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Clauday，Loop Daily，2026-09-08，第 26 条，@NicolasZu",
+      "url": "https://clauday.com/article/c67ece68-a3e5-4924-9cbc-56aceb70f6ed",
+      "kind": "二手摘要，与 9 月 10 日所录同帖",
+      "checked_at": "2026-12-28",
+      "snapshot": "clauday-september08.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Clauday，Loop 日报，2026-09-10，第 49 条，@NicolasZu",
+      "url": "https://clauday.com/zh/article/40ce8268-42b0-4c2a-b876-046dfd91b7ba",
+      "kind": "二手摘要，同一条建议不重复计数",
+      "checked_at": "2026-12-28",
+      "snapshot": "clauday-september10.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Pasi Huuhka，Hill climbing a UI with coding agents，2026-11-11，设计师排序和费用表",
+      "url": "https://huuhka.net/hill-climbing-a-ui-with-coding-agents/",
+      "kind": "项目作者自述，三位设计师的重复判断",
+      "checked_at": "2026-12-28",
+      "snapshot": "huuhka-ui-loop.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^32]",
+      "title": "Anthropic，How AI is changing AI research，2026-12-21，图 5 及工作记录抽样说明",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "kind": "机构内部估算，统计单位为任务",
+      "checked_at": "2026-12-28",
+      "snapshot": "anthropic-ai-research.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
     }
   ]
 }

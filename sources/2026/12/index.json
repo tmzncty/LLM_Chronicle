@@ -3067,6 +3067,36 @@
       "checked_at": "2026-12-28",
       "snapshot": null,
       "status": "local_note"
+    },
+    {
+      "ref": "[^421]",
+      "title": "Lyttelton、Massenkoff、Wilmers，Coding agents in the social sciences，2026 年 12 月，图 1、4C、S7A、S16，表 S2 及附录方法",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "kind": "按院系随机的实地试验工作论文，图 4C 约数据图读出",
+      "checked_at": "2026-12-28",
+      "snapshot": "anthropic-social-science-paper.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^422]",
+      "title": "Anthropic，Can coding agents accelerate social science?，2026-12-07",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "kind": "作者发布页，与工作论文同源",
+      "checked_at": "2026-12-28",
+      "snapshot": "anthropic-social-science-rct.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^423]",
+      "title": "Anthropic，How AI is changing AI research，2026-12-21，图 5 及工作记录抽样说明",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "kind": "机构内部估算，统计单位为任务",
+      "checked_at": "2026-12-28",
+      "snapshot": "anthropic-ai-research.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
     }
   ],
   "updated_at": "2026-12-28",
