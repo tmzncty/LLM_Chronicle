@@ -3106,6 +3106,106 @@
       "archived_at": "2026-12-28",
       "method": "网页下载正文",
       "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^425]",
+      "title": "Martin Steinegger 的 LinkedIn 发言",
+      "url": "https://ro.linkedin.com/posts/yashraj59_declaude-activity-7540470468034699264-AuwT",
+      "checked_at": "2026-12-28",
+      "locator": "见 Yash Raj 转载所嵌原文，原动态编号 7540331406317715456。转载时间不作首发时间。",
+      "snapshot": "../../志/Claude退款流考异/lpost.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^426]",
+      "title": "韩联社对 Steinegger 的采访",
+      "url": "https://www.yna.co.kr/view/AKR20261224165100017",
+      "checked_at": "2026-12-28",
+      "locator": "2026-12-27，首节及文中关于信息不对称的谈话。",
+      "snapshot": "../../志/Claude退款流考异/yon.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^427]",
+      "title": "《环球时报》快评《应该有更多公司站出来抵制Anthropic》",
+      "url": "https://news.ifeng.com/c/8zCLrtDhbLA",
+      "checked_at": "2026-12-28",
+      "locator": "凤凰网 2026-12-27 转载。",
+      "snapshot": "../../志/Claude退款流考异/global.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^428]",
+      "title": "《联合早报》转述该快评",
+      "url": "https://www.zaobao.com.sg/news/china/story20261228-10212064",
+      "checked_at": "2026-12-28",
+      "locator": "2026-12-28，转述同一篇评论。",
+      "snapshot": "../../志/Claude退款流考异/zaobao.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^429]",
+      "title": "Addy Osmani 公开答复的 FixupX 转显",
+      "url": "https://fixupx.com/addyosmani/status/2137276318526148657",
+      "checked_at": "2026-12-28",
+      "locator": "X 帖号 2137276318526148657。转显页的分享摘要，未从 X 直取。",
+      "snapshot": "../../志/Claude退款流考异/fix.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^430]",
+      "title": "sysnote 对上述答复与设备检查的报道",
+      "url": "https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th",
+      "checked_at": "2026-12-28",
+      "locator": "2026-12-28，原帖时间为协调世界时 27 日 19 时 55 分。",
+      "snapshot": "../../志/Claude退款流考异/sys.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^431]",
+      "title": "LiteLoaderCC，设备检查分析及更正",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "checked_at": "2026-12-28",
+      "locator": "见 12 月 25 日订正和结论第 5 点。所读版本 252ef4c080cc443b2e1737a18870d2a84e3cffbe。",
+      "snapshot": "../../志/Claude退款流考异/lit.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^432]",
+      "title": "编者来图七件与墨鸢勘误",
+      "local_note": "2026-12-28-claude-notes.md",
+      "status": "local_editorial_note",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-28-claude-notes.md",
+      "snapshot": "2026-12-28-claude-notes.md",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^433]",
+      "title": "V2EX 主题 1163161",
+      "url": "https://www.v2ex.com/t/1163161",
+      "checked_at": "2026-12-28",
+      "locator": "2025-10-02 主帖及次日楼主第 10、12 楼。第 10 楼图片地址见页面内嵌记录。",
+      "snapshot": "../../志/Claude退款流考异/v2ex.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^434]",
+      "title": "第十楼所附客服回信",
+      "url": "https://i.imgur.com/n27a63m.png",
+      "checked_at": "2026-12-28",
+      "locator": "用户上传，见译文正文，未核原始邮件。",
+      "snapshot": null,
+      "status": "original_linked_visual_review_snapshot_pending",
+      "sha256": "15100d208e07945772b273e89230f8ffac60aad3416fbf856c8946eb3de8acb7",
+      "bytes": 312681
     }
   ],
   "updated_at": "2026-12-28",

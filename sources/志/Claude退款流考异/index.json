@@ -1,0 +1,205 @@
+{
+  "topic": "消失的第十楼",
+  "updated_at": "2026-12-28",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "编者来图七件与墨鸢勘误",
+      "local_note": "../sources/2026/12/2026-12-28-claude-notes.md",
+      "status": "local_editorial_note"
+    },
+    {
+      "ref": "[^2]",
+      "title": "V2EX 主题 1163161",
+      "url": "https://www.v2ex.com/t/1163161",
+      "checked_at": "2026-12-28",
+      "locator": "2025-10-02 主帖及次日楼主第 10、12 楼。第 10 楼图片地址见页面内嵌记录。",
+      "snapshot": "v2ex.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^3]",
+      "title": "主帖所附付款界面",
+      "url": "https://i.imgur.com/JqSDg1J.png",
+      "checked_at": "2026-12-28",
+      "locator": "用户上传，见套餐、税额和退款栏。",
+      "snapshot": null,
+      "status": "original_linked_visual_review_snapshot_pending",
+      "sha256": "545e23465364e522e7579a68bb62a00c57e1739f80005f39f437cdff9a553bbc",
+      "bytes": 135311
+    },
+    {
+      "ref": "[^4]",
+      "title": "第十楼所附客服回信",
+      "url": "https://i.imgur.com/n27a63m.png",
+      "checked_at": "2026-12-28",
+      "locator": "用户上传，见译文正文，未核原始邮件。",
+      "snapshot": null,
+      "status": "original_linked_visual_review_snapshot_pending",
+      "sha256": "15100d208e07945772b273e89230f8ffac60aad3416fbf856c8946eb3de8acb7",
+      "bytes": 312681
+    },
+    {
+      "ref": "[^5]",
+      "title": "Anthropic 消费者条款，2024-02-03",
+      "url": "https://www.anthropic.com/legal/archive/71085c3c-857c-464d-8075-ae918f0e5555",
+      "checked_at": "2026-12-28",
+      "locator": "见 Termination 两段。日期为生效日。",
+      "snapshot": "feb.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Anthropic 消费者条款，2024-06-13",
+      "url": "https://www.anthropic.com/legal/archive/90113ac5-6846-4777-84d8-edde3719ac06",
+      "checked_at": "2026-12-28",
+      "locator": "见 Termination 两段。日期为生效日。",
+      "snapshot": "jun.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Anthropic 消费者条款，2025-05-01",
+      "url": "https://www.anthropic.com/legal/archive/80e847ae-5c9e-4a7b-b2cb-88895aa972d5",
+      "checked_at": "2026-12-28",
+      "locator": "见 Termination 两段。日期为生效日。",
+      "snapshot": "terms.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^8]",
+      "title": "LINUX DO 主题 166547",
+      "url": "https://linux.do/t/topic/166547",
+      "checked_at": "2026-12-28",
+      "locator": "2024-08-02，主帖及第 2、4、12 楼。",
+      "snapshot": "early.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^9]",
+      "title": "LINUX DO 主题 372881",
+      "url": "https://linux.do/t/topic/372881",
+      "checked_at": "2026-12-28",
+      "locator": "2025-01-17，主帖与第 3 楼。所述意图不能证明退款成功。",
+      "snapshot": "attempt.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^10]",
+      "title": "LINUX DO 主题 887560",
+      "url": "https://linux.do/t/topic/887560",
+      "checked_at": "2026-12-28",
+      "locator": "2025-08-21，主帖报金额，第 11 楼猜测原因。",
+      "snapshot": "partial.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Chris Olah，Data Hypotheses",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.554.3.pdf",
+      "checked_at": "2026-12-28",
+      "locator": "Bartz v. Anthropic，案号 3:24-cv-05417，附件 554-3，第 2 页署名、日期及前言，第 4 页 The China Competition Hypothesis 与批注 15。",
+      "snapshot": null,
+      "status": "original_linked_visual_review_snapshot_pending",
+      "sha256": "c37fffc5ce06fb88a20a18ad1355622c64b4526b17379822a88b8e3d454a9138",
+      "bytes": 2222072
+    },
+    {
+      "ref": "[^12]",
+      "title": "Anthropic 扩大销售限制",
+      "url": "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
+      "checked_at": "2026-12-28",
+      "locator": "2025-09-04，见控股范围及政策理由。",
+      "snapshot": "china.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Anthropic 公布蒸馏指控",
+      "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+      "checked_at": "2026-12-28",
+      "locator": "2026-02-23，首段。数字取自指控方。",
+      "snapshot": "distill.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^14]",
+      "title": "LiteLoaderCC，设备检查分析及更正",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "checked_at": "2026-12-28",
+      "locator": "见 12 月 25 日订正和结论第 5 点。所读版本 252ef4c080cc443b2e1737a18870d2a84e3cffbe。",
+      "snapshot": "lit.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Addy Osmani 公开答复的 FixupX 转显",
+      "url": "https://fixupx.com/addyosmani/status/2137276318526148657",
+      "checked_at": "2026-12-28",
+      "locator": "X 帖号 2137276318526148657。转显页的分享摘要，未从 X 直取。",
+      "snapshot": "fix.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^16]",
+      "title": "sysnote 对上述答复与设备检查的报道",
+      "url": "https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th",
+      "checked_at": "2026-12-28",
+      "locator": "2026-12-28，原帖时间为协调世界时 27 日 19 时 55 分。",
+      "snapshot": "sys.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^17]",
+      "title": "《环球时报》快评《应该有更多公司站出来抵制Anthropic》",
+      "url": "https://news.ifeng.com/c/8zCLrtDhbLA",
+      "checked_at": "2026-12-28",
+      "locator": "凤凰网 2026-12-27 转载。",
+      "snapshot": "global.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^18]",
+      "title": "《联合早报》转述该快评",
+      "url": "https://www.zaobao.com.sg/news/china/story20261228-10212064",
+      "checked_at": "2026-12-28",
+      "locator": "2026-12-28，转述同一篇评论。",
+      "snapshot": "zaobao.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Martin Steinegger 的 LinkedIn 发言",
+      "url": "https://ro.linkedin.com/posts/yashraj59_declaude-activity-7540470468034699264-AuwT",
+      "checked_at": "2026-12-28",
+      "locator": "见 Yash Raj 转载所嵌原文，原动态编号 7540331406317715456。转载时间不作首发时间。",
+      "snapshot": "lpost.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^20]",
+      "title": "韩联社对 Steinegger 的采访",
+      "url": "https://www.yna.co.kr/view/AKR20261224165100017",
+      "checked_at": "2026-12-28",
+      "locator": "2026-12-27，首节及文中关于信息不对称的谈话。",
+      "snapshot": "yon.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    }
+  ]
+}
