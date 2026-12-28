@@ -29,7 +29,7 @@ for start, end, label in [
         assert len(selected)==int(end[-1])-int(start[-1])+1
         flows[c,label]=sum(float(r["Quarterly compute capacity (H100e)"]) for r in selected)
     cn,us=flows["CN",label],flows["US",label]
-    summary.append([label,round(cn,1),round(us,1),round(us/cn,3)])
+    summary.append([label,round(cn,1),round(us,1),round(us/cn,6)])
 write("flows.csv",["period","CN_H100e","US_H100e","US_div_CN"],summary)
 for c in ("CN","US"):
     print(c,"2026H1 vs 2025H1: {:.2%}".format(flows[c,"2026H1"]/flows[c,"2025H1"]-1))

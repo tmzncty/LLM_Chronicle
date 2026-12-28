@@ -1,0 +1,214 @@
+{
+  "entry": "志/十倍算力去了哪里",
+  "updated_at": "2026-12-28",
+  "archive_note": "限于关键短引，未转载全文。常规下载受阻的页面依网页检索取得正文，分别记明。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Epoch AI，AI chip imports methodology，第 1 节",
+      "url": "https://epoch.ai/data/ai-chip-imports-documentation/methodology",
+      "snapshot": "arrive.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Epoch AI，Scaling our global AI data center research，部署时滞假设",
+      "url": "https://epoch.ai/latest/scaling-ai-data-centers-research",
+      "snapshot": "lag.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Epoch AI，Introducing the AI Chip Users Explorer，2026-09-09",
+      "url": "https://epoch.ai/latest/introducing-the-ai-chip-users-explorer",
+      "snapshot": "users.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^4]",
+      "title": "AWS，Project Rainier 启用公告，2025-10-29 更新",
+      "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+      "snapshot": "rainier.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Amazon，2025 年第四季度业绩公告，Trainium2 与 Bedrock",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx",
+      "snapshot": "aws.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^6]",
+      "title": "AWS 客户页，Anthropic 算力负责人 James Bradbury 的说明",
+      "url": "https://aws.amazon.com/ai/machine-learning/trainium/customers/",
+      "snapshot": "claude.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Alphabet，首席财务官 2026-03-03 会议答问",
+      "url": "https://abc.xyz/investor/events/event-details/2026/Anat-Ashkenazi-SVP-and-CFO-of-Alphabet-and-Google-at-the-Morgan-Stanley-Technology-Media-and-Telecom-Conference-on-March-3-2026-2026-r9dUUoVl6o/default.aspx",
+      "snapshot": "cloud.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Alphabet，2026 年一季度电话会，直接 API 用量",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q1-Earnings-Call-2026-nW8kCrBAKS/default.aspx",
+      "snapshot": "q1.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Alphabet，2026 年二季度电话会",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q2-Earnings-Call-2026-GgTAq7Is0z/",
+      "snapshot": "q2.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Alphabet，2026 年三季度电话会，第一方模型 API",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+      "snapshot": "q3.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^11]",
+      "title": "OpenAI，Speeding up agentic workflows with WebSockets in the Responses API",
+      "url": "https://openai.com/index/speeding-up-agentic-workflows-with-websockets/",
+      "snapshot": "codex.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Meta 工程团队，GEM 的训练规模，2026-10-13",
+      "url": "https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/",
+      "snapshot": "gem.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Meta 工程团队，广告推荐如何借用推理余量，2026-10-12",
+      "url": "https://engineering.fb.com/2026/10/12/ml-applications/turning-opportunistic-ai-inference-capacity-into-better-ads-recommendations/",
+      "snapshot": "idle.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Anthropic，SEC 424B4，Compute and Infrastructure 及财报附注 F-41 按职能列报表",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "snapshot": "sec.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Denain 与 Wu，Epoch AI，Final training runs account for a minority of R&D compute spending",
+      "url": "https://epoch.ai/gradient-updates/r-and-d-vs-training-compute",
+      "snapshot": "rd.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Meta，Llama 3.1 模型卡，训练时数与预训练模型评测两表",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "snapshot": "llama.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Epoch AI，ECI FAQ，分数标定",
+      "url": "https://epoch.ai/data/eci-documentation/faq",
+      "snapshot": "eci.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Epoch AI，Accuracy increases with estimated training compute，2025-02-07 更新",
+      "url": "https://epoch.ai/data-insights/compute-vs-accuracy",
+      "snapshot": "scale.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^19]",
+      "title": "DeepSeek-V2 技术报告，2024 年，H800 每万亿词元训练卡时",
+      "url": "https://arxiv.org/html/2405.04434v5",
+      "snapshot": "v2.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Epoch AI，Capabilities & benchmarking 数据说明，旧篇留存 2026-12-28 版",
+      "url": "https://epoch.ai/benchmarks/use-this-data",
+      "snapshot": "bench.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^21]",
+      "title": "OpenAI，Stargate 与 Oracle 合作进展，2025-07-22",
+      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle/",
+      "snapshot": "texas.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^22]",
+      "title": "OpenAI，Building the compute infrastructure for the Intelligence Age，2026-04-29",
+      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/",
+      "snapshot": "train.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^23]",
+      "title": "OpenAI，Supercomputer networking to accelerate large scale AI training",
+      "url": "https://openai.com/index/mrc-supercomputer-networking/",
+      "snapshot": "net.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    }
+  ]
+}
