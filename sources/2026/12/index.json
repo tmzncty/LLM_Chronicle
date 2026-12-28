@@ -3248,6 +3248,92 @@
       "status": "text_excerpt_archived",
       "sha256": "5bf9246a451af4e652aadcfd3c5d477edca16bfbb7f15310b30432cf9f542126",
       "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^439]",
+      "title": "北京地铁通成，豆包工作北京地铁投放，2026-12-01",
+      "url": "https://weibo.com/2/detail/5371361170034479",
+      "locator": "微博正文列出的点位",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-tongcheng.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "43f353dbc9a0ad963ec917f9074c94f2f001f5720fca59f66695f4d673dc7009"
+    },
+    {
+      "ref": "[^440]",
+      "title": "Tech星球，字节腾讯阿里重启烧钱大战，新浪财经转载，2026-12-21",
+      "url": "https://t.cj.sina.com.cn/articles/view/2177386743/81c848f702701hfts",
+      "locator": "采访北京地铁资源运营商的段落",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-tech.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "500a4aabb72a3c1f1d3c7010faf70b16ac104675c7a7105eb13fac244690d199"
+    },
+    {
+      "ref": "[^441]",
+      "title": "编者来图两件与站厅复算记录",
+      "local_note": "2026-12-28-doubao-metro.md",
+      "status": "local_editorial_note",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-28-doubao-metro.md",
+      "snapshot": "2026-12-28-doubao-metro.md",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^442]",
+      "title": "京港地铁，4号线路网车站站间距信息",
+      "url": "https://www.mtr.bj.cn/service/line/distable/line-4.html",
+      "locator": "圆明园至动物园，相邻站选录，单位为米",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-mtr-line.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "1ba4a88f6e61af5e2268830db926a3d15e4e50793d8ac1f87677decd2ea55465"
+    },
+    {
+      "ref": "[^443]",
+      "title": "北京地铁广告超级媒体，4号线及大兴线，未标刊例年份",
+      "url": "https://www.ad-metro.com/a/mtkl/shx/cjmt/",
+      "locator": "单厅、站厅套装、站台与通道分项",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-ad-metro.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "9206c6f064d73072b1bac6de725e34b9378d2eb74e5950b8ed58120a962984a6"
+    },
+    {
+      "ref": "[^444]",
+      "title": "北京地铁4号线广告投放，2020-06-11",
+      "url": "https://www.media876.com/toutiao/1169.html",
+      "locator": "2020 年品牌站厅刊例价与单次上画费",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-media876.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "34e837daa17383232b64a1bd049f615f3d31cfc98c9e614c4a45dd3b6e9439c9"
+    },
+    {
+      "ref": "[^445]",
+      "title": "京港地铁，商务介绍",
+      "url": "https://www.mtr.bj.cn/business/mall/business-brief",
+      "locator": "主要广告资源合作方",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-mtr-ad.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "56658d9aa4f08ce4cfab60b31123d50edbd4ef4439fd69fb42416767ab2b7fa1"
+    },
+    {
+      "ref": "[^446]",
+      "title": "北青传媒，2027 年北京地铁主要广告资源独家代理经营权相关通函，2026-12-14",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401012_c.pdf",
+      "locator": "印刷页 43–44、68，独立财务顾问函件及估值报告",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-beijing-media.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "0416d86d3d6c04712275953cbb5e791fb5c86745e9a450c2cdd01363a90233cb"
     }
   ],
   "updated_at": "2026-12-28",
