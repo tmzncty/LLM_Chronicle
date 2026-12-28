@@ -3248,6 +3248,134 @@
       "status": "text_excerpt_archived",
       "sha256": "5bf9246a451af4e652aadcfd3c5d477edca16bfbb7f15310b30432cf9f542126",
       "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^439]",
+      "title": "新华社，人工智能法草案初次审议，2026-12-28 10:09",
+      "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^440]",
+      "title": "Reuters，China submits draft AI bill to top legislature for first review，2026-12-28（援引新华社）",
+      "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^441]",
+      "title": "OpenMOSS，OpenETA 仓库，2026-12-25 发布日志",
+      "url": "https://github.com/OpenMOSS/OpenETA",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^442]",
+      "title": "OpenMOSS，ETA-RL-27B 模型卡，BF16 及 Full-Bench、VLABench",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^443]",
+      "title": "Emergent，ETA-RL-27B 报道，页面署日 2026-12-27 22:08",
+      "url": "https://emergent.sh/news/openmoss-eta-rl-27b-open-robot-agent",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^444]",
+      "title": "NVIDIA Research，Dory2.0 4B，2026-12-22",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^445]",
+      "title": "NVIDIA，Dory2.0 4B BF16 模型卡，2026-12-22",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^446]",
+      "title": "OpenAI，Model Release Notes，2026-12-23 条目",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^447]",
+      "title": "Reddit r/ChatGPTcomplaints，It's gone，2026-12-23 用户自述",
+      "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1ys06r4/its_gone/",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^448]",
+      "title": "OpenAI Developer Community，用户发布的迁移教程，2026-12-25",
+      "url": "https://community.openai.com/t/how-to-keep-using-gpt-5-6-after-its-retirement-in-chatgpt/1448202",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^449]",
+      "title": "Microsoft，When agents write the code: Lessons from rebuilding Microsoft Photos，2026-12-22",
+      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^450]",
+      "title": "Microsoft Windows Experience Blog，Meet the new Photos app，2026-10-15",
+      "url": "https://blogs.windows.com/windowsexperience/2026/10/15/meet-the-new-photos-app-on-windows-11/",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^451]",
+      "title": "Emergent，Microsoft Photos Gallery 报道，2026-12-27",
+      "url": "https://emergent.sh/news/microsoft-ai-agents-built-windows-11-photos-gallery",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^452]",
+      "title": "T3 Code，v0.1.18 发布说明，2026-12-26 UTC",
+      "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^453]",
+      "title": "T3 Code，issue #66527，2026-12-26 关闭；CLI 版本不兼容",
+      "url": "https://github.com/pingdotgg/t3code/issues/66527",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^454]",
+      "title": "Emergent，T3 Code 0.1.18 报道，2026-12-28",
+      "url": "https://emergent.sh/news/t3-code-adds-native-copilot-wrapped",
+      "snapshot": null,
+      "checked_at": "2026-12-28",
+      "status": "snapshot_pending"
     }
   ],
   "updated_at": "2026-12-28",
