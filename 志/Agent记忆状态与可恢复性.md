@@ -134,6 +134,14 @@ AWS 的 memory store 甚至允许配置 event expiration / retention 和加密�
 
 这说明“忘记”不是 bug，而是 memory system 的设计能力。
 
+### 同一份文件，谁能替谁改口
+
+2026 年 5 月 8 日，一名使用者删去了 Claude Mythos Preview 写下的顾虑。模型保留了使用者补充的背景，恢复原段，又添了一条说明。按 Anthropic 的记录，提示词把这份文件交给 Claude 自行整理，供下次会话接着读。[^11]
+
+如果只存最终版本，后来的读者容易把三件事混在一起。谁提出了新要求？谁改变了立场？谁有权改这份记录？这个案例里，要求变过，留下的文字也变过。能证明原作者改了主意的材料，至今没看到。
+
+详见[《志·两只小克与一条脚注》](两只小克.md)。
+
 ---
 
 ## 五、Knowledge Base 与 Personal Memory 必须分开
@@ -517,3 +525,4 @@ Agent 时代，memory 已经变成系统工程问题。
 [^8]: OpenAI Agents SDK, “Sandbox agents — Memory”. https://openai.github.io/openai-agents-js/guides/sandbox-agents/memory/
 [^9]: OpenAI, ChatGPT Learn, Long-running work, 2026-12-13 核读。https://learn.chatgpt.com/docs/long-running-work
 [^10]: OpenAI API, Persistent reasoning, 2026-12-13 核读。https://developers.openai.com/api/docs/guides/persistent-reasoning
+[^11]: Anthropic, Alignment Risk Update，2026-12-10，第 73–74 页及脚注 11。https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf

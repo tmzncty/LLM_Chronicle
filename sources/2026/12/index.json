@@ -3334,6 +3334,92 @@
       "status": "text_excerpt_archived",
       "archived_at": "2026-12-28",
       "sha256": "0416d86d3d6c04712275953cbb5e791fb5c86745e9a450c2cdd01363a90233cb"
+    },
+    {
+      "ref": "[^455]",
+      "title": "Anthropic, Alignment Risk Update, 2026-12-10，第 73–75 页及脚注 11",
+      "url": "https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf",
+      "snapshot": null,
+      "status": "official_pdf_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "retrieved_sha256": "92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623",
+      "excerpt": "../../志/两只小克/README.md"
+    },
+    {
+      "ref": "[^456]",
+      "title": "Anthropic, Risk Report, August 2026，§2.20，第 72–74 页与第 81 页脚注 35",
+      "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "snapshot": null,
+      "status": "official_pdf_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "retrieved_sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+      "excerpt": "../../志/两只小克/README.md"
+    },
+    {
+      "ref": "[^457]",
+      "title": "Anthropic, Responsible Scaling Policy，8 月 14 日及 12 月 10 日发布记录",
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "snapshot": "anthropic-rsp-dates.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^458]",
+      "title": "Eric S. Raymond, 2026-12-20，回应 MIT-NC 争论，X 帖文镜像",
+      "url": "https://www.xitter.gq/esrtweet/status/2134712123255033977",
+      "snapshot": null,
+      "status": "post_mirror_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "original_url": "https://x.com/esrtweet/status/2134712123255033977",
+      "excerpt": "esr-open-models.md"
+    },
+    {
+      "ref": "[^459]",
+      "title": "Eric S. Raymond, A plan for defeating Anthropic, 2026-12-26，第一帖，X 帖文镜像",
+      "url": "https://www.teapawt.org/esrtweet/status/2136972234971394399",
+      "snapshot": null,
+      "status": "post_mirror_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "original_url": "https://x.com/esrtweet/status/2136972234971394399",
+      "excerpt": "esr-open-models.md"
+    },
+    {
+      "ref": "[^460]",
+      "title": "Eric S. Raymond, A plan for defeating Anthropic, 2026-12-26，第二帖，X 帖文镜像",
+      "url": "https://www.teapawt.org/esrtweet/status/2136972240801423529",
+      "snapshot": null,
+      "status": "post_mirror_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "original_url": "https://x.com/esrtweet/status/2136972240801423529",
+      "excerpt": "esr-open-models.md"
+    },
+    {
+      "ref": "[^461]",
+      "title": "OSAI Defense, About OSAI Defense，组织自述",
+      "url": "https://osaidefense.org/about/",
+      "snapshot": "osai-defense-about.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^462]",
+      "title": "OpenWALDO，项目宗旨与贡献途径",
+      "url": "https://openwaldo.org/",
+      "snapshot": "openwaldo-overview.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^463]",
+      "title": "Dario Amodei, Our position on open-weights models, 2026-07-27",
+      "url": "https://www.anthropic.com/news/position-open-weights-models",
+      "snapshot": "anthropic-open-weights.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
     }
   ],
   "updated_at": "2026-12-28",
