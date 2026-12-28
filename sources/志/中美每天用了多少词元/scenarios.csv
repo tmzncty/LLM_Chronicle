@@ -1,0 +1,5 @@
+scenario,US_share_pct,US_trillion_per_day,US_per_resident,CN_floor_div_US,CN_floor_per_resident_div_US,floor_gap_trillion,floor_gap_per_resident
+low,16.6,129.2459,377587,9.2846,2.2622,1070.7541,476573
+central,20.57074,160.1617,467906,7.4924,1.8255,1039.8383,386254
+high,28.5,221.8982,648266,5.4079,1.3176,978.1019,205893
+billing_proxy,47,365.9373,1069071,3.2793,0.799,834.0627,-214911

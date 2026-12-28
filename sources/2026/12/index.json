@@ -3097,6 +3097,15 @@
       "snapshot": "anthropic-ai-research.html",
       "archived_at": "2026-12-28",
       "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^424]",
+      "title": "国家数据局转载新华社，2026-12-26，统计截至 11 月底",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html",
+      "snapshot": "nda-day.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
     }
   ],
   "updated_at": "2026-12-28",

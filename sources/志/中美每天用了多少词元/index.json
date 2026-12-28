@@ -1,0 +1,144 @@
+{
+  "entry": "志/中美每天用了多少词元",
+  "updated_at": "2026-12-28",
+  "archive_note": "网页仅存短引。常规下载遇到验证页或失败时据可读的检索正文留存短引。两份 CSV 摘行并保留原文件散列。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "国家数据局转载新华社，2026-12-26，统计截至 11 月底",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html",
+      "snapshot": "nda-day.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^2]",
+      "title": "国家统计局，2025 年国民经济和社会发展统计公报，表 1 与注 5",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+      "snapshot": "pop-cn.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^3]",
+      "title": "美国人口普查局，QuickFacts，2026 年 7 月 1 日人口估计（V2026）",
+      "url": "https://www.census.gov/quickfacts/fact/table/US/PST045226",
+      "snapshot": "pop-us.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Throughput，Regions，2026-12-28 版，美国份额三种情形",
+      "url": "https://throughputindex.com/regions/",
+      "snapshot": "regions.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Throughput，Methodology，Tokens 与 Regions 两节",
+      "url": "https://throughputindex.com/methodology/",
+      "snapshot": "method.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Throughput，逐日表，outside_china_t_estimated 列",
+      "url": "https://throughputindex.com/csv/world_tokens_daily.csv",
+      "snapshot": "daily.csv",
+      "archived_at": "2026-12-28",
+      "method": "Throughput，2026-12-28，CC BY 4.0",
+      "status": "filtered_csv_archived",
+      "sha256_original": "15e6eecfedbcc7d7fca43c87976579badafc59767ae82c7a5006598b8a901e5d"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Throughput，国别表，美国份额及人口分母",
+      "url": "https://throughputindex.com/csv/countries.csv",
+      "snapshot": "countries.csv",
+      "archived_at": "2026-12-28",
+      "method": "Throughput，2026-12-28，CC BY 4.0",
+      "status": "filtered_csv_archived",
+      "sha256_original": "98a508422d40217330ec752e2193df6b001c43180bc3e8e1dc0465559ed33d31"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Throughput，2026-12-28 的中国外推基数",
+      "url": "https://throughputindex.com/",
+      "snapshot": "model.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Tokens Per Day，地区分摊及样本局限",
+      "url": "https://tokensperday.com/",
+      "snapshot": "tpd.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenRouter，State of AI 2025，按账单地区统计的局限",
+      "url": "https://openrouter.ai/state-of-ai/2025",
+      "snapshot": "billing.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^11]",
+      "title": "《光明日报》，数字中国建设峰会网站 2026-12-28 转载，《“词元出海”：让更多国家跟上人工智能时代》",
+      "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409268.htm",
+      "snapshot": "export.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^12]",
+      "title": "OpenRouter，State of AI 2026，第 III 部分，智能体输入与缓存",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "snapshot": "agent.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^13]",
+      "title": "DeepSeek，V3/R1 推理系统说明，2025 年 2 月 27 日至 28 日的 24 小时",
+      "url": "https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md",
+      "snapshot": "deepseek.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Alphabet，2026 年三季度业绩会，模型 API 用量",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+      "snapshot": "company.html",
+      "archived_at": "2026-12-28",
+      "method": "网页检索正文",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Throughput，项目说明及数据再利用条款",
+      "url": "https://throughputindex.com/about/",
+      "snapshot": "about.html",
+      "archived_at": "2026-12-28",
+      "method": "网页下载正文",
+      "status": "text_excerpt_archived"
+    }
+  ]
+}
