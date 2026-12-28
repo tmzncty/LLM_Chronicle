@@ -1,7 +1,7 @@
 {
   "topic": "向 AI 许愿",
-  "updated_at": "2026-12-27",
-  "scope": "按正文脚注排列。同一公告的不同语言、同一帖的转述分别登记，不作独立验证。费用、工时与操作由作者自述。未重跑模型或核查个人账单。",
+  "updated_at": "2026-12-28",
+  "scope": "按正文脚注排列。同一公告的不同语言、同一帖的转述分别登记，不作独立验证。费用、工时与操作由作者自述。未重跑模型或核查个人账单。第 22、23 注同出一份当事人手记，工程记录可核改动，不能独立验证编者的用量感受。",
   "archive_note": "保留定位短摘及可核对的日期字段，非整页快照。sha256_raw 是当次 curl 所获响应正文的摘要，动态页面重取可能不同。全页 snapshot pending。",
   "sources": [
     {
@@ -192,6 +192,24 @@
       "checked_at": "2026-12-27",
       "snapshot": null,
       "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "甲　谈话和派工",
+      "local_note": "../../2026/12/2026-12-28-nova-wish.md",
+      "kind": "当事人谈话与工作会话转录",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^23]",
+      "title": "乙　次晨的改动",
+      "local_note": "../../2026/12/2026-12-28-nova-wish.md",
+      "kind": "提交说明、代码与测试核读",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "local_note"
     }
   ]
 }
