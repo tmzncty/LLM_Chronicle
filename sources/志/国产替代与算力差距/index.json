@@ -1,0 +1,274 @@
+{
+  "entry": "志/国产替代与算力差距",
+  "updated_at": "2026-12-28",
+  "archive_note": "网页为取自可读正文的短节选。PDF 记录原文件散列及页码，未转载全文。路透社原站与英伟达部分页面可经检索核读，但常规下载只得验证页，未存验证页。IDC 各条为同源转引。",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "美国 BIS，2023-10-17 新规说明，回溯 2022-10-07",
+      "url": "https://www.bis.gov/node/20219",
+      "kind": "监管公告",
+      "checked_at": "2026-12-28",
+      "snapshot": "bis.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^2]",
+      "title": "英伟达，2023-10-29 季末 10-Q，A800、H800 许可",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm",
+      "kind": "上市公司披露",
+      "checked_at": "2026-12-28",
+      "snapshot": "nv23.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^3]",
+      "title": "路透社，2023-11，百度向华为订购昇腾的消息，Investing.com 转载",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivebaidu-placed-ai-chip-order-from-huawei-in-shift-away-from-nvidia-sources-3224417?ampMode=1",
+      "kind": "匿名消息，企业未证实",
+      "checked_at": "2026-12-28",
+      "snapshot": "baidu.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^4]",
+      "title": "山西证券，2025-05-27 算力专题，第 15 页图 9、10 及正文，2022、2024 年出货",
+      "url": "https://pdf.dfcfw.com/pdf/H301_AP202505271680068238_1.pdf",
+      "kind": "转引 IDC 等",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "pdf_checked_snapshot_pending",
+      "sha256": "f0dadd997d9332b958c396ad60ee3e5f5c6c2bf8ff0100958cd681e2e671b379"
+    },
+    {
+      "ref": "[^5]",
+      "title": "服务器行业跟踪报告，2024-08-20，2023 年出货",
+      "url": "https://finance.sina.cn/stock/relnews/hk/2024-08-20/detail-inckhrzk5444678.d.html?wm=3049_0015",
+      "kind": "转引 IDC",
+      "checked_at": "2026-12-28",
+      "snapshot": "idc23.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^6]",
+      "title": "路透社，2026-04-01，2025 年全年市场",
+      "url": "https://www.reuters.com/world/china/chinese-chipmakers-claim-nearly-half-of-local-market-nvidias-lead-shrinks-idc-2026-04-01/",
+      "kind": "转引 IDC",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "C114，2025-10-09，2025 年上半年加速服务器及芯片市场",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-10-09/doc-infthsqh9617368.shtml",
+      "kind": "转引 IDC",
+      "checked_at": "2026-12-28",
+      "snapshot": "idc25h.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^8]",
+      "title": "国金证券，2026-11-01 通信行业三季报总结，第 21 页厂商表",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202611011831296127_1.pdf?1793572522000.pdf=",
+      "kind": "转引 IDC",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "pdf_checked_snapshot_pending",
+      "sha256": "d06d2e0918fde0da3430c49a1c99eecc8db9416da8a9eb00094b78ace5bd3796"
+    },
+    {
+      "ref": "[^9]",
+      "title": "路透社，2026-10-13，2026 年上半年加速器出货与厂商数据",
+      "url": "https://www.reuters.com/business/retail-consumer/nvidias-china-ai-chip-share-falls-huawei-closes-gap-report-finds-2026-10-13/",
+      "kind": "转引 IDC",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "英伟达，2025-05-28，2026 财年一季度业绩，H20 许可及库存",
+      "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2026/",
+      "kind": "公司披露",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "英伟达，2026-10-25 季末 10-Q，H200 获证与交付、11 月停供声明",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "kind": "上市公司披露",
+      "checked_at": "2026-12-28",
+      "snapshot": "nv26.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^12]",
+      "title": "寒武纪，2025 年年报，主要会计数据及第 26—27 页",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-13/1225007336.PDF",
+      "kind": "上市公司年报",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "pdf_checked_snapshot_pending",
+      "sha256": "e9360bfb6ad2d66ce7b65da15f8fa2fcdda9fde526e2a76dba3964327507f4ab"
+    },
+    {
+      "ref": "[^13]",
+      "title": "寒武纪，2026 年第三季度报告，第 1—2 页，年初至报告期末",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620944.PDF",
+      "kind": "季报，未经审计",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "pdf_checked_snapshot_pending",
+      "sha256": "fc1b462746bfd1191e01f3665c87e4415baee28bedf65e684cad2827b62ce141"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Epoch AI，Data on AI chip imports，概览及按国别下载入口",
+      "url": "https://epoch.ai/data/ai-chip-imports-documentation",
+      "kind": "模型估计",
+      "checked_at": "2026-12-28",
+      "snapshot": "overview.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Epoch AI，AI chip imports methodology，尤其第 4 节",
+      "url": "https://epoch.ai/data/ai-chip-imports-documentation/methodology",
+      "kind": "模型方法",
+      "checked_at": "2026-12-28",
+      "snapshot": "method.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Epoch AI，按目的地的季度到货估计，2026-12-28 下载",
+      "url": "https://epoch.ai/data/ai_chip_trade/ai_chip_trade_by_country.csv",
+      "kind": "CC BY 4.0，摘取中美两地",
+      "checked_at": "2026-12-28",
+      "snapshot": "arrivals.csv",
+      "status": "filtered_csv_archived",
+      "license": "CC BY 4.0",
+      "sha256_original": "29df1b17d2948c30b24efbacb331d28a5083780f7846925b90949fd55f339fbb"
+    },
+    {
+      "ref": "[^17]",
+      "title": "《暗涌》访梁文锋，2024-07-18，新浪转载",
+      "url": "https://finance.sina.com.cn/roll/2024-07-18/doc-incepnse8897230.shtml",
+      "kind": "当事人访谈",
+      "checked_at": "2026-12-28",
+      "snapshot": "liang.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^18]",
+      "title": "DeepSeek-AI，DeepSeek-V3 Technical Report，表 1 与硬件建议部分",
+      "url": "https://arxiv.org/abs/2412.19437",
+      "kind": "团队技术报告",
+      "checked_at": "2026-12-28",
+      "snapshot": "deepseek.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^19]",
+      "title": "中国电信，2026-12-01，星辰训练公开课",
+      "url": "https://www.chinatelecom.com.cn/ct/news/jtxw/169720.html",
+      "kind": "企业自述",
+      "checked_at": "2026-12-28",
+      "snapshot": "telecom.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^20]",
+      "title": "中国证券报，2026-12-05，星辰训练与 DeepInfer 推理部署",
+      "url": "https://epaper.cs.com.cn/zgzqb/html/2026-12/05/nw.D110000zgzqb_20261205_1-A05.htm",
+      "kind": "采访与企业披露",
+      "checked_at": "2026-12-28",
+      "snapshot": "xing.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^21]",
+      "title": "DeepSeek，DeepInfer 公开版本与生产部署范围",
+      "url": "https://github.com/deepseek-ai/DeepInfer/blob/main/README.md",
+      "kind": "官方仓库",
+      "checked_at": "2026-12-28",
+      "snapshot": "deepinfer.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Epoch AI，Capabilities & benchmarking 数据下载页",
+      "url": "https://epoch.ai/benchmarks/use-this-data",
+      "kind": "基准数据说明",
+      "checked_at": "2026-12-28",
+      "snapshot": "bench.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Epoch AI，2026-12-28 下载包内 epoch_capabilities_index/eci_scores.csv",
+      "url": "https://epoch.ai/data/benchmark_data.zip",
+      "kind": "CC BY 4.0，选取 ECI 列",
+      "checked_at": "2026-12-28",
+      "snapshot": "eci.csv",
+      "status": "filtered_csv_archived",
+      "license": "CC BY 4.0",
+      "sha256_original": "5fbe0234de4145074489f2e4823dee65294bf0154bd82efa8d7f4ac5fc9de208"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Epoch AI，ECI 方法问答，分值解释",
+      "url": "https://epoch.ai/data/eci-documentation/faq",
+      "kind": "指数方法",
+      "checked_at": "2026-12-28",
+      "snapshot": "eci.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^25]",
+      "title": "斯坦福 HAI，AI Index 2026 第 2 章，图 2.1.3 及正文",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf?v=1784232215",
+      "kind": "Arena 分数回顾",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "pdf_checked_snapshot_pending",
+      "sha256": "4d75743200f519ef0652488a5b37804bd06258816ddb26f70820c26c66b739cf"
+    },
+    {
+      "ref": "[^26]",
+      "title": "路透社，2025-11-05，涉及国资的数据中心采购指引报道",
+      "url": "https://www.reuters.com/world/china/china-bans-foreign-ai-chips-state-funded-data-centres-sources-say-2025-11-05/",
+      "kind": "匿名消息，适用范围不明",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Ubaidu Rahman，Compute, Policy, and Frontier AI，2026-08-05，SSRN 工作论文摘要",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7182242",
+      "kind": "仅据检索所见摘要，未核全文",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "abstract_only_snapshot_pending"
+    }
+  ]
+}
