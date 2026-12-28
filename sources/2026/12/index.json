@@ -2960,6 +2960,104 @@
       "checked_at": "2026-12-28",
       "snapshot": null,
       "status": "local_note"
+    },
+    {
+      "ref": "[^410]",
+      "title": "特朗普，关于 S.6088 的公开帖文，2026-12-27",
+      "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "kind": "当事人公开表态",
+      "checked_at": "2026-12-28",
+      "snapshot": "truthsocial-trump-s6088.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^411]",
+      "title": "Axios，Alex Isenstadt，Trump warns chip bill could lead to World War III，2026-12-27",
+      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "kind": "媒体取得的非公开信息，未见白宫公布全文",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "media_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^412]",
+      "title": "美国政府出版局，S.6088 送呈本，第 2 节拟增条文 (b) 款",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "kind": "国会送呈文本",
+      "checked_at": "2026-12-28",
+      "snapshot": "govinfo-s6088-enr.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^413]",
+      "title": "美国参议院，《国会记录》S6844，12 月 19 日议事日，S.6088 获一致同意通过",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm",
+      "kind": "议事记录",
+      "checked_at": "2026-12-28",
+      "snapshot": "govinfo-s6088-s6844.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^414]",
+      "title": "美国众议院书记官，第 382 次表决，2026-12-21",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "kind": "唱名表决",
+      "checked_at": "2026-12-28",
+      "snapshot": "clerk-s6088-roll382.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^415]",
+      "title": "美国众议院，第 119 届《众议院手册》，宪法第一条第七款及第 109、111 节注释",
+      "url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg4.htm",
+      "kind": "宪法条文及议事先例",
+      "checked_at": "2026-12-28",
+      "snapshot": "govinfo-hman119-veto.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^416]",
+      "title": "Reuters，After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions，2026-12-23",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "kind": "据国会记录报道送达日期与期限",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "media_report_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^417]",
+      "title": "美国参议院新闻处，2026-12-21 公布的会期安排",
+      "url": "https://www.dailypress.senate.gov/monday-december-21-2026/",
+      "kind": "议程，含换届时间",
+      "checked_at": "2026-12-28",
+      "snapshot": "senate-schedule-1221.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^418]",
+      "title": "美国参议院，特朗普第一任期否决案表，见 H.R.6395、S.906 两行",
+      "url": "https://www.senate.gov/legislative/vetoes/TrumpDJ.htm",
+      "kind": "否决及复议记录",
+      "checked_at": "2026-12-28",
+      "snapshot": "senate-trump-vetoes.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^419]",
+      "title": "美国众议院书记官，第 242 次表决，S.906，2020-12-10",
+      "url": "https://clerk.house.gov/Votes/2020242",
+      "kind": "唱名表决",
+      "checked_at": "2026-12-28",
+      "snapshot": "clerk-s906-roll242.html",
+      "archived_at": "2026-12-28",
+      "status": "text_excerpt_archived"
     }
   ],
   "updated_at": "2026-12-28",
