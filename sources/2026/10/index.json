@@ -247,7 +247,17 @@
       "status": "reviewed_snapshot_pending",
       "locator": "Suboptimal Pin Choice for Trigger 2",
       "kind": "作者实物自测"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Korea JoongAng Daily，亚洲图书货运调查，2026-10-19，22 日更新",
+      "url": "https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754",
+      "locator": "三地出口批次、取货地与重量",
+      "checked_at": "2026-12-28",
+      "snapshot": "../../志/Anthropic购书考/korea.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
     }
   ],
-  "updated_at": "2026-12-27"
+  "updated_at": "2026-12-28"
 }

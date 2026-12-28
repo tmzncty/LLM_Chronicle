@@ -9,6 +9,8 @@
     {"ref":"[^4]","url":"https://github.blog/changelog/2026-01-26-introducing-the-agents-tab-in-your-repository/","title":"Introducing the Agents tab in your repository — GitHub Changelog","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^5]","url":"https://www.kimi.com/en/blog/kimi-k2-5","title":"Kimi K2.5: Visual Agentic Intelligence — Moonshot AI","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^6]","url":"https://github.com/openclaw/openclaw.ai/blob/main/src/content/blog/introducing-openclaw.md","title":"Introducing OpenClaw — Peter Steinberger, 2026-01-29","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^7]","url":"https://docs.openclaw.ai/lore","title":"OpenClaw lore — Clawd / Moltbot / OpenClaw naming history","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {"ref":"[^7]","url":"https://docs.openclaw.ai/lore","title":"OpenClaw lore — Clawd / Moltbot / OpenClaw naming history","snapshot":null,"status":"live_verified_snapshot_pending"},
+    {"ref":"[^8]","title":"Bartz v. Anthropic，卷宗 556，Ben Y. Zhao 专家声明","url":"https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.556.0.pdf","locator":"第 13–14 页，第 31–36 段及脚注 3–5","checked_at":"2026-12-28","snapshot":"../../志/Anthropic购书考/556.0.html","status":"text_excerpt_archived","sha256":"efbe949849be9024d133a56d7f46478b2e08d3d15cdfd0c47acf944a3b27a597","archived_at":"2026-12-28"},
+    {"ref":"[^9]","title":"Bartz v. Anthropic，卷宗 560-23，Data Partnerships 与财务月会记录，Miller 证物 12","url":"https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.23.pdf","locator":"第 2–5、7 页，2024 年 11 月 27 日至 5 月 16 日各项","checked_at":"2026-12-28","snapshot":"../../志/Anthropic购书考/560.23.html","status":"text_excerpt_archived","sha256":"9f80e572660dd0f3fd3cd28b34c1aab14d00e0afeba7e252e114f3fd6e2dddf4","archived_at":"2026-12-28"}
   ]
 }

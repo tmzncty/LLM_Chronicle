@@ -3206,6 +3206,26 @@
       "status": "original_linked_visual_review_snapshot_pending",
       "sha256": "15100d208e07945772b273e89230f8ffac60aad3416fbf856c8946eb3de8acb7",
       "bytes": 312681
+    },
+    {
+      "ref": "[^435]",
+      "title": "每日经济新闻，《一边是AI巨头“扫书”，一边是胶片磁带翻红》，2026-12-27",
+      "url": "https://www.nbd.com.cn/rss/xingye_zhengquan/articles/4688521.html",
+      "locator": "213 万册换算所取单重",
+      "checked_at": "2026-12-28",
+      "snapshot": "../../志/Anthropic购书考/nbd.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^436]",
+      "title": "ImportGenius，Qumpus, Inc. DBA Better World Books",
+      "url": "https://www.importgenius.com/importers/qumpus-inc-dba-better-world-books",
+      "locator": "最近五票与供应商汇总，联合发行，查于 2026-12-28",
+      "checked_at": "2026-12-28",
+      "snapshot": "../../志/Anthropic购书考/bills.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
     }
   ],
   "updated_at": "2026-12-28",

@@ -1,0 +1,187 @@
+{
+  "topic": "书脊切掉以后",
+  "updated_at": "2026-12-28",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Bartz v. Anthropic，卷宗 556，Ben Y. Zhao 专家声明",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.556.0.pdf",
+      "locator": "第 13–14 页，第 31–36 段及脚注 3–5",
+      "checked_at": "2026-12-28",
+      "snapshot": "556.0.html",
+      "status": "text_excerpt_archived",
+      "sha256": "efbe949849be9024d133a56d7f46478b2e08d3d15cdfd0c47acf944a3b27a597",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Bartz v. Anthropic，卷宗 231，William Alsup，关于合理使用的简易判决裁定，2025-06-23",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf",
+      "locator": "第 3–4、14–16、31 页，尤见第 14 页第 17–19 行",
+      "checked_at": "2026-12-28",
+      "snapshot": "231.0.html",
+      "status": "text_excerpt_archived",
+      "sha256": "6d37e99e468b5d1076fedf44c32bfaf11d9a71eb70cc678691549946a5800c52",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Bartz v. Anthropic，卷宗 562，Anthropic 反对集体诉讼认证的意见",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.562.0.pdf",
+      "locator": "第 13–14 页，购书批次及训练子集",
+      "checked_at": "2026-12-28",
+      "snapshot": "562.0.html",
+      "status": "text_excerpt_archived",
+      "sha256": "934027decbd2adca6c777af9e4f134c8347e0cd3b2d9f6f86376405e63327f82",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Bartz v. Anthropic，卷宗 560-11，Jacob S. Miller 声明",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.11.pdf",
+      "locator": "第 3 页，第 12–14 段，附件对照",
+      "checked_at": "2026-12-28",
+      "snapshot": "560.11.html",
+      "status": "text_excerpt_archived",
+      "sha256": "f4a21009f0bd4137d8d2af0f3c9946f9d0d69b2f595166cbe3034281d3987f5f",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Bartz v. Anthropic，卷宗 560-23，Data Partnerships 与财务月会记录，Miller 证物 12",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.23.pdf",
+      "locator": "第 2–5、7 页，2024 年 11 月 27 日至 5 月 16 日各项",
+      "checked_at": "2026-12-28",
+      "snapshot": "560.23.html",
+      "status": "text_excerpt_archived",
+      "sha256": "9f80e572660dd0f3fd3cd28b34c1aab14d00e0afeba7e252e114f3fd6e2dddf4",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Bartz v. Anthropic，卷宗 555-1，Wonder Book 与 Tom Turvey 往来邮件",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.555.1.pdf",
+      "locator": "第 2–4 页，2024-08-27 至 08-30",
+      "checked_at": "2026-12-28",
+      "snapshot": "555.1.html",
+      "status": "text_excerpt_archived",
+      "sha256": "a2db8e9f9e4d40adf487d4cef8c9cbebc4189bb7f9ba7b749f66f3d51a527b1c",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Bartz v. Anthropic，卷宗 554-4，Data Acquisition Opportunity 2025，2024-10-15 草案",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.554.4.pdf",
+      "locator": "第 2、4、7、8 页，采购构成与选书方向",
+      "checked_at": "2026-12-28",
+      "snapshot": "554.4.html",
+      "status": "text_excerpt_archived",
+      "sha256": "9a32fce21e23d7371682c87cfafa730f53ff4cd8a3b4f36312e5328982f835e6",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Bartz 和解网站，Works List 检索说明",
+      "url": "https://www.anthropiccopyrightsettlement.com/search-tips",
+      "locator": "名单数据来源与适用范围",
+      "checked_at": "2026-12-28",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Bartz v. Anthropic，卷宗 554-21，Tom Turvey，Project Panama，2024-04-13 更新",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.554.21.pdf",
+      "locator": "第 2 页，项目目标",
+      "checked_at": "2026-12-28",
+      "snapshot": "554.21.html",
+      "status": "text_excerpt_archived",
+      "sha256": "6d523a8bbcbd95d21958943b845a25695a5ab35eb92054d542ad49fd90a8e7b2",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Bartz v. Anthropic，卷宗 554-22，Thomas Turvey 证言，2025-04-10",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.554.22.pdf",
+      "locator": "PDF 第 4–5 页，证言第 189–193 页，供应商与工序",
+      "checked_at": "2026-12-28",
+      "snapshot": "554.22.html",
+      "status": "text_excerpt_archived",
+      "sha256": "dd382d1e582c418ebf0cdf5680c59ebf9091d555e84873fc56ec05372bab0e4c",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Bartz v. Anthropic，卷宗 560-21，Datamation 扫描方案，Miller 证物 10",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.21.pdf",
+      "locator": "第 5–6 页，半年拟处理量、封面、分辨率及回收",
+      "checked_at": "2026-12-28",
+      "snapshot": "560.21.html",
+      "status": "text_excerpt_archived",
+      "sha256": "aa15c1b3cea9486e897973c32ce52bead34b5c8b3fbbe7f69ccec00b14ed18c4",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Bartz v. Anthropic，卷宗 560-22，发货及扫描周表，Miller 证物 11",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.22.pdf",
+      "locator": "第 2 页，实绩与预测分栏",
+      "checked_at": "2026-12-28",
+      "snapshot": "560.22.html",
+      "status": "text_excerpt_archived",
+      "sha256": "89939d7ff397d2b8743a98b510b978cc039bf6d69088fb20ffd03f8f6b086e83",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Korea JoongAng Daily，亚洲图书货运调查，2026-10-19，22 日更新",
+      "url": "https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754",
+      "locator": "三地出口批次、取货地与重量",
+      "checked_at": "2026-12-28",
+      "snapshot": "korea.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^14]",
+      "title": "澎湃号·媒体，《851吨！拆书、扫描、销毁，Anthropic盯上了亚洲纸质书，引发知识垄断争议》，2026-12-25",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34781984",
+      "locator": "首段及次段",
+      "checked_at": "2026-12-28",
+      "snapshot": "paper.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^15]",
+      "title": "每日经济新闻，《一边是AI巨头“扫书”，一边是胶片磁带翻红》，2026-12-27",
+      "url": "https://www.nbd.com.cn/rss/xingye_zhengquan/articles/4688521.html",
+      "locator": "213 万册换算所取单重",
+      "checked_at": "2026-12-28",
+      "snapshot": "nbd.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^16]",
+      "title": "ImportGenius，Qumpus, Inc. DBA Better World Books",
+      "url": "https://www.importgenius.com/importers/qumpus-inc-dba-better-world-books",
+      "locator": "最近五票与供应商汇总，联合发行，查于 2026-12-28",
+      "checked_at": "2026-12-28",
+      "snapshot": "bills.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Bartz v. Anthropic，卷宗 560-20，Tom Turvey，BWB 剩余可售库存方案，2024-08-28 至 29",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.560.20.pdf",
+      "locator": "第 2–3 页，剔除重复采购、现货与预留货",
+      "checked_at": "2026-12-28",
+      "snapshot": "560.20.html",
+      "status": "text_excerpt_archived",
+      "sha256": "04bf82aa1d5a48635244d3aa017f211cb15ad9aab2a8203c571fbd8f0cf290cd",
+      "archived_at": "2026-12-28"
+    }
+  ]
+}
