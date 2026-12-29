@@ -37,10 +37,10 @@
 | Codex 节日刷新（2026-12-25—26） | 短期额度活动，第二次尚预告 | [帮助文档](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) 区分自动与可储存刷新 | [同期转述](https://aimodeldb.com/news/2026-12-openai-christmas-quota-resets)、[用户反馈](https://www.reddit.com/r/codex/comments/1ytjoex/great_timing_for_a_christmas_reset/) | 资格、传播、刷新与原周期关系不明；原帖未取；消耗变化未控制缓存及任务 | **刷新次数不等于可用计算增量或永久额度；社区个案非计费政策证明** |
 | LLM-jp-4.2 8B（2026-12-25） | Apache 2.0 研发权重 | 65K 文本、工具调用、软件修复强化学习 | [团队报告](https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/)：补丁提交66%→82%，中位数55→18行，非独立 | SWE Verified 参与检查点选择；8B专家无明确 Terminal-Bench 泛化增益、重复读取增加；量化未复测 | **轨迹改善非生产可靠性** |
 | DeepSeek 1214 多供应商（2026-12-27） | [OpenRouter 端点](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 同模型不同缓存读取价 | 当日渠道标价非实际账单 | 端点窗口、缓存有效期、并发、量化及工具兼容未验证 | **标价与命中率结合；模型页规格不代表全部端点** |
-
----
 | Gemini Carbon / Neon（12月27日） | [官方开始部署限制](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 保留防御、教育、一般数学；承认可能误拒 | [TNW 转述早期独立扫描](https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon) 未见明确拒绝 | 部署批次、任务范围和误拒率未明 | **产品部署与政策生效、实际拒绝行为分开** |
 | DT-OCR-1.0（12月28日） | [开放权重及流程](https://github.com/ant-research/DT-OCR) | 整页由版面检测及识别两阶段完成 | 厂商自测97.83（OmniDocBench v1.6） | 古籍、手写、漏字等细分未验证 | **流程成绩不能直接归给裸模型或外推到古籍** |
+
+---
 
 
 ## 一、读表时不要忽略三个“没写出来的数字”
