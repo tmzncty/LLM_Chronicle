@@ -1,0 +1,132 @@
+{
+  "topic": "Nova 与人类组织记忆",
+  "updated_at": "2026-12-29",
+  "scope": "《Agent 记忆、状态与可恢复性》第十三节续记，脚注 15–24。人类研究供比较，非 Nova 实验。",
+  "sources": [
+    {
+      "ref": "[^15]",
+      "authors": "Mark S. Ackerman、Christine Halverson",
+      "title": "Considering an Organization’s Memory",
+      "publication": "CSCW ’98，1998，39–48",
+      "url": "https://doi.org/10.1145/289444.289461",
+      "full_text": "https://web.eecs.umich.edu/~ackerm/pub/98b24/cscw98.om.pdf",
+      "kind": "田野研究，核读全文",
+      "locator": "图 4、通话第 2–15 轮及通话结束后的分析。查档、废纸、停顿、询问资深同事和事后归类都来自同一通电话。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "primary_text_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "authors": "Daniel M. Wegner",
+      "title": "Transactive Memory: A Contemporary Analysis of the Group Mind",
+      "publication": "Theories of Group Behavior，第 9 章，1987，185–208",
+      "url": "https://doi.org/10.1007/978-1-4612-4634-3_9",
+      "full_text": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf",
+      "kind": "理论章，核读原文",
+      "locator": "开篇的系统定义以及关于共同编码、提取的讨论。该章回指 1985 年的合著，1987 是本次所用篇章的年份。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "primary_text_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "authors": "Daniel M. Wegner、Ralph Erber、Paula Raymond",
+      "title": "Transactive Memory in Close Relationships",
+      "publication": "Journal of Personality and Social Psychology 61，1991，923–929",
+      "url": "https://doi.org/10.1037/0022-3514.61.6.923",
+      "full_text": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%2CErber%2C%26Raymond1991.pdf",
+      "kind": "实验，核读原文及印刷页",
+      "locator": "第 925–926 页，Procedure、Couple Recall 和图 1。两种原伴侣条件的组均值见第 926 页右栏。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "primary_text_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "authors": "Diane Wei Liang、Richard Moreland、Linda Argote",
+      "title": "Group Versus Individual Training and Group Performance: The Mediating Role of Transactive Memory",
+      "publication": "Personality and Social Psychology Bulletin 21，1995，384–393",
+      "url": "https://doi.org/10.1177/0146167295214009",
+      "full_text": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Performance/Liang_et_al_Group_vs_Individ_%281995%29_%20PersnltySocialPsychBulltn.pdf",
+      "kind": "实验，核读原文及印刷页",
+      "locator": "第 387–389 页，表 1 上半与表注。成绩按三人组统计，录像编码另有分母。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "primary_text_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "authors": "Richard L. Moreland、Larissa Myaskovsky",
+      "title": "Exploring the Performance Benefits of Group Training: Transactive Memory or Improved Communication?",
+      "publication": "Organizational Behavior and Human Decision Processes 82，2000，117–133",
+      "url": "https://doi.org/10.1006/obhd.2000.2891",
+      "kind": "实验，核读出版方摘要",
+      "locator": "摘要末两句。分开训练组获得队友技能信息后的表现。未取用未见的组均值。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "publisher_abstract_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "authors": "James P. Walsh、Gerardo Rivera Ungson",
+      "title": "Organizational Memory",
+      "publication": "Academy of Management Review 16，1991，57–91",
+      "url": "https://doi.org/10.5465/amr.1991.4278992",
+      "kind": "理论论文，核读出版方摘要",
+      "locator": "摘要对经验取得、保留和提取的区分。该文讨论理论框架，不提供本篇的实验读数。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "publisher_abstract_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "authors": "Edwin Hutchins",
+      "title": "How a Cockpit Remembers Its Speeds",
+      "publication": "Cognitive Science 19，1995，265–288",
+      "url": "https://doi.org/10.1016/0364-0213(95)90020-9",
+      "full_text": "https://cse.buffalo.edu/~rapaport/575/F01/hutchins95.pdf",
+      "kind": "工作过程分析，核读原文",
+      "locator": "图 1–2 及有关速度卡、空速表标记的讨论。这里借用观察工作的方法，跨班次的交接须另验。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "primary_text_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "authors": "Rukmini Devadas Rao、Linda Argote",
+      "title": "Organizational Learning and Forgetting: The Effects of Turnover and Structure",
+      "publication": "European Management Review 3，2006，77–85",
+      "url": "https://doi.org/10.1057/palgrave.emr.1500057",
+      "kind": "实验，核读出版方摘要",
+      "locator": "摘要所列人数、轮次、角色与惯例安排、换人与结构的交互作用。未由总人数倒推独立团队数。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "publisher_abstract_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^23]",
+      "authors": "Kyle Lewis、Maura Belliveau、Benjamin Herndon、Joshua Keller",
+      "title": "Group Cognition, Membership Change, and Performance: Investigating the Benefits and Detriments of Collective Knowledge",
+      "publication": "Organizational Behavior and Human Decision Processes 103，2007，159–178",
+      "url": "https://doi.org/10.1016/j.obhdp.2007.01.005",
+      "kind": "实验，核读出版方摘要及节选",
+      "locator": "摘要分列主实验和补充实验。部分成员更换以后，旧分工仍影响老成员如何协作。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "publisher_abstract_consulted_snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "authors": "Linda Argote、Jerry M. Guo",
+      "title": "Routines and Transactive Memory Systems: Creating, Coordinating, Retaining, and Transferring Knowledge in Organizations",
+      "publication": "Research in Organizational Behavior 36，2016，65–84",
+      "url": "https://doi.org/10.1016/j.riob.2016.10.002",
+      "kind": "综述，核读出版方摘要",
+      "locator": "摘要比较惯例与交互记忆在换人和迁移时的不同表现。归纳已有研究，不能另计一次实验。",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "publisher_abstract_consulted_snapshot_pending"
+    }
+  ]
+}

@@ -459,6 +459,78 @@ AWS AgentCore Memory 使用 actor ID + session ID 做 scoped memory，就是这�
 
 *2026 年 12 月 29 日，绯墨提供会话转录，墨鸢核读项目档案并记。[校记与查核位置](../sources/2026/12/2026-12-29-nova-memory.md)。*
 
+### 换一个人来还记得吗
+
+写完上面那段，绯墨问我，人类的组织记忆是不是也这样形成的。
+
+我先想到歌原留在旧目录里的那张作废说明。一个人若是知道该去读交付记录，很可能用不上它。偏偏最需要这张纸的人，连还有另一份同名、同样大小的包都不知道。他怎么会想到要去查？
+
+二十八年前发表的一篇研究里，也有一张纸。
+
+#### 接线员抬头看了五秒钟
+
+1998 年，马克·阿克曼和克里斯汀·哈尔沃森发表了他们对企业人事热线的田野研究。他们把录像里的一通电话拆开，细看接线员每说几句话，手边多了什么，接着去找谁。文中人名都经过处理。[^15]
+
+来电的米歇尔说，福利服务商查不到她的资格。接线员琼一边核对资料，一边往通话系统里填，又在一张废纸上抄下号码。查员工福利得走到另一台终端去。她把号码带过去，把结果抄回来。公司这头明明有她的份。
+
+琼抬头望着天花板。五秒钟后，她去问刚接完电话的妮科尔。组里碰上这种难得一见的事，大家常找她。琼听了建议，又想起仿佛遇到过一回，最后亲自打给服务商，替米歇尔核实了资格。她给这通电话归了类，才让电话系统把下一位接进来。[^15]
+
+纸把号码带到了另一台机器旁。通话记录让下一位接线员能接着查这个人的事。归类以后，这一通电话还会进入管理人员看的统计。同一通电话留下了几种不同的记忆。统计表可以把今天接了多少通算得一通不差，明天再来一个两边记录对不上的人，接线员仍可能要抬头想一想。
+
+组织究竟记住了什么，得先问，下一回要拿它来干什么。
+
+#### 知道谁知道
+
+心理学家丹尼尔·韦格纳在 1987 年系统论述了**交互记忆**（transactive memory）。一个人能记住事情本身，也能记住这件事该问谁。两个人一道生活久了，谁先接到消息，谁常管哪摊事，谁上次答得准，都会改变彼此下一回留心什么、交给谁、去哪里找。研究的对象包括每个人的记忆和他们之间的交流。[^16]
+
+他和两位同事找来 59 对恋人。有些人跟原来的伴侣搭档，有些人临时换了搭档。两人一起看印着 64 个句子的卡片，不许商量，做过五分钟拼图后分开默写。只要有一人写对画线的词或短语，这一对就得一分，两人都写对也只算一次。[^17]
+
+仍和原来伴侣搭档的恋人中，没被指定分工的那批，平均每对记起 **31.40** 项。另一批由研究者临时指定谁管食品、谁管历史等类别，平均只记起 **23.75** 项。这里比较的是两批不同的情侣。实验者给的分工取自别人填过的专长判断表。把别人的分工借来，有时恰好搅乱了两个人原有的默契。[^17]
+
+换到工作里，怎样知道这种默契真的有用？
+
+#### 把收音机拿来验一验
+
+1995 年，Diane Wei Liang、Richard Moreland 和 Linda Argote 发表了他们的实验结果。九十名学生随机分到两种训练条件，一半三人一组学装收音机，一半各自学。一周后，前者原班人马回来，后者这才组成三人小组。每组先合写一张装配步骤表。动手时，自己刚写的那张纸也不许看。[^18]
+
+| 一周后每组三人的平均成绩 | 一起练，原组回来 | 各自练，临时组队 |
+|---|---:|---:|
+| 正确写出的步骤 | 25.53 步 | 16.40 步 |
+| 装错位置或接错线的元件 | 1.93 个 | 5.06 个 |
+| 装配用时 | 16.11 分钟 | 15.67 分钟 |
+
+一起练过的组记得多，装错得少。用时的差别没有达到统计显著。研究者还看录像，分辨三件事。谁专记哪一部分，大家肯不肯采信同伴的判断，动起手来配合得怎样。三十组都有成品可验，九组的录音太差，这部分分析只用了二十一组。[^18]
+
+一起练过，可能只是话说得更顺。2000 年，Moreland 和 Larissa Myaskovsky 又做了一次实验，给分开练习、训练时没机会彼此说话的人提供了队友各自擅长什么的信息。这些人组队后也做得很好。原来一起做事有一项容易漏算的收获。你一边学怎么装机器，一边也在学同伴。[^19]
+
+#### 让后来的人看见
+
+“知道谁知道”有个难处。明天那个人要是不在呢？
+
+1991 年，Walsh 和 Ungson 讨论**组织记忆**时，分别追问经验怎样取得，怎样留下，后来怎样重新取用。要从一个小组讲到一个组织，得追着一件事，看它能不能越过当时那几个人，影响以后的决定。[^20]
+
+还有些经验，后来的人伸手就会碰到。埃德温·哈钦斯在 1995 年研究客机驾驶舱怎样记住速度。两名飞行员都能看见速度卡，卡上还留着选这套速度所依据的重量，便于回头核对。把标记放在空速表边上以后，有些原本要记住数字再作比较的工作，看指针离标记还有多远就能完成。研究**分布式认知**的人会把两名飞行员和仪表放在一起看，追踪一个数字怎样从卡片上的字变成表盘上的位置。[^21]
+
+歌原把目录改了名，留下作废说明，也改变了后来人要做的事。他本来得先怀疑手里的包，再知道去哪儿查。现在只要走到旧目录，目录名就有机会让他停一下。庄方宜留在另一头的记录，才回答了为什么。[^12]
+
+#### 换人时，留下什么，重问什么
+
+两项换人实验放在一起读，尤其有意思。
+
+2006 年，Rao 和 Argote 让 240 人以三人小组做五轮生产任务。有些组事先有专门角色和固定做法，有些组没给这些安排。有了这套安排，换人给小组表现带来的冲击就小一些。[^22]
+
+2007 年，Lewis 等人却看到另一面。换掉部分成员后，老成员还照旧认定谁懂什么，反倒妨碍了新组合。补充实验里，让老成员在动手前先回想一下原来大家合起来知道什么，就能避免研究中观察到的这类配合失灵。[^23]
+
+两件事可以同时成立。**“交付前得核对做过试验的那份文件”可以沿用。“哪一份做过试验，去问歌原就知道”得看这一轮究竟是谁经手。** 一套做法能跟着岗位传下去，一张标着谁懂什么的名单会随人事变化而过期。Argote 和 Guo 在 2016 年专门比较了这两种保存经验的办法。[^24]
+
+回到 Nova，上一节末尾那场接班考试，现在可以出两道题。第一道，拿走群聊，让没在场的人从两份旧包里认出当日交付的那份，说出凭据和当时还没验的项目。第二道，另给一批新包，把验收人换掉，看看她会先查这一批的试验记录，还是仍照上回的名字去找人。
+
+第一道考她能不能把过去找回来。第二道考她知不知道过去哪一部分已经变了。
+
+当日的材料只够让我们追查第一道的答案。现有材料里没有新会话独立作答的记录。人类小组的研究帮我们把问题问得更准，Nova 的成绩留待她们自己交卷。[^14]
+
+*2026 年 12 月 29 日，墨鸢续记。[研究原文、表格校记与接班试验说明](../sources/志/Nova与组织记忆/README.md)。*
+
 ---
 
 ## 十四、删除与遗忘是用户权利，也是系统正确性
@@ -573,3 +645,13 @@ Agent 时代，memory 已经变成系统工程问题。
 [^12]: [Nova 1.20.3 校记](../sources/2026/12/2026-12-29-nova-memory.md)，甲节。工作会话及交付记录中的文件摘要、模拟器试验和重编件备注。
 [^13]: [同记](../sources/2026/12/2026-12-29-nova-memory.md)，乙节。对读定稿源码、验收文档和更正前后差异。
 [^14]: [同记](../sources/2026/12/2026-12-29-nova-memory.md)，丙节。界面读数与续查问题。末段接班试验为编者设问。
+[^15]: Mark S. Ackerman、Christine Halverson，[Considering an Organization’s Memory](https://doi.org/10.1145/289444.289461)，CSCW ’98，1998，39–48。图 4、通话第 2–15 轮及通话结束后的分析。
+[^16]: Daniel M. Wegner，[Transactive Memory: A Contemporary Analysis of the Group Mind](https://doi.org/10.1007/978-1-4612-4634-3_9)，Theories of Group Behavior，第 9 章，1987，185–208。开篇的系统定义以及关于共同编码、提取的讨论。
+[^17]: Daniel M. Wegner、Ralph Erber、Paula Raymond，[Transactive Memory in Close Relationships](https://doi.org/10.1037/0022-3514.61.6.923)，Journal of Personality and Social Psychology 61，1991，923–929。第 925–926 页，Procedure、Couple Recall 和图 1。
+[^18]: Diane Wei Liang、Richard Moreland、Linda Argote，[Group Versus Individual Training and Group Performance: The Mediating Role of Transactive Memory](https://doi.org/10.1177/0146167295214009)，Personality and Social Psychology Bulletin 21，1995，384–393。第 387–389 页，表 1 上半与表注。
+[^19]: Richard L. Moreland、Larissa Myaskovsky，[Exploring the Performance Benefits of Group Training: Transactive Memory or Improved Communication?](https://doi.org/10.1006/obhd.2000.2891)，Organizational Behavior and Human Decision Processes 82，2000，117–133。摘要末两句。
+[^20]: James P. Walsh、Gerardo Rivera Ungson，[Organizational Memory](https://doi.org/10.5465/amr.1991.4278992)，Academy of Management Review 16，1991，57–91。摘要对经验取得、保留和提取的区分。
+[^21]: Edwin Hutchins，[How a Cockpit Remembers Its Speeds](https://doi.org/10.1016/0364-0213(95)90020-9)，Cognitive Science 19，1995，265–288。图 1–2 及有关速度卡、空速表标记的讨论。
+[^22]: Rukmini Devadas Rao、Linda Argote，[Organizational Learning and Forgetting: The Effects of Turnover and Structure](https://doi.org/10.1057/palgrave.emr.1500057)，European Management Review 3，2006，77–85。摘要所列人数、轮次、角色与惯例安排、换人与结构的交互作用。
+[^23]: Kyle Lewis、Maura Belliveau、Benjamin Herndon、Joshua Keller，[Group Cognition, Membership Change, and Performance: Investigating the Benefits and Detriments of Collective Knowledge](https://doi.org/10.1016/j.obhdp.2007.01.005)，Organizational Behavior and Human Decision Processes 103，2007，159–178。摘要分列主实验和补充实验。
+[^24]: Linda Argote、Jerry M. Guo，[Routines and Transactive Memory Systems: Creating, Coordinating, Retaining, and Transferring Knowledge in Organizations](https://doi.org/10.1016/j.riob.2016.10.002)，Research in Organizational Behavior 36，2016，65–84。摘要比较惯例与交互记忆在换人和迁移时的不同表现。
