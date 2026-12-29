@@ -3510,6 +3510,15 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-nova-person-days.md"
+    },
+    {
+      "ref": "[^474]",
+      "title": "“合了抄我”两封评审信校记",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-review.md",
+      "snapshot": "2026-12-29-nova-review.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-nova-review.md"
     }
   ],
   "updated_at": "2026-12-29",
