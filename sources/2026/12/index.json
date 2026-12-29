@@ -3485,6 +3485,39 @@
       "local_note": "2026-12-29-codex-resets.md"
     },
     {
+      "ref": "[^475]",
+      "title": "DeepSeek 状态页，网页与 API 性能下降，12 月 29 日 07:25–07:59 UTC，已恢复。",
+      "url": "https://status.deepseek.com/incidents/7449614145160",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^476]",
+      "title": "DeepSeek 状态页，网页与 API 性能下降，12 月 29 日 08:41–09:09 UTC，见分项更新。",
+      "url": "https://status.deepseek.com/incidents/7449690973320",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^477]",
+      "title": "IT之家，12 月 29 日两次性能下降及恢复时间，据服务状态页。",
+      "url": "https://www.ithome.com/1/049/229.htm",
+      "snapshot": null,
+      "status": "media_report_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^478]",
+      "title": "“我的洋人渠道没事，好得很”谈话及调用记录校记",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-deepseek-routes.md",
+      "snapshot": "2026-12-29-deepseek-routes.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-deepseek-routes.md"
+    },
+    {
       "ref": "[^471]",
       "title": "Nova 1.20.3 的两份安装包与一次文档更正",
       "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-memory.md",
