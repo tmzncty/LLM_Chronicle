@@ -3420,9 +3420,72 @@
       "status": "archived_text_excerpt",
       "checked_at": "2026-12-28",
       "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^464]",
+      "title": "Retro AI Tracker，2026 年 12 月 Tibo 帖文逐条转录，时间为 UTC",
+      "url": "https://retroaitracker.com/codex/resets/2026-12",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^465]",
+      "title": "领了么，首轮重置及 NodeSeek 用户反馈汇录",
+      "url": "https://taofai.com/sentinel-events/2136547424890200433",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^466]",
+      "title": "Retro AI Tracker，第二轮及 Plus 延迟，按美国日期列在 26 日",
+      "url": "https://retroaitracker.com/codex-resets/2026-12-26-reset-completed",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^467]",
+      "title": "AIHOT，12 月 28 日监测账户观察，取自当日记录的检索摘录",
+      "url": "https://aihot.news/codex-reset",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^468]",
+      "title": "AIHOT，12 月 29 日监测账户观察及核实时间",
+      "url": "https://aihot.news/resets",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^469]",
+      "title": "Codex Reset Log，12 月 29 日据用户回报所作登记",
+      "url": "https://codex-reset.com.cn/en/announcements/aa87d6af-a3f1-4fa5-8497-0f5eb7bf6932",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^470]",
+      "title": "编者所存群谈、对话与来图，2026 年 12 月 27—29 日，匿名摘记及时间校对",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-codex-resets.md",
+      "snapshot": "2026-12-29-codex-resets.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
     }
   ],
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "previous_citations": [
     {
       "ref": "[^59]",
