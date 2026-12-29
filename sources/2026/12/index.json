@@ -3519,6 +3519,222 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-nova-review.md"
+    },
+    {
+      "ref": "[^501]",
+      "title": "Google DeepMind, Dedicated cryptanalysis safeguards for Gemini, 2026-12-27",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^502]",
+      "title": "Google, Generative AI Prohibited Use Policy, preview effective 2027-01-05; checked 2026-12-29",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy/update",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^503]",
+      "title": "The Next Web, Gemini safeguards and early CryptoScan observations, 2026-12-28",
+      "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^504]",
+      "title": "Kimi API Platform, Model List, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/docs/models",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^505]",
+      "title": "Kimi API Platform, K3.2 Flash guide and price, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^506]",
+      "title": "LimitDigest, Kimi K3.2 Flash API availability, 2026-12-28",
+      "url": "https://limitdigest.com/guides/kimi-k3-2-flash-api-availability/",
+      "snapshot": null,
+      "status": "secondary_documentation_observation_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^507]",
+      "title": "Sand AI, MAGI-2 model card and license summary",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^508]",
+      "title": "Sand AI, MAGI-2 inference repository, hardware and license summary",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^509]",
+      "title": "RuntimeWire, MAGI-2 weights release, 2026-12-28",
+      "url": "https://runtimewire.com/article/sand-ai-magi-2-base-model-weights-license",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^510]",
+      "title": "Higgsfield, MAGI-2.5 product page, checked 2026-12-29",
+      "url": "https://higgsfield.ai/magi/2-5",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^511]",
+      "title": "The ReelStack, MAGI-2 weights and Higgsfield announcement, 2026-12-28",
+      "url": "https://www.thereelstack.com/lab/magi-2-open-weights-482b-audio-video-model-sand-ai",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^512]",
+      "title": "inclusionAI, Duo code and model release history",
+      "url": "https://github.com/inclusionAI/Duo",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^513]",
+      "title": "inclusionAI, Duo-1.2-causal-base model card",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^514]",
+      "title": "inclusionAI, Duo-1.2-distill model card",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^515]",
+      "title": "inclusionAI, Duo-1.2-distill-quant model card",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^516]",
+      "title": "OrcaRouter, Duo 1.2 repository observations, 2026-12-28",
+      "url": "https://www.orcarouter.ai/blog/duo-1-2-distill-quiet-weights-release",
+      "snapshot": null,
+      "status": "secondary_repository_observation_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^517]",
+      "title": "Ant Digital Technologies, DT-OCR code and release history",
+      "url": "https://github.com/ant-research/DT-OCR",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^518]",
+      "title": "inclusionAI, DT-OCR-1.0 model card",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^519]",
+      "title": "上海市政府办公厅，沪府办发〔2026〕31号，2026-12-29公开",
+      "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^520]",
+      "title": "上海市政府，《模塑申城》实施方案解读，2026-12-29",
+      "url": "https://www.shanghai.gov.cn/wzjd/20261229/64ffb7e418e64ab888e4de1234fb1db2.html",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^521]",
+      "title": "澎湃新闻，上海市政府新闻通气会报道，2026-12-29",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34807005",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^522]",
+      "title": "Reuters, Robbyant Series A, 2026-12-29",
+      "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+      "snapshot": null,
+      "status": "independent_reporting_company_statement_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^523]",
+      "title": "动点科技，蚂蚁灵波完成60亿元A轮融资，2026-12-29",
+      "url": "https://cn.technode.com/post/2026-12-29/ant-robbyant-series-a/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^524]",
+      "title": "Reuters, former AI researchers' declarations, 2026-12-28",
+      "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "snapshot": null,
+      "status": "independent_reporting_allegations_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^525]",
+      "title": "Rhode Island Attorney General, AI litigation document index, 2026-12-16",
+      "url": "https://riag.ri.gov/ai",
+      "snapshot": null,
+      "status": "primary_index_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^526]",
+      "title": "Kimi API Platform, Model Inference Pricing, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/docs/pricing/chat",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^527]",
+      "title": "Kimi API Platform, current model landing page, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
     }
   ],
   "updated_at": "2026-12-29",

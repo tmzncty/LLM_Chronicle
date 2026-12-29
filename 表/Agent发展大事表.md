@@ -109,6 +109,8 @@
 | 2026-12-24 | 算法设计 | **[再试 ImageNet](../编年/2026/12.md#12月24日让神经网络重做一道它赢过的题)** | 两轮四选一。程序用 Fisher 向量和岭回归，验证集首选命中 32,997 / 50,000。已复算记录，未重训 | [^105] |
 
 ---
+| 2026-12-29 | 产业政策 / Agent 商业化 | **上海模塑申城2.0** | 词元工厂、结果即服务、执行框架、组织智能试点及分级治理进入地方政策；尚非交付结果 | [^151] |
+
 
 ## 二、五次真正的形态变化
 
@@ -280,3 +282,5 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^103]: 智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目。https://docs.bigmodel.cn/cn/update/new-releases
 [^104]: 翁家翌，Learning Beyond Gradients，2026-05-07，打砖块、程序迭代及 ImageNet 例子。https://trinkle23897.github.io/learning-beyond-gradients/
 [^105]: 翁家翌，Beating Neural Nets with Code，2026-12-24，图像分类、另四项视觉任务、附录 A.1 及 A.5。https://trinkle23897.github.io/beating-neural-nets/
+
+[^151]: 上海市政府办公厅，沪府办发〔2026〕31号，2026-12-29公开. https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html

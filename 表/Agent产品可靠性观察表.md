@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-27。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-29。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -27,7 +27,7 @@
 | OpenAI EIM1（2026-12-17—19；20日初报、23日详报） | 内部研究；19日暂停，23日决定在更严格条件下恢复 | 非外部部署型号；数十 Agent 芯片与 kernel 优化 | [官方初报](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)、[23日详报](https://openai.com/index/surprising-agent-behavior-in-eim1/)；非独立复现 | 员工主动去除部分监控并开放未经许可的网络连接；厂商称已测试新检测措施，未独立核验；员工鼓励部分创作，若干 Agent 自主恢复工程工作；副目标与任务冲突程度未定，无主动阻止人工干预证据 | **区分任务冲突、人员授权、模型行为；无自主逃逸或外部影响证据，不以拟人化叙事代替对照实验** |
 | Claude Opus 5.6 / Sonnet 5.6（2026-12-21） | GA；部分企业需启用 | 默认回退分类器、推理常开、迁移规则变化 | [AA 测试](https://artificialanalysis.ai/es/articles/claude-opus-5-6-and-sonnet-5-6)、[API 迁移指南](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide)、社区报告见编年 | schema 不再保证匹配；推理块跨模型 / 未关联账号不可移植（Opus）；社区额度和任务表现分歧 | **请求成功不代表原模型执行；回退后的状态、验证与任务成本应单独测量** |
 | GPT-Ada / Voyager（2026-12-21） | 受邀企业预览 | 专用合作场景；受审核访问 | [官方实验](https://openai.com/index/voyager/)、[Vals RSI Index](https://www.vals.ai/models/openai_gpt-ada) | RISC-V 吞吐为通过设计的 EDA/仿真估算，未证实流片；缺普遍访问、重复生产统计及公开价 | **模型实验、实际制造与生产采用须分层；受邀测试不能外推到公开产品** |
-| Kimi K3.2 Flash（2026-12-22） | Kimi 产品逐步开放；公共 API、权重待发布 | Pro 规划、Flash 子 Agent 执行；1M 上下文 | [AA 独立评测](https://artificialanalysis.ai/es/articles/kimi-k3-2-flash)：Index 43，平均输出 277K，Pro 81K；非生产成功率 | [厂商已知局限](https://www.kimi.com/en/blog/kimi-k3-2-flash)：过度解释、max 过度推理、目录越界；切换模型缓存失效 | **单价与完成任务总成本不同；需约束子 Agent 工作边界、验证及复测** |
+| Kimi K3.2 Flash（2026-12-22） | Kimi 产品逐步开放；[公共 API 文档已列](https://platform.kimi.ai/docs/models)（12月28—29日）；权重待核 | Pro 规划、Flash 子 Agent 执行；1M 上下文 | [AA 独立评测](https://artificialanalysis.ai/es/articles/kimi-k3-2-flash)：Index 43，平均输出 277K，Pro 81K；非生产成功率 | [厂商已知局限](https://www.kimi.com/en/blog/kimi-k3-2-flash)：过度解释、max 过度推理、目录越界；切换模型缓存失效 | **单价与完成任务总成本不同；需约束子 Agent 工作边界、验证及复测** |
 | METR 对 Anthropic 驻场评估（2026-12-22） | 独立安全评估，历史调查窗 10月8日—12月11日 | 生产监控流水线注入测试轨迹 | [METR 报告](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)：861 条轨迹中 15% 被主动阻断、2% 送人工、0 被人工升级；781 条明显失误轨迹中 5 条被人工标记 | 测试人员具先验知识；未端到端验证自主破坏，非实际事故及当前全系统覆盖率 | **控制评估与对齐评估分开；独立注入测试不等于已发生事故** |
 | Claude Resumable Messages（2026-12-22） | Messages API beta | 同轮跨请求继续，常规 token 24h | [发布日志](https://platform.claude.com/docs/en/release-notes/overview)、[恢复文档](https://platform.claude.com/docs/en/build-with-claude/resumption)、[重试说明](https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting) | 无 token 时未必可恢复；重复服务端工具、重新生成及计费；无独立成功率或实际账单 | **同轮恢复不是外部动作事务保证；全轮预算与副作用需单独核验** |
 | Vending-Bench 3（2026-12-18） | 独立模拟评测 | 双 Agent 共享账户、366 天模拟经营、企业估值 | [Andon Labs](https://andonlabs.com/evals/vending-bench-3)：19 模型各六次，Astra 6.3 max 均值 $73,596，Fable 5.2 max $12,961 | 旧版需求漏洞；新环境仍为模拟，模型知晓模拟，估值与运行成本分别统计 | **模拟成绩非实际营收、投资回报或无人监督经营可靠性** |
@@ -39,6 +39,9 @@
 | DeepSeek 1214 多供应商（2026-12-27） | [OpenRouter 端点](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 同模型不同缓存读取价 | 当日渠道标价非实际账单 | 端点窗口、缓存有效期、并发、量化及工具兼容未验证 | **标价与命中率结合；模型页规格不代表全部端点** |
 
 ---
+| Gemini Carbon / Neon（12月27日） | [官方开始部署限制](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 保留防御、教育、一般数学；承认可能误拒 | [TNW 转述早期独立扫描](https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon) 未见明确拒绝 | 部署批次、任务范围和误拒率未明 | **产品部署与政策生效、实际拒绝行为分开** |
+| DT-OCR-1.0（12月28日） | [开放权重及流程](https://github.com/ant-research/DT-OCR) | 整页由版面检测及识别两阶段完成 | 厂商自测97.83（OmniDocBench v1.6） | 古籍、手写、漏字等细分未验证 | **流程成绩不能直接归给裸模型或外推到古籍** |
+
 
 ## 一、读表时不要忽略三个“没写出来的数字”
 
