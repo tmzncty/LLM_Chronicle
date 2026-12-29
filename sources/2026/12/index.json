@@ -2828,6 +2828,38 @@
       "status": "reviewed_snapshot_pending"
     },
     {
+      "ref": "[^528]",
+      "title": "intlsy 的狗窝，《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中》，2026-12-27。微信原址，正文据下条附载本。",
+      "url": "https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg",
+      "snapshot": null,
+      "status": "original_url_unretrieved_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^529]",
+      "title": "凤凰网科技，2026-12-28。见“附全文”后《碎梦》段、“大睡”段、“未来的我”与“尾记”。",
+      "url": "https://tech.ifeng.com/c/8zDpYUeadDC",
+      "snapshot": null,
+      "status": "reprint_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^530]",
+      "title": "《联合早报》，2026-12-29，开头两段记原文于 27 日晚发表。",
+      "url": "https://www.zaobao.com.sg/news/china/story20261229-10217798",
+      "snapshot": null,
+      "status": "report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^531]",
+      "title": "DeepSeek，DeepGEMM 第 316 号合并请求，2026-04-24，合入日期与首帖两款模型的 Mega MoE 测试说明。",
+      "url": "https://github.com/deepseek-ai/DeepGEMM/pull/316",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
       "ref": "[^398]",
       "title": "TestingCatalog，Grok 4.8 发布前内部成绩披露，2026-12-27",
       "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
