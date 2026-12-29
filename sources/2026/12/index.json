@@ -3492,6 +3492,15 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-nova-memory.md"
+    },
+    {
+      "ref": "[^472]",
+      "title": "洁尔佩塔改稿三校",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-gelpetta-ego.md",
+      "snapshot": "2026-12-29-gelpetta-ego.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-gelpetta-ego.md"
     }
   ],
   "updated_at": "2026-12-29",
