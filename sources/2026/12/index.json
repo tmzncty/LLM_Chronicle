@@ -3501,6 +3501,15 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-gelpetta-ego.md"
+    },
+    {
+      "ref": "[^473]",
+      "title": "谁的一天？Nova 迁移估算和两次算账",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-person-days.md",
+      "snapshot": "2026-12-29-nova-person-days.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-nova-person-days.md"
     }
   ],
   "updated_at": "2026-12-29",

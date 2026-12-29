@@ -1,8 +1,8 @@
 {
   "topic": "向 AI 许愿",
-  "updated_at": "2026-12-28",
-  "scope": "按正文脚注排列。同一公告的不同语言、同一帖的转述分别登记，不作独立验证。费用、工时与操作由作者自述。未重跑模型或核查个人账单。第 22、23 注同出一份当事人手记，工程记录可核改动，不能独立验证编者的用量感受。第 24 至 32 注核对实验、人物自述及摘报。按账号、帖子与研究分别去重。",
-  "archive_note": "保留定位短摘及可核对的日期字段，非整页快照。sha256_raw 是当次 curl 所获响应正文的摘要，动态页面重取可能不同。全页 snapshot pending。第 24 至 32 注已另存带核对记录的 HTML 短摘。",
+  "updated_at": "2026-12-29",
+  "scope": "按正文脚注排列。同一公告的不同语言、同一帖的转述分别登记，不作独立验证。费用、工时与操作由作者自述。未重跑模型或核查个人账单。第 22、23 注同出一份当事人手记，工程记录可核改动，不能独立验证编者的用量感受。第 24 至 32 注核对实验、人物自述及摘报。按账号、帖子与研究分别去重。第 33 至 35 注同出一项工程。第 36、37 注仅核对浏览器运行方式。",
+  "archive_note": "保留定位短摘及可核对的日期字段，非整页快照。sha256_raw 是当次 curl 所获响应正文的摘要，动态页面重取可能不同。全页 snapshot pending。第 24 至 32 注已另存带核对记录的 HTML 短摘。第 36、37 注已核网页，全文快照待补。",
   "sources": [
     {
       "ref": "[^1]",
@@ -300,6 +300,51 @@
       "snapshot": "anthropic-ai-research.html",
       "archived_at": "2026-12-28",
       "status": "text_excerpt_archived"
+    },
+    {
+      "ref": "[^33]",
+      "title": "甲、乙　两次算账",
+      "local_note": "../../2026/12/2026-12-29-nova-person-days.md",
+      "kind": "工作记录与当事人谈话",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^34]",
+      "title": "丙　同一句话的三个落点",
+      "local_note": "../../2026/12/2026-12-29-nova-person-days.md",
+      "kind": "同一项目文档对读",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^35]",
+      "title": "丁　七组怎样加出 263–455 人日",
+      "local_note": "../../2026/12/2026-12-29-nova-person-days.md",
+      "kind": "内部估算复算及执行者自报",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "local_note"
+    },
+    {
+      "ref": "[^36]",
+      "title": "TypeScript，What is TypeScript?",
+      "url": "https://www.typescriptlang.org/",
+      "kind": "技术文档",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^37]",
+      "title": "MDN，Compiling from Rust to WebAssembly",
+      "url": "https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Rust_to_Wasm",
+      "kind": "技术文档",
+      "checked_at": "2026-12-29",
+      "snapshot": null,
+      "status": "snapshot_pending"
     }
   ]
 }
