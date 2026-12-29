@@ -3483,6 +3483,15 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^471]",
+      "title": "Nova 1.20.3 的两份安装包与一次文档更正",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-memory.md",
+      "snapshot": "2026-12-29-nova-memory.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-nova-memory.md"
     }
   ],
   "updated_at": "2026-12-29",
