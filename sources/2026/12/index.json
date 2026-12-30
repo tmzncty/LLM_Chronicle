@@ -4007,6 +4007,118 @@
       "snapshot": null,
       "checked_at": "2026-12-28",
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^616]",
+      "title": "Google，测试环境代码失窃公告，2026-12-29",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^617]",
+      "title": "Alphabet，Form 8-K Item 1.05，2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "regulatory_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^618]",
+      "title": "AP，Gemini 4 code intrusion，2026-12-30",
+      "url": "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "press_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^619]",
+      "title": "Reddit r/ProgrammerHumor，2026-12-29 舆论材料",
+      "url": "https://www.reddit.com/r/ProgrammerHumor/comments/1ywo0ko/googlehacked/",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "community_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^620]",
+      "title": "DeepSeek，第三次性能下降，2026-12-29 11:54–12:35 UTC",
+      "url": "https://status.deepseek.com/incidents/7450284270117?from=history&month=2026-12",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^621]",
+      "title": "DeepSeek，12月事故历史，2026-12-30核读",
+      "url": "https://status.deepseek.com/history?month=2026-12",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^622]",
+      "title": "Down for Everyone or Just Me，DeepSeek 用户报告",
+      "url": "https://downforeveryoneorjustme.com/deepseek",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "community_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^623]",
+      "title": "GitHub Changelog，Copilot 审查默认计费主体，正文署日2026-11-25",
+      "url": "https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^624]",
+      "title": "GitHub Docs，Copilot code review 使用与计费",
+      "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^625]",
+      "title": "Oracle，Form 10-Q，2026-11-30报告期，Supplier Credit Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "regulatory_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^626]",
+      "title": "Broadcom，Form 10-K，2026-11-01报告期，Loan Commitment",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "regulatory_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^627]",
+      "title": "Reuters 转述 The Information，2026-12-30，未独立核实",
+      "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "press_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^628]",
+      "title": "Reuters 转述 Semafor，2026-12-15，未独立核实",
+      "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "press_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^629]",
+      "title": "OpenAI Developer Community，Build and preview iPhone apps from your iPhone，2026-12-28及回帖",
+      "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_community_source_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-30",
