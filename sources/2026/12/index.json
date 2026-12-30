@@ -3627,6 +3627,42 @@
       "snapshot": null,
       "status": "primary_source_reviewed_snapshot_pending",
       "checked_at": "2026-12-30"
+    },
+    {
+      "ref": "[^536]",
+      "title": "Present_Hawk5463 在 r/Anthropic 的投诉与两段 Mac 缓存记录",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ywt0a6/two_new_anthropic_fingerprinting_software_found/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^537]",
+      "title": "vogelvogelvogelvogel 自述由 Antigravity 代笔的 Windows 回帖",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ywt0a6/comment/19uvkl7t3ib1f/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^538]",
+      "title": "Anthropic 帮助中心，Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^538]",
+      "title": "Anthropic Trust Center，Subprocessors 中的 Sift 条目",
+      "url": "https://trust.anthropic.com/subprocessors/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
     }
   ],
   "updated_at": "2026-12-30",
