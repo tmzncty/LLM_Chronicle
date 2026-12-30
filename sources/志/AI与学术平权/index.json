@@ -1,6 +1,6 @@
 {
   "topic": "AI 与学术平权",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-30",
   "note": "http_status 记链接检查器的结果。正文按可读的网页、论文、书目及检索页核对。excerpt 为原文短摘，retrieved_sha256 对应本次取得的源文件字节，完整快照待归档。",
   "sources": [
     {
@@ -249,6 +249,51 @@
       "local_note": "../../2026/12/2026-12-26-academic-scrutiny.md",
       "snapshot": null,
       "status": "user_supplied_text_reviewed_original_provenance_unknown"
+    },
+    {
+      "ref": "[^25]",
+      "title": "截图匿名摘记及核读范围，2026-12-30 采录。",
+      "url": null,
+      "snapshot": null,
+      "status": "user_supplied_screenshot_reviewed_original_provenance_unknown",
+      "checked_at": "2026-12-30",
+      "local_note": "../../2026/12/2026-12-30-paper-code.md"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Axel Sauer、Andreas Geiger，Counterfactual Generative Networks，ICLR 2021，第 7–8 页、表 2。",
+      "url": "https://arxiv.org/pdf/2101.06046",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^27]",
+      "title": "原作者代码，提交 335bebd，训练集和测试集的读取分支。其余三个文件见校记。",
+      "url": "https://github.com/autonomousvision/counterfactual_generative_networks/blob/335bebdb47e21a617db9c8ebddce07b670330e7c/mnists/dataloader.py#L191-L207",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Piyush Bagad 等，ReScience C 8(2), 5，2022-05-23，第 5、7 页、表 3 及附录 D 表 7。",
+      "url": "https://bpiyush.github.io/assets/pdf/re-cgn.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "excerpt": "excerpts.md"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Tim Baumgärtner、Iryna Gurevych，SciCoQA，ACL 2026，第 3、5.2 节、表 2、4、12。",
+      "url": "https://aclanthology.org/2026.acl-long.1795.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "excerpt": "excerpts.md"
     }
   ]
 }

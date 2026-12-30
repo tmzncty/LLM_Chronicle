@@ -110,8 +110,10 @@
 | 2026-12-22 | Agent production / verification | **Microsoft Photos 工程回顾** | 数百工作项经测试、PR 和人工终审；团队自述非独立 ROI | [^106] |
 | 2026-12-25 | Embodied Agent / RL | **OpenETA-RL** | 编码 Agent 的工具循环进入机器人操作；仿真与实机边界分开 | [^107][^108] |
 | 2026-12-26 | Multi-provider runtime / session | **T3 Code v0.1.18** | Copilot 原生会话、托盘常驻 beta；版本迁移故障单列 | [^109] |
+| 2026-12-29 | 产业政策 / Agent 商业化 | **上海模塑申城2.0** | 词元工厂、结果即服务、执行框架、组织智能试点及分级治理进入地方政策；尚非交付结果 | [^151] |
 
 ---
+
 
 ## 二、五次真正的形态变化
 
@@ -283,6 +285,9 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^103]: 智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目。https://docs.bigmodel.cn/cn/update/new-releases
 [^104]: 翁家翌，Learning Beyond Gradients，2026-05-07，打砖块、程序迭代及 ImageNet 例子。https://trinkle23897.github.io/learning-beyond-gradients/
 [^105]: 翁家翌，Beating Neural Nets with Code，2026-12-24，图像分类、另四项视觉任务、附录 A.1 及 A.5。https://trinkle23897.github.io/beating-neural-nets/
+
+[^151]: 上海市政府办公厅，沪府办发〔2026〕31号，2026-12-29公开. https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html
+
 [^106]: Microsoft，When agents write the code: Lessons from rebuilding Microsoft Photos，2026-12-22。https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/
 [^107]: OpenMOSS，OpenETA 仓库，2026-12-25 发布日志。https://github.com/OpenMOSS/OpenETA
 [^108]: OpenMOSS，ETA-RL-27B 模型卡，BF16 及 Full-Bench、VLABench。https://huggingface.co/OpenMOSS-Team/ETA-RL-27B

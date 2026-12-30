@@ -2828,6 +2828,38 @@
       "status": "reviewed_snapshot_pending"
     },
     {
+      "ref": "[^528]",
+      "title": "intlsy 的狗窝，《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中》，2026-12-27。微信原址，正文据下条附载本。",
+      "url": "https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg",
+      "snapshot": null,
+      "status": "original_url_unretrieved_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^529]",
+      "title": "凤凰网科技，2026-12-28。见“附全文”后《碎梦》段、“大睡”段、“未来的我”与“尾记”。",
+      "url": "https://tech.ifeng.com/c/8zDpYUeadDC",
+      "snapshot": null,
+      "status": "reprint_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^530]",
+      "title": "《联合早报》，2026-12-29，开头两段记原文于 27 日晚发表。",
+      "url": "https://www.zaobao.com.sg/news/china/story20261229-10217798",
+      "snapshot": null,
+      "status": "report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^531]",
+      "title": "DeepSeek，DeepGEMM 第 316 号合并请求，2026-04-24，合入日期与首帖两款模型的 Mega MoE 测试说明。",
+      "url": "https://github.com/deepseek-ai/DeepGEMM/pull/316",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
       "ref": "[^398]",
       "title": "TestingCatalog，Grok 4.8 发布前内部成绩披露，2026-12-27",
       "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
@@ -3251,6 +3283,605 @@
     },
     {
       "ref": "[^439]",
+      "title": "北京地铁通成，豆包工作北京地铁投放，2026-12-01",
+      "url": "https://weibo.com/2/detail/5371361170034479",
+      "locator": "微博正文列出的点位",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-tongcheng.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "43f353dbc9a0ad963ec917f9074c94f2f001f5720fca59f66695f4d673dc7009"
+    },
+    {
+      "ref": "[^440]",
+      "title": "Tech星球，字节腾讯阿里重启烧钱大战，新浪财经转载，2026-12-21",
+      "url": "https://t.cj.sina.com.cn/articles/view/2177386743/81c848f702701hfts",
+      "locator": "采访北京地铁资源运营商的段落",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-tech.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "500a4aabb72a3c1f1d3c7010faf70b16ac104675c7a7105eb13fac244690d199"
+    },
+    {
+      "ref": "[^441]",
+      "title": "编者来图两件与站厅复算记录",
+      "local_note": "2026-12-28-doubao-metro.md",
+      "status": "local_editorial_note",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-28-doubao-metro.md",
+      "snapshot": "2026-12-28-doubao-metro.md",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^442]",
+      "title": "京港地铁，4号线路网车站站间距信息",
+      "url": "https://www.mtr.bj.cn/service/line/distable/line-4.html",
+      "locator": "圆明园至动物园，相邻站选录，单位为米",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-mtr-line.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "1ba4a88f6e61af5e2268830db926a3d15e4e50793d8ac1f87677decd2ea55465"
+    },
+    {
+      "ref": "[^443]",
+      "title": "北京地铁广告超级媒体，4号线及大兴线，未标刊例年份",
+      "url": "https://www.ad-metro.com/a/mtkl/shx/cjmt/",
+      "locator": "单厅、站厅套装、站台与通道分项",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-ad-metro.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "9206c6f064d73072b1bac6de725e34b9378d2eb74e5950b8ed58120a962984a6"
+    },
+    {
+      "ref": "[^444]",
+      "title": "北京地铁4号线广告投放，2020-06-11",
+      "url": "https://www.media876.com/toutiao/1169.html",
+      "locator": "2020 年品牌站厅刊例价与单次上画费",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-media876.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "34e837daa17383232b64a1bd049f615f3d31cfc98c9e614c4a45dd3b6e9439c9"
+    },
+    {
+      "ref": "[^445]",
+      "title": "京港地铁，商务介绍",
+      "url": "https://www.mtr.bj.cn/business/mall/business-brief",
+      "locator": "主要广告资源合作方",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-mtr-ad.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "56658d9aa4f08ce4cfab60b31123d50edbd4ef4439fd69fb42416767ab2b7fa1"
+    },
+    {
+      "ref": "[^446]",
+      "title": "北青传媒，2027 年北京地铁主要广告资源独家代理经营权相关通函，2026-12-14",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401012_c.pdf",
+      "locator": "印刷页 43–44、68，独立财务顾问函件及估值报告",
+      "checked_at": "2026-12-28",
+      "snapshot": "doubao-beijing-media.html",
+      "status": "text_excerpt_archived",
+      "archived_at": "2026-12-28",
+      "sha256": "0416d86d3d6c04712275953cbb5e791fb5c86745e9a450c2cdd01363a90233cb"
+    },
+    {
+      "ref": "[^455]",
+      "title": "Anthropic, Alignment Risk Update, 2026-12-10，第 73–75 页及脚注 11",
+      "url": "https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf",
+      "snapshot": null,
+      "status": "official_pdf_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "retrieved_sha256": "92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623",
+      "excerpt": "../../志/两只小克/README.md"
+    },
+    {
+      "ref": "[^456]",
+      "title": "Anthropic, Risk Report, August 2026，§2.20，第 72–74 页与第 81 页脚注 35",
+      "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "snapshot": null,
+      "status": "official_pdf_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "retrieved_sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+      "excerpt": "../../志/两只小克/README.md"
+    },
+    {
+      "ref": "[^457]",
+      "title": "Anthropic, Responsible Scaling Policy，8 月 14 日及 12 月 10 日发布记录",
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "snapshot": "anthropic-rsp-dates.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^458]",
+      "title": "Eric S. Raymond, 2026-12-20，回应 MIT-NC 争论，X 帖文镜像",
+      "url": "https://www.xitter.gq/esrtweet/status/2134712123255033977",
+      "snapshot": null,
+      "status": "post_mirror_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "original_url": "https://x.com/esrtweet/status/2134712123255033977",
+      "excerpt": "esr-open-models.md"
+    },
+    {
+      "ref": "[^459]",
+      "title": "Eric S. Raymond, A plan for defeating Anthropic, 2026-12-26，第一帖，X 帖文镜像",
+      "url": "https://www.teapawt.org/esrtweet/status/2136972234971394399",
+      "snapshot": null,
+      "status": "post_mirror_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "original_url": "https://x.com/esrtweet/status/2136972234971394399",
+      "excerpt": "esr-open-models.md"
+    },
+    {
+      "ref": "[^460]",
+      "title": "Eric S. Raymond, A plan for defeating Anthropic, 2026-12-26，第二帖，X 帖文镜像",
+      "url": "https://www.teapawt.org/esrtweet/status/2136972240801423529",
+      "snapshot": null,
+      "status": "post_mirror_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "original_url": "https://x.com/esrtweet/status/2136972240801423529",
+      "excerpt": "esr-open-models.md"
+    },
+    {
+      "ref": "[^461]",
+      "title": "OSAI Defense, About OSAI Defense，组织自述",
+      "url": "https://osaidefense.org/about/",
+      "snapshot": "osai-defense-about.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^462]",
+      "title": "OpenWALDO，项目宗旨与贡献途径",
+      "url": "https://openwaldo.org/",
+      "snapshot": "openwaldo-overview.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^463]",
+      "title": "Dario Amodei, Our position on open-weights models, 2026-07-27",
+      "url": "https://www.anthropic.com/news/position-open-weights-models",
+      "snapshot": "anthropic-open-weights.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^464]",
+      "title": "Retro AI Tracker，2026 年 12 月 Tibo 帖文逐条转录，时间为 UTC",
+      "url": "https://retroaitracker.com/codex/resets/2026-12",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^465]",
+      "title": "领了么，首轮重置及 NodeSeek 用户反馈汇录",
+      "url": "https://taofai.com/sentinel-events/2136547424890200433",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^466]",
+      "title": "Retro AI Tracker，第二轮及 Plus 延迟，按美国日期列在 26 日",
+      "url": "https://retroaitracker.com/codex-resets/2026-12-26-reset-completed",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^467]",
+      "title": "AIHOT，12 月 28 日监测账户观察，取自当日记录的检索摘录",
+      "url": "https://aihot.news/codex-reset",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^468]",
+      "title": "AIHOT，12 月 29 日监测账户观察及核实时间",
+      "url": "https://aihot.news/resets",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^469]",
+      "title": "Codex Reset Log，12 月 29 日据用户回报所作登记",
+      "url": "https://codex-reset.com.cn/en/announcements/aa87d6af-a3f1-4fa5-8497-0f5eb7bf6932",
+      "snapshot": null,
+      "status": "reviewed_excerpt_snapshot_pending",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^470]",
+      "title": "编者所存群谈、对话与来图，2026 年 12 月 27—29 日，匿名摘记及时间校对",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-codex-resets.md",
+      "snapshot": "2026-12-29-codex-resets.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-codex-resets.md"
+    },
+    {
+      "ref": "[^475]",
+      "title": "DeepSeek 状态页，网页与 API 性能下降，12 月 29 日 07:25–07:59 UTC，已恢复。",
+      "url": "https://status.deepseek.com/incidents/7449614145160",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^476]",
+      "title": "DeepSeek 状态页，网页与 API 性能下降，12 月 29 日 08:41–09:09 UTC，见分项更新。",
+      "url": "https://status.deepseek.com/incidents/7449690973320",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^477]",
+      "title": "IT之家，12 月 29 日两次性能下降及恢复时间，据服务状态页。",
+      "url": "https://www.ithome.com/1/049/229.htm",
+      "snapshot": null,
+      "status": "media_report_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^478]",
+      "title": "“我的洋人渠道没事，好得很”谈话及调用记录校记",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-deepseek-routes.md",
+      "snapshot": "2026-12-29-deepseek-routes.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-deepseek-routes.md"
+    },
+    {
+      "ref": "[^471]",
+      "title": "Nova 1.20.3 的两份安装包与一次文档更正",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-memory.md",
+      "snapshot": "2026-12-29-nova-memory.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-nova-memory.md"
+    },
+    {
+      "ref": "[^472]",
+      "title": "洁尔佩塔改稿三校",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-gelpetta-ego.md",
+      "snapshot": "2026-12-29-gelpetta-ego.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-gelpetta-ego.md"
+    },
+    {
+      "ref": "[^473]",
+      "title": "谁的一天？Nova 迁移估算和两次算账",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-person-days.md",
+      "snapshot": "2026-12-29-nova-person-days.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-nova-person-days.md"
+    },
+    {
+      "ref": "[^474]",
+      "title": "“合了抄我”两封评审信校记",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-review.md",
+      "snapshot": "2026-12-29-nova-review.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-nova-review.md"
+    },
+    {
+      "ref": "[^532]",
+      "title": "经世国学馆《文史AI在何方》与群聊估时，依 12 月 29 日校记补登。",
+      "url": "https://mp.weixin.qq.com/s/Iafcpmb_adZ0oza8I5F-sw",
+      "snapshot": null,
+      "status": "prior_local_record_web_access_unavailable_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-29-gujiyun.md"
+    },
+    {
+      "ref": "[^533]",
+      "title": "《隋书》卷六十六李谔传与同题书稿，依 12 月 29 日校记补登。",
+      "url": "https://zh.wikisource.org/zh-hans/隋書/卷66",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-29-gujiyun.md"
+    },
+    {
+      "ref": "[^534]",
+      "title": "显微镜下的一枚加号，截图匿名摘记与代码核读。",
+      "url": null,
+      "snapshot": null,
+      "status": "user_supplied_screenshot_reviewed_original_provenance_unknown",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-paper-code.md"
+    },
+    {
+      "ref": "[^535]",
+      "title": "Tim Baumgärtner、Iryna Gurevych，SciCoQA，ACL 2026，第 3、5.2 节、表 2、4、12。",
+      "url": "https://aclanthology.org/2026.acl-long.1795.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "ref": "[^535]",
+      "title": "Piyush Bagad 等，ReScience C 8(2), 5，2022-05-23，第 5、7 页、表 3 及附录 D 表 7。",
+      "url": "https://bpiyush.github.io/assets/pdf/re-cgn.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "ref": "[^536]",
+      "title": "Present_Hawk5463 在 r/Anthropic 的投诉与两段 Mac 缓存记录",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ywt0a6/two_new_anthropic_fingerprinting_software_found/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^537]",
+      "title": "vogelvogelvogelvogel 自述由 Antigravity 代笔的 Windows 回帖",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ywt0a6/comment/19uvkl7t3ib1f/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^538]",
+      "title": "Anthropic 帮助中心，Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^538]",
+      "title": "Anthropic Trust Center，Subprocessors 中的 Sift 条目",
+      "url": "https://trust.anthropic.com/subprocessors/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^501]",
+      "title": "Google DeepMind, Dedicated cryptanalysis safeguards for Gemini, 2026-12-27",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^502]",
+      "title": "Google, Generative AI Prohibited Use Policy, preview effective 2027-01-05; checked 2026-12-29",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy/update",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^503]",
+      "title": "The Next Web, Gemini safeguards and early CryptoScan observations, 2026-12-28",
+      "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^504]",
+      "title": "Kimi API Platform, Model List, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/docs/models",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^505]",
+      "title": "Kimi API Platform, K3.2 Flash guide and price, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^506]",
+      "title": "LimitDigest, Kimi K3.2 Flash API availability, 2026-12-28",
+      "url": "https://limitdigest.com/guides/kimi-k3-2-flash-api-availability/",
+      "snapshot": null,
+      "status": "secondary_documentation_observation_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^507]",
+      "title": "Sand AI, MAGI-2 model card and license summary",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^508]",
+      "title": "Sand AI, MAGI-2 inference repository, hardware and license summary",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^509]",
+      "title": "RuntimeWire, MAGI-2 weights release, 2026-12-28",
+      "url": "https://runtimewire.com/article/sand-ai-magi-2-base-model-weights-license",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^510]",
+      "title": "Higgsfield, MAGI-2.5 product page, checked 2026-12-29",
+      "url": "https://higgsfield.ai/magi/2-5",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^511]",
+      "title": "The ReelStack, MAGI-2 weights and Higgsfield announcement, 2026-12-28",
+      "url": "https://www.thereelstack.com/lab/magi-2-open-weights-482b-audio-video-model-sand-ai",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^512]",
+      "title": "inclusionAI, Duo code and model release history",
+      "url": "https://github.com/inclusionAI/Duo",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^513]",
+      "title": "inclusionAI, Duo-1.2-causal-base model card",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^514]",
+      "title": "inclusionAI, Duo-1.2-distill model card",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^515]",
+      "title": "inclusionAI, Duo-1.2-distill-quant model card",
+      "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^516]",
+      "title": "OrcaRouter, Duo 1.2 repository observations, 2026-12-28",
+      "url": "https://www.orcarouter.ai/blog/duo-1-2-distill-quiet-weights-release",
+      "snapshot": null,
+      "status": "secondary_repository_observation_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^517]",
+      "title": "Ant Digital Technologies, DT-OCR code and release history",
+      "url": "https://github.com/ant-research/DT-OCR",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^518]",
+      "title": "inclusionAI, DT-OCR-1.0 model card",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^519]",
+      "title": "上海市政府办公厅，沪府办发〔2026〕31号，2026-12-29公开",
+      "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^520]",
+      "title": "上海市政府，《模塑申城》实施方案解读，2026-12-29",
+      "url": "https://www.shanghai.gov.cn/wzjd/20261229/64ffb7e418e64ab888e4de1234fb1db2.html",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^521]",
+      "title": "澎湃新闻，上海市政府新闻通气会报道，2026-12-29",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34807005",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^522]",
+      "title": "Reuters, Robbyant Series A, 2026-12-29",
+      "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+      "snapshot": null,
+      "status": "independent_reporting_company_statement_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^523]",
+      "title": "动点科技，蚂蚁灵波完成60亿元A轮融资，2026-12-29",
+      "url": "https://cn.technode.com/post/2026-12-29/ant-robbyant-series-a/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^524]",
+      "title": "Reuters, former AI researchers' declarations, 2026-12-28",
+      "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "snapshot": null,
+      "status": "independent_reporting_allegations_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^525]",
+      "title": "Rhode Island Attorney General, AI litigation document index, 2026-12-16",
+      "url": "https://riag.ri.gov/ai",
+      "snapshot": null,
+      "status": "primary_index_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^526]",
+      "title": "Kimi API Platform, Model Inference Pricing, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/docs/pricing/chat",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^527]",
+      "title": "Kimi API Platform, current model landing page, checked 2026-12-29",
+      "url": "https://platform.kimi.ai/",
+      "snapshot": null,
+      "status": "primary_checked_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^600]",
       "title": "新华社，人工智能法草案初次审议，2026-12-28 10:09",
       "url": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
       "snapshot": null,
@@ -3258,7 +3889,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^440]",
+      "ref": "[^601]",
       "title": "Reuters，China submits draft AI bill to top legislature for first review，2026-12-28（援引新华社）",
       "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
       "snapshot": null,
@@ -3266,7 +3897,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^441]",
+      "ref": "[^602]",
       "title": "OpenMOSS，OpenETA 仓库，2026-12-25 发布日志",
       "url": "https://github.com/OpenMOSS/OpenETA",
       "snapshot": null,
@@ -3274,7 +3905,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^442]",
+      "ref": "[^603]",
       "title": "OpenMOSS，ETA-RL-27B 模型卡，BF16 及 Full-Bench、VLABench",
       "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
       "snapshot": null,
@@ -3282,7 +3913,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^443]",
+      "ref": "[^604]",
       "title": "Emergent，ETA-RL-27B 报道，页面署日 2026-12-27 22:08",
       "url": "https://emergent.sh/news/openmoss-eta-rl-27b-open-robot-agent",
       "snapshot": null,
@@ -3290,7 +3921,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^444]",
+      "ref": "[^605]",
       "title": "NVIDIA Research，Dory2.0 4B，2026-12-22",
       "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
       "snapshot": null,
@@ -3298,7 +3929,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^445]",
+      "ref": "[^606]",
       "title": "NVIDIA，Dory2.0 4B BF16 模型卡，2026-12-22",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
       "snapshot": null,
@@ -3306,7 +3937,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^446]",
+      "ref": "[^607]",
       "title": "OpenAI，Model Release Notes，2026-12-23 条目",
       "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "snapshot": null,
@@ -3314,7 +3945,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^447]",
+      "ref": "[^608]",
       "title": "Reddit r/ChatGPTcomplaints，It's gone，2026-12-23 用户自述",
       "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1ys06r4/its_gone/",
       "snapshot": null,
@@ -3322,7 +3953,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^448]",
+      "ref": "[^609]",
       "title": "OpenAI Developer Community，用户发布的迁移教程，2026-12-25",
       "url": "https://community.openai.com/t/how-to-keep-using-gpt-5-6-after-its-retirement-in-chatgpt/1448202",
       "snapshot": null,
@@ -3330,7 +3961,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^449]",
+      "ref": "[^610]",
       "title": "Microsoft，When agents write the code: Lessons from rebuilding Microsoft Photos，2026-12-22",
       "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/",
       "snapshot": null,
@@ -3338,7 +3969,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^450]",
+      "ref": "[^611]",
       "title": "Microsoft Windows Experience Blog，Meet the new Photos app，2026-10-15",
       "url": "https://blogs.windows.com/windowsexperience/2026/10/15/meet-the-new-photos-app-on-windows-11/",
       "snapshot": null,
@@ -3346,7 +3977,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^451]",
+      "ref": "[^612]",
       "title": "Emergent，Microsoft Photos Gallery 报道，2026-12-27",
       "url": "https://emergent.sh/news/microsoft-ai-agents-built-windows-11-photos-gallery",
       "snapshot": null,
@@ -3354,7 +3985,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^452]",
+      "ref": "[^613]",
       "title": "T3 Code，v0.1.18 发布说明，2026-12-26 UTC",
       "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18",
       "snapshot": null,
@@ -3362,7 +3993,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^453]",
+      "ref": "[^614]",
       "title": "T3 Code，issue #66527，2026-12-26 关闭；CLI 版本不兼容",
       "url": "https://github.com/pingdotgg/t3code/issues/66527",
       "snapshot": null,
@@ -3370,7 +4001,7 @@
       "status": "snapshot_pending"
     },
     {
-      "ref": "[^454]",
+      "ref": "[^615]",
       "title": "Emergent，T3 Code 0.1.18 报道，2026-12-28",
       "url": "https://emergent.sh/news/t3-code-adds-native-copilot-wrapped",
       "snapshot": null,
@@ -3378,7 +4009,7 @@
       "status": "snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
   "previous_citations": [
     {
       "ref": "[^59]",
