@@ -111,6 +111,8 @@
 | 2026-12-25 | Embodied Agent / RL | **OpenETA-RL** | 编码 Agent 的工具循环进入机器人操作；仿真与实机边界分开 | [^107][^108] |
 | 2026-12-26 | Multi-provider runtime / session | **T3 Code v0.1.18** | Copilot 原生会话、托盘常驻 beta；版本迁移故障单列 | [^109] |
 | 2026-12-29 | 产业政策 / Agent 商业化 | **上海模塑申城2.0** | 词元工厂、结果即服务、执行框架、组织智能试点及分级治理进入地方政策；尚非交付结果 | [^151] |
+| 2026-12-28（补记） | 云端执行 / 验证环境 | **Codex Cloud iOS 交互预览** | 官方社区公告称可在手机或桌面开发并预览 iPhone/iPad 应用，不代表独立验证或发布完成 | [^152] |
+| 2026-12-30 | Agent 商业计量 | **Copilot 代码审查默认组织计费** | 符合条件的未设置组织改由组织承担成员审查AI credits，明确设置及例外不变，账单未实查 | [^153] |
 
 ---
 
@@ -292,3 +294,6 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^107]: OpenMOSS，OpenETA 仓库，2026-12-25 发布日志。https://github.com/OpenMOSS/OpenETA
 [^108]: OpenMOSS，ETA-RL-27B 模型卡，BF16 及 Full-Bench、VLABench。https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
 [^109]: T3 Code，v0.1.18 发布说明，2026-12-26 UTC。https://github.com/pingdotgg/t3code/releases/tag/v0.1.18
+
+[^152]: OpenAI Developer Community，2026-12-28。https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446
+[^153]: GitHub Changelog，2026-11-25公告，12月30日切换。https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/
