@@ -3584,9 +3584,52 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-nova-review.md"
+    },
+    {
+      "ref": "[^532]",
+      "title": "经世国学馆《文史AI在何方》与群聊估时，依 12 月 29 日校记补登。",
+      "url": "https://mp.weixin.qq.com/s/Iafcpmb_adZ0oza8I5F-sw",
+      "snapshot": null,
+      "status": "prior_local_record_web_access_unavailable_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-29-gujiyun.md"
+    },
+    {
+      "ref": "[^533]",
+      "title": "《隋书》卷六十六李谔传与同题书稿，依 12 月 29 日校记补登。",
+      "url": "https://zh.wikisource.org/zh-hans/隋書/卷66",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-29-gujiyun.md"
+    },
+    {
+      "ref": "[^534]",
+      "title": "显微镜下的一枚加号，截图匿名摘记与代码核读。",
+      "url": null,
+      "snapshot": null,
+      "status": "user_supplied_screenshot_reviewed_original_provenance_unknown",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-paper-code.md"
+    },
+    {
+      "ref": "[^535]",
+      "title": "Tim Baumgärtner、Iryna Gurevych，SciCoQA，ACL 2026，第 3、5.2 节、表 2、4、12。",
+      "url": "https://aclanthology.org/2026.acl-long.1795.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "ref": "[^535]",
+      "title": "Piyush Bagad 等，ReScience C 8(2), 5，2022-05-23，第 5、7 页、表 3 及附录 D 表 7。",
+      "url": "https://bpiyush.github.io/assets/pdf/re-cgn.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30"
     }
   ],
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "previous_citations": [
     {
       "ref": "[^59]",
