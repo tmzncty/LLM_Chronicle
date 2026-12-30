@@ -65,3 +65,11 @@
 ## 23　[Andy Hall，Known Errors in My Papers，Hall and Snyder (2015) 条](https://www.andrewbenjaminhall.com/errors.html)
 
 > the two who raised the most money, not the two who won the most votes
+
+## 25–29　2026 年 12 月 30 日增补
+
+- 25　[截图节录、检索范围与代码核读](../../2026/12/2026-12-30-paper-code.md)。未见原帖全篇。
+- 26　[原论文，第 7 页](https://arxiv.org/pdf/2101.06046)，“Original + CGN is additionally trained on counterfactual data”。对读第 8 页表 2。
+- 27　[读取函数](https://github.com/autonomousvision/counterfactual_generative_networks/blob/335bebdb47e21a617db9c8ebddce07b670330e7c/mnists/dataloader.py#L191-L207)，先给 `ds_train` 赋值，再做 `dataset.replace('_counterfactual', '')`。另核[说明](https://github.com/autonomousvision/counterfactual_generative_networks/blob/335bebdb47e21a617db9c8ebddce07b670330e7c/README.md#L74-L87)、[生成](https://github.com/autonomousvision/counterfactual_generative_networks/blob/335bebdb47e21a617db9c8ebddce07b670330e7c/mnists/generate_data.py#L12-L34)和[训练](https://github.com/autonomousvision/counterfactual_generative_networks/blob/335bebdb47e21a617db9c8ebddce07b670330e7c/mnists/train_classifier.py#L56-L72)三处。
+- 28　[复现报告，第 7 页](https://bpiyush.github.io/assets/pdf/re-cgn.pdf)，“we experiment with both”。正文 62.9，表 3 末行 W-MNIST 测试列 62.8。同页异文照录。
+- 29　[SciCoQA 正式版](https://aclanthology.org/2026.acl-long.1795.pdf)，表 12 末例 “Code Omission / Data”。表 2 的统计单位见表题 “129 pooled discrepancies”。表 4 另计原标注未匹配的报告。

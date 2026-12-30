@@ -2828,6 +2828,38 @@
       "status": "reviewed_snapshot_pending"
     },
     {
+      "ref": "[^528]",
+      "title": "intlsy 的狗窝，《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中》，2026-12-27。微信原址，正文据下条附载本。",
+      "url": "https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg",
+      "snapshot": null,
+      "status": "original_url_unretrieved_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^529]",
+      "title": "凤凰网科技，2026-12-28。见“附全文”后《碎梦》段、“大睡”段、“未来的我”与“尾记”。",
+      "url": "https://tech.ifeng.com/c/8zDpYUeadDC",
+      "snapshot": null,
+      "status": "reprint_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^530]",
+      "title": "《联合早报》，2026-12-29，开头两段记原文于 27 日晚发表。",
+      "url": "https://www.zaobao.com.sg/news/china/story20261229-10217798",
+      "snapshot": null,
+      "status": "report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^531]",
+      "title": "DeepSeek，DeepGEMM 第 316 号合并请求，2026-04-24，合入日期与首帖两款模型的 Mega MoE 测试说明。",
+      "url": "https://github.com/deepseek-ai/DeepGEMM/pull/316",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
       "ref": "[^398]",
       "title": "TestingCatalog，Grok 4.8 发布前内部成绩披露，2026-12-27",
       "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
@@ -3485,6 +3517,39 @@
       "local_note": "2026-12-29-codex-resets.md"
     },
     {
+      "ref": "[^475]",
+      "title": "DeepSeek 状态页，网页与 API 性能下降，12 月 29 日 07:25–07:59 UTC，已恢复。",
+      "url": "https://status.deepseek.com/incidents/7449614145160",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^476]",
+      "title": "DeepSeek 状态页，网页与 API 性能下降，12 月 29 日 08:41–09:09 UTC，见分项更新。",
+      "url": "https://status.deepseek.com/incidents/7449690973320",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^477]",
+      "title": "IT之家，12 月 29 日两次性能下降及恢复时间，据服务状态页。",
+      "url": "https://www.ithome.com/1/049/229.htm",
+      "snapshot": null,
+      "status": "media_report_snapshot_pending",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "ref": "[^478]",
+      "title": "“我的洋人渠道没事，好得很”谈话及调用记录校记",
+      "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-deepseek-routes.md",
+      "snapshot": "2026-12-29-deepseek-routes.md",
+      "status": "anonymized_local_note",
+      "checked_at": "2026-12-29",
+      "local_note": "2026-12-29-deepseek-routes.md"
+    },
+    {
       "ref": "[^471]",
       "title": "Nova 1.20.3 的两份安装包与一次文档更正",
       "url": "https://github.com/tmzncty/LLM_Chronicle/blob/main/sources/2026/12/2026-12-29-nova-memory.md",
@@ -3519,6 +3584,85 @@
       "status": "anonymized_local_note",
       "checked_at": "2026-12-29",
       "local_note": "2026-12-29-nova-review.md"
+    },
+    {
+      "ref": "[^532]",
+      "title": "经世国学馆《文史AI在何方》与群聊估时，依 12 月 29 日校记补登。",
+      "url": "https://mp.weixin.qq.com/s/Iafcpmb_adZ0oza8I5F-sw",
+      "snapshot": null,
+      "status": "prior_local_record_web_access_unavailable_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-29-gujiyun.md"
+    },
+    {
+      "ref": "[^533]",
+      "title": "《隋书》卷六十六李谔传与同题书稿，依 12 月 29 日校记补登。",
+      "url": "https://zh.wikisource.org/zh-hans/隋書/卷66",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-29-gujiyun.md"
+    },
+    {
+      "ref": "[^534]",
+      "title": "显微镜下的一枚加号，截图匿名摘记与代码核读。",
+      "url": null,
+      "snapshot": null,
+      "status": "user_supplied_screenshot_reviewed_original_provenance_unknown",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-paper-code.md"
+    },
+    {
+      "ref": "[^535]",
+      "title": "Tim Baumgärtner、Iryna Gurevych，SciCoQA，ACL 2026，第 3、5.2 节、表 2、4、12。",
+      "url": "https://aclanthology.org/2026.acl-long.1795.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "ref": "[^535]",
+      "title": "Piyush Bagad 等，ReScience C 8(2), 5，2022-05-23，第 5、7 页、表 3 及附录 D 表 7。",
+      "url": "https://bpiyush.github.io/assets/pdf/re-cgn.pdf",
+      "snapshot": null,
+      "status": "primary_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "ref": "[^536]",
+      "title": "Present_Hawk5463 在 r/Anthropic 的投诉与两段 Mac 缓存记录",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ywt0a6/two_new_anthropic_fingerprinting_software_found/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^537]",
+      "title": "vogelvogelvogelvogel 自述由 Antigravity 代笔的 Windows 回帖",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1ywt0a6/comment/19uvkl7t3ib1f/",
+      "snapshot": null,
+      "status": "community_report_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^538]",
+      "title": "Anthropic 帮助中心，Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
+    },
+    {
+      "ref": "[^538]",
+      "title": "Anthropic Trust Center，Subprocessors 中的 Sift 条目",
+      "url": "https://trust.anthropic.com/subprocessors/",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending",
+      "checked_at": "2026-12-30",
+      "local_note": "2026-12-30-agents-check-claude.md"
     },
     {
       "ref": "[^501]",
@@ -3737,7 +3881,7 @@
       "checked_at": "2026-12-29"
     }
   ],
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "previous_citations": [
     {
       "ref": "[^59]",
