@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-29。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-30。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -42,6 +42,9 @@
 | T3 Code v0.1.18 | [稳定版](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18)；托盘 beta | Copilot 原生接入，关闭窗口后保持运行 | [issue #66527](https://github.com/pingdotgg/t3code/issues/66527) 用户报告稳定 CLI 降级后迁移失败 | 个别版本组合；非数据丢失；未复测 | **运行时、状态版本与模型访问分别治理** |
 | Gemini Carbon / Neon（12月27日） | [官方开始部署限制](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 保留防御、教育、一般数学；承认可能误拒 | [TNW 转述早期独立扫描](https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon) 未见明确拒绝 | 部署批次、任务范围和误拒率未明 | **产品部署与政策生效、实际拒绝行为分开** |
 | DT-OCR-1.0（12月28日） | [开放权重及流程](https://github.com/ant-research/DT-OCR) | 整页由版面检测及识别两阶段完成 | 厂商自测97.83（OmniDocBench v1.6） | 古籍、手写、漏字等细分未验证 | **流程成绩不能直接归给裸模型或外推到古籍** |
+| DeepSeek 原厂（12月29日） | 官方状态均已恢复 | [历史页](https://status.deepseek.com/history?month=2026-12) 三次性能下降34、28、40分钟 | [用户报告](https://downforeveryoneorjustme.com/deepseek) 有迟缓、错误及API异常，前两次归并为较长时段 | 原因、失败比例、各托管商状态未核；状态时长非全站连续停机 | **同模型不同端点的可用性须分别观察** |
+| Codex Cloud（12月28日） | Plus / Pro / Business 公告 | [官方社区](https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446) iPhone/iPad应用交互预览 | 用户回帖预期省去个人MacBook远程常驻，非独立任务实测 | 签名、真机、发布、配额及长期可靠性未核 | **预览能力不等于生产发布完成** |
+| Copilot code review（12月30日） | Business / Enterprise 默认计费切换 | [公告](https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/) 未保存选择的合格组织承担成员审查AI credits | [官方文档](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) 列出新默认与Actions成本 | 未实查账单；已选设置及不合格账户例外；不改变访问权限 | **计费主体与访问、单位价格及成功率分开** |
 
 ---
 
