@@ -10,6 +10,8 @@
 
 另一处在[回帖](https://www.reddit.com/r/Anthropic/comments/1ywt0a6/comment/19uvkl7t3ib1f/)开头。回帖人点名 Antigravity（Neon High），说 “Sorry is late here I am tired.” 接着说明下文由它起草。正文劈头一句 “Just audited my live Windows install” 里的第一人称沿用了委托人的口吻。仅看摘出来的检查结果，容易漏掉这一层。志中开头为意译。
 
+采录时间不等于发帖时间：[原帖 JSON](https://www.reddit.com/r/Anthropic/comments/1ywt0a6/_.json) 与[回帖 JSON](https://www.reddit.com/r/Anthropic/comments/1ywt0a6/_/19uvkl7t3ib1f.json) 的 `created_utc` 分别为 2026-12-29 22:18:29 UTC、23:40:26 UTC（北京时间 12 月 30 日 06:18:29、07:40:26）。两帖相隔 1 小时 21 分 57 秒，只能确定公开发帖的先后和间隔，不是检查耗时，也不能据此确定截图或采录时刻。2026 年 12 月 30 日复核所见为在线 JSON，不是完整存档。
+
 ## 三处版本号
 
 | 材料 | 所记版本 | 这一份材料能说明什么 |
