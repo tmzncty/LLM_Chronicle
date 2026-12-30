@@ -107,6 +107,9 @@
 | 2026-12-24 | Agent training environment | **Hy4.1 flash / WorkBuddy** | 将办公任务执行环境纳入强化学习；独立重复可靠性待核 | [^95] |
 | 2026-12-24 | Agent governance / policy proposal | **印度 AI 监管咨询稿** | 将身份、授权、日志、人类确认及暂停纳入咨询；未生效 | [^96] |
 | 2026-12-24 | 算法设计 | **[再试 ImageNet](../编年/2026/12.md#12月24日让神经网络重做一道它赢过的题)** | 两轮四选一。程序用 Fisher 向量和岭回归，验证集首选命中 32,997 / 50,000。已复算记录，未重训 | [^105] |
+| 2026-12-22 | Agent production / verification | **Microsoft Photos 工程回顾** | 数百工作项经测试、PR 和人工终审；团队自述非独立 ROI | [^106] |
+| 2026-12-25 | Embodied Agent / RL | **OpenETA-RL** | 编码 Agent 的工具循环进入机器人操作；仿真与实机边界分开 | [^107][^108] |
+| 2026-12-26 | Multi-provider runtime / session | **T3 Code v0.1.18** | Copilot 原生会话、托盘常驻 beta；版本迁移故障单列 | [^109] |
 | 2026-12-29 | 产业政策 / Agent 商业化 | **上海模塑申城2.0** | 词元工厂、结果即服务、执行框架、组织智能试点及分级治理进入地方政策；尚非交付结果 | [^151] |
 
 ---
@@ -284,3 +287,8 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^105]: 翁家翌，Beating Neural Nets with Code，2026-12-24，图像分类、另四项视觉任务、附录 A.1 及 A.5。https://trinkle23897.github.io/beating-neural-nets/
 
 [^151]: 上海市政府办公厅，沪府办发〔2026〕31号，2026-12-29公开. https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html
+
+[^106]: Microsoft，When agents write the code: Lessons from rebuilding Microsoft Photos，2026-12-22。https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/
+[^107]: OpenMOSS，OpenETA 仓库，2026-12-25 发布日志。https://github.com/OpenMOSS/OpenETA
+[^108]: OpenMOSS，ETA-RL-27B 模型卡，BF16 及 Full-Bench、VLABench。https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
+[^109]: T3 Code，v0.1.18 发布说明，2026-12-26 UTC。https://github.com/pingdotgg/t3code/releases/tag/v0.1.18
