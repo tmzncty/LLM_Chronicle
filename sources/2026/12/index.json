@@ -4119,6 +4119,22 @@
       "snapshot": null,
       "checked_at": "2026-12-30",
       "status": "official_community_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^630]",
+      "title": "OpenAI Developer Community，公开帖子 JSON（首帖时间与身份），2026-12-28 UTC",
+      "url": "https://community.openai.com/t/1450446.json",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_community_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^631]",
+      "title": "OpenAI Help Center，Using Codex Cloud：Preview an iPhone or iPad app，2026-12-30 核读",
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "snapshot": null,
+      "checked_at": "2026-12-30",
+      "status": "official_source_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2026-12-30",
