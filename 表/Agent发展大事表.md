@@ -113,6 +113,9 @@
 | 2026-12-29 | 产业政策 / Agent 商业化 | **上海模塑申城2.0** | 词元工厂、结果即服务、执行框架、组织智能试点及分级治理进入地方政策；尚非交付结果 | [^151] |
 | 2026-12-28 UTC（北京时间29日，补记） | 云端执行 / 验证环境 | **Codex Cloud iOS 交互预览** | 官方公告浏览器预览不需本地配置 Xcode；原生构建、签名、安装仍需 Mac/Xcode，不代表独立验证或发布完成 | [^152][^154] |
 | 2026-12-30 | Agent 商业计量 | **Copilot 代码审查默认组织计费** | 符合条件的未设置组织改由组织承担成员审查AI credits，明确设置及例外不变，账单未实查 | [^153] |
+| 2026-12-30—31 | 实时语音 / runtime | Qwen-Audio-4-Live | 双工交互与后台任务委托；正常和待机分别计费 | [^155][^156] |
+| 2026-12-30 | 物理 Agent | Xiaomi-Robotics-2 研究公布 | 通用机器人现场试验；未独立验证长时可靠性 | [^157] |
+| 2026-12-27 | 恢复 / 工作产物 | Claude 云会话事故 | 服务恢复不保证文件完整性 | [^158] |
 
 ---
 
@@ -298,3 +301,8 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^152]: OpenAI Developer Community，2026-12-28。https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446
 [^153]: GitHub Changelog，2026-11-25公告，12月30日切换。https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/
 [^154]: OpenAI Help Center，Using Codex Cloud，2026-12-30 核读。https://help.openai.com/en/articles/20001545-using-codex-cloud
+
+[^155]: 阿里云百炼，模型发布记录，2026-12-30 四个 Qwen-Audio-4 API。https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models
+[^156]: 阿里云，Qwen-Audio-Live 文档，2026-12-31 更新。https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live
+[^157]: Xiaomi Robotics，XR-2 研究发布，2026-12-30。https://robotics.xiaomi.com/xiaomi-robotics-2.html
+[^158]: Claude Status，12月27日事故与恢复说明。https://status.claude.com/history
