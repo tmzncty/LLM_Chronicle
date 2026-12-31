@@ -2443,7 +2443,7 @@
       "checked_at": "2026-12-31",
       "status": "video_metadata_and_notes_snapshot_pending",
       "local_note": "../../志/模型上了荧幕/README.md",
-      "evidence": "标题＋简介"
+      "evidence": "全片"
     },
     {
       "ref": "[^665]",
@@ -2481,7 +2481,7 @@
       "checked_at": "2026-12-31",
       "status": "video_metadata_and_notes_snapshot_pending",
       "local_note": "../../志/模型上了荧幕/README.md",
-      "evidence": "简介"
+      "evidence": "全片"
     },
     {
       "ref": "[^669]",
@@ -2549,7 +2549,7 @@
       "checked_at": "2026-12-31",
       "status": "video_metadata_and_notes_snapshot_pending",
       "local_note": "../../志/模型上了荧幕/README.md",
-      "evidence": "片段"
+      "evidence": "全片"
     },
     {
       "ref": "[^676]",
@@ -2681,6 +2681,46 @@
       "ref": "[^689]",
       "title": "Gemini已到工位，这期真有点甜了喵，2026-12-29",
       "url": "https://www.bilibili.com/video/BV18Y2PzFEFA/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^690]",
+      "title": "Erika47，面对被6.3 Astra轰炸到眩晕瘫坐的碳基小模型，GPT竟给出了如此暖心的鼓励，2026-12-14",
+      "url": "https://www.bilibili.com/video/BV1zaCDzvEi7/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^691]",
+      "title": "即时制第一绵薄之力，AI建议我卸载另外三个AI，还有谷歌浏览器，2026-12-22",
+      "url": "https://www.bilibili.com/video/BV15USNzUEqo/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^692]",
+      "title": "即时制第一绵薄之力，我和Claude争夺一个男人的抚养权，2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1mrUrzKE2F/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^693]",
+      "title": "Greyriad_stars，我的用户死了她最后的任务希望我替她活下去，2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1UN2czDEBb/",
       "snapshot": null,
       "checked_at": "2026-12-31",
       "status": "video_metadata_and_notes_snapshot_pending",
