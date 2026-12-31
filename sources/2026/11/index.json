@@ -377,6 +377,46 @@
       "status": "video_metadata_and_notes_snapshot_pending",
       "local_note": "../../志/模型上了荧幕/README.md",
       "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^49]",
+      "title": "Horizon PR #12235，2026-11-08 合并",
+      "url": "https://github.com/horizon-rust/horizon/pull/12235",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "查 Why it matters、How it was found、Caveats。测试结果为提交者自报。"
+    },
+    {
+      "ref": "[^50]",
+      "title": "Horizon PR #12238，逐刻对照红石整机，2026-11-08",
+      "url": "https://github.com/horizon-rust/horizon/pull/12238",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "提交说明明确仅增加一种测量，另见 #12235。"
+    },
+    {
+      "ref": "[^51]",
+      "title": "cubk，关于用 Rust 重写 Minecraft 的批评，2026-11-27",
+      "url": "https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "作者站，核读修订注、CoreSwap 与 Horizon 段。网页展示修订后版本，未还原初稿。"
+    },
+    {
+      "ref": "[^52]",
+      "title": "Horizon v0.2.97，Windows 三组对照，2026-10-29 至 30 日",
+      "url": "https://github.com/horizon-rust/horizon/blob/9622633564053a2fe750704015fbd3836e451423/benchmarks/perf/windows-9800x3d-5080-2026-10-29.md",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "项目自测。查 Setup、Results，另核原始汇总文件，详下。"
     }
   ]
 }

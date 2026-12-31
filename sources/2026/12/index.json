@@ -4549,6 +4549,56 @@
       "status": "video_metadata_and_notes_snapshot_pending",
       "local_note": "../../志/模型上了荧幕/README.md",
       "evidence": "题录＋简介"
+    },
+    {
+      "ref": "[^699]",
+      "title": "Horizon PR #16717，2026-11-15",
+      "url": "https://github.com/horizon-rust/horizon/pull/16717",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "查署名及修补描述。GitHub 副本关闭，另查合并提交。"
+    },
+    {
+      "ref": "[^700]",
+      "title": "Horizon #19447，西语频道玩家报告的英译，11 月 21 日",
+      "url": "https://github.com/horizon-rust/horizon/issues/19447",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "translated_player_report_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "智能体转述。查 What happens 及结帖评论，未取得原频道逐字记录，也没有复测该农场。"
+    },
+    {
+      "ref": "[^701]",
+      "title": "Horizon PR #16717，11 月 22 日的游戏检查",
+      "url": "https://github.com/horizon-rust/horizon/pull/16717#issuecomment-7082526723",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "macOS 上合并测试和单独测试，另有单人游戏观察。"
+    },
+    {
+      "ref": "[^702]",
+      "title": "Horizon PR #16717，11 月 24 日的复测",
+      "url": "https://github.com/horizon-rust/horizon/pull/16717#issuecomment-7138214904",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "查掉落表、四项测试和加回半格的反向检查。"
+    },
+    {
+      "ref": "[^703]",
+      "title": "Horizon !16717，2026-12-07 合并提交",
+      "url": "https://github.com/horizon-rust/horizon/commit/4a3725a5889113566ce1e44ccd55f1e74963f68d",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "核阅两个父提交与文件差异。第二父提交为 525dfc1533e75ae6a619a4181139e3df26132321。"
     }
   ],
   "updated_at": "2026-12-31",
