@@ -46,6 +46,39 @@
       "screenshot": null,
       "archived_at": "2026-06-09",
       "wayback_url": null
+    },
+    {
+      "ref": "[^6]",
+      "title": "Code as Policies: Language Model Programs for Embodied Control（arXiv 初稿提交于 2022-09-16）",
+      "url": "https://arxiv.org/abs/2209.07753",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1c177110b73a3d5e097a16ebf8d84adf8c93f2df506aec358a99b1ac96739a81"
+    },
+    {
+      "ref": "[^7]",
+      "title": "OpenAI，DALL·E now available without waitlist",
+      "url": "https://openai.com/index/dall-e-now-available-without-waitlist",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2932aa751b4c4640e0f204066cb2dcd1ad68f0ae69e1175db8f6d2fbcac56bfa"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Improving alignment of dialogue agents via targeted human judgements（arXiv 初稿提交于 2022-09-28）",
+      "url": "https://arxiv.org/abs/2209.14375",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "72b6c6941f08bb5ff50cde91ee85c1a106f748d5edafcae8fbfe9eefd3350f10"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data（arXiv 初稿提交于 2022-09-29）",
+      "url": "https://arxiv.org/abs/2209.14792",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5e15425a299890c0e0af44b67ec1377ece85db12194ee0d401f66c008b976b1a"
     }
-  ]
+  ],
+  "updated_at": "2026-12-31"
 }

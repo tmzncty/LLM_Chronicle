@@ -1,0 +1,944 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Finally, a Replacement for BERT: Introducing ModernBERT</title></head><body>
+<p>Finally, a Replacement for BERT: Introducing ModernBERT</p>
+<p>Hugging Face</p>
+<p>Search models, datasets, users...</p>
+<p>Ctrl K</p>
+<p>Models</p>
+<p>Datasets</p>
+<p>Spaces</p>
+<p>Buckets</p>
+<p>Docs</p>
+<p>Enterprise</p>
+<p>Pricing</p>
+<p>More</p>
+<p>Website</p>
+<p>Tasks</p>
+<p>HuggingChat</p>
+<p>Container Repos</p>
+<p>Kernels</p>
+<p>Collections</p>
+<p>Organizations</p>
+<p>Community</p>
+<p>Blog</p>
+<p>Posts</p>
+<p>Daily Papers</p>
+<p>Hardware</p>
+<p>Learn</p>
+<p>Discord</p>
+<p>Forum</p>
+<p>GitHub</p>
+<p>Solutions</p>
+<p>Team &amp; Enterprise</p>
+<p>Hugging Face PRO</p>
+<p>Enterprise Support</p>
+<p>Inference Providers</p>
+<p>Inference Endpoints</p>
+<p>Storage Buckets</p>
+<p>Log In</p>
+<p>Sign Up</p>
+<p>Back to Articles</p>
+<p>Finally, a Replacement for BERT</p>
+<p>Published December 19, 2024</p>
+<p>Update on GitHub</p>
+<p>Upvote</p>
+<p>756</p>
+<p>+750</p>
+<p>Benjamin Warner</p>
+<p>bwarner</p>
+<p>Follow</p>
+<p>answerdotai</p>
+<p>Antoine Chaffin</p>
+<p>NohTow</p>
+<p>Follow</p>
+<p>lightonai</p>
+<p>Benjamin Clavié</p>
+<p>bclavie</p>
+<p>Follow</p>
+<p>answerdotai</p>
+<p>Orion Weller</p>
+<p>orionweller</p>
+<p>Follow</p>
+<p>guest</p>
+<p>Oskar Hallström</p>
+<p>ohallstrom</p>
+<p>Follow</p>
+<p>lightonai</p>
+<p>Said Taghadouini</p>
+<p>staghado</p>
+<p>Follow</p>
+<p>lightonai</p>
+<p>Alexis Gallagher</p>
+<p>alexisgallagher</p>
+<p>Follow</p>
+<p>answerdotai</p>
+<p>Raja Biswas</p>
+<p>rbiswasfc</p>
+<p>Follow</p>
+<p>guest</p>
+<p>Faisal Ladhak</p>
+<p>fladhak</p>
+<p>Follow</p>
+<p>guest</p>
+<p>Tom Aarsen</p>
+<p>tomaarsen</p>
+<p>Follow</p>
+<p>Nathan Cooper</p>
+<p>ncoop57</p>
+<p>Follow</p>
+<p>answerdotai</p>
+<p>Griffin Adams</p>
+<p>griffin</p>
+<p>Follow</p>
+<p>guest</p>
+<p>Jeremy Howard</p>
+<p>jph00</p>
+<p>Follow</p>
+<p>answerdotai</p>
+<p>Jonathan Whitaker</p>
+<p>johnowhitaker</p>
+<p>Follow</p>
+<p>answerdotai</p>
+<p>Iacopo Poli</p>
+<p>iacolippo</p>
+<p>Follow</p>
+<p>lightonai</p>
+<p>TL;DR</p>
+<p>Introduction</p>
+<p>Decoder-only models</p>
+<p>Encoder-only models</p>
+<p>Performance</p>
+<p>Overview</p>
+<p>Efficiency</p>
+<p>Why is ModernBERT, well, Modern?</p>
+<p>Meet the New Transformer, Same as the Old Transformer</p>
+<p>Upgrading a Honda Civic for the Race Track</p>
+<p>Training</p>
+<p>Conclusion</p>
+<p>Links</p>
+<p>Fine-tuning ModernBERT with Sentence Transformers</p>
+<p>TL;DR</p>
+<p>This blog post introduces</p>
+<p>ModernBERT</p>
+<p>, a family of state-of-the-art encoder-only models representing improvements over older generation encoders across the board, with a</p>
+<p>8192</p>
+<p>sequence length, better downstream performance and much faster processing.</p>
+<p>ModernBERT is available as a</p>
+<p>slot-in</p>
+<p>replacement for any BERT-like models, with both a</p>
+<p>base</p>
+<p>(149M params) and</p>
+<p>large</p>
+<p>(395M params) model size.</p>
+<p>Click to see how to use these models with</p>
+<p>transformers</p>
+<p>ModernBERT will be included in v4.48.0 of</p>
+<p>transformers</p>
+<p>. Until then, it requires installing transformers from main:</p>
+<p>pip install git+https://github.com/huggingface/transformers.git</p>
+<p>Since ModernBERT is a Masked Language Model (MLM), you can use the</p>
+<p>fill-mask</p>
+<p>pipeline or load it via</p>
+<p>AutoModelForMaskedLM</p>
+<p>. To use ModernBERT for downstream tasks like classification, retrieval, or QA, fine-tune it following standard BERT fine-tuning recipes.</p>
+<p>⚠️ If your GPU supports it, we recommend using ModernBERT with Flash Attention 2 to reach the highest efficiency. To do so, install Flash Attention as follows, then use the model as normal:</p>
+<p>pip install flash-attn</p>
+<p>Using</p>
+<p>AutoModelForMaskedLM</p>
+<p>:</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>AutoTokenizer, AutoModelForMaskedLM model_id =</p>
+<p>&quot;answerdotai/ModernBERT-base&quot;</p>
+<p>tokenizer = AutoTokenizer.from_pretrained(model_id) model = AutoModelForMaskedLM.from_pretrained(model_id) text =</p>
+<p>&quot;The capital of France is [MASK].&quot;</p>
+<p>inputs = tokenizer(text, return_tensors=</p>
+<p>&quot;pt&quot;</p>
+<p>) outputs = model(**inputs)</p>
+<p># To get predictions for the mask:</p>
+<p>masked_index = inputs[</p>
+<p>&quot;input_ids&quot;</p>
+<p>][</p>
+<p>0</p>
+<p>].tolist().index(tokenizer.mask_token_id) predicted_token_id = outputs.logits[</p>
+<p>0</p>
+<p>, masked_index].argmax(axis=-</p>
+<p>1</p>
+<p>) predicted_token = tokenizer.decode(predicted_token_id)</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;Predicted token:&quot;</p>
+<p>, predicted_token)</p>
+<p># Predicted token: Paris</p>
+<p>Using a pipeline:</p>
+<p>import</p>
+<p>torch</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>pipeline</p>
+<p>from</p>
+<p>pprint</p>
+<p>import</p>
+<p>pprint pipe = pipeline(</p>
+<p>&quot;fill-mask&quot;</p>
+<p>, model=</p>
+<p>&quot;answerdotai/ModernBERT-base&quot;</p>
+<p>, torch_dtype=torch.bfloat16, ) input_text =</p>
+<p>&quot;He walked to the [MASK].&quot;</p>
+<p>results = pipe(input_text) pprint(results)</p>
+<p>Note:</p>
+<p>ModernBERT does not use token type IDs, unlike some earlier BERT models. Most downstream usage is identical to standard BERT models on the Hugging Face Hub, except you can omit the</p>
+<p>token_type_ids</p>
+<p>parameter.</p>
+<p>Introduction</p>
+<p>BERT</p>
+<p>was released in 2018 (millennia ago in AI-years!) and yet it’s still widely used today: in fact, it’s currently the second most downloaded model on the</p>
+<p>HuggingFace hub</p>
+<p>, with more than 68 million monthly downloads, only second to</p>
+<p>another encoder model fine-tuned for retrieval</p>
+<p>. That’s because its</p>
+<p>encoder-only architecture</p>
+<p>makes it ideal for the kinds of real-world problems that come up every day, like retrieval (such as for RAG), classification (such as content moderation), and entity extraction (such as for privacy and regulatory compliance).</p>
+<p>Finally, 6 years later, we have a replacement! Today, we at</p>
+<p>Answer.AI</p>
+<p>and</p>
+<p>LightOn</p>
+<p>(and friends!) are releasing ModernBERT. ModernBERT is a new model series that is a Pareto improvement over BERT and its younger siblings across both</p>
+<p>speed</p>
+<p>and</p>
+<p>accuracy</p>
+<p>. This model takes dozens of advances from recent years of work on large language models (LLMs), and applies them to a BERT-style model, including updates to the architecture and the training process.</p>
+<p>We expect to see ModernBERT become the new standard in the numerous applications where encoder-only models are now deployed, such as in RAG pipelines (Retrieval Augmented Generation) and recommendation systems.</p>
+<p>In addition to being faster and more accurate, ModernBERT also increases context length to 8k tokens (compared to just 512 for most encoders), and is the first encoder-only model that includes a large amount of code in its training data. These features open up new application areas that were previously inaccessible through open models, such as large-scale code search, new IDE features, and new types of retrieval pipelines based on full document retrieval rather than small chunks.</p>
+<p>But in order to explain just what we did, let’s first take a step back and look at where we’ve come from.</p>
+<p>Decoder-only models</p>
+<p>The recent high-profile advances in LLMs have been in models like</p>
+<p>GPT</p>
+<p>,</p>
+<p>Llama</p>
+<p>, and</p>
+<p>Claude</p>
+<p>. These are</p>
+<p>decoder-only models,</p>
+<p>or generative models. Their ability to generate human-like content has enabled astonishing new GenAI application areas like generated art and interactive chat. These striking applications have attracted major investment, funded booming research, and led to rapid technical advances. What we’ve done, essentially, is port these advances back to an encoder-only model.</p>
+<p>Why? Because many practical applications need a model that’s</p>
+<p>lean</p>
+<p>and</p>
+<p>mean</p>
+<p>! And it doesn’t need to be a generative model.</p>
+<p>More bluntly, decoder-only models are</p>
+<p>too big</p>
+<p>,</p>
+<p>slow</p>
+<p>,</p>
+<p>private</p>
+<p>, and</p>
+<p>expensive</p>
+<p>for many jobs. Consider that the original</p>
+<p>GPT-1</p>
+<p>was a 117 million parameter model. The</p>
+<p>Llama 3.1</p>
+<p>model, by contrast, has 405</p>
+<p>billion</p>
+<p>parameters, and its technical report describes a data synthesis and curation recipe that is too complex and expensive for most corporations to reproduce. So to use such a model, like ChatGPT, you pay in cents and wait in seconds to get an API reply back from heavyweight servers outside of your control.</p>
+<p>Of course, the open-ended capabilities of these giant generative models mean that you can, in a pinch, press them into service for non-generative or</p>
+<p>discriminative</p>
+<p>tasks, such as classification. This is because you can describe a classification task in plain English and ... just ask the model to classify. But while this workflow is great for prototyping, you don’t want to pay prototype prices once you’re in mass production.</p>
+<p>The popular buzz around GenAI has obscured the role of</p>
+<p>encoder-only models</p>
+<p>. These are the workhorses of practical language processing, the models that are actually being used for such workloads right now in many scientific and commercial applications.</p>
+<p>Encoder-only models</p>
+<p>The output of an encoder-only model is a list of numerical values (an</p>
+<p>embedding vector</p>
+<p>). You might say that instead of answering with text, an encoder model literally</p>
+<p>encodes</p>
+<p>its “answer” into this compressed, numerical form. That vector is a compressed representation of the model&#x27;s input, which is why encoder-only models are sometimes referred to as</p>
+<p>representational models</p>
+<p>.</p>
+<p>While decoder-only models (like a GPT) can do the work of an encoder-only model (like a BERT), they are hamstrung by a key constraint: since they are</p>
+<p>generative models</p>
+<p>, they are mathematically “not allowed” to “peek” at later tokens. They can only ever</p>
+<p>look backwards</p>
+<p>. This is in contrast to encoder-only models, which are</p>
+<p>trained so each token can look forwards</p>
+<p>and</p>
+<p>backwards (bi-directionally)</p>
+<p>. They are built for this, and it makes them very efficient at what they do.</p>
+<p>Basically, a frontier model like OpenAI&#x27;s O1 is like a Ferrari SF-23. It’s an obvious triumph of engineering, designed to win races, and that’s why we talk about it. But it takes a special pit crew just to change the tires and you can’t buy one for yourself. In contrast, a BERT model is like a Honda Civic. It’s</p>
+<p>also</p>
+<p>an engineering triumph, but more subtly, since</p>
+<p>it</p>
+<p>is engineered to be affordable, fuel-efficient, reliable, and extremely useful. And that’s why they’re absolutely everywhere.</p>
+<p>You can see this by looking at it a number of ways.</p>
+<p>Supporting generative models</p>
+<p>: One way to understand the prevalence of representational models (encoder-only) is to note how frequently they are used in concert with a decoder-only model to make a system which is safe and efficient.</p>
+<p>The obvious example is RAG. Instead of relying on the LLM’s knowledge trained into the model’s parameters, the system uses a document store to furnish the LLM with information relevant to the query. But of course this only defers the problem. If the LLM doesn’t know which documents are relevant to the query, then the system will need some other process to select those documents? It’s going to need a model which is fast and cheap enough that it can be used to encode the large quantities of information needed to make the LLM useful. That model is often a BERT-like encoder-only model.</p>
+<p>Another example is supervision architectures, where a cheap classifier might be used to ensure that generated text does not violate content safety requirements.</p>
+<p>In short, whenever you see a decoder-only model in deployment, there’s a reasonable chance an encoder-only model is also part of the system. But the converse is not true.</p>
+<p>Encoder-based systems</p>
+<p>: Before there was GPT, there were content recommendations in social media and in platforms like Netflix. There was ad targeting in those venues, in search, and elsewhere. There was content classification for spam detection, abuse detection, etc.. These systems were not built on generative models, but on representational models like encoder-only models. And all these systems are still out there and still running at enormous scale. Imagine how many ads are targeted per second around the world!</p>
+<p>Downloads</p>
+<p>: On HuggingFace,</p>
+<p>RoBERTa</p>
+<p>, one of the leading BERT-based models, has more downloads than the 10 most popular LLMs on HuggingFace combined. In fact, currently, encoder-only models add up to over a billion downloads per month, nearly three times more than decoder-only models with their 397 million monthly downloads. In fact, the `fill-mask` model category, composed of encoder “base models” such as ModernBERT, ready to be fine-tuned for other downstream applications, is the most downloaded model category overall.</p>
+<p>Inference costs</p>
+<p>: What the above suggests, is that on an inference-per-inference basis, there are many times more inferences performed per year on encoder-only models than on decoder-only or generative models. An interesting example is</p>
+<p>FineWeb-Edu</p>
+<p>, where model-based quality filtering had to be performed over 15 trillion tokens. The FineWeb-Edu team chose to generate annotations with a decoder-only model,</p>
+<p>Llama-3-70b-Instruct</p>
+<p>, and perform the bulk of the filtering with</p>
+<p>a fine-tuned BERT-based model</p>
+<p>. This filtering took 6,000 H100 hours, which, at</p>
+<p>HuggingFace Inference Endpoints</p>
+<p>’ pricing of $10/hour, comes to a total of $60,000. On the other hand, feeding 15 trillion tokens to popular decoder-only models, even with the lowest-cost option of using</p>
+<p>Google’s Gemini Flash and its low inference cost of $0.075/million tokens</p>
+<p>, would cost over one million dollars!</p>
+<p>Performance</p>
+<p>Overview</p>
+<p>Here’s a snapshot of the accuracy of ModernBERT and other models across a range of tasks, as measured by standard academic benchmarks – as you can see, ModernBERT is the only model which is a</p>
+<p>top scorer across every category</p>
+<p>, which makes it the one model you can use for all your encoder-based tasks:</p>
+<p>If you’ve ever done an NLP competition on</p>
+<p>Kaggle</p>
+<p>, then you’ll know that</p>
+<p>DeBERTaV3</p>
+<p>has been the choice of champions for years. But no longer: not only is ModernBERT the first base-size model to beat DeBERTaV3 on GLUE, it also uses less than</p>
+<p>1/5th</p>
+<p>of Deberta’s memory.</p>
+<p>And of course, ModernBERT is fast. It’s</p>
+<p>twice</p>
+<p>as fast as DeBERTa – in fact, up to</p>
+<p>4x</p>
+<p>faster in the more common situation where inputs are mixed length. Its long context inference is nearly</p>
+<p>3 times</p>
+<p>faster than other high-quality models such as</p>
+<p>NomicBERT</p>
+<p>and</p>
+<p>GTE-en-MLM</p>
+<p>.</p>
+<p>ModernBERT’s context length of 8,192 tokens is over</p>
+<p>16x</p>
+<p>larger than most existing encoders. This is critical, for instance, in RAG pipelines, where a small context often makes chunks too small for semantic understanding. ModernBERT is also the state-of-the-art long context retriever with</p>
+<p>ColBERT</p>
+<p>, and is 9 percentage points above the other long context models. Even more impressive: this very quickly trained model, simply tuned to compare to other backbones, outperforms even widely-used retrieval models on long-context tasks!</p>
+<p>For code retrieval, ModernBERT is unique. There’s nothing to really compare it to, since there’s never been an encoder model like this trained on a large amount of code data before. For instance, on the</p>
+<p>StackOverflow-QA dataset (SQA)</p>
+<p>, which is a hybrid dataset mixing both code and natural language, ModernBERT&#x27;s specialized code understanding and long-context capabilities make it the only backbone to score over 80 on this task.</p>
+<p>This means whole new applications are likely to be built on this capability. For instance, imagine an AI-connected IDE which had an entire enterprise codebase indexed with ModernBERT embeddings, providing fast long context retrieval of the relevant code across all repositories. Or a code chat service which described how an application feature worked that integrated dozens of separate projects.</p>
+<p>Compared to the mainstream models, ModernBERT performs better across nearly all three broad task categories of retrieval, natural language understanding, and code retrieval. Whilst it slightly lags</p>
+<p>DeBERTaV3</p>
+<p>in one area (natural language understanding), it is many times faster. Please note that ModernBERT, as any other base model, can only do masked word prediction out-of-the-box. To be able to perform other tasks, the base model should be fine-tuned as done in these</p>
+<p>boilerplates</p>
+<p>.</p>
+<p>Compared to the specialized models, ModernBERT is comparable or superior in most tasks. In addition, ModernBERT is faster than most models across most tasks, and can handle inputs up to 8,192 tokens, 16x longer than the mainstream models.</p>
+<p>Efficiency</p>
+<p>Here’s the memory (max batch size, BS) and Inference (in thousands of tokens per second) efficiency results on an NVIDIA RTX 4090 for ModernBERT and other decoder models:</p>
+<p>The first thing you might notice is that we’re analysing the efficiency on an affordable consumer GPU, rather than the latest unobtainable hyped hardware.</p>
+<p>First and foremost, ModernBERT is focused on practicality, not hype.</p>
+<p>As part of this focus, it also means we’ve made sure ModernBERT works well for real-world applications, rather than just benchmarks. Models of this kind are normally tested on just the one exact size they’re best at – their maximum context length. That’s what the “fixed” column in the table shows. But input sizes vary in the real world, so that’s the performance we worked hard to optimise – the “variable” column. As you can see, for variable length inputs, ModernBERT is much faster than all other models.</p>
+<p>For long context inputs, which we believe will be the basis for the most valuable and important future applications, ModernBERT is</p>
+<p>2-3x</p>
+<p>faster than the next fastest model. And, on the “practicality” dimension again: ModernBERT doesn’t require the additional heavy “</p>
+<p>xformers</p>
+<p>” dependency, but instead only requires the now commonplace</p>
+<p>Flash Attention</p>
+<p>as a dependency.</p>
+<p>Furthermore, thanks to ModernBERT’s efficiency, it can use a larger batch size than nearly any other model, and can be used effectively on smaller and cheaper GPUs. The efficiency of the base size, in particular, may enable new applications that run directly in browsers, on phones, and so forth.</p>
+<p>Why is ModernBERT, well, Modern?</p>
+<p>Now, we’ve made our case to why we</p>
+<p>should</p>
+<p>give some more love to encoder models. As trusted, under-appreciated workhorses, they’ve had surprisingly few updates since 2018&#x27;s BERT!</p>
+<p>Even more surprising: since RoBERTa, there has been no encoder providing overall improvements without tradeoffs (fancily known as “</p>
+<p>Pareto improvements</p>
+<p>”): DeBERTaV3 had better GLUE and classification performance, but sacrificed both efficiency and retrieval. Other models, such as</p>
+<p>AlBERT</p>
+<p>, or newer ones, like GTE-en-MLM, all improved over the original BERT and RoBERTa in some ways but regressed in others.</p>
+<p>However, since the duo’s original release, we&#x27;ve learned an enormous amount about how to build better language models. If you’ve used LLMs at all, you’re very well aware of it: while they’re rare in the encoder-world,</p>
+<p>Pareto improvements</p>
+<p>are constant in decoder-land, where models constantly become better at everything. And as we’ve all learned by now: model improvements are only partially magic, and mostly engineering.</p>
+<p>The goal of the (hopefully aptly named) ModernBERT project was thus fairly simple: bring this modern engineering to encoder models. We did so in three core ways:</p>
+<p>a</p>
+<p>modernized transformer architecture</p>
+<p>particular attention to efficiency</p>
+<p>modern data scales &amp; sources</p>
+<p>Meet the New Transformer, Same as the Old Transformer</p>
+<p>The Transformer architecture has become dominant, and is used by the vast majority of models nowadays. However, it’s important to remember that there isn’t one but many</p>
+<p>Transformers</p>
+<p>. The main thing they share in common is their deep belief that attention is indeed all you need, and as such, build various improvements centered around the attention mechanism.</p>
+<p>ModernBERT takes huge inspiration from the Transformer++ (as coined by</p>
+<p>Mamba</p>
+<p>), first used by the</p>
+<p>Llama2 family of models</p>
+<p>. Namely, we replace older BERT-like building blocks with their improved equivalent, namely, we:</p>
+<p>Replace the old positional encoding with</p>
+<p>&quot;rotary positional embeddings&quot;</p>
+<p>(RoPE): this makes the model much better at understanding where words are in relation to each other, and allows us to scale to longer sequence lengths.</p>
+<p>Switch out the old MLP layers for GeGLU layers, improving on the original BERT’s GeLU activation function.</p>
+<p>Streamline the architecture by removing unnecessary bias terms, letting us spend our parameter budget more effectively</p>
+<p>Add an extra normalization layer after embeddings, which helps stabilize training</p>
+<p>Upgrading a Honda Civic for the Race Track</p>
+<p>We’ve covered this already: encoders are no Ferraris, and ModernBERT is no exception. However, that doesn’t mean it can’t be fast. When you get on the highway, you generally don’t go and trade in your car for a race car, but rather hope that your everyday reliable ride can comfortably hit the speed limit.</p>
+<p>In fact, for all the application cases we mentioned above, speed is essential. Encoders are very popular in uses where they either have to process tons of data, allowing even tiny speed increments to add up very quickly, or where latency is very important, as is the case on RAG. In a lot of situations, encoders are even run on CPU, where efficiency is even more important if we want results in a reasonable amount of time.</p>
+<p>As with most things in research, we build while standing on the shoulders of giants, and heavily leverage Flash Attention 2’s speed improvements. Our efficiency improvements rely on three key components:</p>
+<p>Alternating Attention</p>
+<p>, to improve processing efficiency,</p>
+<p>Unpadding and Sequence Packing</p>
+<p>, to reduce computational waste, and</p>
+<p>Hardware-Aware Model Design</p>
+<p>, to maximise hardware utilization.</p>
+<p>Global and Local Attention</p>
+<p>One of ModernBERT’s most impactful features is</p>
+<p>Alternating</p>
+<p>Attention</p>
+<p>, rather than full global attention. In technical terms, this means that our attention mechanism only attends to the full input every 3 layers (</p>
+<p>global attention</p>
+<p>), while all other layers use a sliding window where every token only attends to the 128 tokens nearest to itself (</p>
+<p>local attention)</p>
+<p>.</p>
+<p>As attention’s computational complexity balloons up with every additional token, this means ModernBERT can process long input sequences considerably faster than any other model.</p>
+<p>In practice, it looks like this:</p>
+<p>Conceptually, the reason this works is pretty simple: Picture yourself reading a book. For every sentence you read, do you need to be fully aware of the entire plot to understand most of it (</p>
+<p>full global attention</p>
+<p>)? Or is awareness of the current chapter enough (</p>
+<p>local attention</p>
+<p>), as long as you occasionally think back on its significance to the main plot (</p>
+<p>global attention</p>
+<p>)? In the vast majority of cases, it’s the latter.</p>
+<p>Unpadding and Sequence Packing</p>
+<p>Another core mechanism contributing to ModernBERT’s efficiency is its use for Unpadding and Sequence packing.</p>
+<p>In order to be able to process multiple sequences within the same batch, encoder models require them to be the</p>
+<p>same length</p>
+<p>, so they can perform parallel computation. Traditionally, we’ve relied on</p>
+<p>padding</p>
+<p>to achieve this: figure out which sentence is the longest, and add meaningless tokens (</p>
+<p>padding tokens</p>
+<p>) to fill up every other sequence.</p>
+<p>While padding solves the problem, it doesn’t do so elegantly: a lot of compute ends up being spent and wasted on padding tokens, which do not contribute any semantic information.</p>
+<p>Comparing padding with sequence packing. Sequence packing (‘unpadding’) avoids wasting compute on padding tokens and has more consistent non-padding token counts per batch. Samples are still processed individually through careful masking.</p>
+<p>Unpadding</p>
+<p>solves this issue: rather than keeping these padding tokens, we remove them all, and concatenate them into mini-batches with a batch size of one, avoiding all unnecessary computations. If you’re using Flash Attention, our implementation of unpadding is even faster than previous methods, which heavily relied on unpadding and repadding sequences as they went through the model: we go one step further by introducing our own implementation of unpadding, relying heavily on recent developments in Flash Attention’s RoPE support. This allows ModernBERT to only have to unpad once, and optionally repad sequences after processing, resulting in a 10-20% speedup over previous methods.</p>
+<p>To speed up pre-training even further, unpadding is in good company within our model, as we use it in conjunction with</p>
+<p>sequence packing.</p>
+<p>Sequence packing here is a logical next step: as we’re concatenating inputs into a single sequence, and GPUs are very good at parallelisation, we want to maximise the computational efficiency we can squeeze out of a single forward model pass. To do so, we use a greedy algorithm to group individual sequences into concatenated ones that are as close to the model’s maximum input length as possible.</p>
+<p>Paying Attention to Hardware</p>
+<p>Finally, the third facet of ModernBERT’s efficiency is hardware design.</p>
+<p>We attempted to balance two insights that have been highlighted by previous research:</p>
+<p>Deep &amp; Narrow vs Wide &amp; Shallow</p>
+<p>:</p>
+<p>Research shows</p>
+<p>that deeper models with narrower layers, often perform better than shallow models with fewer, wider layers. However, this is a double-edged sword: the deeper the model, the less parallelizable it becomes, and thus, the slower it runs at identical parameter counts.</p>
+<p>Hardware Efficiency</p>
+<p>: Model dimensions need to align well with GPU hardware for maximum performance, and different target GPUs result in different constraints.</p>
+<p>Sadly, there is no magic recipe to make a model run similarly well on a wide range of GPUs, but there is an excellent cookbook:</p>
+<p>The Case for Co-Designing Model Architectures with Hardware</p>
+<p>, in which the ways to optimize a model architecture for a given GPU are carefully laid out. We came up with a heuristic to extend their method to a basket of GPUs, while respecting a given set of constraints. Logically, the first step is to define said constraints, in our case:</p>
+<p>Defining our target GPUs as common inference ones (RTX 3090/4090, A10, T4, L4)</p>
+<p>Roughly defining our target model sizes at 130-to-150 million parameters for ModernBERT-Base, and 350-to-420 for ModernBERT-Large.</p>
+<p>The final embedding sizes must match the original BERT’s dimensions, 768 for base and 1024 for large, to maximize backwards compatibility</p>
+<p>Set performance constraints which are common across the basket of GPUs</p>
+<p>Afterwards, we experimented with multiple model designs via a constrained grid search, varying both layer counts and layer width. Once we’d identified shapes that appeared to be the most efficient ones, we confirmed that our heuristics matched real-world GPU performance, and settled on the final model designs.</p>
+<p>Training</p>
+<p>def data(): return [‘text’, ‘bad_text’, ‘math’, ‘code’]</p>
+<p>Picture this exact scene, but replace Developers with Data</p>
+<p>Another big aspect in which encoders have been trailing behind is training data. This is often understood to mean solely training data</p>
+<p>scale</p>
+<p>, but this is not actually the case: previous encoders, such as DeBERTaV3, were trained for long enough that they might have even breached the trillion tokens scale!</p>
+<p>The issue, rather, has been training data</p>
+<p>diversity</p>
+<p>: many of the older models train on limited corpora, generally consisting of Wikipedia and Wikibooks. These data mixtures are very noticeably</p>
+<p>single text modality</p>
+<p>: they contain nothing but high-quality natural text.</p>
+<p>In contrast, ModernBERT is trained on data from a variety of English sources, including web documents, code, and scientific articles. It is trained on</p>
+<p>2 trillion tokens</p>
+<p>, of which most are unique, rather than the standard 20-to-40 repetitions common in previous encoders.</p>
+<p>The impact of this is immediately noticeable: out of all the existing open source encoders, ModernBERT is in a class of its own on programming-related tasks. We’re particularly interested in what downstream uses this will lead to, in terms of improving programming assistants.</p>
+<p>Process</p>
+<p>We stick to the original BERT’s training recipe, with some slight upgrades inspired by subsequent work: we remove the Next-Sentence Prediction objective, since then shown to add overhead for no clear gains, and increase the masking rate from 15% to 30%.</p>
+<p>Both models are trained with a</p>
+<p>three-phase process</p>
+<p>. First, we train on 1.7T tokens at a sequence length of 1024. We then adopt a long-context adaptation phase, training on 250B tokens at a sequence length of 8192, while keeping the total tokens seen per batch more or less consistent by lowering the batch size. Finally, we perform annealing on 50 billion tokens sampled differently, following the long-context extension ideal mix highlighted by</p>
+<p>ProLong</p>
+<p>.</p>
+<p>Training in three phases is our way of ensuring our model is good across the board, which is reflected in its results: it is competitive on long-context tasks, at no cost to its ability to process short context…</p>
+<p>… But it has another benefit: for the first two-phases, we train using a constant learning rate once the warmup phase is complete, and only perform learning rate decay on the final 50 billion tokens, following the Trapezoidal (or Warmup-Stable-Decay) learning rate. And what’s more: we will release every single immediate intermediate checkpoints from these stable phases, inspired by</p>
+<p>Pythia</p>
+<p>. Our main reason for doing so was supporting future research and applications:</p>
+<p>anyone is free to restart training from any of our pre-decay checkpoints, and perform annealing on domain-appropriate data for their intended use</p>
+<p>!</p>
+<p>The tricks, it’s all about the tricks!</p>
+<p>If you’ve made it this far into this announcement, you’re probably used to this: of course, we use tricks to make things quicker here too. To be precise, we have two main tricks.</p>
+<p>Let’s start with the first one, which is pretty common: since the initial training steps are updating random weights, we adopt</p>
+<p>batch-size warmup:</p>
+<p>we start with a smaller batch size so the same number of tokens update the model weights more often, then gradually increase the batch size to the final training size. This significantly speeds up the initial phase of model training, where the model learns its most basic understanding of language.</p>
+<p>The second trick is far more uncommon:</p>
+<p>weight initialization via tiling for the larger model size</p>
+<p>, inspired by Microsoft’s</p>
+<p>Phi</p>
+<p>family of models. This one’s based on the following realization: Why initialize the ModernBERT-large’s initial weights with random numbers when we have a perfectly good (if we dare say so ourselves) set of ModernBERT-base weights just sitting there?</p>
+<p>And indeed, it turns out that tiling ModernBERT-base’s weights across ModernBERT-large works better than initializing from random weights. It also has the added benefit of stacking nicely with batch size warmup for even faster initial training.</p>
+<p>Conclusion</p>
+<p>In this blog post we introduced the ModernBERT models, a new state-of-the-art family of small and efficient encoder-only models, finally giving BERT a much needed do-over.</p>
+<p>ModernBERT demonstrates that encoder-only models can be improved by modern methods. They continue to offer very strong performance on some tasks, providing an extremely attractive size/performance ratio.</p>
+<p>More than anything, we’re really looking forward to seeing what creative ways to use these models the community will come up with! To encourage this, we’re opening a call for demos until January 10th, 2025: the 5 best ones will get added to this post in a showcase section and win a $100 (or local currency equivalent) Amazon gift card, as well as a 6-month HuggingFace Pro subscription! If you need a hint to get started, here’s a demo we thought about: code similarity HF space! And remember, this is an encoder model, so all the coolest downstream applications will likely require some sort of fine-tuning (on real or perhaps decoder-model synthetic data?). Thankfully, there&#x27;s lots of cool frameworks out there to support fine-tuning encoders:</p>
+<p>🤗Transformers</p>
+<p>itself for various tasks, including classification,</p>
+<p>GliNER</p>
+<p>for zero-shot Named Entity Recognition, or</p>
+<p>Sentence-Transformers</p>
+<p>for retrieval and similarity tasks!</p>
+<p>Links</p>
+<p>🤗ModernBERT-Base</p>
+<p>🤗ModernBERT-Large</p>
+<p>📝</p>
+<p>arXiv</p>
+<p>🤗ModernBERT documentation page</p>
+<p>Fine-tuning ModernBERT with Sentence Transformers</p>
+<p>ModernBERT pairs well with</p>
+<p>Sentence Transformers</p>
+<p>for retrieval and similarity tasks. The following blogposts walk through finetuning ModernBERT (or any encoder) into embedding, reranker, or sparse models:</p>
+<p>Training and Finetuning Embedding Models with Sentence Transformers</p>
+<p>: finetune ModernBERT as a dense embedding model.</p>
+<p>Training and Finetuning Reranker Models with Sentence Transformers</p>
+<p>: finetune ModernBERT as a Cross Encoder (reranker); the post shows a ModernBERT-base reranker that beats much larger baselines.</p>
+<p>Training and Finetuning Sparse Embedding Models with Sentence Transformers</p>
+<p>: finetune ModernBERT as a SPLADE sparse encoder.</p>
+<p>LightOn sponsored the compute for this project on Orange Business Cloud Avenue.</p>
+<p>Models mentioned in this article</p>
+<p>10</p>
+<p>Alibaba-NLP/gte-en-mlm-base</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-11-21T09:22:48</p>
+<p>Nov 21</p>
+<p>•</p>
+<p>298</p>
+<p>•</p>
+<p>10</p>
+<p>FacebookAI/roberta-base</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-02-19T12:39:28</p>
+<p>Feb 19, 2024</p>
+<p>•</p>
+<p>9.46M</p>
+<p>•</p>
+<p>638</p>
+<p>HuggingFaceFW/fineweb-edu-classifier</p>
+<p>Text Classification</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-11-17T15:00:11</p>
+<p>Nov 17, 2024</p>
+<p>•</p>
+<p>13.4k</p>
+<p>•</p>
+<p>231</p>
+<p>colbert-ir/colbertv2.0</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-04-05T20:18:44</p>
+<p>Apr 5, 2024</p>
+<p>•</p>
+<p>2.71M</p>
+<p>•</p>
+<p>361</p>
+<p>meta-llama/Llama-3.1-405B</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>406B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-09-25T17:01:49</p>
+<p>Sep 25, 2024</p>
+<p>•</p>
+<p>34.2k</p>
+<p>•</p>
+<p>1k</p>
+<p>meta-llama/Meta-Llama-3-70B-Instruct</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>71B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2025-06-18T23:49:26</p>
+<p>Jun 18, 2025</p>
+<p>•</p>
+<p>22.8k</p>
+<p>•</p>
+<p>1.54k</p>
+<p>microsoft/deberta-v3-base</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>Updated</p>
+<p>2022-09-22T12:34:19</p>
+<p>Sep 22, 2022</p>
+<p>•</p>
+<p>1.47M</p>
+<p>•</p>
+<p>468</p>
+<p>nomic-ai/nomic-bert-2048</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2025-04-29T14:25:30</p>
+<p>Apr 29, 2025</p>
+<p>•</p>
+<p>5.41k</p>
+<p>•</p>
+<p>55</p>
+<p>openai-community/openai-gpt</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-02-19T12:39:20</p>
+<p>Feb 19, 2024</p>
+<p>•</p>
+<p>38.7k</p>
+<p>•</p>
+<p>337</p>
+<p>sentence-transformers/all-MiniLM-L6-v2</p>
+<p>Sentence Similarity</p>
+<p>•</p>
+<p>22.7M</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-06-01T06:29:13</p>
+<p>Jun 1</p>
+<p>•</p>
+<p>129M</p>
+<p>•</p>
+<p>6.03k</p>
+<p>Spaces mentioned in this article</p>
+<p>1</p>
+<p>Running</p>
+<p>Featured</p>
+<p>1.51k</p>
+<p>FineWeb: decanting the web for the finest text data at scale</p>
+<p>🍷</p>
+<p>1.51k</p>
+<p>Explore FineWeb dataset details and download links</p>
+<p>Papers mentioned in this article</p>
+<p>1</p>
+<p>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</p>
+<p>Paper</p>
+<p>•</p>
+<p>1810.04805</p>
+<p>•</p>
+<p>Published</p>
+<p>2018-10-11T00:50:01</p>
+<p>Oct 11, 2018</p>
+<p>•</p>
+<p>33</p>
+<p>Collections mentioned in this article</p>
+<p>1</p>
+<p>ModernBERT</p>
+<p>Collection</p>
+<p>Bringing BERT into modernity via both architecture changes and scaling</p>
+<p>•</p>
+<p>3 items</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-12-19T16:11:56</p>
+<p>Dec 19, 2024</p>
+<p>•</p>
+<p>169</p>
+<p>More Articles from our Blog</p>
+<p>llm</p>
+<p>nlp</p>
+<p>community</p>
+<p>mmBERT: ModernBERT goes Multilingual</p>
+<p>+2</p>
+<p>157</p>
+<p>September 9, 2025</p>
+<p>llm</p>
+<p>nlp</p>
+<p>community</p>
+<p>Ettin Suite: SoTA Paired Encoders and Decoders</p>
+<p>+2</p>
+<p>85</p>
+<p>July 16, 2025</p>
+<p>Community</p>
+<p>cbonnett</p>
+<p>2025-01-20T13:50:28</p>
+<p>Jan 20, 2025</p>
+<p>Comment actions</p>
+<p>Loved it, thanks for having done the work, explained it and provided the new BERT model.</p>
+<p>I was wondering how much you would gain over ModernBERT-Base by distilling ModernBERT-Large back into a ModernBERT-Base sized model. Any ideas if that is worth doing ?</p>
+<p>See translation</p>
+<p>Reply</p>
+<p>JohnGenetica</p>
+<p>2025-01-24T01:23:12</p>
+<p>Jan 24, 2025</p>
+<p>Comment actions</p>
+<p>That would be a heck of a distilling!</p>
+<p>@</p>
+<p>cbonnett</p>
+<p>See translation</p>
+<p>Reply</p>
+<p>erickrf</p>
+<p>2025-02-04T17:09:42</p>
+<p>Feb 4, 2025</p>
+<p>Comment actions</p>
+<p>This looks amazing, the optimizations are very welcome to anyone using fine-tuned encoders.</p>
+<p>However, it&#x27;s disappointing to see it&#x27;s been only trained with English text with no mention to multilingual benchmarks or a multilingual version in the plans.</p>
+<p>See translation</p>
+<p>1 reply</p>
+<p>·</p>
+<p>sunwukonga</p>
+<p>2025-02-20T05:41:02</p>
+<p>Feb 20, 2025</p>
+<p>Comment actions</p>
+<p>@</p>
+<p>erickrf</p>
+<p>That probably would have defied their initial intent of creating the most efficient BERT. A multilingual version has been trained from the base</p>
+<p>https://huggingface.co/answerdotai/ModernBERT-base/discussions/60</p>
+<p>, but it may not target your intended language.</p>
+<p>See translation</p>
+<p>dcarpintero</p>
+<p>2025-03-25T23:39:29</p>
+<p>Mar 25, 2025</p>
+<p>•</p>
+<p>edited Mar 25, 2025</p>
+<p>Comment actions</p>
+<p>Well done! Just sharing</p>
+<p>PangolinGuard</p>
+<p>, a fine-tuned model from</p>
+<p>ModernBERT-large</p>
+<p>aimed at implementing AI guardrails. Despite its small size, the model closely approximates the performance of Claude 3.7 and Gemini Flash 2.0 on a mixed benchmark (based on BIPIA, NotInject, Wildguard-Benign and PINT). I believe this could provide a lightweight, inexpensive approach for (i) adding custom, self-hosted safety checks, (ii) steering conversations to compliant topics, and (iii) mitigating risks when connecting AI pipelines to external services.</p>
+<p>If someone wants to explore the use of ModernBERT for AI safety, feel free to get in touch:</p>
+<p>📝 article</p>
+<p>|</p>
+<p>🤗 hf-space</p>
+<p>|</p>
+<p>repo</p>
+<p>See translation</p>
+<p>🔥</p>
+<p>2</p>
+<p>2</p>
+<p>+</p>
+<p>Reply</p>
+<p>davanstrien</p>
+<p>2025-04-25T13:25:12</p>
+<p>Apr 25, 2025</p>
+<p>Comment actions</p>
+<p>I was very happy to see that vLLM added support for Modernbert recently! Wrote a short blog guide on using that</p>
+<p>here</p>
+<p>.</p>
+<p>Hope that more inference engines adding support for ModernBERT leads to even more nice fine tuned models being shared!</p>
+<p>See translation</p>
+<p>Reply</p>
+<p>JakeColor</p>
+<p>2025-05-12T13:20:06</p>
+<p>May 12, 2025</p>
+<p>Comment actions</p>
+<p>Excellent blog post.</p>
+<p>See translation</p>
+<p>Reply</p>
+<p>rdittrich</p>
+<p>2025-05-26T16:49:06</p>
+<p>May 26, 2025</p>
+<p>Comment actions</p>
+<p>Has anyone tried using ModernBERT as a base for LayoutLM? That would be a pretty cool move :-)</p>
+<p>See translation</p>
+<p>Reply</p>
+<p>Moeus</p>
+<p>2025-08-27T09:16:09</p>
+<p>Aug 27, 2025</p>
+<p>Comment actions</p>
+<p>ModernBERT&#x27;s success is delightful, and its performance in downstream tasks is astonishing. However, it has only been adapted for English so far; we hope to see it adapted for Chinese soon.</p>
+<p>See translation</p>
+<p>Reply</p>
+<p>Edit</p>
+<p>Preview</p>
+<p>Upload images, audio, and videos by dragging in the text input, pasting, or</p>
+<p>clicking here</p>
+<p>.</p>
+<p>Tap or paste here to upload images</p>
+<p>Comment</p>
+<p>·</p>
+<p>Sign up</p>
+<p>or</p>
+<p>log in</p>
+<p>to comment</p>
+<p>Upvote</p>
+<p>756</p>
+<p>+744</p>
+<p>Models mentioned in this article</p>
+<p>10</p>
+<p>Alibaba-NLP/gte-en-mlm-base</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-11-21T09:22:48</p>
+<p>Nov 21</p>
+<p>•</p>
+<p>298</p>
+<p>•</p>
+<p>10</p>
+<p>FacebookAI/roberta-base</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-02-19T12:39:28</p>
+<p>Feb 19, 2024</p>
+<p>•</p>
+<p>9.46M</p>
+<p>•</p>
+<p>638</p>
+<p>HuggingFaceFW/fineweb-edu-classifier</p>
+<p>Text Classification</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-11-17T15:00:11</p>
+<p>Nov 17, 2024</p>
+<p>•</p>
+<p>13.4k</p>
+<p>•</p>
+<p>231</p>
+<p>colbert-ir/colbertv2.0</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-04-05T20:18:44</p>
+<p>Apr 5, 2024</p>
+<p>•</p>
+<p>2.71M</p>
+<p>•</p>
+<p>361</p>
+<p>meta-llama/Llama-3.1-405B</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>406B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-09-25T17:01:49</p>
+<p>Sep 25, 2024</p>
+<p>•</p>
+<p>34.2k</p>
+<p>•</p>
+<p>1k</p>
+<p>meta-llama/Meta-Llama-3-70B-Instruct</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>71B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2025-06-18T23:49:26</p>
+<p>Jun 18, 2025</p>
+<p>•</p>
+<p>22.8k</p>
+<p>•</p>
+<p>1.54k</p>
+<p>microsoft/deberta-v3-base</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>Updated</p>
+<p>2022-09-22T12:34:19</p>
+<p>Sep 22, 2022</p>
+<p>•</p>
+<p>1.47M</p>
+<p>•</p>
+<p>468</p>
+<p>nomic-ai/nomic-bert-2048</p>
+<p>Fill-Mask</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2025-04-29T14:25:30</p>
+<p>Apr 29, 2025</p>
+<p>•</p>
+<p>5.41k</p>
+<p>•</p>
+<p>55</p>
+<p>openai-community/openai-gpt</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>0.1B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-02-19T12:39:20</p>
+<p>Feb 19, 2024</p>
+<p>•</p>
+<p>38.7k</p>
+<p>•</p>
+<p>337</p>
+<p>sentence-transformers/all-MiniLM-L6-v2</p>
+<p>Sentence Similarity</p>
+<p>•</p>
+<p>22.7M</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-06-01T06:29:13</p>
+<p>Jun 1</p>
+<p>•</p>
+<p>129M</p>
+<p>•</p>
+<p>6.03k</p>
+<p>Spaces mentioned in this article</p>
+<p>1</p>
+<p>Running</p>
+<p>Featured</p>
+<p>1.51k</p>
+<p>FineWeb: decanting the web for the finest text data at scale</p>
+<p>🍷</p>
+<p>1.51k</p>
+<p>Explore FineWeb dataset details and download links</p>
+<p>Papers mentioned in this article</p>
+<p>1</p>
+<p>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</p>
+<p>Paper</p>
+<p>•</p>
+<p>1810.04805</p>
+<p>•</p>
+<p>Published</p>
+<p>2018-10-11T00:50:01</p>
+<p>Oct 11, 2018</p>
+<p>•</p>
+<p>33</p>
+<p>Collections mentioned in this article</p>
+<p>1</p>
+<p>ModernBERT</p>
+<p>Collection</p>
+<p>Bringing BERT into modernity via both architecture changes and scaling</p>
+<p>•</p>
+<p>3 items</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-12-19T16:11:56</p>
+<p>Dec 19, 2024</p>
+<p>•</p>
+<p>169</p>
+<p>System theme</p>
+<p>Company</p>
+<p>TOS</p>
+<p>Privacy</p>
+<p>About</p>
+<p>Careers</p>
+<p>Website</p>
+<p>Models</p>
+<p>Datasets</p>
+<p>Spaces</p>
+<p>Pricing</p>
+<p>Docs</p>
+</body></html>

@@ -1,0 +1,38 @@
+{
+  "month": "2021-11",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "An Explanation of In-context Learning as Implicit Bayesian Inference（arXiv 初稿提交于 2021-11-03）",
+      "url": "https://arxiv.org/abs/2111.02080",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db16d69d87d96b4922850dc9a6a76427dcd6384dc679bd0ef24a04f5d9c6071a"
+    },
+    {
+      "ref": "[^2]",
+      "title": "LAION-400M: Open Dataset of CLIP-Filtered 400 Million Image-Text Pairs（arXiv 初稿提交于 2021-11-03）",
+      "url": "https://arxiv.org/abs/2111.02114",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "56d1920d113edf1e412a2514f22e499f14df23459e5b81f8390b51b50284eada"
+    },
+    {
+      "ref": "[^3]",
+      "title": "OpenAI，OpenAI’s API now available with no waitlist",
+      "url": "https://openai.com/index/api-no-waitlist",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "223310a126c2bcf94c785879a1a87e3c4b56b387e0c2e7e853e759b080c61b65"
+    },
+    {
+      "ref": "[^4]",
+      "title": "ClipCap: CLIP Prefix for Image Captioning（arXiv 初稿提交于 2021-11-18）",
+      "url": "https://arxiv.org/abs/2111.09734",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2808123954046da2c8a66beb5453b8547685568784e50c57090ccae9d7cd56a6"
+    }
+  ]
+}

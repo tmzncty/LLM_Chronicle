@@ -52,6 +52,134 @@
       "snapshot": "arxiv-2307-13854.html",
       "archived_at": "2026-12-31",
       "file_size": 44064
+    },
+    {
+      "ref": "[^7]",
+      "title": "GPT code editing benchmarks | aider",
+      "url": "https://aider.chat/2023/07/02/benchmarks.html",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aaa58d272e172cb5c75b8bbcc6e6c6a984f96ca9b08fcf49e4af3183b3031bec"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，GPT-4 API general availability and deprecation of older models in the Completions API（原页已于 2024-04-24 更新，初发日另据同期记录）",
+      "url": "https://openai.com/index/gpt-4-api-general-availability",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "56be374c6a4435702df172d4b99ba77803cf7766391fae67d24bf99165878432"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI makes GPT-4 generally available | TechCrunch",
+      "url": "https://techcrunch.com/2023/07/06/openai-makes-gpt-4-generally-available/",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "06a1fa3dfd7729d4a79461370675bcb7cf28dab5637ed53c6a36a08872800224"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[2307.08691] FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning（初稿递交于2023-07-17）",
+      "url": "https://arxiv.org/abs/2307.08691",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c96675f5fc45772abd4ce71fe5a9cf092919d35ac4c87fc97300df6493e3acfb"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Announcing LangSmith, a unified platform for debugging, testing, evaluating, and monitoring your LLM applications",
+      "url": "https://blog.langchain.com/announcing-langsmith/",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eaecd244729a6f4a37de0824d55dda94ed33d5df289c9b48730f01b2d45242b2"
+    },
+    {
+      "ref": "[^12]",
+      "title": "OpenAI，New AI classifier for indicating AI-written text",
+      "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "369bfb1864b83880fd57fa1b385f63bdcc9defa1d7bf64638bcdd6303ba875e0"
+    },
+    {
+      "ref": "[^13]",
+      "title": "OpenAI，Custom instructions for ChatGPT",
+      "url": "https://openai.com/index/custom-instructions-for-chatgpt",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f6b37b7c9fecbd74d78b2706846501422b3f0dbed63ffdaa6b51c88720d8d942"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Chatbot Arena Conversation Dataset Release - LMSYS Org",
+      "url": "https://lmsys.org/blog/2023-07-20-dataset/",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0ce502065aea30f87f13f5dbef2ad26c575286ab34c56b938e932e9d5b266126"
+    },
+    {
+      "ref": "[^15]",
+      "title": "GitHub Copilot Chat beta now available for every organization - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-chat-beta-now-available-for-every-organization/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0a9e312314d8bb319d9883357e2aa0dd97073dde043a0f59d3052e2b202bc617"
+    },
+    {
+      "ref": "[^16]",
+      "title": "THUDM/ChatGLM2-6B 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/ChatGLM2-6B/main/README.md",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e743e4e33d2ca26f2f7f13b4c92bab84c0a75d14f6b34a46dc6c10b0f3f79fb3"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Announcing SDXL 1.0 — Stability AI",
+      "url": "https://stability.ai/news/stable-diffusion-sdxl-1-announcement",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c8b79923c61f7ea69b6aadfa3b12dbc857fb6684dfc3e1a9a1607471dd73423e"
+    },
+    {
+      "ref": "[^18]",
+      "title": "[2307.01952] SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis（初稿递交于2023-07-04）",
+      "url": "https://arxiv.org/abs/2307.01952",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "52e518304b81330f2c180e4ea62de377a6b8116a0335cd5700f8cdde0af8cdd0"
+    },
+    {
+      "ref": "[^19]",
+      "title": "[2307.15020] SuperCLUE: A Comprehensive Chinese Large Language Model Benchmark（初稿递交于2023-07-27）",
+      "url": "https://arxiv.org/abs/2307.15020",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b8c2e65727071c349105482ff64cb8bd73ba820f853b2237ee7a6006926993e7"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Announcing OverflowAI - Stack Overflow",
+      "url": "https://stackoverflow.blog/2023/07/27/announcing-overflowai/",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7819f244070f5c64c4c256a48f8c7701bc37258ac940d8b31aac59c5c21db50d"
+    },
+    {
+      "ref": "[^21]",
+      "title": "ymcui/Chinese-LLaMA-Alpaca-2 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-LLaMA-Alpaca-2/main/README.md",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "38e1c14dd28188d646465b9fbe354c093c22a2faa2f00907f8a795dca06834bc"
+    },
+    {
+      "ref": "[^22]",
+      "title": "[2307.16789] ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs（初稿递交于2023-07-31）",
+      "url": "https://arxiv.org/abs/2307.16789",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "21470209d8d8190cc49fc90cad9c5aeb2465af3999e2b8006958fa10c96da3e3"
     }
   ],
   "updated_at": "2026-12-31"

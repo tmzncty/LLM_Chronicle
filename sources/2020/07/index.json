@@ -7,6 +7,15 @@
       "title": "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data - ACL Anthology",
       "snapshot": "../../志/鹦鹉之争/acl-2020.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Big Bird: Transformers for Longer Sequences（arXiv 初稿提交于 2020-07-28）",
+      "url": "https://arxiv.org/abs/2007.14062",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2f8f497e0a71d935aab55ca17135a01c26cd7544800dad4bbc4ee64a5b2c6b0b"
     }
-  ]
+  ],
+  "updated_at": "2026-12-31"
 }

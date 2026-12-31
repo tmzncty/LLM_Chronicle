@@ -1,0 +1,677 @@
+<!doctype html><html><head><meta charset="utf-8"><title>QwenLM/Qwen-Audio 项目更新记录</title></head><body><pre style="white-space:pre-wrap">&lt;p align=&quot;left&quot;&gt;
+        &lt;a href=&quot;README_CN.md&quot;&gt;中文&lt;/a&gt; &amp;nbsp｜ &amp;nbsp English&amp;nbsp&amp;nbsp
+&lt;/p&gt;
+&lt;br&gt;&lt;br&gt;
+
+
+&lt;p align=&quot;center&quot;&gt;
+    &lt;img src=&quot;assets/audio_logo.jpg&quot; width=&quot;400&quot;/&gt;
+&lt;p&gt;
+&lt;br&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+        Qwen-Audio &lt;a href=&quot;https://www.modelscope.cn/models/qwen/QWen-Audio/summary&quot;&gt;🤖 &lt;a&gt; | &lt;a href=&quot;https://huggingface.co/Qwen/Qwen-Audio&quot;&gt;🤗&lt;/a&gt;&amp;nbsp ｜ Qwen-Audio-Chat &lt;a href=&quot;https://www.modelscope.cn/models/qwen/QWen-Audio-Chat/summary&quot;&gt;🤖 &lt;a&gt;| &lt;a href=&quot;https://huggingface.co/Qwen/Qwen-Audio-Chat&quot;&gt;🤗&lt;/a&gt;&amp;nbsp | &amp;nbsp&amp;nbsp Demo&lt;a href=&quot;https://modelscope.cn/studios/qwen/Qwen-Audio-Chat-Demo/summary&quot;&gt; 🤖&lt;/a&gt; | &lt;a href=&quot;https://huggingface.co/spaces/Qwen/Qwen-Audio&quot;&gt;🤗&lt;/a&gt;&amp;nbsp
+&lt;br&gt;
+&amp;nbsp&amp;nbsp&lt;a href=&quot;https://qwen-audio.github.io/Qwen-Audio/&quot;&gt;Homepage&lt;/a&gt;&amp;nbsp ｜ &amp;nbsp&amp;nbsp&lt;a href=&quot;http://arxiv.org/abs/2311.07919&quot;&gt;Paper&lt;/a&gt;&amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp&amp;nbsp&lt;a href=&quot;https://github.com/QwenLM/Qwen/blob/main/assets/wechat.png&quot;&gt;WeChat&lt;/a&gt;&amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp&lt;a href=&quot;https://discord.gg/CV4E9rpNSD&quot;&gt;Discord&lt;/a&gt;&amp;nbsp&amp;nbsp&lt;/a&gt;
+&lt;/p&gt;
+&lt;br&gt;&lt;br&gt;
+
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/speech-recognition-on-aishell-1)](https://paperswithcode.com/sota/speech-recognition-on-aishell-1?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/speech-recognition-on-aishell-2-test-android-1)](https://paperswithcode.com/sota/speech-recognition-on-aishell-2-test-android-1?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/speech-recognition-on-aishell-2-test-ios)](https://paperswithcode.com/sota/speech-recognition-on-aishell-2-test-ios?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/speech-recognition-on-aishell-2-test-mic-1)](https://paperswithcode.com/sota/speech-recognition-on-aishell-2-test-mic-1?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/acoustic-scene-classification-on-cochlscene)](https://paperswithcode.com/sota/acoustic-scene-classification-on-cochlscene?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/acoustic-scene-classification-on-tut-acoustic)](https://paperswithcode.com/sota/acoustic-scene-classification-on-tut-acoustic?p=qwen-audio-advancing-universal-audio) &lt;br&gt;
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/audio-classification-on-vocalsound)](https://paperswithcode.com/sota/audio-classification-on-vocalsound?p=qwen-audio-advancing-universal-audio) &lt;br&gt;
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/audio-captioning-on-clotho)](https://paperswithcode.com/sota/audio-captioning-on-clotho?p=qwen-audio-advancing-universal-audio) &lt;br&gt;
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/speech-recognition-on-librispeech-test-clean)](https://paperswithcode.com/sota/speech-recognition-on-librispeech-test-clean?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/emotion-recognition-in-conversation-on-meld)](https://paperswithcode.com/sota/emotion-recognition-in-conversation-on-meld?p=qwen-audio-advancing-universal-audio)
+[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/qwen-audio-advancing-universal-audio/speech-recognition-on-librispeech-test-other)](https://paperswithcode.com/sota/speech-recognition-on-librispeech-test-other?p=qwen-audio-advancing-universal-audio)
+
+**Qwen-Audio** (Qwen Large Audio Language Model) is the multimodal version of the large model series, Qwen (abbr. Tongyi Qianwen), proposed by Alibaba Cloud. Qwen-Audio accepts diverse audio (human speech, natural sound, music and song) and text as inputs, outputs text. The contribution of Qwen-Audio include:
+
+- **Fundamental audio models**: Qwen-Audio is a fundamental multi-task audio-language model that supports various tasks, languages, and audio types, serving as a universal audio understanding model. Building upon Qwen-Audio, we develop Qwen-Audio-Chat through instruction fine-tuning, enabling multi-turn dialogues and supporting diverse audio-oriented scenarios.
+- **Multi-task learning framework for all types of audios**: To scale up audio-language pre-training, we address the challenge of variation in textual labels associated with different datasets by proposing a multi-task training framework, enabling knowledge sharing and avoiding one-to-many interference. Our model incorporates more than 30 tasks and extensive experiments show the model achieves strong performance.
+- **Strong Performance**: Experimental results show that Qwen-Audio achieves impressive performance across diverse benchmark tasks without requiring any task-specific fine-tuning, surpassing its counterparts. Specifically, Qwen-Audio achieves state-of-the-art results on the test set of Aishell1, cochlscene, ClothoAQA, and VocalSound.
+- **Flexible multi-run chat from audio and text input**: Qwen-Audio supports multiple-audio analysis, sound understanding and reasoning, music appreciation, and tool usage.
+
+&lt;br&gt;
+&lt;p align=&quot;center&quot;&gt;
+    &lt;img src=&quot;assets/framework.png&quot; width=&quot;800&quot;/&gt;
+&lt;p&gt;
+&lt;br&gt;
+
+
+We release two models of the Qwen-Audio series soon:
+
+- Qwen-Audio: The pre-trained multi-task audio understanding model uses Qwen-7B as the initialization of the LLM, and [Whisper-large-v2](https://github.com/openai/whisper) as the initialization of the audio encoder.
+- Qwen-Audio-Chat: A multimodal LLM-based AI assistant, which is trained with alignment techniques. Qwen-Audio-Chat supports more flexible interaction, such as multiple audio inputs, multi-round question answering, and creative capabilities.
+&lt;br&gt;
+
+## News and Updates
+* 2023.11.30 🔥 We have released the checkpoints of both **Qwen-Audio** and **Qwen-Audio-Chat** on ModelScope and Hugging Face.
+* 2023.11.15 🎉 We released a [paper](http://arxiv.org/abs/2311.07919) for details about Qwen-Audio and Qwen-Audio-Chat model, including training details and model performance.
+
+&lt;br&gt;
+
+## Evaluation
+We evaluated the Qwen-Audio&#x27;s abilities on 12 standard benchmarks as follows:
+&lt;p align=&quot;center&quot;&gt;
+    &lt;img src=&quot;assets/evaluation.png&quot; width=&quot;800&quot;/&gt;
+&lt;p&gt;
+
+
+The below is the overal performance：
+&lt;p align=&quot;center&quot;&gt;
+    &lt;img src=&quot;assets/radar_new.png&quot; width=&quot;800&quot;/&gt;
+&lt;p&gt;
+
+
+The details of evaluation are as follows:
+### Automatic Speech Recognition
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;4&quot;&gt;Results (WER)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;th&gt;dev-clean&lt;/th&gt;
+    &lt;th&gt;dev-othoer&lt;/th&gt;
+    &lt;th&gt;test-clean&lt;/th&gt;
+    &lt;th&gt;test-other&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;5&quot;&gt;Librispeech&lt;/td&gt;
+    &lt;td&gt;SpeechT5&lt;/td&gt;
+    &lt;td&gt;2.1&lt;/td&gt;
+    &lt;td&gt;5.5&lt;/td&gt;
+    &lt;td&gt;2.4&lt;/td&gt;
+    &lt;td&gt;5.8&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;SpeechNet&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;30.7&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;SLM-FT&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;2.6&lt;/td&gt;
+    &lt;td&gt;5.0&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;SALMONN&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;2.1&lt;/td&gt;
+    &lt;td&gt;4.9&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;1.8&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;4.0&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;2.0&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;4.2&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;2&quot;&gt;Results (WER)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;th&gt;dev&lt;/th&gt;
+    &lt;th&gt;test&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;4&quot;&gt;Aishell1&lt;/td&gt;
+    &lt;td&gt;MMSpeech-base&lt;/td&gt;
+    &lt;td&gt;2.0&lt;/td&gt;
+    &lt;td&gt;2.1&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;MMSpeech-large&lt;/td&gt;
+    &lt;td&gt;1.6&lt;/td&gt;
+    &lt;td&gt;1.9&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Paraformer-large&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;2.0&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;1.2 (SOTA)&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;1.3 (SOTA)&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;3&quot;&gt;Results (WER)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;th&gt;Mic&lt;/th&gt;
+    &lt;th&gt;iOS&lt;/th&gt;
+    &lt;th&gt;Android&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;3&quot;&gt;Aishell2&lt;/td&gt;
+    &lt;td&gt;MMSpeech-base&lt;/td&gt;
+    &lt;td&gt;4.5&lt;/td&gt;
+    &lt;td&gt;3.9&lt;/td&gt;
+    &lt;td&gt;4.0&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Paraformer-large&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;2.9&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;3.3&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;3.1&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;3.3&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+### Soeech-to-text Translation
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;7&quot;&gt;Results （BLUE)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;th&gt;en-de&lt;/th&gt;
+    &lt;th&gt;de-en&lt;/th&gt;
+    &lt;th&gt;en-zh&lt;/th&gt;
+    &lt;th&gt;zh-en&lt;/th&gt;
+    &lt;th&gt;es-en&lt;/th&gt;
+    &lt;th&gt;fr-en&lt;/th&gt;
+    &lt;th&gt;it-en&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;4&quot;&gt;CoVoST2&lt;/td&gt;
+    &lt;td&gt;SALMMON&lt;/td&gt;
+    &lt;td&gt;18.6&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;33.1&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;SpeechLLaMA&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;27.1&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;12.3&lt;/td&gt;
+    &lt;td&gt;27.9&lt;/td&gt;
+    &lt;td&gt;25.2&lt;/td&gt;
+    &lt;td&gt;25.9&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;BLSP&lt;/td&gt;
+    &lt;td&gt;14.1&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;25.1&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;33.9&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;41.5&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;15.7&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;39.7&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;38.5&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;36.0&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+### Automatic Audio Caption
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;3&quot;&gt;Results&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;th&gt;CIDER&lt;/th&gt;
+    &lt;th&gt;SPICE&lt;/th&gt;
+    &lt;th&gt;SPIDEr&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;2&quot;&gt;Clotho&lt;/td&gt;
+    &lt;td&gt;Pengi&lt;/td&gt;
+    &lt;td&gt;0.416&lt;/td&gt;
+    &lt;td&gt;0.126&lt;/td&gt;
+    &lt;td&gt;0.271&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.441&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.136&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.288&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+### Speech Recognition with Word-level Timestamp
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;1&quot;&gt;AAC (ms)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;3&quot;&gt;Industrial Data&lt;/td&gt;
+    &lt;td&gt;Force-aligner&lt;/td&gt;
+    &lt;td&gt;60.3&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Paraformer-large-TP&lt;/td&gt;
+    &lt;td&gt;65.3&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;51.5 (SOTA)&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+### Automatic Scene Classification
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;1&quot;&gt;ACC&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;2&quot;&gt;Cochlscene&lt;/td&gt;
+    &lt;td&gt;Cochlscene&lt;/td&gt;
+    &lt;td&gt;0.669&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.795 (SOTA)&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;2&quot;&gt;TUT2017&lt;/td&gt;
+    &lt;td&gt;Pengi&lt;/td&gt;
+    &lt;td&gt;0.353&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.649&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+### Speech Emotion Recognition
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;1&quot;&gt;ACC&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;2&quot;&gt;Meld&lt;/td&gt;
+    &lt;td&gt;WavLM-large&lt;/td&gt;
+    &lt;td&gt;0.542&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.557&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+### Audio Question &amp; Answer
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;2&quot;&gt;Results&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;th&gt;ACC&lt;/th&gt;
+    &lt;th&gt;ACC (binary)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;3&quot;&gt;ClothoAQA&lt;/td&gt;
+    &lt;td&gt;ClothoAQA&lt;/td&gt;
+    &lt;td&gt;0.542&lt;/td&gt;
+    &lt;td&gt;0.627&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Pengi&lt;/td&gt;
+    &lt;td&gt;-&lt;/td&gt;
+    &lt;td&gt;0.645&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.579&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.749&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+### Vocal Sound Classification
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;1&quot;&gt;ACC&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;3&quot;&gt;VocalSound&lt;/td&gt;
+    &lt;td&gt;CLAP&lt;/td&gt;
+    &lt;td&gt;0.4945&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Pengi&lt;/td&gt;
+    &lt;td&gt;0.6035&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.9289 (SOTA)&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+### Music Note Analysis
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Dataset&lt;/th&gt;
+    &lt;th rowspan=&quot;1&quot;&gt;Model&lt;/th&gt;
+    &lt;th colspan=&quot;1&quot;&gt;NS. Qualities (MAP)&lt;/th&gt;
+&lt;th colspan=&quot;1&quot;&gt;NS. Instrument (ACC)&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody align=&quot;center&quot;&gt;
+&lt;tr&gt;
+    &lt;td rowspan=&quot;2&quot;&gt;NSynth&lt;/td&gt;
+    &lt;td&gt;Pengi&lt;/td&gt;
+    &lt;td&gt;0.3860&lt;/td&gt;
+    &lt;td&gt;0.5007&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;tr&gt;
+    &lt;td&gt;Qwen-Audio&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.4742&lt;/strong&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;strong&gt;0.7882&lt;/strong&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+We have provided **all** evaluation scripts to reproduce our results. Please refer to [eval_audio/EVALUATION.md](eval_audio/EVALUATION.md) for details.
+
+### Evaluation of Chat
+To evaluate the chat abilities of Qwen-Audio-Chat, we provide [TUTORIAL](TUTORIAL.md) and demo for users. 
+
+## Requirements
+
+* python 3.8 and above
+* pytorch 1.12 and above, 2.0 and above are recommended
+* CUDA 11.4 and above are recommended (this is for GPU users)
+* FFmpeg
+&lt;br&gt;
+
+## Quickstart
+
+Below, we provide simple examples to show how to use Qwen-Audio and Qwen-Audio-Chat with 🤖 ModelScope and 🤗 Transformers.
+
+Before running the code, make sure you have setup the environment and installed the required packages. Make sure you meet the above requirements, and then install the dependent libraries.
+
+```bash
+pip install -r requirements.txt
+```
+
+Now you can start with ModelScope or Transformers. For more usage, please refer to the [tutorial](TUTORIAL.md). Qwen-Audio models currently perform best with audio clips under 30 seconds.
+
+#### 🤗 Transformers
+
+To use Qwen-Audio-Chat for the inference, all you need to do is to input a few lines of codes as demonstrated below. However, **please make sure that you are using the latest code.**
+
+```python
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers.generation import GenerationConfig
+import torch
+torch.manual_seed(1234)
+
+# Note: The default behavior now has injection attack prevention off.
+tokenizer = AutoTokenizer.from_pretrained(&quot;Qwen/Qwen-Audio-Chat&quot;, trust_remote_code=True)
+
+# use bf16
+# model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio-Chat&quot;, device_map=&quot;auto&quot;, trust_remote_code=True, bf16=True).eval()
+# use fp16
+# model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio-Chat&quot;, device_map=&quot;auto&quot;, trust_remote_code=True, fp16=True).eval()
+# use cpu only
+# model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio-Chat&quot;, device_map=&quot;cpu&quot;, trust_remote_code=True).eval()
+# use cuda device
+model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio-Chat&quot;, device_map=&quot;cuda&quot;, trust_remote_code=True).eval()
+
+# Specify hyperparameters for generation (No need to do this if you are using transformers&gt;4.32.0)
+# model.generation_config = GenerationConfig.from_pretrained(&quot;Qwen/Qwen-Audio-Chat&quot;, trust_remote_code=True)
+
+# 1st dialogue turn
+query = tokenizer.from_list_format([
+    {&#x27;audio&#x27;: &#x27;assets/audio/1272-128104-0000.flac&#x27;}, # Either a local path or an url
+    {&#x27;text&#x27;: &#x27;what does the person say?&#x27;},
+])
+response, history = model.chat(tokenizer, query=query, history=None)
+print(response)
+# The person says: &quot;mister quilter is the apostle of the middle classes and we are glad to welcome his gospel&quot;.
+
+# 2nd dialogue turn
+response, history = model.chat(tokenizer, &#x27;Find the start time and end time of the word &quot;middle classes&quot;&#x27;, history=history)
+print(response)
+# The word &quot;middle classes&quot; starts at &lt;|2.33|&gt; seconds and ends at &lt;|3.26|&gt; seconds.
+```
+
+Running Qwen-Audio pretrained base model is also simple.
+
+```python
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers.generation import GenerationConfig
+import torch
+torch.manual_seed(1234)
+
+tokenizer = AutoTokenizer.from_pretrained(&quot;Qwen/Qwen-Audio&quot;, trust_remote_code=True)
+
+# use bf16
+# model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio&quot;, device_map=&quot;auto&quot;, trust_remote_code=True, bf16=True).eval()
+# use fp16
+# model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio&quot;, device_map=&quot;auto&quot;, trust_remote_code=True, fp16=True).eval()
+# use cpu only
+# model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio&quot;, device_map=&quot;cpu&quot;, trust_remote_code=True).eval()
+# use cuda device
+model = AutoModelForCausalLM.from_pretrained(&quot;Qwen/Qwen-Audio&quot;, device_map=&quot;cuda&quot;, trust_remote_code=True).eval()
+
+# Specify hyperparameters for generation (No need to do this if you are using transformers&gt;4.32.0)
+# model.generation_config = GenerationConfig.from_pretrained(&quot;Qwen/Qwen-Audio&quot;, trust_remote_code=True)
+audio_url = &quot;assets/audio/1272-128104-0000.flac&quot;
+sp_prompt = &quot;&lt;|startoftranscription|&gt;&lt;|en|&gt;&lt;|transcribe|&gt;&lt;|en|&gt;&lt;|notimestamps|&gt;&lt;|wo_itn|&gt;&quot;
+query = f&quot;&lt;audio&gt;{audio_url}&lt;/audio&gt;{sp_prompt}&quot;
+audio_info = tokenizer.process_audio(query)
+inputs = tokenizer(query, return_tensors=&#x27;pt&#x27;, audio_info=audio_info)
+inputs = inputs.to(model.device)
+pred = model.generate(**inputs, audio_info=audio_info)
+response = tokenizer.decode(pred.cpu()[0], skip_special_tokens=False,audio_info=audio_info)
+print(response)
+# &lt;audio&gt;assets/audio/1272-128104-0000.flac&lt;/audio&gt;&lt;|startoftranscription|&gt;&lt;|en|&gt;&lt;|transcribe|&gt;&lt;|en|&gt;&lt;|notimestamps|&gt;&lt;|wo_itn|&gt;mister quilting is the apostle of the middle classes and we are glad to welcome his gospel&lt;|endoftext|&gt;
+```
+
+
+In the event of a network issue while attempting to download model checkpoints and codes from Hugging Face, an alternative approach is to initially fetch the checkpoint from ModelScope and then load it from the local directory as outlined below:
+
+```python
+from modelscope import snapshot_download
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+# Downloading model checkpoint to a local dir model_dir
+model_id = &#x27;qwen/Qwen-Audio-Chat&#x27;
+revision = &#x27;master&#x27;
+model_dir = snapshot_download(model_id, revision=revision)
+
+# Loading local checkpoints
+# trust_remote_code is still set as True since we still load codes from local dir instead of transformers
+tokenizer = AutoTokenizer.from_pretrained(model_dir, trust_remote_code=True)
+model = AutoModelForCausalLM.from_pretrained(
+    model_dir,
+    device_map=&quot;cuda&quot;,
+    trust_remote_code=True
+).eval()
+```
+
+#### 🤖 ModelScope
+
+ModelScope is an opensource platform for Model-as-a-Service (MaaS), which provides flexible and cost-effective model service to AI developers. Similarly, you can run the models with ModelScope as shown below:
+
+```python
+from modelscope import (
+    snapshot_download, AutoModelForCausalLM, AutoTokenizer, GenerationConfig
+)
+import torch
+model_id = &#x27;qwen/Qwen-Audio-Chat&#x27;
+revision = &#x27;master&#x27;
+
+model_dir = snapshot_download(model_id, revision=revision)
+torch.manual_seed(1234)
+
+tokenizer = AutoTokenizer.from_pretrained(model_dir, trust_remote_code=True)
+if not hasattr(tokenizer, &#x27;model_dir&#x27;):
+    tokenizer.model_dir = model_dir
+# use bf16
+# model = AutoModelForCausalLM.from_pretrained(model_dir, device_map=&quot;auto&quot;, trust_remote_code=True, bf16=True).eval()
+# use fp16
+# model = AutoModelForCausalLM.from_pretrained(model_dir, device_map=&quot;auto&quot;, trust_remote_code=True, fp16=True).eval()
+# use CPU
+# model = AutoModelForCausalLM.from_pretrained(model_dir, device_map=&quot;cpu&quot;, trust_remote_code=True).eval()
+# use gpu
+model = AutoModelForCausalLM.from_pretrained(model_dir, device_map=&quot;auto&quot;, trust_remote_code=True).eval()
+
+# 1st dialogue turn
+query = tokenizer.from_list_format([
+    {&#x27;audio&#x27;: &#x27;assets/audio/1272-128104-0000.flac&#x27;}, # Either a local path or an url
+    {&#x27;text&#x27;: &#x27;what does the person say?&#x27;},
+])
+response, history = model.chat(tokenizer, query=query, history=None)
+print(response)
+# The person says: &quot;mister quilter is the apostle of the middle classes and we are glad to welcome his gospel&quot;.
+
+# 2st dialogue turn
+response, history = model.chat(tokenizer, &#x27;Find the start time and end time of the word &quot;middle classes&quot;&#x27;, history=history)
+print(response)
+# The word &quot;middle classes&quot; starts at &lt;|2.33|&gt; seconds and ends at &lt;|3.26|&gt; seconds.
+```
+
+## Demo
+
+### Web UI
+
+We provide code for users to build a web UI demo. Before you start, make sure you install the following packages:
+
+```
+pip install -r requirements_web_demo.txt
+```
+
+Then run the command below and click on the generated link:
+
+```
+python web_demo_audio.py
+```
+&lt;br&gt;
+
+## FAQ
+
+If you meet problems, please refer to [FAQ](FAQ.md) and the issues first to search a solution before you launch a new issue.
+&lt;br&gt;
+
+## We Are Hiring
+
+If you are interested in joining us as full-time or intern, please contact us at qwen_audio@list.alibaba-inc.com.
+&lt;br&gt;
+
+## License Agreement
+
+Researchers and developers are free to use the codes and model weights of both Qwen-Audio and Qwen-Audio-Chat. We also allow their commercial use. Check our license at [LICENSE](LICENSE) for more details.
+&lt;br&gt;
+
+## Citation
+
+If you find our paper and code useful in your research, please consider giving a star :star: and citation :pencil: :)
+
+```BibTeX
+@article{Qwen-Audio,
+  title={Qwen-Audio: Advancing Universal Audio Understanding via Unified Large-Scale Audio-Language Models},
+  author={Chu, Yunfei and Xu, Jin and Zhou, Xiaohuan and Yang, Qian and Zhang, Shiliang and Yan, Zhijie  and Zhou, Chang and Zhou, Jingren},
+  journal={arXiv preprint arXiv:2311.07919},
+  year={2023}
+}
+```
+&lt;br&gt;
+
+## Contact Us
+
+If you are interested to leave a message to either our research team or product team, feel free to send an email to qianwen_opensource@alibabacloud.com.
+
+</pre></body></html>

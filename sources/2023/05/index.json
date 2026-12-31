@@ -99,6 +99,182 @@
       "ref": "[^3]",
       "local_note": "原引腾讯云、品玩等媒体报道原文链接已失效",
       "status": "旧注无网址，待考"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Chatbot Arena: Benchmarking LLMs in the Wild with Elo Ratings - LMSYS Org",
+      "url": "https://lmsys.org/blog/2023-05-03-arena/",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c95aeb7c04900520134c2ba30ca890ed1b0f5be75ae73618073ee951d7f66f4"
+    },
+    {
+      "ref": "[^13]",
+      "title": "StarCoder: A State-of-the-Art LLM for Code",
+      "url": "https://huggingface.co/blog/starcoder",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ebcf8a00fa8c5db67e74a1608d96adb481dda8abff89b84547ea6333543bd1ea"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Introducing MPT-7B: A New Standard for Open-Source, Commercially Usable LLMs | Databricks Blog",
+      "url": "https://www.databricks.com/blog/mpt-7b",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c5649ed13d29aa3c71d3aa8f389ea62421594c88a74e5f3274f38138bab581bc"
+    },
+    {
+      "ref": "[^15]",
+      "title": "OpenAI，Language models can explain neurons in language models",
+      "url": "https://openai.com/index/language-models-can-explain-neurons-in-language-models",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b985fc917b3de5faec1611ea8eb5f83535042f289ffc42e7cb106b191b64124e"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Google AI: What to know about the PaLM 2 large language model",
+      "url": "https://blog.google/technology/ai/google-palm-2-ai-large-language-model/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "163d4de739e2adf57caaae8f6449431827e2a072f3fd0d66b75b1a48887f2885"
+    },
+    {
+      "ref": "[^17]",
+      "title": "How Google is improving Search with Generative AI",
+      "url": "https://blog.google/products/search/generative-ai-search/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "28d2af60f487215d6312919c80f45303678c5a80cb8d88917d7f7cf331c58b14"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Anthropic，Introducing 100K context windows",
+      "url": "https://www.anthropic.com/news/100k-context-windows",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6315e87d35ca3f69c06e526f662af50d4a57dc61ccd22a0a6b990e614620ccdb"
+    },
+    {
+      "ref": "[^19]",
+      "title": "[2305.07759] TinyStories: How Small Can Language Models Be and Still Speak Coherent English?（初稿递交于2023-05-12）",
+      "url": "https://arxiv.org/abs/2305.07759",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5a21dcd1877060140756222d1d4ed59835b3a7d9fac576407ed1726498f58f56"
+    },
+    {
+      "ref": "[^20]",
+      "title": "THUDM/ChatGLM-6B 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/ChatGLM-6B/main/README.md",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dfa56b7b049bb7f7b77a6e49187a4ed0b7fde187a656550418f54ed17d4ab11b"
+    },
+    {
+      "ref": "[^21]",
+      "title": "[2305.10601] Tree of Thoughts: Deliberate Problem Solving with Large Language Models（初稿递交于2023-05-17）",
+      "url": "https://arxiv.org/abs/2305.10601",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6a6a268500740f7f0b07950aee22afce765b8d8f3ed7a38b6dbe8ad19fe88442"
+    },
+    {
+      "ref": "[^22]",
+      "title": "How GitHub Copilot is getting better at understanding your code - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-is-getting-better-at-understanding-your-code/",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bbe0a556c2f5b8a4a03a1dd6e06ec6799e625297b5f47803e256b948270570c8"
+    },
+    {
+      "ref": "[^23]",
+      "title": "[2305.11206] LIMA: Less Is More for Alignment（初稿递交于2023-05-18）",
+      "url": "https://arxiv.org/abs/2305.11206",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5b0e8fd1e9e77f56b4074d9458eb69870a483bca28ad1e882bc12898882eaac4"
+    },
+    {
+      "ref": "[^24]",
+      "title": "[2305.13048] RWKV: Reinventing RNNs for the Transformer Era（初稿递交于2023-05-22）",
+      "url": "https://arxiv.org/abs/2305.13048",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed38d6b98ea1daabe0fd4e4f4265ed2599ebd7bd74222062015764edfd553039"
+    },
+    {
+      "ref": "[^25]",
+      "title": "How Language Model Hallucinations Can Snowball（arXiv 初稿提交于 2023-05-22）",
+      "url": "https://arxiv.org/abs/2305.13534",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cf5d28a61ebd2cae23546a2189e836eeea79aa0fa28092b0e429735a52b9e1a6"
+    },
+    {
+      "ref": "[^26]",
+      "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation（arXiv 初稿提交于 2023-05-23）",
+      "url": "https://arxiv.org/abs/2305.14251",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a428f4e475b6052fd25b96803f6432c4bb94d1b6a327bea90e73c07bed792473"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Making LLMs even more accessible with bitsandbytes, 4-bit quantization and QLoRA",
+      "url": "https://huggingface.co/blog/4bit-transformers-bitsandbytes",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8a0ecb81fa8791fa54214e33e9bbcb858d75efff88f4431aa0e763ec7a8b8a8a"
+    },
+    {
+      "ref": "[^28]",
+      "title": "KNN-LM Does Not Improve Open-ended Text Generation（arXiv 初稿提交于 2023-05-24）",
+      "url": "https://arxiv.org/abs/2305.14625",
+      "snapshot": "hist-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fc30625d3b648821e06d76dac4dbf5fe9fcd528c06f542fa40063e4340399b8c"
+    },
+    {
+      "ref": "[^29]",
+      "title": "OpenAI，Democratic inputs to AI",
+      "url": "https://openai.com/index/democratic-inputs-to-ai",
+      "snapshot": "hist-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f145771ef55789ebfae156f1aabf1c1fe8dccadcea6bdaa82da6b1d2951edaba"
+    },
+    {
+      "ref": "[^30]",
+      "title": "[2305.15717] The False Promise of Imitating Proprietary LLMs（初稿递交于2023-05-25）",
+      "url": "https://arxiv.org/abs/2305.15717",
+      "snapshot": "hist-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ebc44a0b68ddbae34521683510b878b926a610ce3f2cb2d06047b58599e9cce4"
+    },
+    {
+      "ref": "[^31]",
+      "title": "[2305.17126] Large Language Models as Tool Makers（初稿递交于2023-05-26）",
+      "url": "https://arxiv.org/abs/2305.17126",
+      "snapshot": "hist-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7e75f47e87af4c58c3e19e4bb2632ecb632e5e4af1aaaed76ba5c279bed5c9fc"
+    },
+    {
+      "ref": "[^32]",
+      "title": "The Curse of Recursion: Training on Generated Data Makes Models Forget（arXiv 初稿提交于 2023-05-27）",
+      "url": "https://arxiv.org/abs/2305.17493",
+      "snapshot": "hist-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d0a30c23e4097439cfaa6a79e11997018cfc3d9625b9cda587a93f7b5980a45d"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Do Language Models Know When They're Hallucinating References?（arXiv 初稿提交于 2023-05-29）",
+      "url": "https://arxiv.org/abs/2305.18248",
+      "snapshot": "hist-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "92bb7e033ee4de26ba787d928d06cbbab371cfd6c9aa131178d9ea32a9077358"
     }
   ],
   "updated_at": "2026-12-31"

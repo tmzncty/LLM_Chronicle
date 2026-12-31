@@ -1,0 +1,396 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>[2403.17297] InternLM2 Technical Report</title></head><body>
+<p>[2403.17297] InternLM2 Technical Report</p>
+<p>Skip to main content</p>
+<p>Search</p>
+<p>Submit</p>
+<p>Donate</p>
+<p>Log in</p>
+<p>Search arXiv</p>
+<p>Press Enter to search ·</p>
+<p>Advanced search</p>
+<p>Computer Science &gt; Computation and Language</p>
+<p>arXiv:2403.17297</p>
+<p>(cs)</p>
+<p>[Submitted on 26 Mar 2024]</p>
+<p>Title:</p>
+<p>InternLM2 Technical Report</p>
+<p>Authors:</p>
+<p>Zheng Cai</p>
+<p>,</p>
+<p>Maosong Cao</p>
+<p>,</p>
+<p>Haojiong Chen</p>
+<p>,</p>
+<p>Kai Chen</p>
+<p>,</p>
+<p>Keyu Chen</p>
+<p>,</p>
+<p>Xin Chen</p>
+<p>,</p>
+<p>Xun Chen</p>
+<p>,</p>
+<p>Zehui Chen</p>
+<p>,</p>
+<p>Zhi Chen</p>
+<p>,</p>
+<p>Pei Chu</p>
+<p>,</p>
+<p>Xiaoyi Dong</p>
+<p>,</p>
+<p>Haodong Duan</p>
+<p>,</p>
+<p>Qi Fan</p>
+<p>,</p>
+<p>Zhaoye Fei</p>
+<p>,</p>
+<p>Yang Gao</p>
+<p>,</p>
+<p>Jiaye Ge</p>
+<p>,</p>
+<p>Chenya Gu</p>
+<p>,</p>
+<p>Yuzhe Gu</p>
+<p>,</p>
+<p>Tao Gui</p>
+<p>,</p>
+<p>Aijia Guo</p>
+<p>,</p>
+<p>Qipeng Guo</p>
+<p>,</p>
+<p>Conghui He</p>
+<p>,</p>
+<p>Yingfan Hu</p>
+<p>,</p>
+<p>Ting Huang</p>
+<p>,</p>
+<p>Tao Jiang</p>
+<p>,</p>
+<p>Penglong Jiao</p>
+<p>,</p>
+<p>Zhenjiang Jin</p>
+<p>,</p>
+<p>Zhikai Lei</p>
+<p>,</p>
+<p>Jiaxing Li</p>
+<p>,</p>
+<p>Jingwen Li</p>
+<p>,</p>
+<p>Linyang Li</p>
+<p>,</p>
+<p>Shuaibin Li</p>
+<p>,</p>
+<p>Wei Li</p>
+<p>,</p>
+<p>Yining Li</p>
+<p>,</p>
+<p>Hongwei Liu</p>
+<p>,</p>
+<p>Jiangning Liu</p>
+<p>,</p>
+<p>Jiawei Hong</p>
+<p>,</p>
+<p>Kaiwen Liu</p>
+<p>,</p>
+<p>Kuikun Liu</p>
+<p>,</p>
+<p>Xiaoran Liu</p>
+<p>,</p>
+<p>Chengqi Lv</p>
+<p>,</p>
+<p>Haijun Lv</p>
+<p>,</p>
+<p>Kai Lv</p>
+<p>,</p>
+<p>Li Ma</p>
+<p>,</p>
+<p>Runyuan Ma</p>
+<p>,</p>
+<p>Zerun Ma</p>
+<p>,</p>
+<p>Wenchang Ning</p>
+<p>,</p>
+<p>Linke Ouyang</p>
+<p>,</p>
+<p>Jiantao Qiu</p>
+<p>,</p>
+<p>Yuan Qu</p>
+<p>,</p>
+<p>Fukai Shang</p>
+<p>,</p>
+<p>Yunfan Shao</p>
+<p>,</p>
+<p>Demin Song</p>
+<p>,</p>
+<p>Zifan Song</p>
+<p>,</p>
+<p>Zhihao Sui</p>
+<p>,</p>
+<p>Peng Sun</p>
+<p>,</p>
+<p>Yu Sun</p>
+<p>,</p>
+<p>Huanze Tang</p>
+<p>,</p>
+<p>Bin Wang</p>
+<p>,</p>
+<p>Guoteng Wang</p>
+<p>,</p>
+<p>Jiaqi Wang</p>
+<p>,</p>
+<p>Jiayu Wang</p>
+<p>,</p>
+<p>Rui Wang</p>
+<p>,</p>
+<p>Yudong Wang</p>
+<p>,</p>
+<p>Ziyi Wang</p>
+<p>,</p>
+<p>Xingjian Wei</p>
+<p>,</p>
+<p>Qizhen Weng</p>
+<p>,</p>
+<p>Fan Wu</p>
+<p>,</p>
+<p>Yingtong Xiong</p>
+<p>,</p>
+<p>Chao Xu</p>
+<p>,</p>
+<p>Ruiliang Xu</p>
+<p>,</p>
+<p>Hang Yan</p>
+<p>,</p>
+<p>Yirong Yan</p>
+<p>,</p>
+<p>Xiaogui Yang</p>
+<p>,</p>
+<p>Haochen Ye</p>
+<p>,</p>
+<p>Huaiyuan Ying</p>
+<p>,</p>
+<p>Jia Yu</p>
+<p>,</p>
+<p>Jing Yu</p>
+<p>,</p>
+<p>Yuhang Zang</p>
+<p>,</p>
+<p>Chuyu Zhang</p>
+<p>,</p>
+<p>Li Zhang</p>
+<p>,</p>
+<p>Pan Zhang</p>
+<p>,</p>
+<p>Peng Zhang</p>
+<p>,</p>
+<p>Ruijie Zhang</p>
+<p>,</p>
+<p>Shuo Zhang</p>
+<p>,</p>
+<p>Songyang Zhang</p>
+<p>,</p>
+<p>Wenjian Zhang</p>
+<p>,</p>
+<p>Wenwei Zhang</p>
+<p>,</p>
+<p>Xingcheng Zhang</p>
+<p>,</p>
+<p>Xinyue Zhang</p>
+<p>,</p>
+<p>Hui Zhao</p>
+<p>,</p>
+<p>Qian Zhao</p>
+<p>,</p>
+<p>Xiaomeng Zhao</p>
+<p>,</p>
+<p>Fengzhe Zhou</p>
+<p>,</p>
+<p>Zaida Zhou</p>
+<p>,</p>
+<p>Jingming Zhuo</p>
+<p>,</p>
+<p>Yicheng Zou</p>
+<p>,</p>
+<p>Xipeng Qiu</p>
+<p>,</p>
+<p>Yu Qiao</p>
+<p>,</p>
+<p>Dahua Lin</p>
+<p>View a PDF of the paper titled InternLM2 Technical Report, by Zheng Cai and 99 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>Abstract:</p>
+<p>The evolution of Large Language Models (LLMs) like ChatGPT and GPT-4 has sparked discussions on the advent of Artificial General Intelligence (AGI). However, replicating such advancements in open-source models has been challenging. This paper introduces InternLM2, an open-source LLM that outperforms its predecessors in comprehensive evaluations across 6 dimensions and 30 benchmarks, long-context modeling, and open-ended subjective evaluations through innovative pre-training and optimization techniques. The pre-training process of InternLM2 is meticulously detailed, highlighting the preparation of diverse data types including text, code, and long-context data. InternLM2 efficiently captures long-term dependencies, initially trained on 4k tokens before advancing to 32k tokens in pre-training and fine-tuning stages, exhibiting remarkable performance on the 200k ``Needle-in-a-Haystack&quot; test. InternLM2 is further aligned using Supervised Fine-Tuning (SFT) and a novel Conditional Online Reinforcement Learning from Human Feedback (COOL RLHF) strategy that addresses conflicting human preferences and reward hacking. By releasing InternLM2 models in different training stages and model sizes, we provide the community with insights into the model&#x27;s evolution.</p>
+<p>Subjects:</p>
+<p>Computation and Language (cs.CL)</p>
+<p>; Artificial Intelligence (cs.AI)</p>
+<p>Cite as:</p>
+<p>arXiv:2403.17297</p>
+<p>[cs.CL]</p>
+<p>(or</p>
+<p>arXiv:2403.17297v1</p>
+<p>[cs.CL]</p>
+<p>for this version)</p>
+<p>https://doi.org/10.48550/arXiv.2403.17297</p>
+<p>Focus to learn more</p>
+<p>arXiv-issued DOI via DataCite</p>
+<p>Submission history</p>
+<p>From: Hang Yan [</p>
+<p>view email</p>
+<p>]</p>
+<p>[v1]</p>
+<p>Tue, 26 Mar 2024 00:53:24 UTC (3,291 KB)</p>
+<p>Full-text links:</p>
+<p>Access Paper:</p>
+<p>View a PDF of the paper titled InternLM2 Technical Report, by Zheng Cai and 99 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>TeX Source</p>
+<p>view license</p>
+<p>Additional Features</p>
+<p>Audio Summary</p>
+<p>Current browse context:</p>
+<p>cs.CL</p>
+<p>&lt; prev</p>
+<p>|</p>
+<p>next &gt;</p>
+<p>new</p>
+<p>|</p>
+<p>recent</p>
+<p>|</p>
+<p>2024-03</p>
+<p>Change to browse by:</p>
+<p>cs</p>
+<p>cs.AI</p>
+<p>References &amp; Citations</p>
+<p>SciX</p>
+<p>Google Scholar</p>
+<p>Semantic Scholar</p>
+<p>export BibTeX citation</p>
+<p>Loading...</p>
+<p>BibTeX formatted citation</p>
+<p>×</p>
+<p>loading...</p>
+<p>Data provided by:</p>
+<p>Bookmark</p>
+<p>Bibliographic Tools</p>
+<p>Bibliographic and Citation Tools</p>
+<p>Bibliographic Explorer Toggle</p>
+<p>Bibliographic Explorer</p>
+<p>(</p>
+<p>What is the Explorer?</p>
+<p>)</p>
+<p>Connected Papers Toggle</p>
+<p>Connected Papers</p>
+<p>(</p>
+<p>What is Connected Papers?</p>
+<p>)</p>
+<p>Litmaps Toggle</p>
+<p>Litmaps</p>
+<p>(</p>
+<p>What is Litmaps?</p>
+<p>)</p>
+<p>scite.ai Toggle</p>
+<p>scite Smart Citations</p>
+<p>(</p>
+<p>What are Smart Citations?</p>
+<p>)</p>
+<p>Code, Data, Media</p>
+<p>Code, Data and Media Associated with this Article</p>
+<p>alphaXiv Toggle</p>
+<p>alphaXiv</p>
+<p>(</p>
+<p>What is alphaXiv?</p>
+<p>)</p>
+<p>Links to Code Toggle</p>
+<p>CatalyzeX Code Finder for Papers</p>
+<p>(</p>
+<p>What is CatalyzeX?</p>
+<p>)</p>
+<p>DagsHub Toggle</p>
+<p>DagsHub</p>
+<p>(</p>
+<p>What is DagsHub?</p>
+<p>)</p>
+<p>GotitPub Toggle</p>
+<p>Gotit.pub</p>
+<p>(</p>
+<p>What is GotitPub?</p>
+<p>)</p>
+<p>Huggingface Toggle</p>
+<p>Hugging Face</p>
+<p>(</p>
+<p>What is Huggingface?</p>
+<p>)</p>
+<p>ScienceCast Toggle</p>
+<p>ScienceCast</p>
+<p>(</p>
+<p>What is ScienceCast?</p>
+<p>)</p>
+<p>Demos</p>
+<p>Demos</p>
+<p>Replicate Toggle</p>
+<p>Replicate</p>
+<p>(</p>
+<p>What is Replicate?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>Hugging Face Spaces</p>
+<p>(</p>
+<p>What is Spaces?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>TXYZ.AI</p>
+<p>(</p>
+<p>What is TXYZ.AI?</p>
+<p>)</p>
+<p>Related Papers</p>
+<p>Recommenders and Search Tools</p>
+<p>Link to Influence Flower</p>
+<p>Influence Flower</p>
+<p>(</p>
+<p>What are Influence Flowers?</p>
+<p>)</p>
+<p>Core recommender toggle</p>
+<p>CORE Recommender</p>
+<p>(</p>
+<p>What is CORE?</p>
+<p>)</p>
+<p>Author</p>
+<p>Venue</p>
+<p>Institution</p>
+<p>Topic</p>
+<p>About arXivLabs</p>
+<p>arXivLabs: experimental projects with community collaborators</p>
+<p>arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.</p>
+<p>Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.</p>
+<p>Have an idea for a project that will add value for arXiv&#x27;s community?</p>
+<p>Learn more about arXivLabs</p>
+<p>.</p>
+<p>Which authors of this paper are endorsers?</p>
+<p>|</p>
+<p>Disable MathJax</p>
+<p>(</p>
+<p>What is MathJax?</p>
+<p>)</p>
+<p>We gratefully acknowledge support from our</p>
+<p>major funders</p>
+<p>,</p>
+<p>member institutions</p>
+<p>,</p>
+<p>, and all contributors.</p>
+<p>About</p>
+<p>·</p>
+<p>Help</p>
+<p>·</p>
+<p>Contact</p>
+<p>·</p>
+<p>Subscribe</p>
+<p>·</p>
+<p>Copyright</p>
+<p>·</p>
+<p>Privacy</p>
+<p>·</p>
+<p>Accessibility</p>
+<p>·</p>
+<p>Operational Status</p>
+<p>(opens in new tab)</p>
+</body></html>

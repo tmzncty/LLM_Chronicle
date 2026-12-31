@@ -1,0 +1,945 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qwen2-VL: To See the World More Clearly | Qwen</title></head><body>
+<p>Qwen2-VL: To See the World More Clearly | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Qwen2-VL: To See the World More Clearly</p>
+<p>August 29, 2024</p>
+<p>· 17 min · 3569 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>DEMO</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>API</p>
+<p>DISCORD</p>
+<p>After a year’s relentless efforts, today we are thrilled to release</p>
+<p>Qwen2-VL</p>
+<p>! Qwen2-VL is the latest version of the vision language models based on</p>
+<p>Qwen2</p>
+<p>in the Qwen model familities. Compared with Qwen-VL, Qwen2-VL has the capabilities of:</p>
+<p>SoTA understanding of images of various resolution &amp; ratio</p>
+<p>: Qwen2-VL achieves state-of-the-art performance on visual understanding benchmarks, including MathVista, DocVQA, RealWorldQA, MTVQA, etc.</p>
+<p>Understanding videos of 20min+</p>
+<p>: Qwen2-VL can understand videos over 20 minutes for high-quality video-based question answering, dialog, content creation, etc.</p>
+<p>Agent that can operate your mobiles, robots, etc.</p>
+<p>: with the abilities of complex reasoning and decision making, Qwen2-VL can be integrated with devices like mobile phones, robots, etc., for automatic operation based on visual environment and text instructions.</p>
+<p>Multilingual Support</p>
+<p>: to serve global users, besides English and Chinese, Qwen2-VL now supports the understanding of texts in different languages inside images, including most European languages, Japanese, Korean, Arabic, Vietnamese, etc.</p>
+<p>We opensource Qwen2-VL-2B and Qwen2-VL-7B with Apache 2.0 license, and we release the API of Qwen2-VL-72B! The opensource is integrated to Hugging Face Transformers, vLLM, and other third-party frameworks. Hope you enjoy!</p>
+<p>Performance</p>
+<p>#</p>
+<p>We evaluate our model’s visual capabilities across six key dimensions: complex college-level problem-solving, mathematical abilities, document and table comprehension, multilingual text-image understanding, general scenario question-answering, video comprehension, and agent-based interactions. Overall, our 72B model showcases top-tier performance across most metrics, often surpassing even closed-source models like GPT-4o and Claude 3.5-Sonnet. Notably, it demonstrates a significant edge in document understanding.</p>
+<p>At the 7B scale, we’ve managed to retain support for image, multi-image, and video inputs, delivering competitive performance in a more cost-effective model size. Specifically, our model excels in document understanding tasks such as DocVQA and in multilingual text understanding from images, as assessed by MTVQA, establishing state-of-the-art performance.</p>
+<p>Additionally, we’re excited to introduce a smaller 2B model, optimized for potential mobile deployment. Despite its compact size, this model boasts strong performance in image, video, and multilingual comprehension. It particularly shines in video-related tasks, document understanding, and general scenario question-answering when compared to other models of similar scale.</p>
+<p>Model Capabilities</p>
+<p>#</p>
+<p>1. Enhanced Recognition Capabilities</p>
+<p>#</p>
+<p>Qwen2-VL now boasts improved object recognition, extending beyond plants and landmarks to comprehend complex relationships between multiple objects in a scene. We’ve also significantly boosted the model’s ability to recognize handwritten text and multiple languages within images, making it more accessible to users worldwide.</p>
+<p>Example: Multi-object Recognition</p>
+<p>Next</p>
+<p>User</p>
+<p>Output the color and number of each box.</p>
+<p>Qwen2-VL</p>
+<p>The image shows a stack of colorful blocks with numbers on them. Here is the color and number of each block from top to bottom:</p>
+<p>Top row (single block): Blue with the number 9</p>
+<p>Second row (two blocks): Light blue with the number 7, and green with the number 8</p>
+<p>Third row (three blocks): Purple with the number 4, pink with the number 5, and light green with the number 6</p>
+<p>Bottom row (four blocks): Red with the number 0, orange with the number 1, yellow with the number 2, and light green with the number 3</p>
+<p>Example: Plant identification</p>
+<p>Next</p>
+<p>User</p>
+<p>What kind of flower is this?</p>
+<p>Qwen2-VL</p>
+<p>The flowers in the picture are forget-me-nots (Myosotis). These small, delicate flowers are known for their vibrant colors, typically blue, pink, or white, and are often used in bouquets and gardens for their charming appearance.</p>
+<p>Example: Document Parsing with Dense Formulas</p>
+<p>Next</p>
+<p>User</p>
+<p>Convert the content in the image to Markdown</p>
+<p>Qwen2-VL</p>
+<p>If $i &gt; 0$, let $\underline{d}’’ := (i-1, d-i-l+1, l)$. Let $V_{\underline{d}}$ and $V_{\underline{d}’’}$ be $r+1$-dimensional subspaces of $H^0(\mathcal{L}_{\underline{d}})$ and $H^0(\mathcal{L}_{\underline{d}’’})$, respectively, such that $\varphi_{\underline{d}, \underline{d}’’}(V_{\underline{d}}) = V_{\underline{d}’’}^{X_1, 0}$. Then the distributivity holds in $V_{\underline{d}’’}$ if and only if $$ \dim (V_{\underline{d}}^{X_2, 0} + V_{\underline{d}}^{X_3, 0}) - \dim (V_{\underline{d}’’}^{X_2, 0} + V_{\underline{d}’’}^{X_3, 0}) = r + 1 - \dim (V_{\underline{d}’’}^{X_1, 0} + V_{\underline{d}’’}^{X_2, 0} + V_{\underline{d}’’}^{X_3, 0}) $$</p>
+<p>If $i + l \leq d - 1$, let $\underline{d}’’’ := (i, d-i-l-1, l+1)$. Let $V_{\underline{d}}$ and $V_{\underline{d}’’’}$ be $r+1$-dimensional subspaces of $H^0(\mathcal{L}_{\underline{d}})$ and $H^0(\mathcal{L}_{\underline{d}’’’})$, respectively, such that $\varphi_{\underline{d}’’’, \underline{d}}(V_{\underline{d}’’’}) = V_{\underline{d}}^{X_3, 0}$. Then the distributivity holds in $V_{\underline{d}}$ if and only if $$ \dim (V_{\underline{d}’’’}^{X_1, 0} + V_{\underline{d}’’’}^{X_2, 0}) - \dim (V_{\underline{d}}^{X_1, 0} + V_{\underline{d}}^{X_2, 0}) = r + 1 - \dim (V_{\underline{d}}^{X_1, 0} + V_{\underline{d}}^{X_2, 0} + V_{\underline{d}}^{X_3, 0}), $$ where the maps $\varphi_{\underline{d}, \underline{d}’’}$ and $\varphi_{\underline{d}’’’, \underline{d}}$ in Proposition 3.14 are the maps linking the corresponding sheaves. Another important result is Proposition 3.16, which establishes an inequality for any exact limit linear series. Specifically, our Proposition 3.16 says:</p>
+<p>Let ${(\mathcal{L}_{\underline{d}}, V_{\underline{d}})}_{\underline{d}}$ be an exact limit linear series of degree $d$ and dimension $r$. Then $$ \sum_{\underline{d}} \dim \left( \frac{V_{\underline{d}}}{V_{\underline{d}}^{X_1, 0} + V_{\underline{d}}^{X_2, 0} + V_{\underline{d}}^{X_3, 0}} \right) \geq r + 1. $$</p>
+<p>As a consequence of Proposition 3.14 and Proposition 3.16, in Corollary 3.17, we get the following characterization of exact limit linear series satisfying the distributivity at each multidegree:</p>
+<p>Let ${(\mathcal{L}_{\underline{d}}, V_{\underline{d}})}_{\underline{d}}$ be an exact limit linear series of degree $d$ and dimension $r$. Then $$ \sum_{\underline{d}} \dim \left( \frac{V_{\underline{d}}}{V_{\underline{d}}^{X_1, 0} + V_{\underline{d}}^{X_2, 0} + V_{\underline{d}}^{X_3, 0}} \right) = r + 1 $$ if and only if the distributivity holds in $V_{\underline{d}}$ for any $\underline{d}$.</p>
+<p>In Section 3, we also study simple limit linear series. In Proposition 3.18, we characterize the multidegrees which determine all simple bases. In Proposition 3.20, following the construction in Muñoz [5], Proposition 4.4, we present a certain structure of linearly independent sections for any exact limit linear series satisfying the distributivity property. In propositions 3.21 and 3.22, we obtain some properties of that structure. These properties imply the existence of a simple basis (we give a proof of that in Proposition 3.23).</p>
+<p>We conclude Section 3 with a characterization of simple limit linear series among the exact limit linear series. Specifically, our Corollary 3.24 says:</p>
+<p>Let ${(\mathcal{L}_{\underline{d}}, V_{\underline{d}})}_{\underline{d}}$ be an exact limit linear series of degree $d$ and dimension $r$. Then the following statements are equivalent:</p>
+<p>${(\mathcal{L}_{\underline{d}}, V_{\underline{d}})}_{\underline{d}}$ is simple.</p>
+<p>$\sum_{\underline{d}} \dim \left( \frac{V_{\underline{d}}}{V_{\underline{d}}^{X_1, 0} + V_{\underline{d}}^{X_2, 0} + V_{\underline{d}}^{X_3, 0}} \right) = r + 1$.</p>
+<p>The distributivity holds in $V_{\underline{d}}$ for any $\underline{d}$.</p>
+<p>In a subsequent work, given a refined limit linear series, we will construct all simple extensions by combining our Proposition 3.14 and the method of Muñoz [6] for the construction of all exact extensions.</p>
+<p>Example: Multilingual Text Recognition</p>
+<p>Next</p>
+<p>User</p>
+<p>转录图中内容，并识别图中每段内容的语言。</p>
+<p>Qwen2-VL</p>
+<p>汉语，也称为“华语”。是中国使用人数最多的语言，也是世界上作为第一语言使用人数最多的语言。是中华优秀传统文化的重要载体。繁体字，又稱為“繁體中文”，與“簡化字”/“簡體字”相對。一般是指漢字簡化運動被簡化字所代替的漢字。</p>
+<p>语言：中文</p>
+<p>日本語は地方ごとに多様な方言があり、とりわけ琉球諸島で方言差が著しい。</p>
+<p>语言：日语</p>
+<p>한국어(韓國語), 조선말(朝鮮말)는 대한민국과 조선민주주의인민공화국의 공용어이다. 둘은 표기나 문법에서는 차이가 없지만 동사 어미나 표현에서 차이가 있다.</p>
+<p>语言：韩语</p>
+<p>Le français est une langue indo-européenne de la famille des langues romanes dont les locuteurs sont appelés « francophones ».</p>
+<p>语言：法语</p>
+<p>El español o castellano es una lengua romance procedente del latín hablado, perteneciente a la familia de lenguas indoeuropeas.</p>
+<p>语言：西班牙语</p>
+<p>A língua portuguesa, também designada português, é uma língua indo-europeia românica flexiva ocidental originada no galego-português falado no Reino da Galiza e no norte de Portugal.</p>
+<p>语言：葡萄牙语</p>
+<p>Is ceann de na teangacha Ceilteacha í an Ghaeilge (nó Gaeilge na hÉireann mar a thugtar uirthi corruair), agus ceann de na trí cinn de theangacha Ceilteacha ar a dtugtar na teangacha Gaelacha (Gaeilge, Gaeilge Mhanann agus Gaeilge na hAlban) go háirithe.</p>
+<p>语言：爱尔兰语</p>
+<p>English is a West Germanic language in the Indo-European language family, whose speakers, called Anglophones, originated in early medieval England on the island of Great Britain.</p>
+<p>语言：英语</p>
+<p>Die deutsche Sprache bzw. Deutsch ist eine westgermanische Sprache, die weltweit etwa 90 bis 105 Millionen Menschen als Muttersprache und weiteren rund 80 Millionen als Zweit- oder Fremdsprache dient.</p>
+<p>语言：德语</p>
+<p>Język polski, polszczyzna — język z grupy zachodniosłowiańskiej (do której należą również czeski, kaszubski, słowacki, języki łużyckie czy wymarły język drzewiański), stanowiącej część rodziny indoeuropejskiej.</p>
+<p>语言：波兰语</p>
+<p>Η ελληνική γλώσσα ανήκει στην ινδοευρωπαϊκή οικογένεια και αποτελεί το μοναδικό μέλος του ελληνικού κλάδου.</p>
+<p>语言：希腊语</p>
+<p>Tiếng Việt hay Việt ngữ là một ngôn ngữ thuộc ngữ hệ Nam Á, được công nhận là ngôn ngữ chính thức tại Việt Nam.</p>
+<p>语言：越南语</p>
+<p>Монгол хэл нь Монгол улсын албан ёсны хэл юм.</p>
+<p>语言：蒙古语</p>
+<p>Число владеющих русским языком в России составляет 137,5 млн человек (2010). Всего в мире на русском говорят 258,2 млн человек (2022)</p>
+<p>语言：俄语</p>
+<p>हिन्दी विश्व की एक प्रमुख भाषा है और भारत की एक राजभाषा है। केन्द्रीय स्तर पर भारत में सह-आधिकारिक भाषा अंग्रेज़ी है।</p>
+<p>语言：印地语</p>
+<p>Kiswahili ni lugha ya Kibantu yenye misamiati mingi ya Kiarabu (35%), lakini sasa ya Kiingereza pia (10%), inayozungumzwa katika eneo kubwa la Afrika ya Mashariki.</p>
+<p>语言：斯瓦希里语</p>
+<p>Example: Handwritten Text Recognition</p>
+<p>Next</p>
+<p>User</p>
+<p>What is the text?</p>
+<p>Qwen2-VL</p>
+<p>The text on the wall is in Portuguese and reads: “não é normal ter medo de andar sozinha na rua!!!” This translates to: “It is not normal to be afraid to walk alone on the street!!!”</p>
+<p>Example: Handwritten Text Recognition</p>
+<p>Next</p>
+<p>User</p>
+<p>识别图中所有文字，无需添加标点。</p>
+<p>Qwen2-VL</p>
+<p>尊敬的老师</p>
+<p>展信舒颜</p>
+<p>气温骤降</p>
+<p>树叶无声无息的掉落</p>
+<p>教诲如春风</p>
+<p>师恩深似海</p>
+<p>愿温馨、喜悦与幸福</p>
+<p>如同吐露芬芳的花朵</p>
+<p>永远洋溢在您幸福的时光里</p>
+<p>2. Visual Reasoning: Solving Real-World Problems</p>
+<p>#</p>
+<p>In this iteration, we have significantly enhanced Qwen2-VL’s mathematical and coding proficiencies. The model is not only capable of solving problems by analyzing pictures but can also interpret and solve complex mathematical problems through chart analysis. Extremely aspect-ratio-distorted images can also be correctly interpreted. Additionally, we have reinforced the model’s capability to extract information from real-world images and charts and improved its instruction-following skills. This fusion of visual perception and logical reasoning empowers the model to tackle practical issues, bridging the gap between abstract concepts and tangible solutions.</p>
+<p>Example: Code</p>
+<p>Next</p>
+<p>User</p>
+<p>Solve the algorithmic problem in the web page.</p>
+<p>Qwen2-VL</p>
+<p>To solve the “Snake in Matrix” problem, we need to implement a function that takes the size of the matrix</p>
+<p>n</p>
+<p>and a list of commands, and returns the final position of the snake after executing all the commands. Here’s a step-by-step approach to solve this problem:</p>
+<p>Initialize Variables</p>
+<p>:</p>
+<p>Initialize the current position of the snake as</p>
+<p>0</p>
+<p>.</p>
+<p>Initialize the direction of the snake as “RIGHT” (initially, the snake moves to the right).</p>
+<p>Define Movement Functions</p>
+<p>:</p>
+<p>Create a function to move the snake based on the current direction and the size of the matrix</p>
+<p>n</p>
+<p>.</p>
+<p>Update the position of the snake accordingly.</p>
+<p>Process Commands</p>
+<p>:</p>
+<p>Iterate through each command in the list of commands.</p>
+<p>For each command, update the direction and position of the snake.</p>
+<p>Return Final Position</p>
+<p>:</p>
+<p>After processing all commands, return the final position of the snake.</p>
+<p>Here’s the Python code to implement the solution:</p>
+<p>class</p>
+<p>Solution</p>
+<p>:</p>
+<p>def</p>
+<p>finalPositionOfSnake</p>
+<p>(</p>
+<p>self</p>
+<p>,</p>
+<p>n</p>
+<p>:</p>
+<p>int</p>
+<p>,</p>
+<p>commands</p>
+<p>:</p>
+<p>List</p>
+<p>[</p>
+<p>str</p>
+<p>])</p>
+<p>-&gt;</p>
+<p>int</p>
+<p>:</p>
+<p># Initialize variables</p>
+<p>position</p>
+<p>=</p>
+<p>0</p>
+<p>direction</p>
+<p>=</p>
+<p>&quot;RIGHT&quot;</p>
+<p># Define movement functions</p>
+<p>def</p>
+<p>move_right</p>
+<p>():</p>
+<p>nonlocal</p>
+<p>position</p>
+<p>position</p>
+<p>+=</p>
+<p>1</p>
+<p>def</p>
+<p>move_down</p>
+<p>():</p>
+<p>nonlocal</p>
+<p>position</p>
+<p>position</p>
+<p>+=</p>
+<p>n</p>
+<p>def</p>
+<p>move_left</p>
+<p>():</p>
+<p>nonlocal</p>
+<p>position</p>
+<p>position</p>
+<p>-=</p>
+<p>1</p>
+<p>def</p>
+<p>move_up</p>
+<p>():</p>
+<p>nonlocal</p>
+<p>position</p>
+<p>position</p>
+<p>-=</p>
+<p>n</p>
+<p># Process commands</p>
+<p>for</p>
+<p>command</p>
+<p>in</p>
+<p>commands</p>
+<p>:</p>
+<p>if</p>
+<p>command</p>
+<p>==</p>
+<p>&quot;RIGHT&quot;</p>
+<p>:</p>
+<p>move_right</p>
+<p>()</p>
+<p>elif</p>
+<p>command</p>
+<p>==</p>
+<p>&quot;DOWN&quot;</p>
+<p>:</p>
+<p>move_down</p>
+<p>()</p>
+<p>elif</p>
+<p>command</p>
+<p>==</p>
+<p>&quot;LEFT&quot;</p>
+<p>:</p>
+<p>move_left</p>
+<p>()</p>
+<p>elif</p>
+<p>command</p>
+<p>==</p>
+<p>&quot;UP&quot;</p>
+<p>:</p>
+<p>move_up</p>
+<p>()</p>
+<p># Return final position</p>
+<p>return</p>
+<p>position</p>
+<p>This code defines a class</p>
+<p>Solution</p>
+<p>with a method</p>
+<p>finalPositionOfSnake</p>
+<p>that takes the size of the matrix</p>
+<p>n</p>
+<p>and a list of commands, and returns the final position of the snake after executing all the commands. The movement functions (</p>
+<p>move_right</p>
+<p>,</p>
+<p>move_down</p>
+<p>,</p>
+<p>move_left</p>
+<p>,</p>
+<p>move_up</p>
+<p>) are used to update the position of the snake based on the current direction.</p>
+<p>Example: Math</p>
+<p>Next</p>
+<p>User</p>
+<p>Find the length of AC in the isosceles triangle ABC.</p>
+<p>Qwen2-VL</p>
+<p>Since triangle ABC is isosceles, we know that AC = BC. Therefore, we can set the expressions for AC and BC equal to each other and solve for x:</p>
+<p>4x + 1 = 5x - 0.5</p>
+<p>Subtracting 4x from both sides, we get:</p>
+<p>1 = x - 0.5</p>
+<p>Adding 0.5 to both sides, we get:</p>
+<p>1.5 = x</p>
+<p>Now that we know the value of x, we can substitute it back into the expression for AC to find its length:</p>
+<p>AC = 4x + 1</p>
+<p>AC = 4(1.5) + 1</p>
+<p>AC = 6 + 1</p>
+<p>AC = 7</p>
+<p>Therefore, the length of AC is 7.</p>
+<p>Example: Information Extraction of High Resolution Images</p>
+<p>Next</p>
+<p>User</p>
+<p>Extract all page titles in the screenshot of search result.</p>
+<p>Qwen2-VL</p>
+<p>The page titles in the screenshot of the search result are:</p>
+<p>你好，Qwen2</p>
+<p>QwenLM/Qwen2</p>
+<p>Qwen2 - a Qwen Collection</p>
+<p>快速开始</p>
+<p>Qwen2-7B</p>
+<p>Qwen2-Math，新一代数学模型</p>
+<p>Qwen</p>
+<p>Qwen/Qwen2-7B-Instruct</p>
+<p>[2407.10671] Qwen2 Technical Report</p>
+<p>qwen2</p>
+<p>Example: Math</p>
+<p>Next</p>
+<p>User</p>
+<p>Please tell me how many days are between Ruka’s birthday and Yuki’s birthday? Think carefully step by step.</p>
+<p>Qwen2-VL</p>
+<p>To determine the number of days between Ruka’s and Yuki’s birthdays, we need to calculate the difference between their respective birth dates.</p>
+<p>Ruka’s birthday is on June 24.</p>
+<p>Yuki’s birthday is on September 17.</p>
+<p>Let’s break it down step by step:</p>
+<p>From June 24 to June 30:</p>
+<p>June 24 to June 30 is 6 days.</p>
+<p>From July 1 to August 31:</p>
+<p>July has 31 days.</p>
+<p>August has 31 days.</p>
+<p>Total days in July and August: 31 + 31 = 62 days.</p>
+<p>From September 1 to September 17:</p>
+<p>September 1 to September 17 is 17 days.</p>
+<p>Now, we add all these days together:</p>
+<p>June 24 to June 30: 6 days</p>
+<p>July 1 to August 31: 62 days</p>
+<p>September 1 to September 17: 17 days</p>
+<p>Total days = 6 + 62 + 17 = 85 days</p>
+<p>Therefore, there are 85 days between Ruka’s and Yuki’s birthdays.</p>
+<p>Example: Information Extraction</p>
+<p>Next</p>
+<p>User</p>
+<p>What are the Linux versions and their release dates in the picture? Return results as a JSON list.</p>
+<p>Qwen2-VL</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;6.11-rc3&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-08-11&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;6.10.4&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-08-11&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;6.9.12 [EOL]&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-07-27&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;6.6.45&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-08-11&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;6.1.104&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-08-11&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;5.15.164&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-07-27&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;5.10.223&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-07-27&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;5.4.281&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-07-27&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;4.19.319&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-07-27&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;version&quot;</p>
+<p>:</p>
+<p>&quot;next-20240812&quot;</p>
+<p>,</p>
+<p>&quot;release_date&quot;</p>
+<p>:</p>
+<p>&quot;2024-08-12&quot;</p>
+<p>}</p>
+<p>]</p>
+<p>Example: Information Extraction and Organization</p>
+<p>Next</p>
+<p>User</p>
+<p>将图中的每日的最高气温和最低气温整理成表格。</p>
+<p>Qwen2-VL</p>
+<p>以下是图中每日的最高气温和最低气温整理成的表格：</p>
+<p>日期</p>
+<p>最高气温</p>
+<p>最低气温</p>
+<p>08/12</p>
+<p>31°C</p>
+<p>23°C</p>
+<p>08/13</p>
+<p>30°C</p>
+<p>22°C</p>
+<p>08/14</p>
+<p>30°C</p>
+<p>23°C</p>
+<p>08/15</p>
+<p>31°C</p>
+<p>24°C</p>
+<p>08/16</p>
+<p>31°C</p>
+<p>24°C</p>
+<p>08/17</p>
+<p>30°C</p>
+<p>24°C</p>
+<p>08/18</p>
+<p>30°C</p>
+<p>23°C</p>
+<p>08/19</p>
+<p>30°C</p>
+<p>22°C</p>
+<p>希望这对你有帮助！</p>
+<p>Example: Information Extraction of High Resolution Images with Extreme Aspect Ratio</p>
+<p>Next</p>
+<p>User</p>
+<p>qwen-vl-max-0809对视频内容的理解功能存在哪些限制？</p>
+<p>Qwen2-VL</p>
+<p>qwen-vl-max-0809对视频内容的理解功能存在以下限制：视频文件大小最大为150MB，视频文件格式支持MP4、AVI、MKV、MOV、FLV、WMV等，视频尺寸无限制，但视频文件会被调整到约600K像素数，更大尺寸的视频文件不会有更好的理解效果。</p>
+<p>3. Video Understanding and Live Chat</p>
+<p>#</p>
+<p>Beyond static images, Qwen2-VL extends its prowess to video content analysis. It can summarize video content, answer questions related to it, and maintain a continuous flow of conversation in real-time, offering live chat support. This functionality allows it to act as a personal assistant, helping users by providing insights and information drawn directly from video content.</p>
+<p>Example: Video Understanding</p>
+<p>Next</p>
+<p>User</p>
+<p>Please describe the video in detail.</p>
+<p>Qwen2-VL</p>
+<p>The video begins with a man speaking to the camera, followed by a group of people sitting in a control room. The camera then cuts to two men floating inside a space station, where they are seen speaking to the camera. The men appear to be astronauts, and they are wearing space suits. The space station is filled with various equipment and machinery, and the camera pans around to show the different areas of the station. The men continue to speak to the camera, and they appear to be discussing their mission and the various tasks they are performing. Overall, the video provides a fascinating glimpse into the world of space exploration and the daily lives of astronauts.</p>
+<p>User</p>
+<p>What is the color of the clothes the two astronauts wearing?</p>
+<p>Qwen2-VL</p>
+<p>The two astronauts are wearing blue and black clothes.</p>
+<p>Example: Multi-Video Understanding</p>
+<p>Next</p>
+<p>User</p>
+<p>视频中的人在做什么？</p>
+<p>Qwen2-VL</p>
+<p>视频中的人正在使用吸尘器清理地板。</p>
+<p>User</p>
+<p>如果要进一步清洁地面的话，接下来该怎么做？</p>
+<p>Qwen2-VL</p>
+<p>如果要进一步清洁地面，可以使用拖把或湿布擦拭地面，以去除吸尘器无法清除的污渍和灰尘。</p>
+<p>User</p>
+<p>已经用拖把清洁了地面，评价一下清洁工作？</p>
+<p>Qwen2-VL</p>
+<p>从视频中可以看出，清洁工作已经完成，地面已经变得干净整洁。</p>
+<p>User</p>
+<p>通过你看到的，接下来还能做些什么？</p>
+<p>Qwen2-VL</p>
+<p>接下来可以将拖把清洗干净，晾干备用。</p>
+<p>Example: Live chat</p>
+<p>Next</p>
+<p>Live chat</p>
+<p>Example: Screen sharing chat</p>
+<p>Next</p>
+<p>Screen sharing chat</p>
+<p>4. Visual Agent Capabilities: Function Calling and Visual Interactions.</p>
+<p>#</p>
+<p>Qwen2-VL demonstrates strong potential as a visual agent, facilitating interactions similar to human perceptions of the world.</p>
+<p>The model facilitates Function Calling, enabling it to harness external tools for real-time data retrieval – be it flight statuses, weather forecasts, or package tracking – by deciphering visual cues. This integration of visual interpretation with functional execution elevates its utility, making it a powerful tool for information management and decision-making.</p>
+<p>Example: Function Calling</p>
+<p>Next</p>
+<p>Ask about the weather</p>
+<p>Example: Code Interpreter</p>
+<p>Next</p>
+<p>Write code based on the structure diagram.</p>
+<p>Example: Code Interpreter</p>
+<p>Next</p>
+<p>Visualize Charts</p>
+<p>Example: Code Interpreter</p>
+<p>Next</p>
+<p>Implement the formula in code</p>
+<p>Visual Interactions represent a significant stride towards mimicking human perception. By allowing the model to engage with visual stimuli akin to human senses, we’re pushing the boundaries of AI’s ability to perceive and respond to its environment. This capability paves the way for more intuitive and immersive interactions, where Qwen2-VL acts not just as an observer, but an active participant in our visual experiences.</p>
+<p>Example: UI Interactions</p>
+<p>Next</p>
+<p>Operate a Mobile Phone</p>
+<p>Example: Play a Game</p>
+<p>Next</p>
+<p>21 points</p>
+<p>Example: Visual Interactions</p>
+<p>Next</p>
+<p>Operate a Robotic Arm</p>
+<p>Example: Action and Reasoning</p>
+<p>Next</p>
+<p>Put a cold mug in the microwave</p>
+<p>Certainly, the model is not perfect and has some limitations that I hope you can understand. For example, the model is unable to extract audio from videos, and its knowledge is only up to date as of June 2023. Additionally, the model cannot guarantee complete accuracy when processing complex instructions or scenarios, and it is relatively weak in tasks involving counting, character recognition, and 3D spatial awareness.</p>
+<p>Model Architecture</p>
+<p>#</p>
+<p>Overall, we’ve continued with the Qwen-VL architecture, which leverages a Vision Transformer (ViT) model and Qwen2 language models. For all these variants, we utilized a ViT with approximately 600M parameters, designed to handle both image and video inputs seamlessly. To further enhance the model’s ability to effectively perceive and comprehend visual information in videos, we introduced several key upgrades:</p>
+<p>A key architectural improvement in Qwen2-VL is the implementation of</p>
+<p>Naive Dynamic Resolution support</p>
+<p>. Unlike its predecessor, Qwen2-VL can handle arbitrary image resolutions, mapping them into a dynamic number of visual tokens, thereby ensuring consistency between the model input and the inherent information in images. This approach more closely mimics human visual perception, allowing the model to process images of any clarity or size.</p>
+<p>Another key architectural enhancement is the innovation of</p>
+<p>Multimodal Rotary Position Embedding (M-ROPE)</p>
+<p>. By deconstructing the original rotary embedding into three parts representing temporal and spatial (height and width) information，M-ROPE enables LLM to concurrently capture and integrate 1D textual, 2D visual, and 3D video positional information.</p>
+<p>Developing with Qwen2-VL</p>
+<p>#</p>
+<p>To use the largest Qwen2-VL model, Qwen2-VL-72B, you can access it through our official API (sign up the account and obtain the API key through</p>
+<p>DashScope</p>
+<p>) temporarily as demonstrated below:</p>
+<p>from</p>
+<p>openai</p>
+<p>import</p>
+<p>OpenAI</p>
+<p>import</p>
+<p>os</p>
+<p>import</p>
+<p>base64</p>
+<p>def</p>
+<p>encode_image</p>
+<p>(</p>
+<p>image_path</p>
+<p>):</p>
+<p>with</p>
+<p>open</p>
+<p>(</p>
+<p>image_path</p>
+<p>,</p>
+<p>&quot;rb&quot;</p>
+<p>)</p>
+<p>as</p>
+<p>image_file</p>
+<p>:</p>
+<p>return</p>
+<p>base64</p>
+<p>.</p>
+<p>b64encode</p>
+<p>(</p>
+<p>image_file</p>
+<p>.</p>
+<p>read</p>
+<p>())</p>
+<p>.</p>
+<p>decode</p>
+<p>(</p>
+<p>&quot;utf-8&quot;</p>
+<p>)</p>
+<p># Path to your image</p>
+<p>image_path</p>
+<p>=</p>
+<p>&quot;dog_and_girl.jpeg&quot;</p>
+<p># Getting the base64 string</p>
+<p>base64_image</p>
+<p>=</p>
+<p>encode_image</p>
+<p>(</p>
+<p>image_path</p>
+<p>)</p>
+<p>def</p>
+<p>get_response</p>
+<p>():</p>
+<p>client</p>
+<p>=</p>
+<p>OpenAI</p>
+<p>(</p>
+<p>api_key</p>
+<p>=</p>
+<p>os</p>
+<p>.</p>
+<p>getenv</p>
+<p>(</p>
+<p>&quot;DASHSCOPE_API_KEY&quot;</p>
+<p>),</p>
+<p>base_url</p>
+<p>=</p>
+<p>&quot;https://dashscope.aliyuncs.com/compatible-mode/v1&quot;</p>
+<p>,</p>
+<p>)</p>
+<p>completion</p>
+<p>=</p>
+<p>client</p>
+<p>.</p>
+<p>chat</p>
+<p>.</p>
+<p>completions</p>
+<p>.</p>
+<p>create</p>
+<p>(</p>
+<p>model</p>
+<p>=</p>
+<p>&quot;qwen-vl-max-0809&quot;</p>
+<p>,</p>
+<p>messages</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;text&quot;</p>
+<p>,</p>
+<p>&quot;text&quot;</p>
+<p>:</p>
+<p>&quot;What is this?&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;image_url&quot;</p>
+<p>,</p>
+<p>&quot;image_url&quot;</p>
+<p>:</p>
+<p>{</p>
+<p>&quot;url&quot;</p>
+<p>:</p>
+<p>&quot;https://dashscope.oss-cn-beijing.aliyuncs.com/images/dog_and_girl.jpeg&quot;</p>
+<p>},</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;image_url&quot;</p>
+<p>,</p>
+<p>&quot;image_url&quot;</p>
+<p>:</p>
+<p>{</p>
+<p>&quot;url&quot;</p>
+<p>:</p>
+<p>f</p>
+<p>&quot;data:image/jpeg;base64,</p>
+<p>{</p>
+<p>base64_image</p>
+<p>}</p>
+<p>&quot;</p>
+<p>},</p>
+<p>},</p>
+<p>],</p>
+<p>}</p>
+<p>],</p>
+<p>top_p</p>
+<p>=</p>
+<p>0.8</p>
+<p>,</p>
+<p>stream</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>stream_options</p>
+<p>=</p>
+<p>{</p>
+<p>&quot;include_usage&quot;</p>
+<p>:</p>
+<p>True</p>
+<p>},</p>
+<p>)</p>
+<p>for</p>
+<p>chunk</p>
+<p>in</p>
+<p>completion</p>
+<p>:</p>
+<p>print</p>
+<p>(</p>
+<p>chunk</p>
+<p>.</p>
+<p>model_dump_json</p>
+<p>())</p>
+<p>if</p>
+<p>__name__</p>
+<p>==</p>
+<p>&quot;__main__&quot;</p>
+<p>:</p>
+<p>get_response</p>
+<p>()</p>
+<p>The 2B and 7B models of the Qwen2-VL series are open-sourced and accessible on Hugging Face and ModelScope. You can explore the model cards for detailed usage instructions, features, and performance metrics. Below we provide an example of the simplest usage with HF Transformers.</p>
+<p>Make sure you install</p>
+<p>transformers</p>
+<p>from source by</p>
+<p>pip install git+https://github.com/huggingface/transformers</p>
+<p>as codes for Qwen2-VL were just merged into the main branch. If you didn’t install it from source, you may encounter the following error:</p>
+<p>KeyError:</p>
+<p>&#x27;qwen2_vl&#x27;</p>
+<p>We offer a toolkit to help you handle various types of visual input more conveniently. It supports inputs including base64, URLs, and interleaved images and videos. You can install it using the following command:</p>
+<p>pip install qwen-vl-utils</p>
+<p>Here is a code snippet for demonstration. Specifically, we recommend using flash attention 2 if possible for the sake of acceleration and memory saving.</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>Qwen2VLForConditionalGeneration</p>
+<p>,</p>
+<p>AutoTokenizer</p>
+<p>,</p>
+<p>AutoProcessor</p>
+<p>from</p>
+<p>qwen_vl_utils</p>
+<p>import</p>
+<p>process_vision_info</p>
+<p># default: Load the model on the available device(s)</p>
+<p>model</p>
+<p>=</p>
+<p>Qwen2VLForConditionalGeneration</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen2-VL-7B-Instruct&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>)</p>
+<p># We recommend enabling flash_attention_2 for better acceleration and memory saving, especially in multi-image and video scenarios.</p>
+<p># model = Qwen2VLForConditionalGeneration.from_pretrained(</p>
+<p># &quot;Qwen/Qwen2-VL-7B-Instruct&quot;,</p>
+<p># torch_dtype=torch.bfloat16,</p>
+<p># attn_implementation=&quot;flash_attention_2&quot;,</p>
+<p># device_map=&quot;auto&quot;,</p>
+<p># )</p>
+<p># default processer</p>
+<p>processor</p>
+<p>=</p>
+<p>AutoProcessor</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen2-VL-7B-Instruct&quot;</p>
+<p>)</p>
+<p># The default range for the number of visual tokens per image in the model is 4-16384. You can set min_pixels and max_pixels according to your needs, such as a token count range of 256-1280, to balance speed and memory usage.</p>
+<p># min_pixels = 256*28*28</p>
+<p># max_pixels = 1280*28*28</p>
+<p># processor = AutoProcessor.from_pretrained(&quot;Qwen/Qwen2-VL-7B-Instruct&quot;, min_pixels=min_pixels, max_pixels=max_pixels)</p>
+<p>messages</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;image&quot;</p>
+<p>,</p>
+<p>&quot;image&quot;</p>
+<p>:</p>
+<p>&quot;https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen-VL/assets/demo.jpeg&quot;</p>
+<p>,</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;text&quot;</p>
+<p>,</p>
+<p>&quot;text&quot;</p>
+<p>:</p>
+<p>&quot;Describe this image.&quot;</p>
+<p>},</p>
+<p>],</p>
+<p>}</p>
+<p>]</p>
+<p># Preparation for inference</p>
+<p>text</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>apply_chat_template</p>
+<p>(</p>
+<p>messages</p>
+<p>,</p>
+<p>tokenize</p>
+<p>=</p>
+<p>False</p>
+<p>,</p>
+<p>add_generation_prompt</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p>image_inputs</p>
+<p>,</p>
+<p>video_inputs</p>
+<p>=</p>
+<p>process_vision_info</p>
+<p>(</p>
+<p>messages</p>
+<p>)</p>
+<p>inputs</p>
+<p>=</p>
+<p>processor</p>
+<p>(</p>
+<p>text</p>
+<p>=</p>
+<p>[</p>
+<p>text</p>
+<p>],</p>
+<p>images</p>
+<p>=</p>
+<p>image_inputs</p>
+<p>,</p>
+<p>videos</p>
+<p>=</p>
+<p>video_inputs</p>
+<p>,</p>
+<p>padding</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>return_tensors</p>
+<p>=</p>
+<p>&quot;pt&quot;</p>
+<p>,</p>
+<p>)</p>
+<p># Inference: Generation of the output</p>
+<p>generated_ids</p>
+<p>=</p>
+<p>model</p>
+<p>.</p>
+<p>generate</p>
+<p>(</p>
+<p>**</p>
+<p>inputs</p>
+<p>,</p>
+<p>max_new_tokens</p>
+<p>=</p>
+<p>128</p>
+<p>)</p>
+<p>generated_ids_trimmed</p>
+<p>=</p>
+<p>[</p>
+<p>out_ids</p>
+<p>[</p>
+<p>len</p>
+<p>(</p>
+<p>in_ids</p>
+<p>)</p>
+<p>:]</p>
+<p>for</p>
+<p>in_ids</p>
+<p>,</p>
+<p>out_ids</p>
+<p>in</p>
+<p>zip</p>
+<p>(</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>,</p>
+<p>generated_ids</p>
+<p>)</p>
+<p>]</p>
+<p>output_text</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>batch_decode</p>
+<p>(</p>
+<p>generated_ids_trimmed</p>
+<p>,</p>
+<p>skip_special_tokens</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>clean_up_tokenization_spaces</p>
+<p>=</p>
+<p>False</p>
+<p>)</p>
+<p>print</p>
+<p>(</p>
+<p>output_text</p>
+<p>)</p>
+<p>To facilitate seamless integration and use of our latest models, we support a range of tools and frameworks in the open-source ecosystem, including quantization (</p>
+<p>AutoGPTQ</p>
+<p>,</p>
+<p>AutoAWQ</p>
+<p>), deployment (</p>
+<p>vLLM</p>
+<p>), finetuning (</p>
+<p>Llama-Factory</p>
+<p>), etc.</p>
+<p>License</p>
+<p>#</p>
+<p>Both the open-source Qwen2-VL-2B and Qwen2-VL-7B are under Apache 2.0.</p>
+<p>What’s Next</p>
+<p>#</p>
+<p>We look forward to your feedback and the innovative applications you will build with Qwen2-VL. In the near future, we are going to build stronger vision language models upon our next-version language models and endeavor to integrate more modalities towards an omni model!</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

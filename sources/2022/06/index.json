@@ -32,6 +32,22 @@
       "snapshot": "arxiv-2206-07682.html",
       "archived_at": "2026-12-31",
       "file_size": 41247
+    },
+    {
+      "ref": "[^5]",
+      "title": "MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge（arXiv 初稿提交于 2022-06-17）",
+      "url": "https://arxiv.org/abs/2206.08853",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8d5e1d5efef8f5d38e0a4fed945ecc526ab7407e04f9694859b11c7b4d6788c1"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Scaling Autoregressive Models for Content-Rich Text-to-Image Generation（arXiv 初稿提交于 2022-06-22）",
+      "url": "https://arxiv.org/abs/2206.10789",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e4edcc89a47822ce71e30aae2b4897e9d6b30aded37f4c80b3181c53762eb6b"
     }
   ],
   "updated_at": "2026-12-31"

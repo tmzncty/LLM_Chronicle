@@ -1,0 +1,336 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>[2407.10671] Qwen2 Technical Report</title></head><body>
+<p>[2407.10671] Qwen2 Technical Report</p>
+<p>Skip to main content</p>
+<p>Search</p>
+<p>Submit</p>
+<p>Donate</p>
+<p>Log in</p>
+<p>Search arXiv</p>
+<p>Press Enter to search ·</p>
+<p>Advanced search</p>
+<p>Computer Science &gt; Computation and Language</p>
+<p>arXiv:2407.10671</p>
+<p>(cs)</p>
+<p>[Submitted on 15 Jul 2024 (</p>
+<p>v1</p>
+<p>), last revised 10 Sep 2024 (this version, v4)]</p>
+<p>Title:</p>
+<p>Qwen2 Technical Report</p>
+<p>Authors:</p>
+<p>An Yang</p>
+<p>,</p>
+<p>Baosong Yang</p>
+<p>,</p>
+<p>Binyuan Hui</p>
+<p>,</p>
+<p>Bo Zheng</p>
+<p>,</p>
+<p>Bowen Yu</p>
+<p>,</p>
+<p>Chang Zhou</p>
+<p>,</p>
+<p>Chengpeng Li</p>
+<p>,</p>
+<p>Chengyuan Li</p>
+<p>,</p>
+<p>Dayiheng Liu</p>
+<p>,</p>
+<p>Fei Huang</p>
+<p>,</p>
+<p>Guanting Dong</p>
+<p>,</p>
+<p>Haoran Wei</p>
+<p>,</p>
+<p>Huan Lin</p>
+<p>,</p>
+<p>Jialong Tang</p>
+<p>,</p>
+<p>Jialin Wang</p>
+<p>,</p>
+<p>Jian Yang</p>
+<p>,</p>
+<p>Jianhong Tu</p>
+<p>,</p>
+<p>Jianwei Zhang</p>
+<p>,</p>
+<p>Jianxin Ma</p>
+<p>,</p>
+<p>Jianxin Yang</p>
+<p>,</p>
+<p>Jin Xu</p>
+<p>,</p>
+<p>Jingren Zhou</p>
+<p>,</p>
+<p>Jinze Bai</p>
+<p>,</p>
+<p>Jinzheng He</p>
+<p>,</p>
+<p>Junyang Lin</p>
+<p>,</p>
+<p>Kai Dang</p>
+<p>,</p>
+<p>Keming Lu</p>
+<p>,</p>
+<p>Keqin Chen</p>
+<p>,</p>
+<p>Kexin Yang</p>
+<p>,</p>
+<p>Mei Li</p>
+<p>,</p>
+<p>Mingfeng Xue</p>
+<p>,</p>
+<p>Na Ni</p>
+<p>,</p>
+<p>Pei Zhang</p>
+<p>,</p>
+<p>Peng Wang</p>
+<p>,</p>
+<p>Ru Peng</p>
+<p>,</p>
+<p>Rui Men</p>
+<p>,</p>
+<p>Ruize Gao</p>
+<p>,</p>
+<p>Runji Lin</p>
+<p>,</p>
+<p>Shijie Wang</p>
+<p>,</p>
+<p>Shuai Bai</p>
+<p>,</p>
+<p>Sinan Tan</p>
+<p>,</p>
+<p>Tianhang Zhu</p>
+<p>,</p>
+<p>Tianhao Li</p>
+<p>,</p>
+<p>Tianyu Liu</p>
+<p>,</p>
+<p>Wenbin Ge</p>
+<p>,</p>
+<p>Xiaodong Deng</p>
+<p>,</p>
+<p>Xiaohuan Zhou</p>
+<p>,</p>
+<p>Xingzhang Ren</p>
+<p>,</p>
+<p>Xinyu Zhang</p>
+<p>,</p>
+<p>Xipin Wei</p>
+<p>,</p>
+<p>Xuancheng Ren</p>
+<p>,</p>
+<p>Xuejing Liu</p>
+<p>,</p>
+<p>Yang Fan</p>
+<p>,</p>
+<p>Yang Yao</p>
+<p>,</p>
+<p>Yichang Zhang</p>
+<p>,</p>
+<p>Yu Wan</p>
+<p>,</p>
+<p>Yunfei Chu</p>
+<p>,</p>
+<p>Yuqiong Liu</p>
+<p>,</p>
+<p>Zeyu Cui</p>
+<p>,</p>
+<p>Zhenru Zhang</p>
+<p>,</p>
+<p>Zhifang Guo</p>
+<p>,</p>
+<p>Zhihao Fan</p>
+<p>View a PDF of the paper titled Qwen2 Technical Report, by An Yang and 61 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>Abstract:</p>
+<p>This report introduces the Qwen2 series, the latest addition to our large language models and large multimodal models. We release a comprehensive suite of foundational and instruction-tuned language models, encompassing a parameter range from 0.5 to 72 billion, featuring dense models and a Mixture-of-Experts model. Qwen2 surpasses most prior open-weight models, including its predecessor Qwen1.5, and exhibits competitive performance relative to proprietary models across diverse benchmarks on language understanding, generation, multilingual proficiency, coding, mathematics, and reasoning.</p>
+<p>The flagship model, Qwen2-72B, showcases remarkable performance: 84.2 on MMLU, 37.9 on GPQA, 64.6 on HumanEval, 89.5 on GSM8K, and 82.4 on BBH as a base language model. The instruction-tuned variant, Qwen2-72B-Instruct, attains 9.1 on MT-Bench, 48.1 on Arena-Hard, and 35.7 on LiveCodeBench. Moreover, Qwen2 demonstrates robust multilingual capabilities, proficient in approximately 30 languages, spanning English, Chinese, Spanish, French, German, Arabic, Russian, Korean, Japanese, Thai, Vietnamese, and more, underscoring its versatility and global reach.</p>
+<p>To foster community innovation and accessibility, we have made the Qwen2 model weights openly available on Hugging Face and ModelScope, and the supplementary materials including example code on GitHub. These platforms also include resources for quantization, fine-tuning, and deployment, facilitating a wide range of applications and research endeavors.</p>
+<p>Comments:</p>
+<p>26 pages, 1 figure</p>
+<p>Subjects:</p>
+<p>Computation and Language (cs.CL)</p>
+<p>; Artificial Intelligence (cs.AI)</p>
+<p>Cite as:</p>
+<p>arXiv:2407.10671</p>
+<p>[cs.CL]</p>
+<p>(or</p>
+<p>arXiv:2407.10671v4</p>
+<p>[cs.CL]</p>
+<p>for this version)</p>
+<p>https://doi.org/10.48550/arXiv.2407.10671</p>
+<p>Focus to learn more</p>
+<p>arXiv-issued DOI via DataCite</p>
+<p>Submission history</p>
+<p>From: Xuancheng Ren [</p>
+<p>view email</p>
+<p>]</p>
+<p>[v1]</p>
+<p>Mon, 15 Jul 2024 12:35:42 UTC (167 KB)</p>
+<p>[v2]</p>
+<p>Tue, 16 Jul 2024 16:29:30 UTC (167 KB)</p>
+<p>[v3]</p>
+<p>Thu, 18 Jul 2024 02:39:24 UTC (167 KB)</p>
+<p>[v4]</p>
+<p>Tue, 10 Sep 2024 13:25:53 UTC (169 KB)</p>
+<p>Full-text links:</p>
+<p>Access Paper:</p>
+<p>View a PDF of the paper titled Qwen2 Technical Report, by An Yang and 61 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>TeX Source</p>
+<p>view license</p>
+<p>Additional Features</p>
+<p>Audio Summary</p>
+<p>Current browse context:</p>
+<p>cs.CL</p>
+<p>&lt; prev</p>
+<p>|</p>
+<p>next &gt;</p>
+<p>new</p>
+<p>|</p>
+<p>recent</p>
+<p>|</p>
+<p>2024-07</p>
+<p>Change to browse by:</p>
+<p>cs</p>
+<p>cs.AI</p>
+<p>References &amp; Citations</p>
+<p>SciX</p>
+<p>Google Scholar</p>
+<p>Semantic Scholar</p>
+<p>export BibTeX citation</p>
+<p>Loading...</p>
+<p>BibTeX formatted citation</p>
+<p>×</p>
+<p>loading...</p>
+<p>Data provided by:</p>
+<p>Bookmark</p>
+<p>Bibliographic Tools</p>
+<p>Bibliographic and Citation Tools</p>
+<p>Bibliographic Explorer Toggle</p>
+<p>Bibliographic Explorer</p>
+<p>(</p>
+<p>What is the Explorer?</p>
+<p>)</p>
+<p>Connected Papers Toggle</p>
+<p>Connected Papers</p>
+<p>(</p>
+<p>What is Connected Papers?</p>
+<p>)</p>
+<p>Litmaps Toggle</p>
+<p>Litmaps</p>
+<p>(</p>
+<p>What is Litmaps?</p>
+<p>)</p>
+<p>scite.ai Toggle</p>
+<p>scite Smart Citations</p>
+<p>(</p>
+<p>What are Smart Citations?</p>
+<p>)</p>
+<p>Code, Data, Media</p>
+<p>Code, Data and Media Associated with this Article</p>
+<p>alphaXiv Toggle</p>
+<p>alphaXiv</p>
+<p>(</p>
+<p>What is alphaXiv?</p>
+<p>)</p>
+<p>Links to Code Toggle</p>
+<p>CatalyzeX Code Finder for Papers</p>
+<p>(</p>
+<p>What is CatalyzeX?</p>
+<p>)</p>
+<p>DagsHub Toggle</p>
+<p>DagsHub</p>
+<p>(</p>
+<p>What is DagsHub?</p>
+<p>)</p>
+<p>GotitPub Toggle</p>
+<p>Gotit.pub</p>
+<p>(</p>
+<p>What is GotitPub?</p>
+<p>)</p>
+<p>Huggingface Toggle</p>
+<p>Hugging Face</p>
+<p>(</p>
+<p>What is Huggingface?</p>
+<p>)</p>
+<p>ScienceCast Toggle</p>
+<p>ScienceCast</p>
+<p>(</p>
+<p>What is ScienceCast?</p>
+<p>)</p>
+<p>Demos</p>
+<p>Demos</p>
+<p>Replicate Toggle</p>
+<p>Replicate</p>
+<p>(</p>
+<p>What is Replicate?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>Hugging Face Spaces</p>
+<p>(</p>
+<p>What is Spaces?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>TXYZ.AI</p>
+<p>(</p>
+<p>What is TXYZ.AI?</p>
+<p>)</p>
+<p>Related Papers</p>
+<p>Recommenders and Search Tools</p>
+<p>Link to Influence Flower</p>
+<p>Influence Flower</p>
+<p>(</p>
+<p>What are Influence Flowers?</p>
+<p>)</p>
+<p>Core recommender toggle</p>
+<p>CORE Recommender</p>
+<p>(</p>
+<p>What is CORE?</p>
+<p>)</p>
+<p>Author</p>
+<p>Venue</p>
+<p>Institution</p>
+<p>Topic</p>
+<p>About arXivLabs</p>
+<p>arXivLabs: experimental projects with community collaborators</p>
+<p>arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.</p>
+<p>Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.</p>
+<p>Have an idea for a project that will add value for arXiv&#x27;s community?</p>
+<p>Learn more about arXivLabs</p>
+<p>.</p>
+<p>Which authors of this paper are endorsers?</p>
+<p>|</p>
+<p>Disable MathJax</p>
+<p>(</p>
+<p>What is MathJax?</p>
+<p>)</p>
+<p>We gratefully acknowledge support from our</p>
+<p>major funders</p>
+<p>,</p>
+<p>member institutions</p>
+<p>,</p>
+<p>, and all contributors.</p>
+<p>About</p>
+<p>·</p>
+<p>Help</p>
+<p>·</p>
+<p>Contact</p>
+<p>·</p>
+<p>Subscribe</p>
+<p>·</p>
+<p>Copyright</p>
+<p>·</p>
+<p>Privacy</p>
+<p>·</p>
+<p>Accessibility</p>
+<p>·</p>
+<p>Operational Status</p>
+<p>(opens in new tab)</p>
+<p>Major funding support from</p>
+<p>(opens in new tab)</p>
+<p>(opens in new tab)</p>
+<p>(opens in new tab)</p>
+</body></html>

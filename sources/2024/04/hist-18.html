@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qwen1.5-110B: The First 100B+ Model of the Qwen1.5 Series | Qwen</title></head><body>
+<p>Qwen1.5-110B: The First 100B+ Model of the Qwen1.5 Series | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Qwen1.5-110B: The First 100B+ Model of the Qwen1.5 Series</p>
+<p>April 25, 2024</p>
+<p>· 3 min · 499 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>DEMO</p>
+<p>DISCORD</p>
+<p>Introduction</p>
+<p>#</p>
+<p>Recently we have witnessed a burst of large-scale models with over 100 billion parameters in the opensource community. These models have demonstrated remarkable performance in both benchmark evaluation and chatbot arena. Today, we release the first 100B+ model of the Qwen1.5 series, Qwen1.5-110B, which achieves comparable performance with Meta-Llama3-70B in the base model evaluation, and outstanding performance in the chat evaluation, including MT-Bench and AlpacaEval 2.0.</p>
+<p>Model Features</p>
+<p>#</p>
+<p>Qwen1.5-110B is similar to other Qwen1.5 models and built with the same Transformer decoder architecture. It consists of grouped query attention (GQA) and it can be efficient in model serving. The model supports the context length 32K tokens, and the model is still multilingual, supporting a large number of languages including English, Chinese, French, Spanish, German, Russian, Korean, Japanese, Vietnamese, Arabic, etc.</p>
+<p>Model Quality</p>
+<p>#</p>
+<p>We conduct a series of evaluations for the base language models, and we compare with Meta-Llama3-70B, the recent SOTA language model as well as Mixtral-8x22B.</p>
+<p>Qwen1.5-110B</p>
+<p>Qwen1.5-72B</p>
+<p>Llama-3-70B</p>
+<p>Mixtral-8x22B</p>
+<p>MMLU</p>
+<p>80.4</p>
+<p>77.5</p>
+<p>79.5</p>
+<p>77.8</p>
+<p>TheoremQA</p>
+<p>34.9</p>
+<p>29.3</p>
+<p>32.0</p>
+<p>35.9</p>
+<p>GPQA</p>
+<p>35.9</p>
+<p>36.3</p>
+<p>36.4</p>
+<p>34.3</p>
+<p>Hellaswag</p>
+<p>87.5</p>
+<p>86.0</p>
+<p>88.0</p>
+<p>88.7</p>
+<p>BBH</p>
+<p>74.8</p>
+<p>65.5</p>
+<p>76.6</p>
+<p>69.2</p>
+<p>ARC-C</p>
+<p>69.6</p>
+<p>65.9</p>
+<p>68.8</p>
+<p>70.7</p>
+<p>GSM8K</p>
+<p>85.4</p>
+<p>79.5</p>
+<p>79.2</p>
+<p>78.6</p>
+<p>MATH</p>
+<p>49.6</p>
+<p>34.1</p>
+<p>41.0</p>
+<p>41.7</p>
+<p>HumanEval</p>
+<p>52.4</p>
+<p>41.5</p>
+<p>45.7</p>
+<p>45.1</p>
+<p>MBPP</p>
+<p>58.1</p>
+<p>53.4</p>
+<p>55.1</p>
+<p>71.2</p>
+<p>The above results show that the new 110B model is at least competitive with the Llama-3-70B model in terms of base capabilities. In terms of this model, we did not change the pretraining and posttraining recipes drastically, and thus we believe that the performance improvement compared with 72B comes from increasing model size.</p>
+<p>We also test the chat models on MT-Bench and AlpacaEval 2.0.</p>
+<p>Models</p>
+<p>MT-Bench</p>
+<p>AlpacaEval 2.0</p>
+<p>Avg. Score</p>
+<p>LC Win Rate</p>
+<p>Llama-3-70B-Instruct</p>
+<p>8.85</p>
+<p>34.40</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>8.61</p>
+<p>36.60</p>
+<p>Qwen1.5-110B-Chat</p>
+<p>8.88</p>
+<p>43.90</p>
+<p>Compared with the previously released 72B model, on the two benchmark evaluation for chat models the 110B performs significantly better. The consistent improvement in the evaluation indicates that stronger and larger base language models can lead to better chat models even without changing the post-training recipes much.</p>
+<p>Develop with Qwen1.5-110B</p>
+<p>#</p>
+<p>We advise you to read our blog for</p>
+<p>Qwen1.5</p>
+<p>to figure out the usages with Transformers, vLLM, llama.cpp, Ollama, LMStudio, SkyPilot, Axolotl, LLaMA-Factory, etc.</p>
+<p>Conclusion</p>
+<p>#</p>
+<p>The Qwen1.5-110B is the largest model in the Qwen1.5 series, and it is also the first one with over 100 billion parameters in the series. It demonstrates competitive performance against the very recently released SOTA model Llama-3-70B and it is significantly better than the 72B model. This tells us that there is still a lot of room in model size scaling for better performance. While the releease of Llama-3 indicates the significance of data scaling to an extremely large scale, we believe we can get the best of both worlds by scaling both data and model size in our future release. Stay tuned for Qwen2!</p>
+<p>Citation</p>
+<p>#</p>
+<p>@misc{qwen1.5, title = {Introducing Qwen1.5}, url = {https://qwenlm.github.io/blog/qwen1.5/}, author = {Qwen Team}, month = {February}, year = {2024} }</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

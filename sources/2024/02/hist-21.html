@@ -1,0 +1,340 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>StarCoder2 and The Stack v2</title></head><body>
+<p>StarCoder2 and The Stack v2</p>
+<p>Hugging Face</p>
+<p>Search models, datasets, users...</p>
+<p>Ctrl K</p>
+<p>Models</p>
+<p>Datasets</p>
+<p>Spaces</p>
+<p>Buckets</p>
+<p>Docs</p>
+<p>Enterprise</p>
+<p>Pricing</p>
+<p>More</p>
+<p>Website</p>
+<p>Tasks</p>
+<p>HuggingChat</p>
+<p>Container Repos</p>
+<p>Kernels</p>
+<p>Collections</p>
+<p>Organizations</p>
+<p>Community</p>
+<p>Blog</p>
+<p>Posts</p>
+<p>Daily Papers</p>
+<p>Hardware</p>
+<p>Learn</p>
+<p>Discord</p>
+<p>Forum</p>
+<p>GitHub</p>
+<p>Solutions</p>
+<p>Team &amp; Enterprise</p>
+<p>Hugging Face PRO</p>
+<p>Enterprise Support</p>
+<p>Inference Providers</p>
+<p>Inference Endpoints</p>
+<p>Storage Buckets</p>
+<p>Log In</p>
+<p>Sign Up</p>
+<p>Back to Articles</p>
+<p>StarCoder2 and The Stack v2</p>
+<p>Published February 28, 2024</p>
+<p>Update on GitHub</p>
+<p>Upvote</p>
+<p>10</p>
+<p>+4</p>
+<p>Leandro von Werra</p>
+<p>lvwerra</p>
+<p>Follow</p>
+<p>Loubna Ben Allal</p>
+<p>loubnabnl</p>
+<p>Follow</p>
+<p>Anton Lozhkov</p>
+<p>anton-l</p>
+<p>Follow</p>
+<p>Nouamane Tazi</p>
+<p>nouamanetazi</p>
+<p>Follow</p>
+<p>What is StarCoder2?</p>
+<p>What is The Stack v2?</p>
+<p>About BigCode</p>
+<p>Links</p>
+<p>Models</p>
+<p>Data &amp; Governance</p>
+<p>Others</p>
+<p>BigCode is releasing StarCoder2, the next generation of transparently trained open code LLMs. All StarCoder2 variants were trained on</p>
+<p>The Stack v2</p>
+<p>, a new large and high-quality code dataset. We release all models, datasets, and the processing as well as the training code. Check out the</p>
+<p>paper</p>
+<p>for details.</p>
+<p>What is StarCoder2?</p>
+<p>StarCoder2 is a family of open LLMs for code and comes in 3 different sizes with 3B, 7B and 15B parameters. The flagship StarCoder2-15B model is trained on over 4 trillion tokens and 600+ programming languages from The Stack v2. All models use Grouped Query Attention, a context window of 16,384 tokens with a sliding window attention of 4,096 tokens, and were trained using the Fill-in-the-Middle objective.</p>
+<p>StarCoder2 offers three model sizes: a 3 billion-parameter model trained by ServiceNow, a 7 billion-parameter model trained by Hugging Face, and a 15 billion-parameter model trained by NVIDIA using NVIDIA NeMo on NVIDIA accelerated infrastructure:</p>
+<p>StarCoder2-3B</p>
+<p>was trained on 17 programming languages from The Stack v2 on 3+ trillion tokens.</p>
+<p>StarCoder2-7B</p>
+<p>was trained on 17 programming languages from The Stack v2 on 3.5+ trillion tokens.</p>
+<p>StarCoder2-15B</p>
+<p>was trained on 600+ programming languages from The Stack v2 on 4+ trillion tokens.</p>
+<p>StarCoder2-15B is the best in its size class and matches 33B+ models on many evaluations. StarCoder2-3B matches the performance of StarCoder1-15B:</p>
+<p>What is The Stack v2?</p>
+<p>The Stack v2 is the largest open code dataset suitable for LLM pretraining. The Stack v2 is larger than The Stack v1, follows an improved language and license detection procedure, and better filtering heuristics. In addition, the training dataset is grouped by repositories, allowing to train models with repository context.</p>
+<p>The Stack v1</p>
+<p>The Stack v2</p>
+<p>full</p>
+<p>6.4TB</p>
+<p>67.5TB</p>
+<p>deduplicated</p>
+<p>2.9TB</p>
+<p>32.1TB</p>
+<p>training dataset</p>
+<p>~200B tokens</p>
+<p>~900B tokens</p>
+<p>This dataset is derived from the Software Heritage archive, the largest public archive of software source code and accompanying development history. Software Heritage, launched by Inria in partnership with UNESCO, is an open, non-profit initiative to collect, preserve, and share the source code of all publicly available software. We are grateful to Software Heritage for providing access to this invaluable resource. For more details, visit the</p>
+<p>Software Heritage website</p>
+<p>.</p>
+<p>The Stack v2 can be accessed through the</p>
+<p>Hugging Face Hub</p>
+<p>.</p>
+<p>About BigCode</p>
+<p>BigCode is an open scientific collaboration led jointly by Hugging Face and ServiceNow that works on the responsible development of large language models for code.</p>
+<p>Links</p>
+<p>Models</p>
+<p>Paper</p>
+<p>: A technical report about StarCoder2 and The Stack v2.</p>
+<p>GitHub</p>
+<p>: All you need to know about using or fine-tuning StarCoder2.</p>
+<p>StarCoder2-3B</p>
+<p>: Small StarCoder2 model.</p>
+<p>StarCoder2-7B</p>
+<p>: Medium StarCoder2 model.</p>
+<p>StarCoder2-15B</p>
+<p>: Large StarCoder2 model.</p>
+<p>Data &amp; Governance</p>
+<p>StarCoder2 License Agreement</p>
+<p>: The model is licensed under the BigCode OpenRAIL-M v1 license agreement.</p>
+<p>StarCoder2 Search</p>
+<p>: Full-text search for code in the pretraining dataset.</p>
+<p>StarCoder2 Membership Test</p>
+<p>: Blazing fast check of code that was present in the pretraining dataset.</p>
+<p>Others</p>
+<p>VSCode Extension</p>
+<p>: Code with StarCoder!</p>
+<p>Big Code Models Leaderboard</p>
+<p>You can find all the resources and links at</p>
+<p>huggingface.co/bigcode</p>
+<p>!</p>
+<p>Models mentioned in this article</p>
+<p>3</p>
+<p>bigcode/starcoder2-15b</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>16B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-06-05T19:52:45</p>
+<p>Jun 5, 2024</p>
+<p>•</p>
+<p>3.86k</p>
+<p>•</p>
+<p>686</p>
+<p>bigcode/starcoder2-3b</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>3B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-03-04T13:33:12</p>
+<p>Mar 4, 2024</p>
+<p>•</p>
+<p>35.8k</p>
+<p>•</p>
+<p>233</p>
+<p>bigcode/starcoder2-7b</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>7B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-06-11T08:15:50</p>
+<p>Jun 11, 2024</p>
+<p>•</p>
+<p>7.05k</p>
+<p>•</p>
+<p>228</p>
+<p>Datasets mentioned in this article</p>
+<p>2</p>
+<p>bigcode/the-stack</p>
+<p>Viewer</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-12-21T00:21:02</p>
+<p>11 days ago</p>
+<p>•</p>
+<p>471M</p>
+<p>•</p>
+<p>13.4k</p>
+<p>•</p>
+<p>1.19k</p>
+<p>bigcode/the-stack-v2</p>
+<p>Viewer</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-12-21T00:21:00</p>
+<p>11 days ago</p>
+<p>•</p>
+<p>5.14B</p>
+<p>•</p>
+<p>10.9k</p>
+<p>•</p>
+<p>1.08k</p>
+<p>Spaces mentioned in this article</p>
+<p>3</p>
+<p>Running</p>
+<p>26</p>
+<p>BigCode Model License Agreement</p>
+<p>🤝</p>
+<p>26</p>
+<p>Display a PDF file in a web app</p>
+<p>Running</p>
+<p>Agents</p>
+<p>1.55k</p>
+<p>Big Code Models Leaderboard</p>
+<p>📈</p>
+<p>1.55k</p>
+<p>Explore code model leaderboard and submit evaluations</p>
+<p>Running</p>
+<p>Agents</p>
+<p>14</p>
+<p>StarCoder2 Search</p>
+<p>🔎</p>
+<p>14</p>
+<p>Search code snippets across indexed repositories</p>
+<p>More Articles from our Blog</p>
+<p>nlp</p>
+<p>community</p>
+<p>research</p>
+<p>Welcome Falcon Mamba: The first strong attention-free 7B model</p>
+<p>+2</p>
+<p>114</p>
+<p>August 12, 2024</p>
+<p>nlp</p>
+<p>community</p>
+<p>research</p>
+<p>Google releases Gemma 2 2B, ShieldGemma and Gemma Scope</p>
+<p>61</p>
+<p>July 31, 2024</p>
+<p>Community</p>
+<p>Edit</p>
+<p>Preview</p>
+<p>Upload images, audio, and videos by dragging in the text input, pasting, or</p>
+<p>clicking here</p>
+<p>.</p>
+<p>Tap or paste here to upload images</p>
+<p>Comment</p>
+<p>·</p>
+<p>Sign up</p>
+<p>or</p>
+<p>log in</p>
+<p>to comment</p>
+<p>Upvote</p>
+<p>10</p>
+<p>Models mentioned in this article</p>
+<p>3</p>
+<p>bigcode/starcoder2-15b</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>16B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-06-05T19:52:45</p>
+<p>Jun 5, 2024</p>
+<p>•</p>
+<p>3.86k</p>
+<p>•</p>
+<p>686</p>
+<p>bigcode/starcoder2-3b</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>3B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-03-04T13:33:12</p>
+<p>Mar 4, 2024</p>
+<p>•</p>
+<p>35.8k</p>
+<p>•</p>
+<p>233</p>
+<p>bigcode/starcoder2-7b</p>
+<p>Text Generation</p>
+<p>•</p>
+<p>7B</p>
+<p>•</p>
+<p>Updated</p>
+<p>2024-06-11T08:15:50</p>
+<p>Jun 11, 2024</p>
+<p>•</p>
+<p>7.05k</p>
+<p>•</p>
+<p>228</p>
+<p>Datasets mentioned in this article</p>
+<p>2</p>
+<p>bigcode/the-stack</p>
+<p>Viewer</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-12-21T00:21:02</p>
+<p>11 days ago</p>
+<p>•</p>
+<p>471M</p>
+<p>•</p>
+<p>13.4k</p>
+<p>•</p>
+<p>1.19k</p>
+<p>bigcode/the-stack-v2</p>
+<p>Viewer</p>
+<p>•</p>
+<p>Updated</p>
+<p>2026-12-21T00:21:00</p>
+<p>11 days ago</p>
+<p>•</p>
+<p>5.14B</p>
+<p>•</p>
+<p>10.9k</p>
+<p>•</p>
+<p>1.08k</p>
+<p>Spaces mentioned in this article</p>
+<p>3</p>
+<p>Running</p>
+<p>26</p>
+<p>BigCode Model License Agreement</p>
+<p>🤝</p>
+<p>26</p>
+<p>Display a PDF file in a web app</p>
+<p>Running</p>
+<p>Agents</p>
+<p>1.55k</p>
+<p>Big Code Models Leaderboard</p>
+<p>📈</p>
+<p>1.55k</p>
+<p>Explore code model leaderboard and submit evaluations</p>
+<p>Running</p>
+<p>Agents</p>
+<p>14</p>
+<p>StarCoder2 Search</p>
+<p>🔎</p>
+<p>14</p>
+<p>Search code snippets across indexed repositories</p>
+<p>System theme</p>
+<p>Company</p>
+<p>TOS</p>
+<p>Privacy</p>
+<p>About</p>
+<p>Careers</p>
+<p>Website</p>
+<p>Models</p>
+<p>Datasets</p>
+<p>Spaces</p>
+<p>Pricing</p>
+<p>Docs</p>
+</body></html>

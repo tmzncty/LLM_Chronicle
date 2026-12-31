@@ -21,6 +21,30 @@
       "snapshot": "arxiv-1907-10529.html",
       "archived_at": "2026-12-31",
       "file_size": 41879
+    },
+    {
+      "ref": "[^3]",
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution（arXiv 初稿提交于 2019-07-12）",
+      "url": "https://arxiv.org/abs/1907.05600",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ae0dda99d0d1e5a0130996a52046e85ebd21b8118a6ab58f028c5d808143a27e"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，Microsoft invests in and partners with OpenAI to support us building beneficial AGI",
+      "url": "https://openai.com/index/microsoft-invests-in-and-partners-with-openai",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "92d5a4a511b5e7dc300ee90e370f24a2b2f421f1f5b8bc44735da021ea4532bc"
+    },
+    {
+      "ref": "[^5]",
+      "title": "ymcui/Chinese-BERT-wwm 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-BERT-wwm/master/README.md",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
     }
   ],
   "updated_at": "2026-12-31"

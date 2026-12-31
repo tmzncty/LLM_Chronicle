@@ -32,6 +32,46 @@
       "snapshot": "arxiv-2203-02155.html",
       "archived_at": "2026-12-31",
       "file_size": 44290
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2203.06906] PERT: Pre-training BERT with Permuted Language Model（初稿递交于2022-03-14）",
+      "url": "https://arxiv.org/abs/2203.06906",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1ac741d6715f924647b2c3d6c3b11edda5c7cbc19d7bf90926ea5b85e3ae0228"
+    },
+    {
+      "ref": "[^5]",
+      "title": "ymcui/PERT 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/PERT/master/README.md",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c94f25385032ec319ce652dfac40d9dc142fd5837f3ced4e7ea594d19cc9ee9b"
+    },
+    {
+      "ref": "[^6]",
+      "title": "OpenAI，New GPT-3 capabilities: Edit & insert",
+      "url": "https://openai.com/index/gpt-3-edit-insert",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f847690690b08c880af3ddd4ffcc5193bc51c766bacddb4799801dcd0824acbe"
+    },
+    {
+      "ref": "[^7]",
+      "title": "CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis（arXiv 初稿提交于 2022-03-25）",
+      "url": "https://arxiv.org/abs/2203.13474",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b63eaa42a4b1d6f9fc02cec94b15d1b65f2a4d4eacd05bb3a2b945e49d43a1ea"
+    },
+    {
+      "ref": "[^8]",
+      "title": "STaR: Bootstrapping Reasoning With Reasoning（arXiv 初稿提交于 2022-03-28）",
+      "url": "https://arxiv.org/abs/2203.14465",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fd84914145125a8edce47a35da7dbaaa8aa63797d863edf9d2463c07e682d573"
     }
   ],
   "updated_at": "2026-12-31"

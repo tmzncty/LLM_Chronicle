@@ -40,6 +40,38 @@
       "snapshot": "arxiv-2205-14135.html",
       "archived_at": "2026-12-31",
       "file_size": 43416
+    },
+    {
+      "ref": "[^6]",
+      "title": "A Generalist Agent（arXiv 初稿提交于 2022-05-12）",
+      "url": "https://arxiv.org/abs/2205.06175",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ccdb57eeb4bd0b1df6058661c6455e63ccc9d04469253dc6c775b5d60a37cf53"
+    },
+    {
+      "ref": "[^7]",
+      "title": "THUDM/CogVideo 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/CogVideo/main/README_zh.md",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d2ff0401dfdcc98ae9a41eb9d9fd4e13cfe3aa1aab3f2c17d0cfe97ddef78a1f"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2205.15868] CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers（初稿递交于2022-05-29）",
+      "url": "https://arxiv.org/abs/2205.15868",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eb9d20c763e26a043c29e4c028561372950aaa855f645ae7feab28d9f6df5779"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding（arXiv 初稿提交于 2022-05-23）",
+      "url": "https://arxiv.org/abs/2205.11487",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db1c22c3f2720c97742282e8e5d863fac1b8e938bf35947a69c48a3fea05c03a"
     }
   ],
   "updated_at": "2026-12-31"

@@ -24,6 +24,30 @@
       "snapshot": "arxiv-2110-14168.html",
       "archived_at": "2026-12-31",
       "file_size": 43177
+    },
+    {
+      "ref": "[^4]",
+      "title": "ymcui/Chinese-Minority-PLM 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-Minority-PLM/main/README.md",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dc0086c78cc2f4c3cc9bd237cfc54fa0e6e89ce92a50a420692eba463f233db6"
+    },
+    {
+      "ref": "[^5]",
+      "title": "ymcui/Chinese-BERT-wwm 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-BERT-wwm/master/README.md",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Efficiently Modeling Long Sequences with Structured State Spaces（arXiv 初稿提交于 2021-10-31）",
+      "url": "https://arxiv.org/abs/2111.00396",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d0cd2ac9cbdeacc5e4d82d918e8a000c3cf9873bb291f9d366d5c989414cb143"
     }
   ],
   "updated_at": "2026-12-31"

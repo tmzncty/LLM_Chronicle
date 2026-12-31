@@ -68,6 +68,158 @@
       "snapshot": "arxiv-2311-12983.html",
       "archived_at": "2026-12-31",
       "file_size": 40665
+    },
+    {
+      "ref": "[^9]",
+      "title": "AI Safety Summit 2023: The Bletchley Declaration - GOV.UK",
+      "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed679223a85772c3755fa885115c72cd811b112c0e7d33d2ad8c7368a035b633"
+    },
+    {
+      "ref": "[^10]",
+      "title": "The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023 - GOV.UK",
+      "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1a1b5002ca192287ebefd0bbf6a98c60a9d4a102bf1c3a278f92dc4cc6ae3ce5"
+    },
+    {
+      "ref": "[^11]",
+      "title": "01-ai/Yi 项目更新记录",
+      "url": "https://raw.githubusercontent.com/01-ai/Yi/main/README.md",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e4559e60e04ac74477eed70e9fecb96a09da8363596a250107a39df3aa7b7110"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Announcing Grok | SpaceX Super Intelligence",
+      "url": "https://x.ai/news/grok",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "481c29b292ff12f2db4a267916e1b6fd85365a136a17e79babe870884c7eeb01"
+    },
+    {
+      "ref": "[^13]",
+      "title": "OpenAI，Introducing GPTs",
+      "url": "https://openai.com/index/introducing-gpts",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "09c4812603f7f308591c59786443e659a39e5a3df31825771787f8befe1746c9"
+    },
+    {
+      "ref": "[^14]",
+      "title": "OpenAI，New models and developer products announced at DevDay",
+      "url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aef326237840568b5d5abf7a8d4f50410358f692812b890d789465f23e405e6c"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Rethinking Benchmark and Contamination for Language Models with Rephrased Samples（arXiv 初稿提交于 2023-11-08）",
+      "url": "https://arxiv.org/abs/2311.04850",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bbeb4f5da3aa0ddd46494285aa7bdaac8be10df482b50b6bd042c01b24764f48"
+    },
+    {
+      "ref": "[^16]",
+      "title": "GitHub Copilot in the CLI now in public beta - GitHub Changelog",
+      "url": "https://github.blog/changelog/2023-11-08-github-copilot-in-the-cli-now-in-public-beta/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "13eaf32125f89f34586c134f85904fdd3be2291ab658242ccbc5a0dd85deb9e6"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Copilot Content Exclusion is now available in Public Beta - GitHub Changelog",
+      "url": "https://github.blog/changelog/2023-11-08-copilot-content-exclusion-is-now-available-in-public-beta/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ce4ca7680d5990e62e9cd80f4f930fe71a8123838a70fa5ca70298e63389bb7f"
+    },
+    {
+      "ref": "[^18]",
+      "title": "[2311.07911] Instruction-Following Evaluation for Large Language Models（初稿递交于2023-11-14）",
+      "url": "https://arxiv.org/abs/2311.07911",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a03e0630d11e9e31eaa6f1df72f496f3fea9c3eb65f8331957de4a86c94be9a7"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Copilot content exclusions – Temporary rollback and upcoming fix - GitHub Changelog",
+      "url": "https://github.blog/changelog/2023-11-20-copilot-content-exclusions-temporary-rollback-and-upcoming-fix/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f1610e888a068bd37aa3fb0b0081703de692d7d3cb0b3e79d65d6b2a110b6dfe"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Anthropic，Introducing Claude 2.1",
+      "url": "https://www.anthropic.com/news/claude-2-1",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "116acd6b091a856f802fd7b21bb853b822c83f793bb08bfb5716015b80392f69"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Introducing Stable Video Diffusion — Stability AI",
+      "url": "https://stability.ai/news/stable-video-diffusion-open-ai-video-model",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "762f8cd4de093a6c3416d9768be1957e8d796324015899514bcd4afae0e5fe16"
+    },
+    {
+      "ref": "[^22]",
+      "title": "[2311.16502] MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI（初稿递交于2023-11-27）",
+      "url": "https://arxiv.org/abs/2311.16502",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2935734c232726aa18a970b94166eb3fd991ae4a09574e8dc6c1c147c83f31e0"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Introducing Amazon Q, a new generative AI-powered assistant (preview) | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-q-a-new-generative-ai-powered-assistant-preview/",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8a10ae050882cb9e4c8b252ea9eec0b9b7cc8a47862f18f5363cfe825aadfee9"
+    },
+    {
+      "ref": "[^24]",
+      "title": "QwenLM/Qwen 项目更新记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen/main/README_CN.md",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbf766559e14cf0cd12515b685fdf9132186ec650bce9dff6ec4d30307d851ba"
+    },
+    {
+      "ref": "[^25]",
+      "title": "QwenLM/Qwen-Audio 项目更新记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen-Audio/main/README.md",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f39badd93a08627d132a22afad512ad35f1992e790f5187388a26a11eb09c692"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2311.07919] Qwen-Audio: Advancing Universal Audio Understanding via Unified Large-Scale Audio-Language Models（初稿递交于2023-11-14）",
+      "url": "https://arxiv.org/abs/2311.07919",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7d31bb9bbb2c1aec621f52c3353d6f92fc158e7a352ccc7273a254a0ba35d1a0"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Introducing a suite of AI language translation models that preserve expression and improve streaming",
+      "url": "https://ai.meta.com/blog/seamless-communication/",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "163ce060c6caa877c0ea9d8a709edf9a633d7bf09d5091cfa3e364eec4aee0ff"
     }
   ],
   "updated_at": "2026-12-31"

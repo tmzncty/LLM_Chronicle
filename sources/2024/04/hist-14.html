@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Code with CodeQwen1.5 | Qwen</title></head><body>
+<p>Code with CodeQwen1.5 | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Code with CodeQwen1.5</p>
+<p>April 16, 2024</p>
+<p>· 6 min · 1176 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>DEMO</p>
+<p>DISCORD</p>
+<p>Introduction</p>
+<p>#</p>
+<p>The advent of advanced programming tools, which harnesses the power of large language models (LLMs), has significantly enhanced programmer productivity and accuracy. Notwithstanding these advancements, dominant coding assistants like Github Copilot, built upon proprietary LLMs, pose notable challenges in terms of cost, privacy, security, and potential copyright infringement. Recognizing the imperative for a more transparent and accessible alternative, the open-source community has embarked on a concerted endeavor to develop open codeLLMs. This initiative has already given rise to several promising open-source models, including StarCoder2, CodeLlama, and DeepSeek-Coder, offering a path forward, albeit one that necessitates continued refinement.</p>
+<p>Today, we are delighted to introduce a new member of the Qwen1.5 open-source family, the CodeQwen1.5-7B, a specialized codeLLM built upon the Qwen1.5 language model. CodeQwen1.5-7B has been pretrained with around 3 trillion tokens of code-related data. It supports an extensive repertoire of 92 programming languages, and it exhibits exceptional capacity in long-context understanding and generation with the ability to process information of 64K tokens. In terms of performance, CodeQwen1.5 demonstrates impressive capabilities in basic code generation, long-context modeliing, code editation and SQL. We believe this model can significantly enhance developer productivity and streamline software development workflows within diverse technological environments.</p>
+<p>CodeQwen is a Basic Coder</p>
+<p>#</p>
+<p>Code generation is a key competence for large language models, as they are tasked with translating natural language instructions into executable code with unwavering precision. CodeQwen1.5, with only 7 billion parameters, has surpassed larger models in basic code generation capabilities, further narrowing the gap in coding proficiency between GPT-4 and opensource code LLMs. We conducted a thorough evaluation on HumanEval and MBPP to provide a clear and fair comparison as follows.</p>
+<p>Model</p>
+<p>Size</p>
+<p>HumanEval</p>
+<p>0-shot</p>
+<p>HumanEval+</p>
+<p>0-shot</p>
+<p>MBPP</p>
+<p>0-shot</p>
+<p>MBPP+</p>
+<p>0-shot</p>
+<p>MBPP</p>
+<p>3-shot</p>
+<p>Base Model</p>
+<p>CodeLlama-Base</p>
+<p>7B</p>
+<p>33.5</p>
+<p>25.6</p>
+<p>52.1</p>
+<p>41.6</p>
+<p>38.6</p>
+<p>StarCoder2</p>
+<p>7B</p>
+<p>35.4</p>
+<p>29.9</p>
+<p>54.4</p>
+<p>45.6</p>
+<p>51.0</p>
+<p>DeepSeek-Coder-Base</p>
+<p>6.7B</p>
+<p>47.6</p>
+<p>39.6</p>
+<p>70.2</p>
+<p>56.6</p>
+<p>60.6</p>
+<p>CodeQwen1.5</p>
+<p>7B</p>
+<p>51.8</p>
+<p>45.7</p>
+<p>72.2</p>
+<p>60.2</p>
+<p>61.8</p>
+<p>Chat Model</p>
+<p>GPT-3.5-Turbo</p>
+<p>-</p>
+<p>76.8</p>
+<p>70.7</p>
+<p>82.5</p>
+<p>69.7</p>
+<p>70.8</p>
+<p>GPT-4-Turbo (Nov 2023)</p>
+<p>-</p>
+<p>85.4</p>
+<p>81.7</p>
+<p>83.5</p>
+<p>70.7</p>
+<p>80.0</p>
+<p>DeepSeek-Coder-Instruct</p>
+<p>6.7B</p>
+<p>78.6</p>
+<p>70.1</p>
+<p>73.2</p>
+<p>63.4</p>
+<p>65.4</p>
+<p>CodeQwen1.5-Chat</p>
+<p>7B</p>
+<p>83.5</p>
+<p>78.7</p>
+<p>77.7</p>
+<p>67.2</p>
+<p>70.6</p>
+<p>In addition to the widely recognized HumanEval and MBPP benchmarks, we explored LiveCodeBench. This benchmark assesses code performance by introducing fresh challenges sourced from coding competitions such as LeetCode, AtCoder, and CodeForces over time. Our evaluation of CodeQwen1.5 on LiveCodeBench spanned from September 1, 2023, to April 1, 2024. The findings indicate that CodeQwen1.5 ranks among the top open-access models currently available. Note: it is possible that the inclusion of LeetCode data in our pretraining corpus may contribute to the performance in LiveCodeBench.</p>
+<p>The evaluations mentioned primarily revolve around Python capabilities; however, CodeQwen1.5 is not merely a Python specialist but also an expert across multiple programming languages. We conducted a comprehensive evaluation of CodeQwen1.5 in the eight mainstream languages featured in MultiPL-E, including Python, C++, Java, PHP, TypeScript, C#, Bash, and JavaScript. The results highlight the exceptional programming capabilities of CodeQwen1.5.</p>
+<p>CodeQwen is a Long Context Coder</p>
+<p>#</p>
+<p>Long context capability is crucial for code LLMs, serving as the core skill for understanding repository-level code and becoming a code agent. However, current code models still have very limited support for length, which hinders their potential for practical application. CodeQwen1.5 aims to further advance the progress of open-source code models in long context modeling. To achieve this, we have collected and constructed long sequence code data at the repository level for pre-training. Through careful data proportioning and organization, we have enabled it to support input lengths of up to 64K tokens.</p>
+<p>Evaluation 1</p>
+<p>: We collected high-quality repo from GitHub Trending repositories on 2024-3-28 that were not included in CodeQwen1.5’s training data to observe the effectiveness of long context modeling. The following figure demonstrates that as the sequence length increases, CodeQwen1.5’s Perplexity (PPL) still manages to maintain a downward trend.</p>
+<p>Evaluation 2</p>
+<p>: We created a synthetic task called</p>
+<p>Needle in the Code</p>
+<p>, inspired by popular long-context evaluations in the text domain. In this task, we inserted a very simple custom function at various positions within a longer codebase (we chose Megatron to honor its contributions to open-source LLMs!) and tested whether the model could replicate this function at the end of the codebase. The figure below shows that CodeQwen is capable of successfully completing this task within a 64k length range.</p>
+<p>Both Evaluation 1 and Evaluation 2 serve as initial and foundational assessments. For the Chat model, we aim to evaluate its long context capabilities with more practical tasks. However, our objective is to examine the Chat model’s capability to handle long contexts through more pragmatic, real-world evaluation tasks.</p>
+<p>Evaluation 3</p>
+<p>: SWE Bench is a benchmark designed to assess the ability of Large Language Models (LLMs) or agents to tackle practical software development challenges. It presents contestants with a code repository and an associated issue, tasking them with generating a commit patch that resolves the issue effectively. The benchmark uniquely emphasizes the long-context processing capabilities of code LLMs, necessitating both deep comprehension of the given codebase and the generation of extensive, unit-test-passing code.</p>
+<p>Currently, participants in the SWE Bench competition predominantly are proprietary models. We introduce CodeQwen1.5 as an open-source model entry. Despite achieving a score of 0.89, CodeQwen1.5 surpasses ChatGPT-3.5, demonstrating the nascent yet promising competitiveness of open-source code models against their proprietary counterparts.</p>
+<p>CodeQwen is a Debugger</p>
+<p>#</p>
+<p>An effective code assistant must demonstrate proficiency in both generating code in response to given specifications and adeptly modifying or debugging existing code to accommodate evolving requirements or rectify errors. In assessing CodeQwen1.5’s proficiency in code modification tasks, we concentrated our evaluation on the CodeEditorBench suite, encompassing four distinct dimensions: Debugging, Translation, Language Switching, and Code Polishing. The results indicate that CodeQwen1.5 achieves the SOTA performance at the 7 billion parameter scale.</p>
+<p>CodeQwen is a SQLer</p>
+<p>#</p>
+<p>CodeQwen1.5 serves as a solution to bridge the gap between non-programming professionals and efficient data interaction. It alleviates the steep learning curve associated with SQL by enabling users without coding expertise to query databases through natural language. We evaluated CodeQwen1.5-Chat’s performance on two popular Text-to-SQL benchmarks, Spider and Bird. Experimental results pose CodeQwen1.5 a second position close to GPT-4 (results come from DIN-SQL, a SOTA prompting method). This outstanding performance is attributed to the utilization of synthetic data throughout both pre-training and fine-tuning stages. Synthetic data, characterized by its scalability, verifiability, and variety, emerges as a compelling area for future research due to its proven effectiveness in enhancing CodeQwen1.5’s SQL capabilities.</p>
+<p>Develop with CodeQwen1.5</p>
+<p>#</p>
+<p>CodeQwen1.5 is part of the Qwen1.5 open-source family. We advise you to read our blog for</p>
+<p>Qwen1.5</p>
+<p>to figure out the usages with Transformers, vLLM, llama.cpp, Ollama, etc.</p>
+<p>Conclusion</p>
+<p>#</p>
+<p>We have released CodeQwen1.5-7B and CodeQwen1.5-7B-Chat, an open and versatile code LLM. The models are intended to aid progress in code assistance and code agents, benefiting the research community. We’ll keep investing heavily in smart code development, with the ultimate goal of creating AI programmers.</p>
+<p>Citation</p>
+<p>#</p>
+<p>@misc{codeqwen1.5, title = {Code with CodeQwen1.5}, url = {https://qwenlm.github.io/blog/codeqwen1.5/}, author = {Qwen Team}, month = {April}, year = {2024} }</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

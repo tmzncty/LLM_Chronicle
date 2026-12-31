@@ -1,0 +1,30 @@
+{
+  "month": "2017-08",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Learned in Translation: Contextualized Word Vectors（arXiv 初稿提交于 2017-08-01）",
+      "url": "https://arxiv.org/abs/1708.00107",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ce02d2375d3f879c3cf62a9bb2e0ea5a3ecabbb42b8f20d4fac3f088064a233a"
+    },
+    {
+      "ref": "[^2]",
+      "title": "OpenAI，Dota 2",
+      "url": "https://openai.com/index/dota-2",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "606aede0081da4a59de20e65be2e9b39f939638425339b4d8c9fb4e079a29560"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Seq2SQL: Generating Structured Queries from Natural Language using Reinforcement Learning（arXiv 初稿提交于 2017-08-31）",
+      "url": "https://arxiv.org/abs/1709.00103",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "46a8abfb498e480a85d28948cdb40848b1e8fd46de83327a53899aac4c3eaf67"
+    }
+  ]
+}

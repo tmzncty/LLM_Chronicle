@@ -170,6 +170,46 @@
       "url": "https://www.theverge.com/2023/3/8/23629362/meta-ai-language-model-llama-leak-online",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "OpenAI，Introducing ChatGPT Plus",
+      "url": "https://openai.com/index/chatgpt-plus",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "01eb84e06dd8ddc2eca3a2a62937766bbeebf2bdae819008d14d817c80b14fc5"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Parameter-Efficient Fine-Tuning using 🤗 PEFT",
+      "url": "https://huggingface.co/blog/peft",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "da5a17dfa11eea657ec200d19a9dfc35c35dd96c61e154f5ae703e0f1083c720"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Authorship and AI tools | COPE: Committee on Publication Ethics",
+      "url": "https://publicationethics.org/cope-position-statements/ai-author",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e6b8cba17428404de0b172644c9192635a0af4caa2df1ab2654b69c5d1c95c36"
+    },
+    {
+      "ref": "[^18]",
+      "title": "GitHub Copilot for Business is now widely available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2023-02-14-github-copilot-for-business-is-now-widely-available/",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f5dfaeba58f29be7277cdf194f95341f059e13d64bc07c16f8ba61acaef30c14"
+    },
+    {
+      "ref": "[^19]",
+      "title": "[2302.14045] Language Is Not All You Need: Aligning Perception with Language Models（初稿递交于2023-02-27）",
+      "url": "https://arxiv.org/abs/2302.14045",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "418a0b3f590771feea917c822d54a4193444fbf27d78b50841096b4f468d2dbc"
     }
   ],
   "updated_at": "2026-12-31",

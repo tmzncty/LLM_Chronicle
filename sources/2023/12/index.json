@@ -27,6 +27,110 @@
       "url": "https://www.bloomberg.com/news/articles/2023-12-07/google-s-most-capable-ai-model-gemini-has-a-catch",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2312.02120] Magicoder: Empowering Code Generation with OSS-Instruct（初稿递交于2023-12-04）",
+      "url": "https://arxiv.org/abs/2312.02120",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4dfb0988af829ac903c75e5c11addfcc43763a58d97ea47deccc68ef7774f570"
+    },
+    {
+      "ref": "[^5]",
+      "title": "SkyworkAI/Skywork 项目更新记录",
+      "url": "https://raw.githubusercontent.com/SkyworkAI/Skywork/main/README.md",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e041bd77a5f9a3e1c1bb2ba28a8182cc829a308f66ff80bfa99632171a42ca78"
+    },
+    {
+      "ref": "[^6]",
+      "title": "An LLM Compiler for Parallel Function Calling（arXiv 初稿提交于 2023-12-07）",
+      "url": "https://arxiv.org/abs/2312.04511",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "58bec9a9cbbb9a4ace0cc2c4b33579455323b9c00e18148b1bbffed5315f0071"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Mixtral of experts | Mistral AI",
+      "url": "https://mistral.ai/news/mixtral-of-experts",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2a5a12d250e75b1f3a8425f87b550dc3cf34b48971ca5ba0cc392bcc40da0e33"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Phi-2: The surprising power of small language models - Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/phi-2-the-surprising-power-of-small-language-models/",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "526234ee72caef35da39082045a22f10359dc172fb2b9a57181a74f9656f4e61"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI，Partnership with Axel Springer to deepen beneficial use of AI in journalism",
+      "url": "https://openai.com/index/axel-springer-partnership",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "03c2e3647263fb4fba4b4dc64c54570eebb7a72ccd61d72841c9df28fecae25f"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI，Weak-to-strong generalization",
+      "url": "https://openai.com/index/weak-to-strong-generalization",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7aaffec3034166fcc03b54c5e5951309c0a1ac12a2e0ce2e3129ec5167e6cfe5"
+    },
+    {
+      "ref": "[^11]",
+      "title": "OpenAI，Practices for Governing Agentic AI Systems",
+      "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3414704b70f499eca94d392810d629a69c8163d50a23437b40fa09d45d0e2939"
+    },
+    {
+      "ref": "[^12]",
+      "title": "THUDM/CogVLM 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/CogVLM/main/README.md",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cb29ed3b895624c361802678f59c80713b5e8d6058148f26ef167fc99dcc69a9"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2312.08914] CogAgent: A Visual Language Model for GUI Agents（初稿递交于2023-12-14）",
+      "url": "https://arxiv.org/abs/2312.08914",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "75d3285e0cee56be6ce1f3e932b55842cd08c2f8fd94348083699adc63a0bd6a"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Unified diffs make GPT-4 Turbo 3X less lazy | aider",
+      "url": "https://aider.chat/2023/12/21/unified-diffs.html",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3eb628fe26decab1691b6bcc5b80851d5594b4aad81318c31dc3f6d66dcb0818"
+    },
+    {
+      "ref": "[^15]",
+      "title": "ymcui/Chinese-LLaMA-Alpaca-2 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-LLaMA-Alpaca-2/main/README.md",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "38e1c14dd28188d646465b9fbe354c093c22a2faa2f00907f8a795dca06834bc"
+    },
+    {
+      "ref": "[^16]",
+      "title": "GitHub Copilot Chat now generally available for organizations and individuals - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-chat-now-generally-available-for-organizations-and-individuals/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e4479f0145276a8134d33124c574dc89519b895792d63f9d272ee955864e6a06"
     }
   ],
   "updated_at": "2026-12-31",

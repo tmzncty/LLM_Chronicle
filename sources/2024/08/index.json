@@ -35,6 +35,166 @@
       "title": "Are Emergent Abilities in Large Language Models just In-Context Learning? - ACL Anthology",
       "snapshot": "../../志/涌现之争/acl-lu.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^5]",
+      "title": "AI Act | Shaping Europe’s digital future",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "952dd77c303d622aba6bf9f68cf5440afac75a7bffd92d75f553e704da4ff9f4"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Article 113: Entry into force and application | AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7cc5266c20aede227ef92e64a969f8039514a3f0fdceae77809ed88c86ad8edd"
+    },
+    {
+      "ref": "[^7]",
+      "title": "DeepSeek API 创新采用硬盘缓存，价格再降一个数量级 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news0802/",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d853eea844b88e3f38ae88c7c9acff8eba62fd1893c5207bffe1f8d3a06109f8"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Self-Taught Evaluators（arXiv 初稿提交于 2024-08-05）",
+      "url": "https://arxiv.org/abs/2408.02666",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7d1ebee728267ceec3a42ec9012dac7b96a05e71eb29fcd9af7df33e94fe2af5"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI，Introducing Structured Outputs in the API",
+      "url": "https://openai.com/index/introducing-structured-outputs-in-the-api",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b8fd764be930912c73338a2b766ecc4dacc7a2cca827eaf261dce046187a8274"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI，GPT-4o System Card",
+      "url": "https://openai.com/index/gpt-4o-system-card",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "80889c051916725e28f8e84a61d1e094eaba9e6bd0632f9793debd48d756e6e6"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Introducing Qwen2-Math | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen2-math/",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f1e8c21c897dfb5948f0cd8ca00d83481a14fb5c0ea4813437e4806b7f3117a3"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Qwen2-Audio: Chat with Your Voice! | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen2-audio/",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ef4c3a49af6ab5a6ec2fc3a25dab1195a3a4f804138b7962d729db66b52c4ff8"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2408.06072] CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
+      "url": "https://arxiv.org/abs/2408.06072",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "56df96c1a73a8968104342dfbeeeaebff8caf1c8e8fda480067174bb491a23c2"
+    },
+    {
+      "ref": "[^14]",
+      "title": "OpenAI，Introducing SWE-bench Verified",
+      "url": "https://openai.com/index/introducing-swe-bench-verified",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5560e00ba332afc3c991ca6dc824d0f087665b3e74bca0ab52da0f06cde18291"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Grok-2 Beta Release | SpaceX Super Intelligence",
+      "url": "https://x.ai/news/grok-2",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c2293ce568f4d1858d9578fae5e83e5b3d3381845dc0c3791d8ddc8930974740"
+    },
+    {
+      "ref": "[^16]",
+      "title": "14 new AI features in Google’s Pixel 9 series devices",
+      "url": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-9-new-ai-features/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e11cea7276e7da33d5e1214ceaac614cce81093c1894f45ff137da6e9de96e05"
+    },
+    {
+      "ref": "[^17]",
+      "title": "LLMs are bad at returning code in JSON | aider",
+      "url": "https://aider.chat/2024/08/14/code-in-json.html",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "109d6a03d52aff5326051e564152ffca483bc60bbd314a189d608c7f8ec51ed9"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Automated Design of Agentic Systems（arXiv 初稿提交于 2024-08-15）",
+      "url": "https://arxiv.org/abs/2408.08435",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bcb2b2eeed28f81ad7fce970f33eeccfbeec094ca1235d079f8b038f4e118e0d"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Copilot Enterprise now helps you fix failed Actions jobs, plus other August updates (public beta) - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-08-15-copilot-enterprise-now-helps-you-fix-failed-actions-jobs-plus-other-august-updates-public-beta/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4ff1be2b00c3c042a4a540c3e8cb87d03d61a66c10d6dcc9819971b92459bd00"
+    },
+    {
+      "ref": "[^20]",
+      "title": "OpenAI，Fine-tuning now available for GPT-4o",
+      "url": "https://openai.com/index/gpt-4o-fine-tuning",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f59b28418178be8630e848dd4956e161c77bf1cbe57cfe330f4ee52e8bfea7e3"
+    },
+    {
+      "ref": "[^21]",
+      "title": "OpenAI，OpenAI partners with Condé Nast",
+      "url": "https://openai.com/index/conde-nast",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dbe2440162cd9dde0d5fbfa43d0d3f7142fccc997bedf6c78f45930e8259f836"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Custom models for GitHub Copilot are now in Limited Public Beta - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-08-27-custom-models-for-github-copilot-are-now-in-limited-public-beta/",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f33ac2435c7e849cc5e3884500194e5c25d58706a06c8d153826ef346b9bfc5d"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Google Gemini updates: Custom Gems and improved image generation with Imagen 3",
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024/",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8375f38a7094d69b8eef6e43630ce6ec3807ae0c110c57df2e3d1c726b320d18"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Qwen2-VL: To See the World More Clearly | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen2-vl/",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de4917d9ae790a0abc4b4595ba7580b2aa55ff6f81146301e0e37f58345e0567"
     }
   ],
   "updated_at": "2026-12-31"

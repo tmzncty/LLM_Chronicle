@@ -45,6 +45,22 @@
       "title": "[2210.13382] Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
       "snapshot": "../../志/鹦鹉之争/arxiv-othello.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^7]",
+      "title": "OpenAI，Scaling laws for reward model overoptimization",
+      "url": "https://openai.com/index/scaling-laws-for-reward-model-overoptimization",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2eb8905a398661c99475b9dc5bf04a53c7e6d8032f6248b17a187e2ef2546d4e"
+    },
+    {
+      "ref": "[^8]",
+      "title": "High Fidelity Neural Audio Compression（arXiv 初稿提交于 2022-10-24）",
+      "url": "https://arxiv.org/abs/2210.13438",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bfb21910295a57ad5199fb1b2d4355d3d66c479369e79e234b83534dcaaf3597"
     }
   ],
   "updated_at": "2026-12-31"

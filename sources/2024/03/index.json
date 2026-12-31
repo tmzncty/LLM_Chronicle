@@ -2,7 +2,7 @@
   "month": "2024-03",
   "sources": [
     {
-      "ref": "^1",
+      "ref": "[^1]",
       "url": "https://www.anthropic.com/news/claude-3-family",
       "title": null,
       "snapshot": "anthropic-com-news-claude-3-family.html",
@@ -13,7 +13,167 @@
       "file_size": 166723,
       "file_size_human": "162.8 KB",
       "curl_status": 200
+    },
+    {
+      "ref": "[^2]",
+      "title": "LMSYS Chatbot Arena: Live and Community-Driven LLM Evaluation - LMSYS Org",
+      "url": "https://lmsys.org/blog/2024-03-01-policy/",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e209a927d4704d43c4cc1e7b099e8b7a526cdeca5ca3ee3cebcac5177ff99d2e"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge（arXiv 初稿提交于 2024-03-03）",
+      "url": "https://arxiv.org/abs/2403.01432",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b691a6bfa015a2130fada491bb5161c3dda915bbddbbc4ae8874b0cd8099b776"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2403.04652] Yi: Open Foundation Models by 01.AI",
+      "url": "https://arxiv.org/abs/2403.04652",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f8ba6e216de7f1e8a871f9d29a80fe7f47dcdd9c4165e11677cc34320dbb6bb0"
+    },
+    {
+      "ref": "[^5]",
+      "title": "OpenAI，Review completed & Altman, Brockman to continue to lead OpenAI",
+      "url": "https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0cd358c9083bd26cc0213141d34048e4063a9009765c86b9bb26d8b9de3daad9"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2403.05525] DeepSeek-VL: Towards Real-World Vision-Language Understanding",
+      "url": "https://arxiv.org/abs/2403.05525",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "947d9800819c45f8ad8511ee40eb22a32135609d39e256f415e1b50e4f217bcf"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2403.07183] Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews（日期取 arXiv 初稿提交记录）",
+      "url": "https://arxiv.org/abs/2403.07183",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1db56234acaf82e35de3afef96f0aa3164aa3947c4d47d12f5aeffecb2410235"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+      "url": "https://proceedings.mlr.press/v235/liang24b.html",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0589fb38238a4fec69519b4d28c5b49b5cf71a6188729e024ee3bf29928a28a3"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Introducing Devin, the first AI software engineer",
+      "url": "https://cognition.ai/blog/introducing-devin",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bf286aa5c12bc95444ec2a98527bdbff10f9c92c9c908de02750df1c45160f9b"
+    },
+    {
+      "ref": "[^10]",
+      "title": "ORPO: Monolithic Preference Optimization without Reference Model（arXiv 初稿提交于 2024-03-12）",
+      "url": "https://arxiv.org/abs/2403.07691",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aa4bdc3b33fc1e2b4ab8a3dda76319f42a504fabf3191bc0e92370cddec204d7"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Anthropic，Claude 3 Haiku: our fastest model yet",
+      "url": "https://www.anthropic.com/news/claude-3-haiku",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a74ef10f2a04d4a6da73aa9d95aab80ffee777a0b79c1592c4a51c5f11c003f2"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Open Release of Grok-1 | SpaceX Super Intelligence",
+      "url": "https://x.ai/news/grok-os",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f15eb5445729749b2dfb27b8bc656e56f632dbe3152e56eb550216acc1ab4a1b"
+    },
+    {
+      "ref": "[^13]",
+      "title": "hpcaitech/Open-Sora 项目更新记录",
+      "url": "https://raw.githubusercontent.com/hpcaitech/Open-Sora/main/README.md",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b60024c0929bc490a4b6fb2b322f0abddfc008d4bcb8c2ff3131fd7fd5c9fea8"
+    },
+    {
+      "ref": "[^14]",
+      "title": "General Assembly adopts landmark resolution on artificial intelligence | UN News",
+      "url": "https://news.un.org/en/story/2024/03/1147831",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bfc72ea053fbb26803ccdec31db75bf62ccc611da002a99b0f1454038ca697ac"
+    },
+    {
+      "ref": "[^15]",
+      "title": "GitHub Copilot General Availability in the CLI - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-03-21-github-copilot-general-availability-in-the-cli/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "41bc0e2ea9c20b3e31e2d18cf97236145893ba847b815409460bb353f5a1139c"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2403.17297] InternLM2 Technical Report",
+      "url": "https://arxiv.org/abs/2403.17297",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1898e25179d6862a2f9c9343999ceea7900132d4ec478ae0f5d9416960a4a854"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Introducing DBRX: A New State-of-the-Art Open LLM | Databricks Blog",
+      "url": "https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "57370745e3579285ba8cfc0625a2e2c5f5b32e11602ea8cac8b06df682e7e597"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Qwen1.5-MoE: Matching 7B Model Performance with 1/3 Activated Parameters | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen-moe/",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6a6ed471bafdf2d2aecea3616bd746966fe4a4aa08e547ae0c8a593c0a2f75aa"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Announcing Grok-1.5 | SpaceX Super Intelligence",
+      "url": "https://x.ai/news/grok-1.5",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dbfd86f75006519aa48e29604779e1df68168f68f93f3b01a688033110be96a5"
+    },
+    {
+      "ref": "[^20]",
+      "title": "OpenAI，Navigating the challenges and opportunities of synthetic voices",
+      "url": "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "56f12e0e98bffbd8eca3f47ccd9a704ea51579f87e7b386365b4151ec336c7e1"
+    },
+    {
+      "ref": "[^21]",
+      "title": "[2403.20329] ReALM: Reference Resolution As Language Modeling",
+      "url": "https://arxiv.org/abs/2403.20329",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "53776066737b3ff9382912915e476acb5218f2ef4eeae687b150e6ef32593091"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

@@ -21,6 +21,14 @@
       "snapshot": "arxiv-1706-03741.html",
       "archived_at": "2026-12-31",
       "file_size": 40988
+    },
+    {
+      "ref": "[^3]",
+      "title": "Six Challenges for Neural Machine Translation（arXiv 初稿提交于 2017-06-12）",
+      "url": "https://arxiv.org/abs/1706.03872",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "44033b60868b8377e0eed74f6ac2baeb8747f70cdb6a9b0d1fb7e58d61fb432a"
     }
   ],
   "updated_at": "2026-12-31"

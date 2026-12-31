@@ -48,6 +48,22 @@
       "url": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "OpenAI，DALL·E API now available in public beta",
+      "url": "https://openai.com/index/dall-e-api-now-available-in-public-beta",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "14d5a27c11ca50ef12a35c7cc348d0a65c1631c4f80d8245866fd6fb68b8852c"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Galactica: A Large Language Model for Science（arXiv 初稿提交于 2022-11-16）",
+      "url": "https://arxiv.org/abs/2211.09085",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4d6c76ac500c4f9c190b70d3a70101fe5818fc1edcc0285f5a823573e59da79b"
     }
   ],
   "updated_at": "2026-12-31",

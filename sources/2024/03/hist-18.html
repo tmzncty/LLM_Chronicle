@@ -1,0 +1,298 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qwen1.5-MoE: Matching 7B Model Performance with 1/3 Activated Parameters | Qwen</title></head><body>
+<p>Qwen1.5-MoE: Matching 7B Model Performance with 1/3 Activated Parameters | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Qwen1.5-MoE: Matching 7B Model Performance with 1/3 Activated Parameters</p>
+<p>March 28, 2024</p>
+<p>· 7 min · 1411 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>DEMO</p>
+<p>DISCORD</p>
+<p>Introduction</p>
+<p>#</p>
+<p>Since the surge in interest sparked by Mixtral, research on mixture-of-expert (MoE) models has gained significant momentum. Both researchers and practitioners are keenly interested in understanding how to effectively train such models and assessing their efficiency and effectiveness. Today, we introduce Qwen1.5-MoE-A2.7B, a small MoE model with only 2.7 billion activated parameters yet matching the performance of state-of-the-art 7B models like Mistral 7B and Qwen1.5-7B.</p>
+<p>Compared to Qwen1.5-7B, which contains 6.5 billion non-embedding parameters, Qwen1.5-MoE-A2.7B contains only 2.0 billion non-embedding parameters, approximately one-third of Qwen1.5-7B’s size. Notably, it achieves a 75% decrease in training expenses and accelerates inference speed by a factor of 1.74, offering substantial improvements in resource utilization without compromising performance.</p>
+<p>Architecture</p>
+<p>#</p>
+<p>We build the Qwen1.5-MoE models with a specially designed MoE architecture. Typically, as seen in methods like Mixtral, MoE layers within each transformer block employ eight experts and utilize a top-2 gating strategy for routing purposes. This configuration, while straightforward and efficacious, presents ample scope for enhancement. Consequently, through an extensive series of experiments, we have introduced several modifications to this architecture:</p>
+<p>Finegrained experts</p>
+<p>Initialization, which we call it “upcycling”</p>
+<p>Routing mechanism, with shared and routing experts</p>
+<p>Previous research projects such as DeepSeek-MoE and DBRX have demonstrated the effectiveness of using fine-grained experts. Conventionally, when transitioning from a standard FFN layer to a Mixture-of-Experts (MoE) layer, one merely replicates the FFN multiple times to create multiple experts. However, in the context of fine-grained experts, the goal is to generate a larger number of experts without increasing the parameter count. To accomplish this, we partition a single FFN into several segments, each serving as an individual expert. This is a more nuanced approach to constructing experts. We have identified an optimal configuration with a total of 64 experts, representing an 8-time increase compared to the conventional MoE setup of 8 experts.</p>
+<p>The initialization stage of the model is critical. Our initial experiments suggest that training a MoE model from scratch may prove inefficient and challenging to elevate it to the anticipated peak performance. Instead, we start by repurposing our existing Qwen-1.8B, transforming it into Qwen1.5-MoE-A2.7B. A noteworthy finding is that introducing randomness during initialization significantly expedites convergence and results in superior overall performance throughout the pre-training process.</p>
+<p>An essential aspect deserving attention is the routing methodology employed. Presently, there is a growing trend towards using shared and routing-specific experts within the MoE layer. To view it from a broader perspective, this is a generalized MoE routing approach, as having zero shared experts effectively reduces to the conventional MoE routing setup. In the case of Qwen1.5-MoE-A2.7B model, we have incorporated 4 shared experts to be always activated alongside 60 routing experts with 4 to be activated. This configuration offers a more adaptable method for constructing the MoE routing mechanism, providing greater flexibility and efficiency.</p>
+<p>Performance</p>
+<p>#</p>
+<p>In order to thoroughly assess and showcase the capabilities and superiority of our newly developed model, we have conducted extensive evaluations across various benchmark datasets for both the base and chat models. For the base model, we evaluated its performance on 3 benchmarks: MMLU, GSM8K, and HumanEval for evaluating language understanding, mathematics, and coding. Additionally, to gauge its multilingual proficiency, we followed the evaluation protocol of Qwen1.5 and tested it on several benchmarks that spanned diverse domains such as exams, understanding, math, and translation, presenting an aggregate score in the “Multilingual” column. For the chat model, rather than employing traditional benchmarks, we subjected it to testing using MT-Bench.</p>
+<p>In this comparative analysis, we juxtaposed Qwen1.5-MoE-A2.7B against top-performing 7B base models like Mistral-7B (v0.1 base and v0.2 instruct), Gemma-7B, and Qwen1.5-7B. Furthermore, we included a comparison with other MoE models of comparable parameter counts, notably DeepSeekMoE 16B. The results are summarized in the table below:</p>
+<p>Model</p>
+<p>MMLU</p>
+<p>GSM8K</p>
+<p>HumanEval</p>
+<p>Multilingual</p>
+<p>MT-Bench</p>
+<p>Mistral-7B</p>
+<p>64.1</p>
+<p>47.5</p>
+<p>27.4</p>
+<p>40.0</p>
+<p>7.60</p>
+<p>Gemma-7B</p>
+<p>64.6</p>
+<p>50.9</p>
+<p>32.3</p>
+<p>-</p>
+<p>-</p>
+<p>Qwen1.5-7B</p>
+<p>61.0</p>
+<p>62.5</p>
+<p>36.0</p>
+<p>45.2</p>
+<p>7.60</p>
+<p>DeepSeekMoE 16B</p>
+<p>45.0</p>
+<p>18.8</p>
+<p>26.8</p>
+<p>-</p>
+<p>6.93</p>
+<p>Qwen1.5-MoE-A2.7B</p>
+<p>62.5</p>
+<p>61.5</p>
+<p>34.2</p>
+<p>40.8</p>
+<p>7.17</p>
+<p>The Qwen1.5-MoE-A2.7B model has demonstrated competitive performance akin to the top 7B models in various evaluations. Despite this parity, our analysis reveals untapped potential for enhancement in the domain of chat models specifically. As such, we are committed to furthering our research efforts towards refining the effective finetuning strategies for MoE models.</p>
+<p>Costs and Efficiency</p>
+<p>#</p>
+<p>The training costs of MoE models deviates significantly from that of their dense counterparts. Despite a larger parameter count, MoE models’ training expenses can be notably reduced due to sparsity. To better understand this, let’s first delve into three key components: total number of parameters, the count of active parameters, and non-embedding parameters and make a comparison between models:</p>
+<p>Model</p>
+<p>#Parameters</p>
+<p>#(Activated) Parameters</p>
+<p>#(Activated) Non-embedding parameters</p>
+<p>Mistral-7B</p>
+<p>7.2</p>
+<p>7.2</p>
+<p>7.0</p>
+<p>Qwen1.5-7B</p>
+<p>7.7</p>
+<p>7.7</p>
+<p>6.4</p>
+<p>Gemma-7B</p>
+<p>8.5</p>
+<p>7.8</p>
+<p>7.8</p>
+<p>DeepSeekMoE 16B</p>
+<p>16.4</p>
+<p>2.8</p>
+<p>2.4</p>
+<p>Qwen1.5-MoE-A2.7B</p>
+<p>14.3</p>
+<p>2.7</p>
+<p>2.0</p>
+<p>It is obvious that the count of non-embedding parameters of our MoE model is much smaller than those of 7B models. In our practical implementation, we have observed a remarkable reduction of 75% in training costs when using Qwen1.5-MoE-A2.7B in comparison to Qwen1.5-7B. Of particular significance is the fact that, through upcycling, the necessity for training an equivalent volume of tokens as in the original model has been eliminated. This constitutes a substantial enhancement in terms of economizing on training expenses.</p>
+<p>We have deployed both Qwen1.5-7B and Qwen1.5-MoE-A2.7B models with vLLM and conducted performance tests using a single NVIDIA A100-80G GPU. Under the experimental setup where the input token count was set at 1000 and the output tokens at 1000, we measured the performance in terms of throughput (requests processed per second) and tokens per second (TPS):</p>
+<p>Model</p>
+<p>Throughput</p>
+<p>TPS</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>1.15</p>
+<p>2298.89</p>
+<p>Qwen1.5-MoE-A2.7B-Chat</p>
+<p>2.01</p>
+<p>4010.27</p>
+<p>The Qwen1.5-MoE-A2.7B model exhibits an impressive improvement in speed, being approximately 1.74 times faster compared to the Qwen1.5-7B model. This acceleration is primarily attributed to the fact that the MoE architecture activates a notably smaller portion of its total parameters, thereby reducing computational demands. Moreover, the integration of shared experts contributes substantially to enhancing the model’s inference efficiency. Consequently, despite the increased memory requirements associated with MoE models, they demonstrate clear advantages in terms of both throughput and inference speed.</p>
+<p>Develop with Qwen1.5-MoE</p>
+<p>#</p>
+<p>To utilize the Qwen1.5-MoE model with the</p>
+<p>qwen2_moe</p>
+<p>implementation in Hugging Face’s transformers, since the latest release does not include this feature yet, you will have to install transformers from source instead of installing it via pip or conda:</p>
+<p>git clone https://github.com/huggingface/transformers</p>
+<p>cd</p>
+<p>transformers</p>
+<p>pip install -e .</p>
+<p>The following step is indeed straightforward and akin to using models such as Qwen1.5, Mistral, or Llama. We demonstrate an example of the usage of Qwen1.5-MoE-A2.7B-Chat. To use the quantized model instead, you can just substitute the model name</p>
+<p>Qwen1.5-MoE-A2.7B-Chat</p>
+<p>with</p>
+<p>Qwen1.5-MoE-A2.7B-Chat-GPTQ-Int4</p>
+<p>(temporarily AWQ is not supported).</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>AutoModelForCausalLM</p>
+<p>,</p>
+<p>AutoTokenizer</p>
+<p>model</p>
+<p>=</p>
+<p>AutoModelForCausalLM</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen1.5-MoE-A2.7B-Chat-GPTQ-Int4&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>)</p>
+<p>tokenizer</p>
+<p>=</p>
+<p>AutoTokenizer</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen1.5-MoE-A2.7B-Chat&quot;</p>
+<p>)</p>
+<p>prompt</p>
+<p>=</p>
+<p>&quot;Give me a short introduction to large language model.&quot;</p>
+<p>messages</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;system&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>&quot;You are a helpful assistant.&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>prompt</p>
+<p>}</p>
+<p>]</p>
+<p>text</p>
+<p>=</p>
+<p>tokenizer</p>
+<p>.</p>
+<p>apply_chat_template</p>
+<p>(</p>
+<p>messages</p>
+<p>,</p>
+<p>tokenize</p>
+<p>=</p>
+<p>False</p>
+<p>,</p>
+<p>add_generation_prompt</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p>model_inputs</p>
+<p>=</p>
+<p>tokenizer</p>
+<p>([</p>
+<p>text</p>
+<p>],</p>
+<p>return_tensors</p>
+<p>=</p>
+<p>&quot;pt&quot;</p>
+<p>)</p>
+<p>.</p>
+<p>to</p>
+<p>(</p>
+<p>model</p>
+<p>.</p>
+<p>device</p>
+<p>)</p>
+<p>generated_ids</p>
+<p>=</p>
+<p>model</p>
+<p>.</p>
+<p>generate</p>
+<p>(</p>
+<p>model_inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>,</p>
+<p>max_new_tokens</p>
+<p>=</p>
+<p>512</p>
+<p>)</p>
+<p>generated_ids</p>
+<p>=</p>
+<p>[</p>
+<p>output_ids</p>
+<p>[</p>
+<p>len</p>
+<p>(</p>
+<p>input_ids</p>
+<p>):]</p>
+<p>for</p>
+<p>input_ids</p>
+<p>,</p>
+<p>output_ids</p>
+<p>in</p>
+<p>zip</p>
+<p>(</p>
+<p>model_inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>,</p>
+<p>generated_ids</p>
+<p>)</p>
+<p>]</p>
+<p>response</p>
+<p>=</p>
+<p>tokenizer</p>
+<p>.</p>
+<p>batch_decode</p>
+<p>(</p>
+<p>generated_ids</p>
+<p>,</p>
+<p>skip_special_tokens</p>
+<p>=</p>
+<p>True</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>To use the model with vLLM, follow our fork first and then install vLLM from source as well:</p>
+<p>git clone https://github.com/vllm-project/vllm.git</p>
+<p>cd</p>
+<p>vllm</p>
+<p>pip install -e .</p>
+<p>Here we demonstrate an example to show how to use vLLM to build an OpenAI-API compatible interface for our model:</p>
+<p>python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen1.5-MoE-A2.7B-Chat</p>
+<p>curl http://localhost:8000/v1/chat/completions</p>
+<p>\</p>
+<p>-H</p>
+<p>&quot;Content-Type: application/json&quot;</p>
+<p>\</p>
+<p>-d</p>
+<p>&#x27;{</p>
+<p>&quot;model&quot;: &quot;Qwen/Qwen1.5-MoE-A2.7B-Chat&quot;,</p>
+<p>&quot;messages&quot;: [</p>
+<p>{&quot;role&quot;: &quot;system&quot;, &quot;content&quot;: &quot;You are a helpful assistant.&quot;},</p>
+<p>{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Tell me something about large language models.&quot;}</p>
+<p>]</p>
+<p>}&#x27;</p>
+<p>There remains an extensive array of tasks on our agenda, including the support of llama.cpp for GGUF files, MLX support, etc. We will continue updating the support of third-party frameworks.</p>
+<p>Conclusion</p>
+<p>#</p>
+<p>We are thrilled to introduce our pioneering MoE model, Qwen1.5-MoE-A2.7B, which achieves parity with contemporary 7B parameter models. Furthermore, we have shown substantial reductions in both training costs and inference time when compared to conventional 7B models. Our model developments underscore the vast potential of MoE models. In light of these encouraging outcomes, we remain steadfast in our commitment to advancing this technology further.</p>
+<p>Citation</p>
+<p>#</p>
+<p>@misc{qwen_moe, title = {Qwen1.5-MoE: Matching 7B Model Performance with 1/3 Activated Parameters&quot;}, url = {https://qwenlm.github.io/blog/qwen-moe/}, author = {Qwen Team}, month = {February}, year = {2024} }</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

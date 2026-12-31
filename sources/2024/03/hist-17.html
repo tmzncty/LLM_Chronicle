@@ -1,0 +1,802 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing DBRX: A New State-of-the-Art Open LLM | Databricks Blog</title></head><body>
+<p>Introducing DBRX: A New State-of-the-Art Open LLM | Databricks Blog</p>
+<p>Skip to main content</p>
+<p>Login</p>
+<p>Why Databricks</p>
+<p>Discover</p>
+<p>For App Developers</p>
+<p>For Executives</p>
+<p>For Startups</p>
+<p>Lakehouse Architecture</p>
+<p>Databricks AI Research</p>
+<p>Customers</p>
+<p>Customer Stories</p>
+<p>Partners</p>
+<p>Partner Overview</p>
+<p>Explore the Databricks partner ecosystem</p>
+<p>Partner Spotlight</p>
+<p>Featured partner announcements</p>
+<p>Partner Program</p>
+<p>Explore benefits, tiers and how to become a partner</p>
+<p>Cloud Providers</p>
+<p>Databricks on AWS, Azure and GCP</p>
+<p>Find a Partner</p>
+<p>Discover Databricks partners for your needs</p>
+<p>Partner Solutions</p>
+<p>Find custom industry and migration solutions</p>
+<p>Product</p>
+<p>Databricks Data + AI Platform</p>
+<p>Platform Overview</p>
+<p>A unified platform for data, analytics and AI</p>
+<p>Data Engineering</p>
+<p>ETL and orchestration for batch and streaming data</p>
+<p>AI Assistant</p>
+<p>Agentic coworker for business users</p>
+<p>Data Warehousing</p>
+<p>Serverless data warehouse for SQL analytics</p>
+<p>Application Development</p>
+<p>Quickly build secure data and AI apps</p>
+<p>Database</p>
+<p>Postgres for data apps and AI agents</p>
+<p>Artificial Intelligence</p>
+<p>Build and deploy ML and GenAI applications</p>
+<p>Governance</p>
+<p>Unified governance for all data, analytics and AI assets</p>
+<p>Business Intelligence</p>
+<p>Intelligent analytics for real-world data</p>
+<p>Security</p>
+<p>Open agentic SIEM built for the AI era</p>
+<p>Customer Data Platform</p>
+<p>Agentic CDP embedded in Databricks</p>
+<p>Sharing</p>
+<p>Open data sharing for data, analytics and AI</p>
+<p>Integrations and Data</p>
+<p>Marketplace</p>
+<p>Open marketplace for data, analytics and AI</p>
+<p>IDE Integrations</p>
+<p>Build on the Lakehouse in your favorite IDE</p>
+<p>Partner Connect</p>
+<p>Discover and integrate with the Databricks ecosystem</p>
+<p>Pricing</p>
+<p>Databricks Pricing</p>
+<p>Explore product pricing, DBUs and more</p>
+<p>Cost Calculator</p>
+<p>Estimate your compute costs on any cloud</p>
+<p>Open Source</p>
+<p>Open Source Technologies</p>
+<p>Learn more about the innovations behind the platform</p>
+<p>Solutions</p>
+<p>Databricks for Industries</p>
+<p>Telecommunications</p>
+<p>Media and Entertainment</p>
+<p>Financial Services</p>
+<p>Public Sector</p>
+<p>Healthcare &amp; Life Sciences</p>
+<p>Retail</p>
+<p>Manufacturing</p>
+<p>See All Industries</p>
+<p>Cross Industry Solutions</p>
+<p>AI Agents</p>
+<p>AI Governance</p>
+<p>Cybersecurity</p>
+<p>Finance Department</p>
+<p>Marketing</p>
+<p>Migration &amp; Deployment</p>
+<p>Data Migration</p>
+<p>Forward Deployed Engineering</p>
+<p>Solution Accelerators</p>
+<p>Explore Accelerators</p>
+<p>Move faster toward outcomes that matter</p>
+<p>Resources</p>
+<p>Learning</p>
+<p>Training</p>
+<p>Discover curriculum tailored to your needs</p>
+<p>Databricks Academy</p>
+<p>Sign in to the Databricks learning platform</p>
+<p>Certification</p>
+<p>Gain recognition and differentiation</p>
+<p>Free Edition</p>
+<p>Learn professional Data and AI tools for free</p>
+<p>University Alliance</p>
+<p>Want to teach Databricks? See how.</p>
+<p>Events</p>
+<p>Data + AI Summit</p>
+<p>Data + AI World Tour</p>
+<p>AI Days</p>
+<p>Event Calendar</p>
+<p>Blog and Podcasts</p>
+<p>Databricks Blog</p>
+<p>Explore news, product announcements, and more</p>
+<p>AI Blog</p>
+<p>Explore our AI research and engineering work</p>
+<p>Data Brew Podcast</p>
+<p>Let’s talk data!</p>
+<p>Get Help</p>
+<p>Customer Support</p>
+<p>Documentation</p>
+<p>Community</p>
+<p>Dive Deep</p>
+<p>Resource Center</p>
+<p>Demo Center</p>
+<p>Architecture Center</p>
+<p>About</p>
+<p>Company</p>
+<p>Who We Are</p>
+<p>Our Team</p>
+<p>Databricks Ventures</p>
+<p>Contact Us</p>
+<p>Careers</p>
+<p>Working at Databricks</p>
+<p>Open Jobs</p>
+<p>Press</p>
+<p>Awards and Recognition</p>
+<p>Newsroom</p>
+<p>Security and Trust</p>
+<p>Security and Trust</p>
+<p>Ready to get started?</p>
+<p>Get a Demo</p>
+<p>Login</p>
+<p>Contact Us</p>
+<p>Try Databricks</p>
+<p>All blogs</p>
+<p>/</p>
+<p>Research</p>
+<p>Table of contents</p>
+<p>What is DBRX?</p>
+<p>Quality on Benchmarks vs. Leading Open Models</p>
+<p>Quality on Benchmarks vs. Leading Closed Models</p>
+<p>Quality on Long-Context Tasks and RAG</p>
+<p>Training Efficiency</p>
+<p>Inference Efficiency</p>
+<p>How We Built DBRX</p>
+<p>Get Started with DBRX on Databricks</p>
+<p>Conclusions</p>
+<p>Contributions</p>
+<p>About Databricks</p>
+<p>Table of contents</p>
+<p>Table of contents</p>
+<p>What is DBRX?</p>
+<p>Quality on Benchmarks vs. Leading Open Models</p>
+<p>Quality on Benchmarks vs. Leading Closed Models</p>
+<p>Quality on Long-Context Tasks and RAG</p>
+<p>Training Efficiency</p>
+<p>Inference Efficiency</p>
+<p>How We Built DBRX</p>
+<p>Get Started with DBRX on Databricks</p>
+<p>Conclusions</p>
+<p>Contributions</p>
+<p>About Databricks</p>
+<p>Research</p>
+<p>March 27, 2024</p>
+<p>Introducing DBRX: A New State-of-the-Art Open LLM</p>
+<p>by</p>
+<p>The Databricks AI Research Team</p>
+<p>Today, we are excited to introduce DBRX, an open, general-purpose LLM created by Databricks. Across a range of standard benchmarks, DBRX sets a new state-of-the-art for established open LLMs. Moreover, it provides the open community and enterprises building their own LLMs with capabilities that were previously limited to closed model APIs; according to our measurements, it surpasses GPT-3.5, and it is competitive with Gemini 1.0 Pro. It is an especially capable code model, surpassing specialized models like CodeLLaMA-70B on programming, in addition to its strength as a general-purpose LLM.</p>
+<p>This state-of-the-art quality comes with marked improvements in training and inference performance. DBRX advances the state-of-the-art in efficiency among open models thanks to its fine-grained mixture-of-experts (MoE) architecture. Inference is up to 2x faster than LLaMA2-70B, and DBRX is about 40% of the size of Grok-1 in terms of both total and active parameter-counts. When hosted on Databricks Model Serving, DBRX can generate text at up to 150 tok/s/user. Our customers will find that training MoEs is also about 2x more FLOP-efficient than training dense models for the same final model quality. End-to-end, our overall recipe for DBRX (including the pretraining data, model architecture, and optimization strategy) can match the quality of our previous-generation MPT models with nearly 4x less compute.</p>
+<p>Figure 1: DBRX outperforms established open source models on language understanding (MMLU), Programming (HumanEval), and Math (GSM8K).</p>
+<p>The weights of the base model (</p>
+<p>DBRX Base</p>
+<p>) and the finetuned model (</p>
+<p>DBRX Instruct</p>
+<p>) are available on Hugging Face under an open license. Starting today, DBRX is available for Databricks customers to use via APIs, and Databricks customers can pretrain their own DBRX-class models from scratch or continue training on top of one of our checkpoints using the same tools and science we used to build it. DBRX is already being integrated into our GenAI-powered products, where - in applications like SQL - early rollouts have surpassed GPT-3.5 Turbo and are challenging GPT-4 Turbo. It is also a leading model among open models and GPT-3.5 Turbo on RAG tasks.</p>
+<p>Training mixture-of-experts models is hard. We had to overcome a variety of scientific and performance challenges to build a pipeline robust enough to repeatably train DBRX-class models in an efficient manner. Now that we have done so, we have a one-of-a-kind training stack that allows any enterprise to train world-class MoE foundation models from scratch. We look forward to sharing that capability with our customers and sharing our lessons learned with the community.</p>
+<p>Download DBRX today from Hugging Face (</p>
+<p>DBRX Base</p>
+<p>,</p>
+<p>DBRX Instruct</p>
+<p>), or try out DBRX Instruct in our</p>
+<p>HF Space</p>
+<p>, or see our model repository on github:</p>
+<p>databricks/dbrx</p>
+<p>.</p>
+<p>What is DBRX?</p>
+<p>DBRX is a</p>
+<p>transformer-based</p>
+<p>decoder-only large language model (LLM) that was trained using next-token prediction. It uses a fine-grained mixture-of-experts (MoE) architecture with 132B total parameters of which 36B parameters are active on any input. It was pre-trained on 12T tokens of text and code data. Compared to other open MoE models like Mixtral and Grok-1, DBRX is fine-grained, meaning it uses a larger number of smaller experts. DBRX has 16 experts and chooses 4, while Mixtral and Grok-1 have 8 experts and choose 2. This provides 65x more possible combinations of experts and we found that this improves model quality. DBRX uses rotary position encodings (RoPE), gated linear units (GLU), and grouped query attention (GQA). It uses the GPT-4 tokenizer as provided in the</p>
+<p>tiktoken</p>
+<p>repository. We made these choices based on exhaustive evaluation and scaling experiments.</p>
+<p>DBRX was pretrained on 12T tokens of carefully curated data and a maximum context length of 32k tokens. We estimate that this data is at least 2x better token-for-token than the data we used to pretrain the MPT family of models. This new dataset was developed using the full suite of Databricks tools, including Apache Spark™ and Databricks notebooks for data processing,</p>
+<p>Unity Catalog</p>
+<p>for data management and governance, and MLflow for experiment tracking. We used curriculum learning for pretraining, changing the data mix during training in ways we found to substantially improve model quality.</p>
+<p>Quality on Benchmarks vs. Leading Open Models</p>
+<p>Table 1 shows the quality of DBRX Instruct and leading established, open models. DBRX Instruct is the leading model on composite benchmarks, programming and mathematics benchmarks, and MMLU. It surpasses all chat or instruction finetuned models on standard benchmarks.</p>
+<p>Composite benchmarks.</p>
+<p>We evaluated DBRX Instruct and peers on two composite benchmarks: the</p>
+<p>Hugging Face Open LLM Leaderboard</p>
+<p>(the average of ARC-Challenge, HellaSwag, MMLU, TruthfulQA, WinoGrande, and GSM8k) and the</p>
+<p>Databricks Model Gauntlet</p>
+<p>(a suite of over 30 tasks spanning six categories: world knowledge, commonsense reasoning, language understanding, reading comprehension, symbolic problem solving, and programming).</p>
+<p>Among the models we evaluated, DBRX Instruct scores the highest on two composite benchmarks: the Hugging Face Open LLM Leaderboard (74.5% vs. 72.7% for the next highest model, Mixtral Instruct) and the Databricks Gauntlet (66.8% vs. 60.7% for the next highest model, Mixtral Instruct).</p>
+<p>Programming and mathematics.</p>
+<p>DBRX Instruct is especially strong at programming and mathematics. It scores higher than the other open models we evaluated on HumanEval (70.1% vs. 63.2% for Grok-1, 54.8% for Mixtral Instruct, and 32.2% for the best-performing LLaMA2-70B variant) and GSM8k (66.9% vs. 62.9% for Grok-1, 61.1% for Mixtral Instruct, and 54.1% for the best-performing LLaMA2-70B variant). DBRX outperforms Grok-1, the next best model on these benchmarks, despite the fact that Grok-1 has 2.4x as many parameters. On HumanEval, DBRX Instruct even surpasses CodeLLaMA-70B Instruct, a model built explicitly for programming, despite the fact that DBRX Instruct is designed for general-purpose use (70.1% vs. 67.8% on HumanEval as reported by Meta in the</p>
+<p>CodeLLaMA blog</p>
+<p>).</p>
+<p>MMLU.</p>
+<p>DBRX Instruct scores higher than all other models we consider on MMLU, reaching 73.7%.</p>
+<p>Model</p>
+<p>DBRX Instruct</p>
+<p>Mixtral Instruct</p>
+<p>Mixtral Base</p>
+<p>LLaMA2-70B Chat</p>
+<p>LLaMA2-70B Base</p>
+<p>Grok-1</p>
+<p>1</p>
+<p>Open LLM Leaderboard</p>
+<p>2</p>
+<p>(Avg of next 6 rows)</p>
+<p>74.5%</p>
+<p>72.7%</p>
+<p>68.4%</p>
+<p>62.4%</p>
+<p>67.9%</p>
+<p>—</p>
+<p>ARC-challenge 25-shot</p>
+<p>68.9%</p>
+<p>70.1%</p>
+<p>66.4%</p>
+<p>64.6%</p>
+<p>67.3%</p>
+<p>—</p>
+<p>HellaSwag 10-shot</p>
+<p>89.0%</p>
+<p>87.6%</p>
+<p>86.5%</p>
+<p>85.9%</p>
+<p>87.3%</p>
+<p>—</p>
+<p>MMLU 5-shot</p>
+<p>73.7%</p>
+<p>71.4%</p>
+<p>71.9%</p>
+<p>63.9%</p>
+<p>69.8%</p>
+<p>73.0%</p>
+<p>Truthful QA 0-shot</p>
+<p>66.9%</p>
+<p>65.0%</p>
+<p>46.8%</p>
+<p>52.8%</p>
+<p>44.9%</p>
+<p>—</p>
+<p>WinoGrande 5-shot</p>
+<p>81.8%</p>
+<p>81.1%</p>
+<p>81.7%</p>
+<p>80.5%</p>
+<p>83.7%</p>
+<p>—</p>
+<p>GSM8k CoT 5-shot maj@1</p>
+<p>3</p>
+<p>66.9%</p>
+<p>61.1%</p>
+<p>57.6%</p>
+<p>26.7%</p>
+<p>54.1%</p>
+<p>62.9% (8-shot)</p>
+<p>Gauntlet v0.3</p>
+<p>4</p>
+<p>(Avg of 30+ diverse tasks)</p>
+<p>66.8%</p>
+<p>60.7%</p>
+<p>56.8%</p>
+<p>52.8%</p>
+<p>56.4%</p>
+<p>—</p>
+<p>HumanEval</p>
+<p>5</p>
+<p>0-Shot, pass@1</p>
+<p>(Programming)</p>
+<p>70.1%</p>
+<p>54.8%</p>
+<p>40.2%</p>
+<p>32.2%</p>
+<p>31.0%</p>
+<p>63.2%</p>
+<p>Table 1. Quality of DBRX Instruct and leading open models. See footnotes for details on how numbers were collected. Bolded and underlined is the highest score.</p>
+<p>Quality on Benchmarks vs. Leading Closed Models</p>
+<p>Table 2 shows the quality of DBRX Instruct and leading closed models. According to the scores reported by each model creator, DBRX Instruct surpasses GPT-3.5 (as described in the GPT-4 paper), and it is competitive with Gemini 1.0 Pro and Mistral Medium.</p>
+<p>Across nearly all benchmarks we considered, DBRX Instruct surpasses or - at worst - matches GPT-3.5. DBRX Instruct outperforms GPT-3.5 on general knowledge as measured by MMLU (73.7% vs. 70.0%) and commonsense reasoning as measured by HellaSwag (89.0% vs. 85.5%) and WinoGrande (81.8% vs. 81.6%). DBRX Instruct especially shines on programming and mathematical reasoning as measured by HumanEval (70.1% vs. 48.1%) and GSM8k (72.8% vs. 57.1%).</p>
+<p>DBRX Instruct is competitive with Gemini 1.0 Pro and Mistral Medium. Scores for DBRX Instruct are higher than Gemini 1.0 Pro on Inflection Corrected MTBench, MMLU, HellaSwag, and HumanEval, while Gemini 1.0 Pro is stronger on GSM8k. Scores for DBRX Instruct and Mistral Medium are similar for HellaSwag, while Mistral Medium is stronger on Winogrande and MMLU and DBRX Instruct is stronger on HumanEval, GSM8k, and Inflection Corrected MTBench.</p>
+<p>Model</p>
+<p>DBRX</p>
+<p>Instruct</p>
+<p>GPT-3.5</p>
+<p>7</p>
+<p>GPT-4</p>
+<p>8</p>
+<p>Claude 3 Haiku</p>
+<p>Claude 3 Sonnet</p>
+<p>Claude 3 Opus</p>
+<p>Gemini 1.0 Pro</p>
+<p>Gemini 1.5 Pro</p>
+<p>Mistral Medium</p>
+<p>Mistral Large</p>
+<p>MT Bench (</p>
+<p>Inflection corrected</p>
+<p>, n=5)</p>
+<p>8.39</p>
+<p>±</p>
+<p>0.08</p>
+<p>—</p>
+<p>—</p>
+<p>8.41 ± 0.04</p>
+<p>8.54 ± 0.09</p>
+<p>9.03 ± 0.06</p>
+<p>8.23 ± 0.08</p>
+<p>—</p>
+<p>8.05 ± 0.12</p>
+<p>8.90 ± 0.06</p>
+<p>MMLU 5-shot</p>
+<p>73.7%</p>
+<p>70.0%</p>
+<p>86.4%</p>
+<p>75.2%</p>
+<p>79.0%</p>
+<p>86.8%</p>
+<p>71.8%</p>
+<p>81.9%</p>
+<p>75.3%</p>
+<p>81.2%</p>
+<p>HellaSwag 10-shot</p>
+<p>89.0%</p>
+<p>85.5%</p>
+<p>95.3%</p>
+<p>85.9%</p>
+<p>89.0%</p>
+<p>95.4%</p>
+<p>84.7%</p>
+<p>92.5%</p>
+<p>88.0%</p>
+<p>89.2%</p>
+<p>HumanEval 0-Shot</p>
+<p>pass@1</p>
+<p>(Programming)</p>
+<p>70.1%</p>
+<p>temp=0, N=1</p>
+<p>48.1%</p>
+<p>67.0%</p>
+<p>75.9%</p>
+<p>73.0%</p>
+<p>84.9%</p>
+<p>67.7%</p>
+<p>71.9%</p>
+<p>38.4%</p>
+<p>45.1%</p>
+<p>GSM8k CoT maj@1</p>
+<p>72.8% (5-shot)</p>
+<p>57.1% (5-shot)</p>
+<p>92.0% (5-shot)</p>
+<p>88.9%</p>
+<p>92.3%</p>
+<p>95.0%</p>
+<p>86.5%</p>
+<p>(maj1@32)</p>
+<p>91.7% (11-shot)</p>
+<p>66.7% (5-shot)</p>
+<p>81.0% (5-shot)</p>
+<p>WinoGrande 5-shot</p>
+<p>81.8%</p>
+<p>81.6%</p>
+<p>87.5%</p>
+<p>—</p>
+<p>—</p>
+<p>—</p>
+<p>—</p>
+<p>—</p>
+<p>88.0%</p>
+<p>86.7%</p>
+<p>Table 2. Quality of DBRX Instruct and leading closed models. Other than Inflection Corrected MTBench (which we measured ourselves on model endpoints), numbers were as reported by the creators of these models in their respective whitepapers. See footnotes for additional details.</p>
+<p>Quality on Long-Context Tasks and RAG</p>
+<p>DBRX Instruct was trained with up to a 32K token context window. Table 3 compares its performance to that of Mixtral Instruct and the latest versions of the GPT-3.5 Turbo and GPT-4 Turbo APIs on a suite of long-context benchmarks (KV-Pairs from the</p>
+<p>Lost in the Middle</p>
+<p>paper and HotpotQAXL, a modified version of HotPotQA that extends the task to longer sequence lengths). GPT-4 Turbo is generally the best model at these tasks. However, with one exception, DBRX Instruct performs better than GPT-3.5 Turbo at all context lengths and all parts of the sequence. Overall performance for DBRX Instruct and Mixtral Instruct are similar.</p>
+<p>Model</p>
+<p>DBRX Instruct</p>
+<p>Mixtral Instruct</p>
+<p>GPT-3.5 Turbo (API)</p>
+<p>GPT-4 Turbo (API)</p>
+<p>Answer in Beginning Third of Context</p>
+<p>45.1%</p>
+<p>41.3%</p>
+<p>37.3%*</p>
+<p>49.3</p>
+<p>%</p>
+<p>Answer in Middle Third of Context</p>
+<p>45.3%</p>
+<p>42.7%</p>
+<p>37.3%*</p>
+<p>49.0</p>
+<p>%</p>
+<p>Answer in Last Third of Context</p>
+<p>48.0%</p>
+<p>44.4%</p>
+<p>37.0%*</p>
+<p>50.9</p>
+<p>%</p>
+<p>2K Context</p>
+<p>59.1%</p>
+<p>64.6%</p>
+<p>36.3%</p>
+<p>69.3%</p>
+<p>4K Context</p>
+<p>65.1</p>
+<p>%</p>
+<p>59.9%</p>
+<p>35.9%</p>
+<p>63.5%</p>
+<p>8K Context</p>
+<p>59.5%</p>
+<p>55.3%</p>
+<p>45.0%</p>
+<p>61.5%</p>
+<p>16K Context</p>
+<p>27.0%</p>
+<p>20.1%</p>
+<p>31.7%</p>
+<p>26.0%</p>
+<p>32K Context</p>
+<p>19.9%</p>
+<p>14.0%</p>
+<p>—</p>
+<p>28.5%</p>
+<p>Table 3. The average performance of models on the KV-Pairs and HotpotQAXL benchmarks. Bold is the highest score. Underlined is the highest score other than GPT-4 Turbo. GPT-3.5 Turbo supports a maximum context length of 16K, so we could not evaluate it at 32K. *Averages for the beginning, middle, and end of the sequence for GPT-3.5 Turbo include only contexts up to 16K.</p>
+<p>One of the most popular ways to leverage a model’s context is retrieval augmented generation (RAG). In RAG, content relevant to a prompt is retrieved from a database and presented alongside the prompt to give the model more information than it would otherwise have. Table 4 shows the quality of DBRX on two RAG benchmarks - Natural Questions and HotPotQA - when the model is also provided with the top 10 passages retrieved from a corpus of Wikipedia articles using the embedding model bge-large-en-v1.5. DBRX Instruct is competitive with open models like Mixtral Instruct and LLaMA2-70B Chat and the current version of GPT-3.5 Turbo.</p>
+<p>Model</p>
+<p>DBRX Instruct</p>
+<p>Mixtral Instruct</p>
+<p>LLaMa2-70B Chat</p>
+<p>GPT 3.5 Turbo (API)</p>
+<p>GPT 4 Turbo (API)</p>
+<p>Natural Questions</p>
+<p>60.0%</p>
+<p>59.1%</p>
+<p>56.5%</p>
+<p>57.7%</p>
+<p>63.9%</p>
+<p>HotPotQA</p>
+<p>55.0%</p>
+<p>54.2%</p>
+<p>54.7%</p>
+<p>53.0%</p>
+<p>62.9%</p>
+<p>Table 4. The performance of the models measured when each model is given the top 10 passages retrieved from a Wikipedia corpus using bge-large-en-v1.5. Accuracy is measured by matching within the model’s answer. Bold is the highest score. Underlined is the highest score other than GPT-4 Turbo.</p>
+<p>Training Efficiency</p>
+<p>Model quality must be placed in the context of how efficient the model is to train and use. This is especially so at Databricks, where we build models like DBRX to establish a process for our customers to train their own foundation models.</p>
+<p>We found training mixture-of-experts models to provide substantial improvements in compute-efficiency for training (Table 5). For example, training a smaller member of the DBRX family called DBRX MoE-B (23.5B total parameters, 6.6B active parameters) required 1.7x fewer FLOPs to reach a score of 45.5% on the Databricks LLM Gauntlet than LLaMA2-13B required to reach 43.8%. DBRX MoE-B also contains half as many active parameters as LLaMA2-13B.</p>
+<p>Looking holistically, our end-to-end LLM pretraining pipeline has become nearly 4x more compute-efficient in the past ten months. On May 5, 2023, we released</p>
+<p>MPT-7B</p>
+<p>, a 7B parameter model trained on 1T tokens that reached a Databricks LLM Gauntlet score of 30.9%. A member of the DBRX family called DBRX MoE-A (7.7B total parameters, 2.2B active parameters) reached a Databricks Gauntlet score of 30.5% with 3.7x fewer FLOPs. This efficiency is the result of a number of improvements, including using an MoE architecture, other architecture changes to the network, better optimization strategies, better tokenization, and - very importantly - better pretraining data.</p>
+<p>In isolation, better pretraining data made a substantial impact on model quality. We trained a 7B model on 1T tokens (called DBRX Dense-A) using the DBRX pretraining data. It reached 39.0% on the Databricks Gauntlet compared to 30.9% for MPT-7B. We estimate that our new pretraining data is at least 2x better token-for-token than the data used to train MPT-7B. In other words, we estimate that half as many tokens are necessary to reach the same model quality. We determined this by training DBRX Dense-A on 500B tokens; it outperformed MPT-7B on the Databricks Gauntlet, reaching 32.1%. In addition to better data quality, another important contributor to this token-efficiency may be the GPT-4 tokenizer, which has a large vocabulary and is believed to be especially token-efficient. These lessons about improving data quality translate directly into practices and tools that our customers use to train foundation models on their own data.</p>
+<p>Model</p>
+<p>Total Params</p>
+<p>Active Params</p>
+<p>Gauntlet Score</p>
+<p>Relative FLOPs</p>
+<p>DBRX MoE-A</p>
+<p>7.7B</p>
+<p>2.2B</p>
+<p>30.5%</p>
+<p>1x</p>
+<p>MPT-7B (1T tokens)</p>
+<p>—</p>
+<p>6.7B</p>
+<p>30.9%</p>
+<p>3.7x</p>
+<p>DBRX Dense-A (1T tokens)</p>
+<p>—</p>
+<p>6.7B</p>
+<p>39.0%</p>
+<p>3.7x</p>
+<p>DBRX Dense-A (500B tokens)</p>
+<p>—</p>
+<p>6.7B</p>
+<p>32.1%</p>
+<p>1.85x</p>
+<p>DBRX MoE-B</p>
+<p>23.5B</p>
+<p>6.6B</p>
+<p>45.5%</p>
+<p>1x</p>
+<p>LLaMA2-13B</p>
+<p>—</p>
+<p>13.0B</p>
+<p>43.8%</p>
+<p>1.7x</p>
+<p>Table 5. Details of several test articles that we used to validate the training efficiency of the DBRX MoE architecture and end-to-end training pipeline</p>
+<p>Inference Efficiency</p>
+<p>Figure 2 shows the end-to-end inference efficiency of serving DBRX and similar models using NVIDIA TensorRT-LLM with our optimized serving infrastructure and 16-bit precision. We aim for this benchmark to reflect real-world usage as closely as possible, including multiple users simultaneously hitting the same inference server. We spawn one new user per second, each user request contains an approximately 2000 token prompt, and each response comprises 256 tokens.</p>
+<p>In general, MoE models are faster at inference than their total parameter-counts would suggest. This is due to the fact that they use relatively few parameters for each input. We find that DBRX is no exception in this respect. DBRX inference throughput is 2-3x higher than a 132B non-MoE model.</p>
+<p>Inference efficiency and model quality are typically in tension: bigger models typically reach higher quality, but smaller models are more efficient for inference. Using an MoE architecture makes it possible to attain better tradeoffs between model quality and inference efficiency than dense models typically achieve. For example, DBRX is both higher quality than LLaMA2-70B and - thanks to having about half as many active parameters - DBRX inference throughput is up to 2x faster (Figure 2). Mixtral is another point on the improved pareto frontier attained by MoE models: it is smaller than DBRX, and it is correspondingly lower in terms of quality but reaches higher inference throughput. Users of the Databricks Foundation Model APIs can expect to see up to 150 tokens per second for DBRX on our optimized model serving platform with 8-bit quantization.</p>
+<p>Figure 2. Inference throughput for various model configurations on our optimized serving infrastructure using NVIDIA TensorRT-LLM at 16-bit precision with the best optimization flags we could find. Models are run in tensor-parallel across the entire node. The input prompt contains approximately 2000 prompt tokens and we generate 256 output tokens. One new user spawns every second.</p>
+<p>How We Built DBRX</p>
+<p>DBRX was trained on 3072 NVIDIA H100s connected by 3.2Tbps Infiniband. The main process of building DBRX - including pretraining, post-training, evaluation, red-teaming, and refining - took place over the course of three months. It was the continuation of months of science, dataset research, and scaling experiments, not to mention years of LLM development at Databricks that includes the</p>
+<p>MPT</p>
+<p>and</p>
+<p>Dolly</p>
+<p>projects and the thousands of models we have built and brought to production with our customers.</p>
+<p>To build DBRX, we leveraged the same suite of Databricks tools that are available to our customers. We managed and governed our training data using Unity Catalog. We explored this data using newly acquired</p>
+<p>Lilac AI</p>
+<p>. We processed and cleaned this data using Apache Spark™ and Databricks notebooks. We trained DBRX using optimized versions of our open-source training libraries:</p>
+<p>MegaBlocks</p>
+<p>,</p>
+<p>LLM Foundry</p>
+<p>,</p>
+<p>Composer</p>
+<p>, and</p>
+<p>Streaming</p>
+<p>. We managed large scale model training and finetuning across thousands of GPUs using our Databricks Training service. We logged our results using</p>
+<p>MLflow</p>
+<p>. We collected human feedback for quality and safety improvements through Databricks Model Serving and Inference Tables. We manually experimented with the model using the Databricks Playground. We found the Databricks tools to be best-in-class for each of their purposes, and we benefited from the fact that they were all part of a unified product experience.</p>
+<p>Get Started with DBRX on Databricks</p>
+<p>If you’re looking to start working with DBRX right away, it’s easy to do so with the Databricks</p>
+<p>Foundation Model APIs</p>
+<p>. You can quickly get started with our pay-as-you-go pricing and query the model from our</p>
+<p>AI Playground</p>
+<p>chat interface. For production applications, we offer a provisioned throughput option to provide performance guarantees, support for finetuned models, and additional security and compliance. To privately host DBRX, you can download the model from the</p>
+<p>Databricks Marketplace</p>
+<p>and</p>
+<p>deploy the model on Model Serving</p>
+<p>.</p>
+<p>Conclusions</p>
+<p>At Databricks, we believe that every enterprise should have the ability to control its data and its destiny in the emerging world of GenAI. DBRX is a central pillar of our next generation of GenAI products, and we look forward to the exciting journey that awaits our customers as they leverage the capabilities of DBRX and the tools we used to build it. In the past year, we have trained thousands of LLMs with our customers. DBRX is only one example of the powerful and efficient models being built at Databricks for a wide range of applications, from internal features to ambitious use-cases for our customers.</p>
+<p>As with any new model, the journey with DBRX is just the beginning, and the best work will be done by those who build on it: enterprises and the open community. This is also just the beginning of our work on DBRX, and you should expect much more to come.</p>
+<p>Contributions</p>
+<p>The development of DBRX was led by the</p>
+<p>Mosaic</p>
+<p>team that previously built the MPT model family, in collaboration with dozens of engineers, lawyers, procurement and finance specialists, program managers, marketers, designers, and other contributors from across Databricks. We are grateful to our colleagues, friends, family, and the community for their patience and support over the past months.</p>
+<p>In creating DBRX, we stand on the shoulders of giants in the open and academic community. By making DBRX available openly, we intend to invest back in the community in hopes that we will build even greater technology together in the future. With that in mind, we gratefully acknowledge the work and collaboration of Trevor Gale and his</p>
+<p>MegaBlocks</p>
+<p>project (Trevor’s PhD adviser is Databricks CTO Matei Zaharia), the</p>
+<p>PyTorch</p>
+<p>team and the</p>
+<p>FSDP</p>
+<p>project,</p>
+<p>NVIDIA</p>
+<p>and the</p>
+<p>TensorRT-LLM</p>
+<p>project, the</p>
+<p>vLLM</p>
+<p>team and project,</p>
+<p>EleutherAI</p>
+<p>and their</p>
+<p>LLM evaluation</p>
+<p>project, Daniel Smilkov and Nikhil Thorat at</p>
+<p>Lilac AI</p>
+<p>, and our friends at the</p>
+<p>Allen Institute for Artificial Intelligence (AI2)</p>
+<p>.</p>
+<p>About Databricks</p>
+<p>Databricks is the Data and AI company. More than 10,000 organizations worldwide — including Comcast, Condé Nast, Grammarly, and over 50% of the Fortune 500 — rely on the Databricks Data + AI Platform to unify and democratize data, analytics and AI. Databricks is headquartered in San Francisco, with offices around the globe and was founded by the original creators of Lakehouse, Apache Spark™, Delta Lake and MLflow. To learn more, follow Databricks on</p>
+<p>LinkedIn</p>
+<p>,</p>
+<p>X</p>
+<p>, and</p>
+<p>Facebook</p>
+<p>.</p>
+<p>1</p>
+<p>Numbers as reported by xAI. Due to a lack of Hugging Face-compatible checkpoint at release time, we could not evaluate Grok-1 ourselves on our full suite of benchmarks.</p>
+<p>2</p>
+<p>DBRX was measured by us using the EleutherAI Harness. All other numbers were as reported on the Hugging Face Open LLM Leaderboard.</p>
+<p>3</p>
+<p>DBRX was measured by us using the EleutherAI Harness with the same older commit that is used by the Hugging Face Open LLM Leaderboard. All other numbers were as reported on the Hugging Face Open LLM Leaderboard. Note that when using the latest commit of the EleutherAI Harness, which includes several parsing fixes, DBRX’s 5-shot score on GSM8k goes up to 72.8% as reported in Table 2. LLaMA2-70B Chat also goes up to 48.4%.</p>
+<p>4</p>
+<p>Measured by Databricks using</p>
+<p>Gauntlet v0.3.0</p>
+<p>in</p>
+<p>LLM Foundry</p>
+<p>.</p>
+<p>5</p>
+<p>Unless otherwise noted, measured by Databricks.</p>
+<p>6</p>
+<p>This number is from the Mixtral Arxiv paper. We report this number because it is higher than what we measured when evaluating the model ourselves (36.7%)</p>
+<p>7</p>
+<p>All scores as reported in the</p>
+<p>GPT-4 paper</p>
+<p>. We could not collect Inflection Corrected MTBench because this version of GPT-3.5 is not available. We found the current version of GPT-3.5 Turbo to score 8.58 ± 0.04 on Inflection Corrected MTBench compared to 8.39 +/- 0.08 for DBRX Instruct.</p>
+<p>8</p>
+<p>All scores as reported in the</p>
+<p>GPT-4 paper</p>
+<p>. We could not collect Inflection Corrected MTBench because this version of GPT-4 is not available. We found the current version of GPT-4 Turbo to score 9.27 ± 0.10 on Inflection Corrected MTBench compared to 8.39 +/- 0.08 for DBRX Instruct.</p>
+<p>Related tags:</p>
+<p>AI Research</p>
+<p>Get the latest posts in your inbox</p>
+<p>Subscribe to our blog and get the latest posts delivered to your inbox.</p>
+<p>Sign up</p>
+<p>View all blogs</p>
+<p>Why Databricks</p>
+<p>Discover</p>
+<p>For App Developers</p>
+<p>For Executives</p>
+<p>For Startups</p>
+<p>Lakehouse Architecture</p>
+<p>Customers</p>
+<p>Customer Stories</p>
+<p>Partners</p>
+<p>Partner Overview</p>
+<p>Partner Program</p>
+<p>Find a Partner</p>
+<p>Partner Spotlight</p>
+<p>Cloud Providers</p>
+<p>Partner Solutions</p>
+<p>Why Databricks</p>
+<p>Discover</p>
+<p>For App Developers</p>
+<p>For Executives</p>
+<p>For Startups</p>
+<p>Lakehouse Architecture</p>
+<p>Customers</p>
+<p>Customer Stories</p>
+<p>Partners</p>
+<p>Partner Overview</p>
+<p>Partner Program</p>
+<p>Find a Partner</p>
+<p>Partner Spotlight</p>
+<p>Cloud Providers</p>
+<p>Partner Solutions</p>
+<p>Product</p>
+<p>Databricks Data + AI Platform</p>
+<p>Platform Overview</p>
+<p>AI Assistant</p>
+<p>Application Development</p>
+<p>Artificial Intelligence</p>
+<p>Business Intelligence</p>
+<p>Customer Data Platform</p>
+<p>Data Engineering</p>
+<p>Data Warehousing</p>
+<p>Database</p>
+<p>Governance</p>
+<p>Neon</p>
+<p>Security</p>
+<p>Sharing</p>
+<p>Pricing</p>
+<p>Pricing Overview</p>
+<p>Pricing Calculator</p>
+<p>Open Source</p>
+<p>Integrations and Data</p>
+<p>Marketplace</p>
+<p>IDE Integrations</p>
+<p>Partner Connect</p>
+<p>Product</p>
+<p>Databricks Data + AI Platform</p>
+<p>Platform Overview</p>
+<p>AI Assistant</p>
+<p>Application Development</p>
+<p>Artificial Intelligence</p>
+<p>Business Intelligence</p>
+<p>Customer Data Platform</p>
+<p>Data Engineering</p>
+<p>Data Warehousing</p>
+<p>Database</p>
+<p>Governance</p>
+<p>Neon</p>
+<p>Security</p>
+<p>Sharing</p>
+<p>Pricing</p>
+<p>Pricing Overview</p>
+<p>Pricing Calculator</p>
+<p>Open Source</p>
+<p>Integrations and Data</p>
+<p>Marketplace</p>
+<p>IDE Integrations</p>
+<p>Partner Connect</p>
+<p>Solutions</p>
+<p>Databricks For Industries</p>
+<p>Communications</p>
+<p>Financial Services</p>
+<p>Healthcare and Life Sciences</p>
+<p>Manufacturing</p>
+<p>Media and Entertainment</p>
+<p>Public Sector</p>
+<p>Retail</p>
+<p>View All</p>
+<p>Cross Industry Solutions</p>
+<p>AI Agents</p>
+<p>AI Governance</p>
+<p>Cybersecurity</p>
+<p>Finance Department</p>
+<p>Marketing</p>
+<p>Data Migration</p>
+<p>Forward Deployed Engineering</p>
+<p>Solution Accelerators</p>
+<p>Solutions</p>
+<p>Databricks For Industries</p>
+<p>Communications</p>
+<p>Financial Services</p>
+<p>Healthcare and Life Sciences</p>
+<p>Manufacturing</p>
+<p>Media and Entertainment</p>
+<p>Public Sector</p>
+<p>Retail</p>
+<p>View All</p>
+<p>Cross Industry Solutions</p>
+<p>AI Agents</p>
+<p>AI Governance</p>
+<p>Cybersecurity</p>
+<p>Finance Department</p>
+<p>Marketing</p>
+<p>Data Migration</p>
+<p>Forward Deployed Engineering</p>
+<p>Solution Accelerators</p>
+<p>Resources</p>
+<p>Documentation</p>
+<p>Customer Support</p>
+<p>Community</p>
+<p>Learning</p>
+<p>Training</p>
+<p>Certification</p>
+<p>Free Edition</p>
+<p>University Alliance</p>
+<p>Databricks Academy Login</p>
+<p>Events</p>
+<p>Data + AI Summit</p>
+<p>Data + AI World Tour</p>
+<p>AI Days</p>
+<p>Event Calendar</p>
+<p>Blog and Podcasts</p>
+<p>Databricks Blog</p>
+<p>AI Blog</p>
+<p>Data Brew Podcast</p>
+<p>Resources</p>
+<p>Documentation</p>
+<p>Customer Support</p>
+<p>Community</p>
+<p>Learning</p>
+<p>Training</p>
+<p>Certification</p>
+<p>Free Edition</p>
+<p>University Alliance</p>
+<p>Databricks Academy Login</p>
+<p>Events</p>
+<p>Data + AI Summit</p>
+<p>Data + AI World Tour</p>
+<p>AI Days</p>
+<p>Event Calendar</p>
+<p>Blog and Podcasts</p>
+<p>Databricks Blog</p>
+<p>AI Blog</p>
+<p>Data Brew Podcast</p>
+<p>About</p>
+<p>Company</p>
+<p>Who We Are</p>
+<p>Our Team</p>
+<p>Databricks Ventures</p>
+<p>Contact Us</p>
+<p>Careers</p>
+<p>Open Jobs</p>
+<p>Working at Databricks</p>
+<p>Press</p>
+<p>Awards and Recognition</p>
+<p>Newsroom</p>
+<p>Security and Trust</p>
+<p>About</p>
+<p>Company</p>
+<p>Who We Are</p>
+<p>Our Team</p>
+<p>Databricks Ventures</p>
+<p>Contact Us</p>
+<p>Careers</p>
+<p>Open Jobs</p>
+<p>Working at Databricks</p>
+<p>Press</p>
+<p>Awards and Recognition</p>
+<p>Newsroom</p>
+<p>Security and Trust</p>
+<p>Databricks Inc.</p>
+<p>1 Sansome St., Suite 2900</p>
+<p>San Francisco, CA 94104</p>
+<p>1-866-330-0121</p>
+<p>See Careers</p>
+<p>at Databricks</p>
+<p>© Databricks 2026. All rights reserved. Apache, Apache Spark, Spark, the Spark Logo, Apache Iceberg, Iceberg, and the Apache Iceberg logo are trademarks of the</p>
+<p>Apache Software Foundation</p>
+<p>.</p>
+<p>Privacy Notice</p>
+<p>|</p>
+<p>Terms of Use</p>
+<p>|</p>
+<p>Modern Slavery Statement</p>
+<p>|</p>
+<p>California Privacy</p>
+<p>|</p>
+<p>Your Privacy Choices</p>
+</body></html>

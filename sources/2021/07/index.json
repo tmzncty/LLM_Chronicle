@@ -37,6 +37,22 @@
       "snapshot": "arxiv-2107-06499.html",
       "archived_at": "2026-12-31",
       "file_size": 42481
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2107.07498] FewCLUE: A Chinese Few-shot Learning Evaluation Benchmark（初稿递交于2021-07-15）",
+      "url": "https://arxiv.org/abs/2107.07498",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed3ef1dea17105f357c0142094a849d892faae9c57584acc91b27cda0a103d40"
+    },
+    {
+      "ref": "[^6]",
+      "title": "CLUEbenchmark/FewCLUE 项目更新记录",
+      "url": "https://raw.githubusercontent.com/CLUEbenchmark/FewCLUE/main/README.md",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c8fbdce45e34fe26d8f3236f638e0e4c0c07aa662344ba62efe78c686a130693"
     }
   ],
   "updated_at": "2026-12-31"

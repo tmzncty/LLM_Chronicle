@@ -1,0 +1,228 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>OLMo 2: The best fully open language model to date | Ai2</title></head><body>
+<p>OLMo 2: The best fully open language model to date | Ai2</p>
+<p>Our</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>are changing on January 1, 2027.</p>
+<p>We’re updating our</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>. The updates take effect on January 1, 2027. They explain how we use third-party AI model providers to power AI features, where your information may be processed, and how to exercise your privacy rights. From that date, it applies to your use of our Sites and Services. Read the updated</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>.</p>
+<p>Skip to main content -&gt;</p>
+<p>Ai2</p>
+<p>Open models</p>
+<p>Open models</p>
+<p>Olmo</p>
+<p>Tülu 3</p>
+<p>Molmo</p>
+<p>Playground</p>
+<p>Language models</p>
+<p>Multimodal models</p>
+<p>Evaluation frameworks</p>
+<p>Open data</p>
+<p>Applications</p>
+<p>AI for science</p>
+<p>Asta</p>
+<p>AstaBench</p>
+<p>Research with Asta</p>
+<p>Asta leaderboards</p>
+<p>Semantic Scholar</p>
+<p>All projects</p>
+<p>AI for the planet</p>
+<p>OlmoEarth</p>
+<p>EarthRanger</p>
+<p>Skylight</p>
+<p>Climate Modeling</p>
+<p>All projects</p>
+<p>AI for robotics</p>
+<p>Robotics</p>
+<p>Research</p>
+<p>Research</p>
+<p>Latest</p>
+<p>Papers</p>
+<p>Research principles</p>
+<p>News</p>
+<p>Institute</p>
+<p>Institute</p>
+<p>About</p>
+<p>Careers</p>
+<p>Media center</p>
+<p>Navigation Menu</p>
+<p>OLMo 2: The best fully open language model to date</p>
+<p>November 26, 2024</p>
+<p>Ai2</p>
+<p>Share</p>
+<p>Models</p>
+<p>Tech Report</p>
+<p>API</p>
+<p>Demo</p>
+<p>Since the release of the first OLMo in February 2024, we’ve seen rapid growth in the open language model ecosystem, and a narrowing of the performance gap between open and proprietary models. OLMo-0424 saw a</p>
+<p>notable boost in downstream performance</p>
+<p>relative to our first release in February. We were also excited by increasing participation in fully open model development, notably including LLM360’s Amber, M-A-P’s Neo models, and DCLM’s baseline models. In September, we released</p>
+<p>OLMoE</p>
+<p>, a mixture-of-experts model and the first among its fully open peers to be on the Pareto frontier of performance and size.</p>
+<p>Because fully open science requires more than just open weights, we are excited to share a new round of OLMo updates–including weights, data, code, recipes, intermediate checkpoints, and instruction–tuned models—with the broader language modeling community!</p>
+<p>Announcing OLMo 2</p>
+<p>We introduce OLMo 2, a new family of</p>
+<p>7B</p>
+<p>and</p>
+<p>13B</p>
+<p>models trained on up to</p>
+<p>5T</p>
+<p>tokens. These models are on par with or better than equivalently sized fully open models, and competitive with open-weight models such as Llama 3.1 on English academic benchmarks.</p>
+<p>We achieved this through investing in our core model development competencies, while diving deep into often under-discussed but critical aspects of model development, including:</p>
+<p>Training Stability</p>
+<p>. Long model training runs can be plagued by training instabilities and loss spikes, which are known to correlate with lower final model performance. Our forthcoming technical report will discuss techniques we used to improve the stability of long pretraining runs, which were critical to ensuring performance of the final trained model.</p>
+<p>Staged Training: Interventions during Late Pretraining</p>
+<p>. Pretraining is slow and expensive, which moves us to seek solutions to overcome knowledge or capability deficiencies discovered during the course of long training runs. We discuss the role of</p>
+<p>learning rate annealing</p>
+<p>and</p>
+<p>data curriculum</p>
+<p>as interventions that can be applied late in the pretraining process to “patch” model capabilities that weren’t successfully acquired earlier in training.</p>
+<p>State-of-the-art Post-training Recipes.</p>
+<p>We applied our state-of-the-art post-training methodology from</p>
+<p>Tülu 3</p>
+<p>to OLMo 2 models, to create OLMo 2-Instruct models. Play with OLMo 2-Instruct-13B, our most capable OLMo 2 model, in the</p>
+<p>Ai2 playground</p>
+<p>.</p>
+<p>Actionable Evaluation Framework.</p>
+<p>For OLMo 2, we established clear performance goals and task scaling laws and designed an evaluation framework (Open Language Modeling Evaluation System,</p>
+<p>OLMES</p>
+<p>) that helped guide improvement through development stages. OLMES consists of a suite of 20 evaluation benchmarks to assess models’ core capabilities such as knowledge recall and commonsense, general, and mathematical reasoning, transformed to maximize signal-to-noise ratio for assessing modeling improvements in small-scale experiments.</p>
+<p>We present a summary of key aspects of OLMo 2 below; a technical report will be available soon.</p>
+<p>We compare OLMo 2 to other open models using a selection of tasks in</p>
+<p>OLMES</p>
+<p>. We group benchmarks into</p>
+<p>development</p>
+<p>, which we tracked during OLMo development (e.g., ARC Challenge, HellaSwag, WinoGrande, MMLU, DROP, and Natural Questions) and</p>
+<p>unseen</p>
+<p>, on which we did not compute metrics until model development was completed (e.g., AGIEval, MMLU Pro, GSM8k, TriviaQA).</p>
+<p>We compare OLMo 2 to a set of baseline models, which we group into three families:</p>
+<p>Open weight models</p>
+<p>: models released with only their final checkpoint, and very limited to no information about their training data and recipe is known;</p>
+<p>Partially open models</p>
+<p>: models released with weights, and most of the data (or details necessary to reproduce them)are either released or known;</p>
+<p>Fully open models</p>
+<p>: models released with weights, training data, code, and evaluation in full, and thus can be fully inspected and reproduced.</p>
+<p>First, we find that OLMo 2 7B and 13B are the best fully-open models to-date, often outperforming open weight models of equivalent size. Not only do we observe a dramatic improvement in performance across all tasks compared to our earlier OLMo 0424 model but, notably, OLMo 2 7B outperforms LLama-3.1 8B and OLMo 2 13B outperforms Qwen 2.5 7B despite its lower total training FLOPs. The OLMo 2 models sit at the Pareto frontier of training FLOPs vs model average performance (see figure above).</p>
+<p>Overall, we find that gains observed on development metrics largely translate to our unseen evaluation suite. Of course, we have no guarantee that tasks we consider unseen during development of OLMo 2 are not part of the development set of other models we compare to. Nevertheless, we think it should be</p>
+<p>standard practice</p>
+<p>for model developers to keep a subset of evaluation tasks unseen; further, we encourage other open-weight model developers to clearly state</p>
+<p>which tasks were used as reference during model development</p>
+<p>.</p>
+<p>Pretraining OLMo 2</p>
+<p>OLMo 2’s architecture is similar to the first OLMo but with several key changes to improve training stability such as switching from a nonparametric layer norm to RMSNorm</p>
+<p>(Zhang and Sennrich 2019)</p>
+<p>reordering the layer norm as in</p>
+<p>Liu et al (2022)</p>
+<p>and employing QK-Norm from</p>
+<p>Dehghani et al (2023</p>
+<p>), and replacing absolute positional embeddings with rotary positional embedding as in</p>
+<p>Su et al (2023)</p>
+<p>. We also employ Z-loss regularization as seen in</p>
+<p>Wortsman et al (2023)</p>
+<p>and</p>
+<p>the Chameleon paper</p>
+<p>, and an improved initialization that better preserves the scale of activations and gradients across layers. Further details will be discussed in our forthcoming technical report.</p>
+<p>OLMo 2 is pretrained in two stages, using a curriculum approach similar to</p>
+<p>Blakeney et al (2024)</p>
+<p>.</p>
+<p>In the</p>
+<p>first stage</p>
+<p>, which covers over 90% of the total pretraining budget, we use the</p>
+<p>OLMo-Mix-1124</p>
+<p>, a collection of approximately 3.9 trillion tokens sourced from</p>
+<p>DCLM</p>
+<p>,</p>
+<p>Dolma</p>
+<p>,</p>
+<p>Starcoder</p>
+<p>, and</p>
+<p>Proof Pile II</p>
+<p>. OLMo 2 7B is trained for approximately</p>
+<p>one epoch</p>
+<p>on this dataset, while OLMo 2 13B is trained for</p>
+<p>1.2 epochs</p>
+<p>up to 5T tokens.</p>
+<p>In the</p>
+<p>second stage</p>
+<p>, we curate a mixture of (a) web data that has been filtered for high quality and (b) a collection of domain-specific high-quality data (academic content, Q&amp;A forums, instruction data, and math workbooks, both synthetic and human generated). This collection is available as</p>
+<p>Dolmino-Mix-1124</p>
+<p>. In total, it consists of 843 billion tokens, which we sample to create 3 mixes of 50 billion, 100 billion, and 300 billion tokens each, each of which has 50% data from (a) and (b).</p>
+<p>For OLMo 2 7B, we train 3 copies from the final stage 1 checkpoint on the 50B mix with different data order. Consistent with previous OLMo versions, we anneal the learning rate linearly to zero from where it left off after Stage 1 for each of these. Then, we merge them together to obtain the final base checkpoint using a technique called model souping</p>
+<p>(Wortsman et al, 2022)</p>
+<p>. For OLMo 2 13B, we repeat this process, but create three models using 100B tokens, and one other model using 300B tokens. They are merged to create the final 13B base checkpoint.</p>
+<p>Making OLMo 2 Instruct</p>
+<p>Last week, we released</p>
+<p>Tülu 3</p>
+<p>, our family of state-of-the-art, fully-open post-trained models alongside data, code, recipes and more. These recipes combine multiple types of training techniques, including supervised finetuning (SFT) on model prompt completions, preference tuning with DPO, and reinforcement learning with verifiable rewards (RLVR). We applied our best recipe to the OLMo 2 models, and evaluated them on the Tülu 3 evaluation suite implemented in OLMES, which consists of benchmarks assessing models’ instruction-following, knowledge recall, and math and general reasoning capabilities.</p>
+<p>Our Instruct variants of OLMo 2 are competitive with the best open-weight models, with OLMo 2 13B Instruct outperforming Qwen 2.5 14B instruct, Tülu 3 8B, and Llama 3.1 8B instruct models.</p>
+<p>We are excited to find that the</p>
+<p>Tülu 3</p>
+<p>recipe can be largely applied to OLMo 2 models without the need for expensive customizations. For example, we removed models from our completions pool to remove any restrictions on the use of model outputs for derivative models. Additionally, we updated the preference data to incorporate on-policy completions generated by our OLMo 2 models. Otherwise, the supervised finetuning (SFT) mix and preference tuning process remain largely unchanged. Most of the changes at these first two stages are differences in the learning rates. For the final stage, Reinforcement Learning with Verifiable Rewards (RLVR), we also saw consistent improvements across key evaluations such as GSM8K and MATH for both the 7B and 13B models. For more details on Tülu 3, check out our</p>
+<p>technical blog post</p>
+<p>.</p>
+<p>Artifacts</p>
+<p>Demo:</p>
+<p>playground.allenai.org</p>
+<p>Paper:</p>
+<p>arxiv.org/abs/2501.00656</p>
+<p>OLMo 2 base models:</p>
+<p>allenai/OLMo-2-1124-7B</p>
+<p>allenai/OLMo-2-1124-13B</p>
+<p>OLMo 2 instruct models:</p>
+<p>allenai/OLMo-2-1124-7B-Instruct</p>
+<p>allenai/OLMo-2-1124-13B-Instruct</p>
+<p>Pretraining dataset:</p>
+<p>Stage 1:</p>
+<p>allenai/olmo-mix-1124</p>
+<p>Stage 2:</p>
+<p>allenai/dolmino-mix-1124</p>
+<p>Post-training dataset:</p>
+<p>Tülu 3 SFT Mix:</p>
+<p>allenai/tulu-3-sft-olmo-2-mixture</p>
+<p>Preference data:</p>
+<p>For OLMo 2 7B:</p>
+<p>allenai/olmo-2-1124-7b-preference-mix</p>
+<p>For OLMo 2 13B:</p>
+<p>allenai/olmo-2-1124-13b-preference-mix</p>
+<p>RLVR mix:</p>
+<p>allenai/RLVR-GSM-MATH-IF-Mixed-Constraints</p>
+<p>OLMo 2</p>
+<p>HuggingFace Collection</p>
+<p>Subscribe to receive monthly updates about the latest Ai2 news.</p>
+<p>First Name</p>
+<p>Last Name</p>
+<p>Email</p>
+<p>Sign up</p>
+<p>Contact us</p>
+<p>Questions about our work, or need support with one of our technologies?</p>
+<p>Get in touch</p>
+<p>Resources</p>
+<p>Media center</p>
+<p>Documentation</p>
+<p>Careers</p>
+<p>Team directory</p>
+<p>Community</p>
+<p>Discord</p>
+<p>Reddit</p>
+<p>X/Twitter</p>
+<p>GitHub</p>
+<p>Hugging Face</p>
+<p>LinkedIn</p>
+<p>Bluesky</p>
+<p>Legal</p>
+<p>Terms of use</p>
+<p>Privacy notice</p>
+<p>DMCA policy</p>
+<p>Business code of conduct</p>
+<p>Responsible use</p>
+<p>Update consent</p>
+<p>© The Allen Institute for Artificial Intelligence - All Rights Reserved.</p>
+</body></html>

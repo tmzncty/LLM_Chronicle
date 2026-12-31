@@ -54,6 +54,142 @@
       "url": "https://en.wikipedia.org/wiki/Kling_AI",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark（arXiv 初稿提交于 2024-06-03）",
+      "url": "https://arxiv.org/abs/2406.01574",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f0dfb66fbb0785866cd843a62a69388f47e7186b66a0ad1874353b4698a518af"
+    },
+    {
+      "ref": "[^8]",
+      "title": "THUDM/GLM-4 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/GLM-4/main/README.md",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a6f001824f163ecc7257281a4e88901b35ea54f27ab966f49be5c90f4903357d"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2406.12793] ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools（初稿递交于2024-06-18）",
+      "url": "https://arxiv.org/abs/2406.12793",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5df7e0f69945be148a248482050b20b591dba1f71a5603d46d3b1b7cf74c3a42"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI，Extracting Concepts from GPT-4",
+      "url": "https://openai.com/index/extracting-concepts-from-gpt-4",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "73b4f8f5e674b756f28c9560cd09c03e3519c2f7a110aa39c307bdb63fbc91d3"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Generalizing an LLM from 8k to 1M Context using Qwen-Agent | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen-agent-2405/",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2353abf518b4a112509d104c4b05b0f0b01c4989040e20e2865cb0b323cb1a3d"
+    },
+    {
+      "ref": "[^12]",
+      "title": "NotebookLM goes global with Slides support and better ways to fact-check",
+      "url": "https://blog.google/innovation-and-ai/products/notebooklm-goes-global-support-for-websites-slides-fact-check/",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ff98da5b674ff77b68c2e65a79862b269dc6348bd344d0b0ddfa70cdcf053fcc"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Hello Qwen2 | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen2/",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3b7263229e413f453b546dfeced86ace400dc55c9f664576a4c7c0910a635356"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2407.10671] Qwen2 Technical Report",
+      "url": "https://arxiv.org/abs/2407.10671",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "87995b3709889ffa6624235b7e09b61c9ed41ecd10c10d59d7dfb8ccfc943e06"
+    },
+    {
+      "ref": "[^15]",
+      "title": "OpenAI，OpenAI and Apple announce partnership",
+      "url": "https://openai.com/index/openai-and-apple-announce-partnership",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "034d283114ee227793b30895b6229865c2be827b3b0e02c108feec853723520f"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Introducing Apple Intelligence for iPhone, iPad, and Mac - Apple",
+      "url": "https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9fc2fda2028c12b81ee811c1da56ff945a9e2e09529cc33512b4b04fc67e5acb"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Introducing Apple’s On-Device and Server Foundation Models - Apple Machine Learning Research",
+      "url": "https://machinelearning.apple.com/research/introducing-apple-foundation-models",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7a477b781445857c7f16e7244ad1c18e8f316a04a75e11fb5f0dbcf0ee996b6b"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Stable Diffusion 3 Medium — Stability AI",
+      "url": "https://stability.ai/news/stable-diffusion-3-medium",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aeda2b93a136b8d3bcc9e77e77bf22714be6ba8972afc81c58799dcd75ea1b3a"
+    },
+    {
+      "ref": "[^19]",
+      "title": "[2406.09246] OpenVLA: An Open-Source Vision-Language-Action Model",
+      "url": "https://arxiv.org/abs/2406.09246",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3deaee5d6c21ec825bcab0c2f1d0493af0211201dbb9cb5c2749a4bac20b4040"
+    },
+    {
+      "ref": "[^20]",
+      "title": "[2406.11931] DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence",
+      "url": "https://arxiv.org/abs/2406.11931",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e7eaf8e5c4cda76e4f2bc8560e9e644293aa14e4ddcf694d3bb150b98108cb9c"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Runway Gen-3 Alpha | AI Video Generation with Temporal Control",
+      "url": "https://runwayml.com/research/introducing-gen-3-alpha",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a44ee6507c75a0d9a3e82492d8a2de9374744009ad6001c0185bdff496d57fb2"
+    },
+    {
+      "ref": "[^22]",
+      "title": "OpenAI，Finding GPT-4’s mistakes with GPT-4",
+      "url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c08df7572c5f6a1d3fb45ba126df14c568c7fb7be83c653a24fa1f15289ac51f"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Google launches Gemma 2, its next generation of open models",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-gemma-2/",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c3a0828abe6866a11a3286cba13110a1ca4ca96a59e4436d2d8066ee7be3c138"
     }
   ],
   "updated_at": "2026-12-31"

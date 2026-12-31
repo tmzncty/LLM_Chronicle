@@ -85,6 +85,38 @@
       "snapshot": "arxiv-2212-10560.html",
       "archived_at": "2026-12-31",
       "file_size": 43384
+    },
+    {
+      "ref": "[^10]",
+      "title": "互联网信息服务深度合成管理规定_中央网络安全和信息化委员会办公室",
+      "url": "https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0b5e48b8163ffb4a81ef0eb3813d48e3a8c723d60556fd0bcfd9edd4e5c96b8a"
+    },
+    {
+      "ref": "[^11]",
+      "title": "RT-1: Robotics Transformer for Real-World Control at Scale（arXiv 初稿提交于 2022-12-13）",
+      "url": "https://arxiv.org/abs/2212.06817",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a9ca63534e191b2ddd7bc7eb6e57b425bc42c0c2304149e6c3782009f319fc5c"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Anthropic，Discovering behaviors with model-written evaluations",
+      "url": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ec9c0b728ec7649e0d5f5426d8e718f7d455c98d53a14c91b6e23b15306100f7"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Scalable Diffusion Models with Transformers（arXiv 初稿提交于 2022-12-19）",
+      "url": "https://arxiv.org/abs/2212.09748",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b83b028b3b4610073d83d9181c1f84157f4e669faf07c4496690279bff92eb57"
     }
   ],
   "updated_at": "2026-12-31"

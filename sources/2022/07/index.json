@@ -1,0 +1,71 @@
+{
+  "month": "2022-07",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2211.05100",
+      "title": "BigScience Workshop et al., \"BLOOM: A 176B-Parameter Open-Access Multilingual Language Model\", arXiv:2211.05100, 2022-11-09.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^1]"
+    },
+    {
+      "url": "https://bigscience.huggingface.co/",
+      "title": "BigScience Workshop 官方页面.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^2]"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.03915",
+      "title": "Laurençon et al., \"The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset\", NeurIPS 2022 Datasets and Benchmarks. arXiv:2303.03915.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^3]"
+    },
+    {
+      "url": "https://bigscience.huggingface.co/blog/bigscience-bloom",
+      "title": "Contractor et al., \"Behavioral Use Licensing for Responsible AI\", ACM FAccT 2020; RAIL License for BLOOM.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^4]"
+    },
+    {
+      "local_note": "TechCrunch, \"Hugging Face raises $100M at $2B valuation\", 2022-05; TechCrunch, \"Hugging Face valued at $4.5B in new funding round\", 2023-08.",
+      "status": "旧稿书目，未附网址",
+      "ref": "[^5]"
+    },
+    {
+      "ref": "[^6]",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation（arXiv 初稿提交于 2022-07-11）",
+      "url": "https://arxiv.org/abs/2207.04672",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e4132eb6194981b457c96bd894e94660decb2ba52f210ed6e78ce23279713cbc"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models（arXiv 初稿提交于 2022-07-12）",
+      "url": "https://arxiv.org/abs/2207.05608",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "916f397bac5ee2b49f837ab2d71efd67ebba35d7f2250fea15a0cf00370e844c"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，DALL·E now available in beta",
+      "url": "https://openai.com/index/dall-e-now-available-in-beta",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0e8cc51bfb19c4c9f6596af27195006ef17c56dc968c111ba03ed5cf4e82f513"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI，Efficient training of language models to fill in the middle",
+      "url": "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "64915b5badb04d47c588d95cd224cd1af971f0ca3b9b73f5651f718cbdc076e4"
+    }
+  ]
+}

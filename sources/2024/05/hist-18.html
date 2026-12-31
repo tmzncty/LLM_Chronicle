@@ -1,0 +1,302 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Editing Files at 1000 Tokens per Second · Cursor</title></head><body>
+<p>Editing Files at 1000 Tokens per Second · Cursor</p>
+<p>Cursor is now Grok Build</p>
+<p>→</p>
+<p>Skip to content</p>
+<p>Cursor</p>
+<p>Models</p>
+<p>↓</p>
+<p>Grok</p>
+<p>Evals</p>
+<p>Product</p>
+<p>↓</p>
+<p>Agents</p>
+<p>Cloud</p>
+<p>Grok Bot</p>
+<p>↗</p>
+<p>Mobile</p>
+<p>Automations</p>
+<p>CLI</p>
+<p>Marketplace</p>
+<p>↗</p>
+<p>Review</p>
+<p>Enterprise</p>
+<p>Pricing</p>
+<p>Resources</p>
+<p>↓</p>
+<p>Changelog</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>Community</p>
+<p>Help</p>
+<p>↗</p>
+<p>Workshops</p>
+<p>Forum</p>
+<p>↗</p>
+<p>Careers</p>
+<p>Models</p>
+<p>→</p>
+<p>Product</p>
+<p>→</p>
+<p>Enterprise</p>
+<p>Pricing</p>
+<p>Resources</p>
+<p>→</p>
+<p>Sign in</p>
+<p>Contact</p>
+<p>Contact sales</p>
+<p>Download</p>
+<p>Blog</p>
+<p>/</p>
+<p>research</p>
+<p>2024-05-14T07:00:00.000Z</p>
+<p>May 14, 2024</p>
+<p>·</p>
+<p>research</p>
+<p>Editing Files at 1000 Tokens per Second</p>
+<p>Aman Sanger</p>
+<p>·</p>
+<p>9 min read</p>
+<p>Table of Contents</p>
+<p>↑</p>
+<p>Evaluating Prompted Rewrites</p>
+<p>Speed Measurements</p>
+<p>Diff Models</p>
+<p>Training</p>
+<p>Synthetic Data</p>
+<p>Model Training</p>
+<p>Speculative edits</p>
+<p>Future Directions</p>
+<p>Frontier models such as GPT-4o struggle on large edits, with problems of laziness, inaccuracy, and high-latency.</p>
+<p>This is a weakness visible in coding agents. Accurately editing hundreds of lines can take multiple model calls, at times trapping the agent in an infinite loop. Even small, isolated edits are plagued with bugs.</p>
+<p>Worst of all, existing models are slow at large edits, breaking the programmer out of flow.</p>
+<p>We&#x27;ve trained a specialized model on an important version of the full-file code edit task called</p>
+<p>fast apply</p>
+<p>.</p>
+<p>Difficult code edits can be broken down into two stages:</p>
+<p>planning</p>
+<p>, and</p>
+<p>applying</p>
+<p>.</p>
+<p>In Cursor, the planning phase takes the form of a chat interface with a powerful frontier model. Applying the change to the current file should be straightforward and</p>
+<p>instant</p>
+<p>.</p>
+<p>A toy example of a change we want to &#x27;apply&#x27;. It cannot easily be copy/pasted since it sketches out the change over a full class</p>
+<p>Our fast-apply model surpasses GPT-4 and GPT-4o performance and pushes the pareto frontier on the accuracy / latency curve. We achieve speeds of</p>
+<p>~1000 tokens</p>
+<p>** (around 3500 char/s) on our 70b model using a speculative-decoding variant tailored for code-edits, called</p>
+<p>speculative edits</p>
+<p>.</p>
+<p>This means a</p>
+<p>~13x</p>
+<p>speedup over vanilla inference using Llama-3-70b and a ~9x speedup over our previous GPT-4 speculative edits deployment.</p>
+<p>By default, we have language models generate the</p>
+<p>fully rewritten file</p>
+<p>conditioned on the</p>
+<p>current file</p>
+<p>, the</p>
+<p>conversation history</p>
+<p>, and the</p>
+<p>current code block</p>
+<p>.</p>
+<p>In this post, we explain how we trained and evaluated our new model. We show why we rewrite the file instead of using diffs and how speculative edits give us such ridiculous speedups.</p>
+<p>#</p>
+<p>Evaluating Prompted Rewrites</p>
+<p>We construct an evaluation set of ~450 full-file edits of files under 400 lines, then measure the performance of several prompted models using Claude-3 Opus as a grader.</p>
+<p>Across tens of curated examples, Opus-based grading shows more agreement with our ratings than GPT-4-Turbo or GPT-4o.</p>
+<p>The Priompt component for grading guidelines</p>
+<p>These scores likely bias towards outputs of Claude models. But the scores also match our qualitative assessments of the models.</p>
+<p>Surprisingly, claude-3-sonnet outperforms gpt-4-turbo. And gpt-4o performs similarly to gpt-4-turbo.</p>
+<p>We hypothesize Claude&#x27;s superior performance is an artifact of post-training. The claude models output thousands of LOC in assistant messages, while GPT-4 omits code and indicates missing regions with</p>
+<p>...</p>
+<p>or comments.</p>
+<p>GPT-4&#x27;s poor performance can also be attributed to</p>
+<p>unrelated changes</p>
+<p>. GPT-4 deletes commented out code and unnecessary newlines. It has a tendency to &quot;fix/clean up&quot; unrelated code.</p>
+<p>#</p>
+<p>Speed Measurements</p>
+<p>We measure speed as:</p>
+<p>speed</p>
+<p>=</p>
+<p>Latency for Rewrite in seconds</p>
+<p>Num Rewritten Chars</p>
+<p>​</p>
+<p>This has the advantages of:</p>
+<p>Normalizes speed across different tokenizers</p>
+<p>Presents a single number we care about across various prompt/generated token lengths (vs counting both TTFT and generation char/s)</p>
+<p>Gives a strong lower-bound on generation-speed since the latency includes TTFT. For most tokenizers and text, a token is 3-4 characters, so dividing char/s by 4 gives a tokens/s lower bound.</p>
+<p>Top and to the right is better. opus, sonnet, gpt-4o, and haiku are on the pareto frontier.</p>
+<p>When we include speedups from gpt-4-turbo speculative edits:</p>
+<p>With speculative edits, gpt-4-turbo performs similarly to gpt-4o. Speculative edits are not yet possible with gpt-4o, otherwise gpt-4o-spec would be the speed frontrunner.</p>
+<p>#</p>
+<p>Diff Models</p>
+<p>Why do we have the model rewrite the entire file, instead of suggesting diffs?</p>
+<p>We found that language models struggle with diff-formatted edits for a few possible reasons:</p>
+<p>Thinking in Fewer Tokens</p>
+<p>- With more output tokens, the model has more forward passes to determine the correct solution. Diffs force the model to think in fewer tokens.</p>
+<p>Diffs are Out of Distribution</p>
+<p>- In pretraining and especially post-training, models have likely seen more full-files of code than diffs of code.</p>
+<p>Outputting Line Numbers</p>
+<p>- If a tokenizer treats a sequence of numbers (i.e. 123) as a single token, it must make up its mind about the correct line number for the diff on a single (often the first) output token. Furthermore, models are notoriously bad at counting line numbers.</p>
+<p>Motivated by the diff format from</p>
+<p>Aider</p>
+<p>, we eliminate the line number problem. Instead of a standard diff format, the model proposes diff hunks as search/replace blocks:</p>
+<p>diff @@ ... @@ function binarySearch(arr, x) { - let low = 0, high = arr.length - 1; - while (low &lt;= high) { - let mid = Math.floor((low + high) / 2); - if (arr[mid] === x) { - return mid; - } - low += 1; - } - return -1; + let low = 0, high = arr.length - 1; + while (low &lt;= high) { + let mid = Math.floor((low + high) / 2); + if (arr[mid] === x) { + return mid; + } else if (arr[mid] &lt; x) { + low = mid + 1; + } else { + high = mid - 1; + } + } + return -1; }</p>
+<p>We replace all lines starting with</p>
+<p>-</p>
+<p>or</p>
+<p>with lines starting with</p>
+<p>+</p>
+<p>or</p>
+<p>. The diffs have redundant</p>
+<p>-</p>
+<p>s and</p>
+<p>+</p>
+<p>s so the diff-parsing system is robust to minor model failures.</p>
+<p>Most models fail to output accurate diffs, with the exception of Claude Opus.</p>
+<p>claude-3-opus-diff is Claude Opus prompted with a modified version of Aider&#x27;s diff format. It beats gpt-4-turbo-spec on speed and accuracy. gpt-4o-diff is omitted from the graph as it achieves a median speed of 2476 char/s, but performs far worse than claude-3-haiku (4.18 avg eval score).</p>
+<p>#</p>
+<p>Training</p>
+<p>The claude-3-opus-diff apply model is faster and more accurate than gpt-4-turbo-spec, but is still</p>
+<p>too slow</p>
+<p>.</p>
+<p>It is not possible to build speculative edits into any of anthropic&#x27;s models, so we need to train and deploy a performant custom model.</p>
+<p>#</p>
+<p>Synthetic Data</p>
+<p>We begin with a small number of &quot;fast-apply&quot; prompts and an abundance of cmd-k prompts.</p>
+<p>An example [cmd-k](/agent#cmd-k) prompt and the corresponding generation. Cmd-k lets you instruct the model to make an edit in a selected region.</p>
+<p>A cmd-k prompt loosely resembles the data we need for fast-apply. It contains an edit instruction, and a code selection in the current file.</p>
+<p>For each edit instruction, we have GPT-4 produce a chat response given the current file, then have a language model &quot;apply&quot; the change. We use the small dataset of &quot;real&quot; apply inputs to produce additional higher-quality apply datapoints. Finally, we concatenate these datasets together in an 80/20 mix to get our finetuning data.</p>
+<p>Our data pipeline for generating the fast-apply finetuning dataset. The fully synthetic data is lower quality. For instance, in the example above, the selection range (which we throw away) is crucial for an accurate edit.</p>
+<p>#</p>
+<p>Model Training</p>
+<p>We train the Deepseek Coder Instruct and Llama 3 model families. To improve our finetuning dataset, we:</p>
+<p>We downsample small files since they were over-represented in our train set (&lt;100 LOC).</p>
+<p>We downsample the number of training examples per filename.</p>
+<p>We downsample datapoints that resulted in no-ops.</p>
+<p>We find that our best model (llama-3-70b-ft) almost matches claude-3-opus-diff and outperforms gpt-4-turbo and gpt-4o.</p>
+<p>Llama-3-70b-ft outperforms gpt-4-turbo-spec in performance.</p>
+<p>All three finetuned models outperform gpt-4-turbo on evals, but we could</p>
+<p>feel</p>
+<p>the difference between the finetuned deepseek-33b and llama-3-70b. Llama-3-70b felt better than other finetuned models and gpt-4-turbo. The other finetuned models felt not-quite-useful enough, often less useful than GPT-4.</p>
+<p>#</p>
+<p>Speculative edits</p>
+<p>Our biggest win comes from our custom speculative decoding algorithm called &quot;speculative edits&quot;. It is equivalent to a full-file-rewrite, while being up to 9x faster.</p>
+<p>With code edits, we have a strong prior on the draft tokens at any point in time, so we can speculate on future tokens using a deterministic algorithm rather than a draft model.</p>
+<p>We&#x27;ve worked with</p>
+<p>Fireworks</p>
+<p>to deploy our fast-apply model with strong speculative edits support. They have a fantastic inference engine and built out api support for our custom speculation logic.</p>
+<p>This makes the gain from speculative edits larger for Llama-3 than GPT-4, meaning a 4-5x speedup over the next fastest model.</p>
+<p>Speculative edits give our finetuned model a **massive** speedup.</p>
+<p>#</p>
+<p>Future Directions</p>
+<p>Long Context Training</p>
+<p>- We are working on long-context training to rewrite files up to 2500 lines long. Naive linear scaling of RoPE position ids works poorly -- as do current community long-context finetunes of Llama 3 70b.</p>
+<p>Knowledge Distillation</p>
+<p>- We&#x27;also like to distill the &quot;fast apply&quot; abilities of the current model into a smaller one, particularly llama-3-8b. The lower latencies from smaller models will matter more for larger files.</p>
+<p>Even Better Accuracy</p>
+<p>- Some form of on-policy RL using data from the newly rolled-out model should give us additional performance wins.</p>
+<p>Past its usefulness in chat, fast-apply is crucial building block for more sophisticated code-generation systems. As models get more capable at reasoning/planning, there are increasing benefits to a low-latency apply!</p>
+<p>If you haven&#x27;t already, you should try out this feature in Cursor! It&#x27;s a small example of the polish and depth that goes into the product.</p>
+<p>This blog post is a reasonable sample of the applied research we do at Cursor. We build application-specific inference speedups like speculative edits, train and evaluate task-specific models, and ship these in useful features to users.</p>
+<p>We&#x27;re hiring research engineers and software engineers! You can learn more at</p>
+<p>cursor.com/careers</p>
+<p>.</p>
+<p>Filed under:</p>
+<p>research</p>
+<p>Author</p>
+<p>:</p>
+<p>Aman Sanger</p>
+<p>Related posts</p>
+<p>2025-10-29T06:49:00.000Z</p>
+<p>Oct 29, 2025</p>
+<p>·</p>
+<p>Research</p>
+<p>Composer: Building a fast frontier model with RL</p>
+<p>Cursor Team</p>
+<p>·</p>
+<p>5 min read</p>
+<p>2026-04-06T12:00:00.000Z</p>
+<p>Apr 6, 2026</p>
+<p>·</p>
+<p>Research</p>
+<p>Better MoE model inference with warp decode</p>
+<p>Less, Federico &amp; Zhiyuan</p>
+<p>·</p>
+<p>10 min read</p>
+<p>2026-08-06T12:00:00.000Z</p>
+<p>Aug 6, 2026</p>
+<p>·</p>
+<p>Research</p>
+<p>How Cursor Router chooses the right model for the task</p>
+<p>Connor &amp; Yuri</p>
+<p>·</p>
+<p>6 min read</p>
+<p>View more posts</p>
+<p>→</p>
+<p>Product</p>
+<p>Agents</p>
+<p>Teams</p>
+<p>Enterprise</p>
+<p>Pricing</p>
+<p>Code Review</p>
+<p>CLI</p>
+<p>Cloud Agents</p>
+<p>Composer</p>
+<p>Marketplace</p>
+<p>↗</p>
+<p>Resources</p>
+<p>Download</p>
+<p>Changelog</p>
+<p>Docs</p>
+<p>Learn</p>
+<p>↗</p>
+<p>Forum</p>
+<p>↗</p>
+<p>Help</p>
+<p>↗</p>
+<p>Workshops</p>
+<p>Status</p>
+<p>↗</p>
+<p>Company</p>
+<p>Careers</p>
+<p>Blog</p>
+<p>Community</p>
+<p>Students</p>
+<p>Brand</p>
+<p>Future</p>
+<p>Anysphere</p>
+<p>↗</p>
+<p>Terms and Policies</p>
+<p>Legal</p>
+<p>Privacy Policy</p>
+<p>Cookie Policy</p>
+<p>Data Use</p>
+<p>Security</p>
+<p>Connect</p>
+<p>X</p>
+<p>↗</p>
+<p>LinkedIn</p>
+<p>↗</p>
+<p>YouTube</p>
+<p>↗</p>
+<p>©</p>
+<p>2026</p>
+<p>Anysphere, Inc.</p>
+<p>🛡</p>
+<p>SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified</p>
+<p>🌐</p>
+<p>English</p>
+<p>↓</p>
+<p>English</p>
+<p>✓</p>
+<p>简体中文</p>
+<p>日本語</p>
+<p>繁體中文</p>
+<p>Español</p>
+<p>Français</p>
+<p>Português</p>
+<p>한국어</p>
+<p>Deutsch</p>
+<p>हिन्दी</p>
+</body></html>

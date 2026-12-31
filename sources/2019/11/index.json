@@ -32,6 +32,22 @@
       "snapshot": "arxiv-1911-02150.html",
       "archived_at": "2026-12-31",
       "file_size": 39999
+    },
+    {
+      "ref": "[^5]",
+      "title": "CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data（arXiv 初稿提交于 2019-11-01）",
+      "url": "https://arxiv.org/abs/1911.00359",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d40b5904914bff6e639a2bc99175a30a13dbcf16e269d31447332351e4369550"
+    },
+    {
+      "ref": "[^6]",
+      "title": "OpenAI，GPT-2: 1.5B release",
+      "url": "https://openai.com/index/gpt-2-1-5b-release",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "80edf0b8c1fa5bc964e17cd0ddce0823f05a261503da1c8e4f1dc4ca73180233"
     }
   ],
   "updated_at": "2026-12-31"

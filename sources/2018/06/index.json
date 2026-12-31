@@ -11,8 +11,30 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^1]"
+    },
+    {
+      "local_note": "Zhu et al., \"Aligning Books and Movies: Towards Story-like Visual Explanations by Watching Movies and Reading Books\", arXiv:1506.06724, 2015. (BooksCorpus 原始论文)",
+      "status": "旧稿书目，未附网址",
+      "ref": "[^2]"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Know What You Don't Know: Unanswerable Questions for SQuAD（arXiv 初稿提交于 2018-06-11）",
+      "url": "https://arxiv.org/abs/1806.03822",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a702807bbaf281bc91134155a1d10c6f367876be7188eaebc9c7a5b7d043459f"
+    },
+    {
+      "ref": "[^4]",
+      "title": "The Natural Language Decathlon: Multitask Learning as Question Answering（arXiv 初稿提交于 2018-06-20）",
+      "url": "https://arxiv.org/abs/1806.08730",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e516fb8646dc27f6cda9ad6daba2b42ed058f8fa6657868811c0d92a0925732f"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

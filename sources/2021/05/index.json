@@ -1,0 +1,50 @@
+{
+  "month": "2021-05",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "url": "https://blog.google/products/assistant/lamda-google-io-2021/",
+      "title": "Google I/O 2021 Keynote, Sundar Pichai, 2021-05-18.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^1]"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.08239",
+      "title": "Thoppilan et al., \"LaMDA: Language Models for Dialog Applications\", arXiv:2201.08239, 2022-01-20.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^2]"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "title": "Brown et al., \"Language Models are Few-Shot Learners\" (GPT-3), arXiv:2005.14165, 2020-05-28.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^3]"
+    },
+    {
+      "url": "https://www.washingtonpost.com/technology/2022/06/11/google-ai-lamda-blake-lemoine/",
+      "title": "The Washington Post, \"The Google engineer who thinks the company's AI has come to life\", 2022-06-11.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^4]"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Diffusion Models Beat GANs on Image Synthesis（arXiv 初稿提交于 2021-05-11）",
+      "url": "https://arxiv.org/abs/2105.05233",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5c27d0a4c513607eb486a503f9643ea82ed73fb357389c9cfc7a99520aa7b3d0"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2105.13290] CogView: Mastering Text-to-Image Generation via Transformers（初稿递交于2021-05-26）",
+      "url": "https://arxiv.org/abs/2105.13290",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9e64baaf180ce78e6641948da8ecafb05db64e716e91abda1a5bd5bde55d66c0"
+    }
+  ]
+}

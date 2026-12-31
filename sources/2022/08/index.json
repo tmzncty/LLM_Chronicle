@@ -73,6 +73,22 @@
       "title": "[2208.12852] What Do NLP Researchers Believe? Results of the NLP Community Metasurvey",
       "snapshot": "../../志/鹦鹉之争/arxiv-meta.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Prompt-to-Prompt Image Editing with Cross Attention Control（arXiv 初稿提交于 2022-08-02）",
+      "url": "https://arxiv.org/abs/2208.01626",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d83332fa075982a2ce43d16b98b0464907f519d36c29678fee32cb9ec6153361"
+    },
+    {
+      "ref": "[^9]",
+      "title": "THUDM/GLM-130B 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/GLM-130B/main/README.md",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7973cd02030ee23182edfa3147e683dd40fce1ffd669cb6c0c7e31b40c68a712"
     }
   ],
   "updated_at": "2026-12-31",

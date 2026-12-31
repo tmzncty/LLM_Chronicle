@@ -1,15 +1,119 @@
 {
   "month": "2024-11",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-31",
   "archive_note": "2026-08-28 Agent 主线补订，校正 Computer Use 日期并加入 MCP。GitHub 连接器无法执行 HTML snapshot 工具，活链登记待归档。",
   "sources": [
-    {"ref":"[^1]","url":"https://www.deepseek.com/","title":"DeepSeek — R1-Lite-Preview historical service notice","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^2]","url":"https://qwenlm.github.io/blog/qwen2.5-coder/","title":"Qwen2.5-Coder","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://qwenlm.github.io/blog/qwen2.5-turbo/","title":"Qwen2.5-Turbo 1M context","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^4]","url":"https://www.anthropic.com/news/model-context-protocol","title":"Introducing the Model Context Protocol — Anthropic","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^5]","url":"https://blog.modelcontextprotocol.io/posts/2026-07-28/","title":"MCP 2026-07-28 Specification","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^6]","url":"https://www.anthropic.com/news/3-5-models-and-computer-use","title":"Claude computer use announcement — 2024-10-22","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^7]","url":"https://huggingface.co/tencent/Hunyuan-Large","title":"Tencent Hunyuan-Large","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^8]","url":"https://mistral.ai/news/","title":"Mistral news archive","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {
+      "ref": "[^1]",
+      "url": "https://www.deepseek.com/",
+      "title": "DeepSeek — R1-Lite-Preview historical service notice",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-coder/",
+      "title": "Qwen2.5-Coder",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-turbo/",
+      "title": "Qwen2.5-Turbo 1M context",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://www.anthropic.com/news/model-context-protocol",
+      "title": "Introducing the Model Context Protocol — Anthropic",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+      "title": "MCP 2026-07-28 Specification",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "title": "Claude computer use announcement — 2024-10-22",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://huggingface.co/tencent/Hunyuan-Large",
+      "title": "Tencent Hunyuan-Large",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://mistral.ai/news/",
+      "title": "Mistral news archive",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations（arXiv 初稿提交于 2024-11-01）",
+      "url": "https://arxiv.org/abs/2411.00640",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1e1a0c974fe8b14083ee7d1e9e72ea63aadbb7865815cbb1bae6048517e28d24"
+    },
+    {
+      "ref": "[^10]",
+      "title": "THUDM/CogVideo 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/CogVideo/main/README_zh.md",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d2ff0401dfdcc98ae9a41eb9d9fd4e13cfe3aa1aab3f2c17d0cfe97ddef78a1f"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Supermaven joins Cursor · Cursor",
+      "url": "https://cursor.com/blog/supermaven",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1e2c496bacae2b9f129e9c06a7b0d929da36f2a2dd3d03cdcf3b06f3c78fee11"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Anthropic，Powering AI development with AWS",
+      "url": "https://www.anthropic.com/news/anthropic-amazon-trainium",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "84ce64cd2a779024887f0187d5ca6b7b8c6839399522e43a3db3f3965c3fdda5"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2411.15124] Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "url": "https://arxiv.org/abs/2411.15124",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5e8aa2c0618da38ec1a3c8a925baa10f7affbab8204db6a6a9f76557adf0aef0"
+    },
+    {
+      "ref": "[^14]",
+      "title": "OLMo 2: The best fully open language model to date | Ai2",
+      "url": "https://allenai.org/blog/olmo2",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b97fa6687b333501aa165481883529ffa9a0b516f59e3c7e8bef63d50e3d1a98"
+    },
+    {
+      "ref": "[^15]",
+      "title": "QwQ: Reflect Deeply on the Boundaries of the Unknown | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwq-32b-preview/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "81135e5fe173e63fc2f1a6716e3aacda26f1ac73d07ea929041ae7cc5a062fc9"
+    }
   ]
 }

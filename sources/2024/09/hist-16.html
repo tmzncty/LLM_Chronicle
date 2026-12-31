@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Molmo | Ai2</title></head><body>
+<p>Molmo | Ai2</p>
+<p>Our</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>are changing on January 1, 2027.</p>
+<p>We’re updating our</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>. The updates take effect on January 1, 2027. They explain how we use third-party AI model providers to power AI features, where your information may be processed, and how to exercise your privacy rights. From that date, it applies to your use of our Sites and Services. Read the updated</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>.</p>
+<p>Skip to main content -&gt;</p>
+<p>Ai2</p>
+<p>Open models</p>
+<p>Open models</p>
+<p>Olmo</p>
+<p>Tülu 3</p>
+<p>Molmo</p>
+<p>Playground</p>
+<p>Language models</p>
+<p>Multimodal models</p>
+<p>Evaluation frameworks</p>
+<p>Open data</p>
+<p>Applications</p>
+<p>AI for science</p>
+<p>Asta</p>
+<p>AstaBench</p>
+<p>Research with Asta</p>
+<p>Asta leaderboards</p>
+<p>Semantic Scholar</p>
+<p>All projects</p>
+<p>AI for the planet</p>
+<p>OlmoEarth</p>
+<p>EarthRanger</p>
+<p>Skylight</p>
+<p>Climate Modeling</p>
+<p>All projects</p>
+<p>AI for robotics</p>
+<p>Robotics</p>
+<p>Research</p>
+<p>Research</p>
+<p>Latest</p>
+<p>Papers</p>
+<p>Research principles</p>
+<p>News</p>
+<p>Institute</p>
+<p>Institute</p>
+<p>About</p>
+<p>Careers</p>
+<p>Media center</p>
+<p>Navigation Menu</p>
+<p>Molmo</p>
+<p>A family of open state-of-the-art multimodal AI models</p>
+<p>September 25, 2024</p>
+<p>Ai2</p>
+<p>Share</p>
+<p>Models</p>
+<p>Tech Report</p>
+<p>Data</p>
+<p>Code</p>
+<p>Demo</p>
+<p>Introducing Molmo</p>
+<p>Molmo is a family of open state-of-the-art multimodal AI models. Our most powerful model closes the gap between open and proprietary systems across a wide range of academic benchmarks as well as human evaluations. Our smaller models outperform models 10x their size.</p>
+<p>While current multimodal models interpret multimodal data and express it in natural language, their full potential remains untapped. Molmo goes beyond. By learning to point at what it perceives, Molmo enables rich interactions with physical and virtual worlds, empowering the next generation of applications capable of acting and interacting with their environments.</p>
+<p>Molmo average scores and rating chart</p>
+<p>Perception</p>
+<p>Open-Ended Question Answering</p>
+<p>Pointing with Olmo</p>
+<p>Counting with Pointing</p>
+<p>Action</p>
+<p>Molmo on Robotics Images</p>
+<p>Augmenting how we see with AI</p>
+<p>Molmo Robotics Demo</p>
+<p>Open, cutting-edge, and actionable</p>
+<p>Today&#x27;s most advanced multimodal models remain proprietary. Research efforts aimed at building vision-language models (VLMs) utilizing open data lag significantly behind this state-of-the-art. Recent stronger open-weights models rely heavily on synthetic data from proprietary VLMs to achieve good performance, effectively distilling these closed models into open ones. As a result, the community is still missing foundational knowledge about how to build performant VLMs from scratch.</p>
+<p>We present Molmo, a new family of state-of-the-art VLMs. Starting from pre-trained vision encoders and language-only LLMs, the entire remainder of our VLM pipeline – weights, code, data, and evaluations – is open and free from VLM distillation. Our key innovation is a new collection of datasets called PixMo that includes a novel highly-detailed image caption dataset collected entirely from human annotators using speech-based descriptions, and a diverse mixture of fine-tuning datasets that enable new capabilities. Notably, PixMo includes innovative 2D pointing data that enables Molmo to answer questions not just using natural language but also using non verbal cues. We believe this opens up important future directions for VLMs enabling agents to interact in virtual and physical worlds. The success of our approach relies on careful choices for the model architecture details, a well-tuned training pipeline, and most critically the quality of our newly collected datasets, all of which we have released.</p>
+<p>The best in class model within the Molmo family not only outperforms others in the class of open weight and data models, but also compares favorably against proprietary systems like GPT-4o, Claude 3.5 and Gemini 1.5. We have released all of our model weights, captioning and fine-tuning data, and source code for training, inference, and evaluation. Or, without downloading anything, it’s easy to try Molmo using our public demo showcasing the Molmo-7B-D model.</p>
+<p>VLM Openness Comparison. We characterize the openness of VLMs based on two attributes (open weights, open data and code) across three model components (the VLM and its two pre-trained components, the LLM backbone and the vision encoder). In addition to open vs. closed, we use the &quot;distilled&quot; label to indicate that the data used to train the VLM includes images and text generated by a different, proprietary VLM, meaning that the model cannot be reproduced without a dependency on the proprietary VLM.</p>
+<p>PixMo: Data quality wins over quantity</p>
+<p>Large VLMs are conventionally trained on billions of image text pairs sourced from the web. Such massive corpora tend to be extremely noisy, requiring models to separate signal from noise in their training process. Noisy text also leads to hallucinations in a model&#x27;s output. We take a vastly different approach to sourcing data with an intense focus on data quality, and are able to train powerful models with less than 1M image text pairs, representing 3 orders of magnitude less data than many competitive approaches.</p>
+<p>The most critical ingredient to the success of the Molmo family of models is PixMo, Molmo&#x27;s training data. Pixmo includes two broad categories of data: (1) dense captioning data for multimodal pre-training and (2) supervised fine-tuning data for enabling a wide array of user interactions, including behaviors like question answering, document reading, and pointing. Our primary constraint in the collection of this data is to avoid making use of existing VLMs, since we want to build a performant VLM from the ground-up, rather than by distillation of an existing system (note that we do make use of language-only LLMs, but we never pass images to these models).</p>
+<p>In practice, it is challenging to collect dense captioning datasets from human annotators. If asked to write an image description, the result often only mentions a few salient visual elements and lacks detail. If a minimum word count is enforced, annotators will either take too long to type, making collection uneconomical, or copy-and-paste responses from proprietary VLMs, circumventing our goal to avoid distillation. As a result the open research community has struggled to create such datasets without relying on synthetic data from proprietary VLMs. Our key innovation is a simple but effective data collection methodology that avoids these problems: we ask annotators to describe images in speech for 60 to 90 seconds rather than asking them to write descriptions. We prompt the annotators to describe everything they see in great detail and include descriptions of spatial positioning and relationships. Empirically, we found that with this modality switching &quot;trick&quot; annotators provide far more detailed descriptions in less time, and for each description we collect an audio receipt (i.e., the annotator&#x27;s recording) proving that a VLM was not used. In total, we collected detailed audio descriptions for 712k images that were sampled from 70 diverse topics (e.g., street signs, memes, food, drawings, websites, blurry photos, etc.).</p>
+<p>Our fine-tuning data mixture includes standard academic datasets as well as several newly collected datasets, all of which we have released. While the academic datasets primarily allow the model to work well on benchmark datasets, our newly collected datasets enable a wide range of important functionality including the ability to answer general questions about images in chats with users beyond the scope of the academic benchmark datasets, improves OCR-centric tasks like reading documents and charts, enables accurate reading of analog clocks, and allows the model to point to one or more visual elements in the image. Pointing provides a natural explanation grounded in image pixels resulting in new and improved capabilities for Molmo. We believe that in the future pointing will be an important communication channel between VLMs and agents. For example, a robot could query a pointing-enabled VLM for a waypoint or the location of an object to pick up, or a web agent could query the VLM for the location of a user interface element to click.</p>
+<p>A description of the newly collected datasets is available below.</p>
+<p>PixMo-Cap</p>
+<p>PixMo-Cap is a dataset for pre-training VLMs to understand images in great detail. It contains 712,000 distinct images with approximately 1.3 million dense image captions. The captions were generated by human annotators who provided detailed 60-90 second spoken descriptions of diverse web images, which were then transcribed and refined using language models. The dataset covers a wide range of topics and includes detailed descriptions of image contents, objects, text, positions, subtle details, background, style, and color.</p>
+<p>PixMo-AskModelAnything</p>
+<p>PixMo-AskModelAnything is a dataset designed to enable AI models to answer diverse questions about images. It includes 162,000 question-answer pairs for 73,000 images, created through a process where human annotators selected images, wrote questions, and iteratively refined answers generated by a language model based on image captions and OCR output. The dataset also incorporates unusual requests, such as answers written upside down, to increase diversity.</p>
+<p>PixMo-Points</p>
+<p>PixMo-Points is a dataset that includes image captioning data where human annotators were asked to point at objects in images and write descriptions of them. The dataset contains 2.3 million question-point pairs from 428,000 images, including instances where annotators pointed to every occurrence of a described object and cases where objects were not present in the image. This dataset aims to enable models to point to anything described by text, count objects by pointing, and use pointing as a form of visual explanation.</p>
+<p>PixMo-CapQA</p>
+<p>This dataset contains 214,000 question-answer pairs generated from 165,000 image captions using a language model. The questions cover diverse topics and styles to increase variety.</p>
+<p>PixMo-Docs</p>
+<p>This dataset includes 255,000 text and figure-heavy images (charts, documents, tables, diagrams) with corresponding code generated by a language model. It also contains 2.3 million question-answer pairs based on the generated code.</p>
+<p>PixMo-Clocks</p>
+<p>This is a synthetic dataset of 826,000 analog clock images with corresponding questions and answers about the time. The dataset features about 50 different watch types and 160,000 realistic watch face styles with randomly chosen times.</p>
+<p>Benchmark evaluations and large-scale human preference rankings</p>
+<p>Vision-language model evaluation is evolving rapidly with new academic benchmarks constantly appearing. These benchmarks work well for evaluating specific skills, but doing well on them often requires answering questions in a benchmark-specific style. These answers are often short and do not work well in other settings. As a result, academic benchmarks provide only a partial picture of how a model performs. To complement these benchmarks we also perform a human evaluation that allows us to rank models according to user preference.</p>
+<p>For academic benchmarking, we attempted to collect results for all models on a set of 11 commonly used academic benchmarks.[1] We prioritized using numbers published by the authors themselves when they were available, but many were missing. When results were not available, we attempted to find the best previously reported values from other technical reports or from public leaderboards, such as the OpenVLM Leaderboard. Finally, if a value was still missing we computed it ourselves. We note that computing results is difficult in practice and for a fixed model results on a given benchmark can vary by a large amount (e.g., 10 percentage points) depending on the details of how it was evaluated. Further complicating matters, in many cases critical evaluation details, such as what prompts were used or how the data was processed, may not be available making it difficult to reproduce published results. These issues underscore the importance of</p>
+<p>open evaluation</p>
+<p>.</p>
+<p>We also avoid making a strong distinction between claimed &quot;zero-shot&quot; performance (often reported for closed-data models) and the supervised performance of models that explicitly train on benchmark training sets. The distinction between supervised training and zero-shot transfer is fuzzy since one can curate new data sources that serve as effective proxies for any given benchmark&#x27;s literal training data. When training data is not disclosed, the community has no means of evaluating zero-shot transfer claims.</p>
+<p>For our human evaluation, we collected a diverse set of image and text prompt pairs and queried a set of VLMs for responses. We then presented the resulting image-text-response triplets for all VLM pairings to a set of ~870 human annotators who gave pairwise preference rankings. From these preference rankings, we calculated an ELO ranking using the Bradley-Terry model following the methodology of LMSYS Org&#x27;s Chatbot Arena. We collected over 325,231 pairwise comparisons across 27 models, making it the biggest human preference evaluation for multimodal models to date. As a reference, our ELO rankings are based on 3X more votes than Chatbot Arena (LMSYS) for vision models.</p>
+<p>Broadly speaking, the academic benchmark results and human evaluation strongly agree, with the exception of Qwen VL2 which performs strongly on the academic benchmarks and comparatively under performs in the human evaluation.</p>
+<p>[1] AI2D test, ChartQA test, VQA v2.0 test, DocQA test, InfographicVQA test, TextVQA val, RealWorldQA, MMMU val, MathVista testmini, CountBenchQA, Flickr Count (we collected this new dataset that is significantly harder than CountBenchQA).</p>
+<p>Human preference evaluations. Our Elo human preference evaluations used 15k image and text prompt pairs. We queried each VLM for responses, and presented the resulting image-text-response triplets for all VLM pairings to a set of 870 human annotators who gave pairwise preference rankings, for a total of 325,231 pairwise comparisons across 27 models, making it the biggest human preference evaluation for multimodal models to date. As a reference, our ELO rankings are based on 3X more votes than Chatbot Arena (LMSYS) for vision models.</p>
+<p>Small is the new big, less is the new more</p>
+<p>We highlight a few key results:</p>
+<p>Our most efficient Molmo model MolmoE-1B, based on our fully open OLMoE-1B-7B mixture-of-experts LLM, nearly matches the performance of GPT-4V on both academic benchmarks and human evaluation.</p>
+<p>Our two Molmo-7B models perform comfortably between GPT-4V and GPT-4o on both academic benchmarks and human evaluation, and significantly outperform recently released Pixtral 12B models on both benchmarks.</p>
+<p>Our best-in-class Molmo model, Molmo-72B, achieves the highest academic benchmark score and ranks second on human evaluation, just slightly behind GPT-4o.</p>
+<p>Our best Molmo model also outperforms several state-of-the-art proprietary systems, including Gemini 1.5 Pro and Flash and Claude 3.5 Sonnet.</p>
+<p>Molmo open weights table</p>
+<p>Model Architecture</p>
+<p>Our model architecture follows the simple and standard design of combining a language model with an image encoder. It consists of four components: (1) a pre-processor that converts the input image into a set of multiscale, multi-crop images; (2) a ViT image encoder that independently maps each of these images into a set of vision tokens; (3) a connector that projects the vision tokens to the language model&#x27;s input dimension with an MLP and then pools the vision tokens to reduce their count; and (4) a decoder-only Transformer LLM.</p>
+<p>From this template, we construct a family of models that is parameterized by the choice of vision encoder and LLM. Given these choices, the subsequent training data and recipe are the same for all models (aside from optimizer learning rates). For the vision encoder, all of our released models use OpenAI&#x27;s ViT-L/14 336px CLIP model which provides consistently good results (while this model uses closed data, it can be reproduced from scratch as shown by MetaCLIP; we use the model from OpenAI because it was trained for higher resolution images). For the LLM, we have trained models on a variety of choices at different scales and degrees of openness including: the fully open-weight and data OLMo-7B-1024 (using the October, 2024 pre-released weights, which will be public at a later date), the efficient fully open-weight and data OLMoE-1B-7B-0924, open-weight Qwen2 7B, open-weight Qwen2 72B, open-weight Mistral 7B, open-weight Gemma2 9B, and Phi 3 Medium). Today we are releasing 4 samples from this family.</p>
+<p>Starting from an independently pre-trained vision encoder and LLM, our training process is simple and consists of two stages: (1) multimodal pre-training for caption generation using our newly collected captioning data and (2) supervised fine-tuning using our dataset mixture described above. All model parameters are updated in both stages. We do not use RLHF.</p>
+<p>Release Plan</p>
+<p>Our first release included a demo, inference code, a brief technical report on arXiv and the following model weights:</p>
+<p>MolmoE-1B, a mixture of experts model with 1B (active) 7B (total)</p>
+<p>Molmo-7B-O, our most open 7B model</p>
+<p>Molmo-7B-D, our demo model</p>
+<p>Molmo-72B, our best model</p>
+<p>In part 2, we have released:</p>
+<p>A major update to the technical report, including in-depth implementation details and extensive ablation experiments revealing the important model and data design decisions</p>
+<p>Our PixMo family of datasets</p>
+<p>Training and evaluation code to complement the already available inference code</p>
+<p>Future Molmos releases will include:</p>
+<p>Updated model weights based on new OLMo releases</p>
+<p>A version of Molmo based on the MetaCLIP vision encoder and OLMo LLM that will be the most open version of Molmo yet, where every bit of data used in the entire model, including pre-trained vision encoder and LLM, are open</p>
+<p>Join us on Discord</p>
+<p>Join Ai2&#x27;s Discord server to talk about our OLMoE app or any of our open models, share your projects, and connect with other researchers and developers working on truly open AI.</p>
+<p>Ai2 on Discord</p>
+<p>•••</p>
+<p>Follow us or share this post:</p>
+<p>Ai2 on X</p>
+<p>Ai2 on LinkedIn</p>
+<p>Share on X</p>
+<p>Share on LinkedIn</p>
+<p>Subscribe to receive monthly updates about the latest Ai2 news.</p>
+<p>First Name</p>
+<p>Last Name</p>
+<p>Email</p>
+<p>Sign up</p>
+<p>Contact us</p>
+<p>Questions about our work, or need support with one of our technologies?</p>
+<p>Get in touch</p>
+<p>Resources</p>
+<p>Media center</p>
+<p>Documentation</p>
+<p>Careers</p>
+<p>Team directory</p>
+<p>Community</p>
+<p>Discord</p>
+<p>Reddit</p>
+<p>X/Twitter</p>
+<p>GitHub</p>
+<p>Hugging Face</p>
+<p>LinkedIn</p>
+<p>Bluesky</p>
+<p>Legal</p>
+<p>Terms of use</p>
+<p>Privacy notice</p>
+<p>DMCA policy</p>
+<p>Business code of conduct</p>
+<p>Responsible use</p>
+<p>Update consent</p>
+<p>© The Allen Institute for Artificial Intelligence - All Rights Reserved.</p>
+</body></html>

@@ -80,6 +80,102 @@
       "snapshot": "arxiv-2308-03688.html",
       "archived_at": "2026-12-31",
       "file_size": 44159
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2308.00352] MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework（初稿递交于2023-08-01）",
+      "url": "https://arxiv.org/abs/2308.00352",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "10be8704b03f4bc48c38607a5ba6007c9389e97229ec03852b3a7986a5d90063"
+    },
+    {
+      "ref": "[^12]",
+      "title": "QwenLM/Qwen 项目更新记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen/main/README_CN.md",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbf766559e14cf0cd12515b685fdf9132186ec650bce9dff6ec4d30307d851ba"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Introducing code referencing for GitHub Copilot - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/introducing-code-referencing-for-github-copilot/",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d57dcecee1307ccc5381f711606bff14a0572dc96ce937f143e39755f8e5e425"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2308.08155] AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation（初稿递交于2023-08-16）",
+      "url": "https://arxiv.org/abs/2308.08155",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a1bf56d0391645e003957c6b3627df1c4c29e6e597d5ba970d1f0def739c4318"
+    },
+    {
+      "ref": "[^15]",
+      "title": "GGUF by ggerganov · Pull Request #2398 · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/2398",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e5e9b1e7caced4e3c26814d9bd5a14423c842bd67ad1510e0c6160ef163d0e66"
+    },
+    {
+      "ref": "[^16]",
+      "title": "OpenAI，GPT-3.5 Turbo fine-tuning and API updates",
+      "url": "https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2ece2cd947287ceb96c879286c7a0c6c004b172dea01c619c2f961baabfcabc3"
+    },
+    {
+      "ref": "[^17]",
+      "title": "QwenLM/Qwen-VL 项目更新记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen-VL/master/README_CN.md",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c5a67bbdaf57320423a023f2f19790c43829b816e26dbfbb0a3e9f8a565cbf0c"
+    },
+    {
+      "ref": "[^18]",
+      "title": "[2308.12966] Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond（初稿递交于2023-08-24）",
+      "url": "https://arxiv.org/abs/2308.12966",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8ea8dd441828e971e11685afc5e299fb118ca20216966e4bf2b64abf82ae43ad"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Introducing a foundational multimodal model for speech translation",
+      "url": "https://ai.meta.com/blog/seamless-m4t/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5891e0fb713f84c60f512dfb564b94c9b5f6649d489416f63a3d27708e10414a"
+    },
+    {
+      "ref": "[^20]",
+      "title": "OpenAI，Introducing ChatGPT Enterprise",
+      "url": "https://openai.com/index/introducing-chatgpt-enterprise",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "52fd65a422a31ff1cafa52f1a053bc271561217bb0915be2ead359572e9cccb6"
+    },
+    {
+      "ref": "[^21]",
+      "title": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding（arXiv 初稿提交于 2023-08-28）",
+      "url": "https://arxiv.org/abs/2308.14508",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "674fcc514d10c7964e50bec29831de381f74e5991ca0cf5031bb948aaf45ecb8"
+    },
+    {
+      "ref": "[^22]",
+      "title": "[2309.00071] YaRN: Efficient Context Window Extension of Large Language Models（初稿递交于2023-08-31）",
+      "url": "https://arxiv.org/abs/2309.00071",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "998f4c826e6dc5aaeedc321bb1b2f5605f29c98ddd925800a38ffca7d6203a38"
     }
   ],
   "updated_at": "2026-12-31"

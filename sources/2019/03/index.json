@@ -11,8 +11,17 @@
       "wayback_url": null,
       "file_size": 46675,
       "file_size_human": "45.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "OpenAI，OpenAI LP",
+      "url": "https://openai.com/index/openai-lp",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "82e507154b6368949af5a31a6b8b4f344ff443e3b0dcae30f3efd54525830ed3"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

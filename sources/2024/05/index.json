@@ -67,6 +67,214 @@
       "snapshot": "arxiv-2405-15793.html",
       "archived_at": "2026-12-31",
       "file_size": 42478
+    },
+    {
+      "ref": "[^7]",
+      "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic（arXiv 初稿提交于 2024-05-01）",
+      "url": "https://arxiv.org/abs/2405.00332",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c4adfdf240820534b7da74ef58100177dd23303c46511ac49e47c99a29fb2dac"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，API Partnership with Stack Overflow",
+      "url": "https://openai.com/index/api-partnership-with-stack-overflow",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c494ff86e18ad56e412f8a1031a24a4b3c651ac0acaca6ed6763a8b498ee63d6"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2405.04324] Granite Code Models: A Family of Open Foundation Models for Code Intelligence",
+      "url": "https://arxiv.org/abs/2405.04324",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e2552f183c1e232b828fe92e91976d1915c3e4b2a1c39c66008e02e3b5bf5d00"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[2405.04517] xLSTM: Extended Long Short-Term Memory",
+      "url": "https://arxiv.org/abs/2405.04517",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "39912ed032d78208a449431038ca856107c084b946f6f799e360a78b10eae3d6"
+    },
+    {
+      "ref": "[^11]",
+      "title": "GitHub Copilot Chat in GitHub Mobile is now generally available - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-chat-in-github-mobile/",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a7ba0ad36c040beae66587663e3f7fd98613f44da753d70f2190557d26334793"
+    },
+    {
+      "ref": "[^12]",
+      "title": "OpenAI，Introducing the Model Spec",
+      "url": "https://openai.com/index/introducing-the-model-spec",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a24753c4b38df17b477acae8735bed925328d0b8ec7109d95d26b7ca3496efc"
+    },
+    {
+      "ref": "[^13]",
+      "title": "The Platonic Representation Hypothesis（arXiv 初稿提交于 2024-05-13）",
+      "url": "https://arxiv.org/abs/2405.07987",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5bfae2f818e93aae0b5f059dba26e7ac3924d3c2637fd8f9fd8ccf4a9195e70b"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Research: Quantifying GitHub Copilot’s impact in the enterprise with Accenture - The GitHub Blog",
+      "url": "https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-in-the-enterprise-with-accenture/",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "89119c9c6d1459bf2c20faf2d904edf8302e1a9afbbedac08dbe291cdf6c09a2"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Anthropic，Claude is now available in the EU",
+      "url": "https://www.anthropic.com/news/claude-europe",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6a504fc9d44769f7a677d49270fc6bd90a60389940123cef33572870ed2b9f37"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "11350fb5a3ed301773377e4cc6640fc4860c22772a86404c71271145dfa7b086"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra",
+      "url": "https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5eaa666e2f4c3d6a4f28f752c40c44a8dd9d64d0858d7b92ba3157bdd2afb86a"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Editing Files at 1000 Tokens per Second · Cursor",
+      "url": "https://cursor.com/blog/instant-apply",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "be52b011cd19b2f125518d0fb4544eb02574906465e0d2e52f2aeacc1d72260e"
+    },
+    {
+      "ref": "[^19]",
+      "title": "OpenAI，OpenAI and Reddit Partnership",
+      "url": "https://openai.com/index/openai-and-reddit-partnership",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d36d617e705956637a5c85d612e9945431a8d14a90e92f4138afa616931e971b"
+    },
+    {
+      "ref": "[^20]",
+      "title": "OpenAI，How the voices for ChatGPT were chosen",
+      "url": "https://openai.com/index/how-the-voices-for-chatgpt-were-chosen",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ef08b78895f0abe9d86b51fbcc6b26e547de8b6392b607b3a1a9ba05c3a28a91"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Artificial intelligence (AI) act: Council gives final green light to the first worldwide rules on AI - Consilium",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/05/21/artificial-intelligence-ai-act-council-gives-final-green-light-to-the-first-worldwide-rules-on-ai/",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "95b40c6d488520db05c776571d1ed93ee29a310580caec5fbf4536afdc40b110"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024 - GOV.UK",
+      "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ddfbe227558d843b1601de2522ba63ba94ed778bd452feb8a7bbfa86dd084df3"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024 - GOV.UK",
+      "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7c982f2b4d96728e23f75079ce57063cab8747a9c5dd20bf76acce5c20a6051f"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Anthropic，Mapping the mind of a large language model",
+      "url": "https://www.anthropic.com/research/mapping-mind-language-model",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b47f838c82494b23470a50f138de7067b97ff8881de898eb8a93241358a4a2d4"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Copilot Extensions now in Limited Public Beta - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-05-21-copilot-extensions-now-in-limited-public-beta/",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0a0373c9307a68d14b729972ab3da6784fc65d31d8f4dbfd5927f2c68c95468b"
+    },
+    {
+      "ref": "[^26]",
+      "title": "OpenAI，A landmark multi-year global partnership with News Corp",
+      "url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "867a301df829eefcc8002cdc19470a8b5aff6920bdde455ec1bd93e26c7ad754"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Anthropic，Golden Gate Claude",
+      "url": "https://www.anthropic.com/research/golden-gate-claude",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "92ef01195aeaf1760553f825e7da2d7c7d8e12107508dbec477f08e7fd1d19ab"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Aider has written 7% of its own code (outdated, now 70%) | aider",
+      "url": "https://aider.chat/2024/05/24/self-assembly.html",
+      "snapshot": "hist-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a57a42818a84f759baea6e79fd87a585dd030dbc1c51a21b0da452f2d0dc70d9"
+    },
+    {
+      "ref": "[^29]",
+      "title": "OpenAI，OpenAI Board Forms Safety and Security Committee",
+      "url": "https://openai.com/index/openai-board-forms-safety-and-security-committee",
+      "snapshot": "hist-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7e9f4b2880c2e117e0613dba304fd557536b671252ee305973ddc4bde392b5e5"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Codestral | Mistral AI",
+      "url": "https://mistral.ai/news/codestral/",
+      "snapshot": "hist-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d60824947dadd6bcfdd6711202c78f80cc8ed17f83ec9ef6e76912b76b2cb865"
+    },
+    {
+      "ref": "[^31]",
+      "title": "OpenAI，OpenAI for Education",
+      "url": "https://openai.com/index/introducing-chatgpt-edu",
+      "snapshot": "hist-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cd26466bca0c28a0bee060ef3b6ee27f6b997d1c179bc957576f5cef6b568845"
+    },
+    {
+      "ref": "[^32]",
+      "title": "What happened with AI Overviews and next steps",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-overviews-update-may-2024/",
+      "snapshot": "hist-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c9affd2e20582865b76460304477521e537903f449009035447dd6607aeecaac"
     }
   ],
   "updated_at": "2026-12-31"

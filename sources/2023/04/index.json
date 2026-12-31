@@ -54,6 +54,118 @@
       "url": "https://github.com/THUDM/ChatGLM-6B",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Introducing Segment Anything: Working toward the first foundation model for image segmentation",
+      "url": "https://ai.meta.com/blog/segment-anything-foundation-model-image-segmentation/",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "20b5265855fa76f2e49b721b62f4936f3667fd2c89039e9929dbc35c271e44a9"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2304.02819] GPT detectors are biased against non-native English writers（日期取 arXiv 初稿提交记录）",
+      "url": "https://arxiv.org/abs/2304.02819",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9917d4a2b63e9f2c72aa7a3246feaf173458dd001f5b85f1cbdc00659847c3ad"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2304.03277] Instruction Tuning with GPT-4（初稿递交于2023-04-06）",
+      "url": "https://arxiv.org/abs/2304.03277",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "31658f1f40c6e23a5f186d46d34d49f9c38e244a3155a8930492c0ea07a52c85"
+    },
+    {
+      "ref": "[^10]",
+      "title": "国家互联网信息办公室关于《生成式人工智能服务管理办法（征求意见稿）》公开征求意见的通知_中央网络安全和信息化委员会办公室",
+      "url": "https://www.cac.gov.cn/2023-04/11/c_1682854275475410.htm",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "192f5c870fdbff19e91727036b13f5888cf23d953599c67a5c1b5be2b6a0e0f4"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Hello Dolly: Democratizing the magic of ChatGPT with open models",
+      "url": "https://www.databricks.com/blog/2023/03/24/hello-dolly-democratizing-magic-chatgpt-open-models.html",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e69855e33a38049d5bce7d806c2ca0ec0e4ffe1dcf4361c83670f3c6baeb2d0e"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Dolly: Open Instruction-Tuned LLM | Databricks Blog",
+      "url": "https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fdf0495fcf48abee657fe7de81b0116ae2586b6bb782a7184517617b3380f9b8"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Amazon CodeWhisperer, Free for Individual Use, is Now Generally Available | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-codewhisperer-free-for-individual-use-is-now-generally-available/",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8eed27714611ebc2ef1ab7c09d6ce70cfccb7a17eb004b54a1b681eea9a0c614"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2304.06364] AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models（初稿递交于2023-04-13）",
+      "url": "https://arxiv.org/abs/2304.06364",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "12a0830a0fc99686144c6cfe69344f931343cf92ec3f1982691d384174720cb1"
+    },
+    {
+      "ref": "[^15]",
+      "title": "[2304.08177] Efficient and Effective Text Encoding for Chinese LLaMA and Alpaca（初稿递交于2023-04-17）",
+      "url": "https://arxiv.org/abs/2304.08177",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4eb81d627094310bdc7d5e804ad180e87dfc6c646ad83d3e509e320b02f8c9c9"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Scaling Transformer to 1M tokens and beyond with RMT（arXiv 初稿提交于 2023-04-19）",
+      "url": "https://arxiv.org/abs/2304.11062",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "04c1fb9ee161981577144fe0286b931693134f9deb22870a1c25d0fb92e5bbb6"
+    },
+    {
+      "ref": "[^17]",
+      "title": "[2304.10592] MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models（初稿递交于2023-04-20）",
+      "url": "https://arxiv.org/abs/2304.10592",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2bf6b549b08d5fad2fae09ad950285664fa39a41c584274ebeef8d000e720eac"
+    },
+    {
+      "ref": "[^18]",
+      "title": "[2304.12244] WizardLM: Empowering large pre-trained language models to follow complex instructions（初稿递交于2023-04-24）",
+      "url": "https://arxiv.org/abs/2304.12244",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "40307ae06246cbd04e603b0d25a4da6a35ab68bd5e481d0beb4d8c73ba4988f2"
+    },
+    {
+      "ref": "[^19]",
+      "title": "OpenAI，New ways to manage your data in ChatGPT",
+      "url": "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7cb2ba2e6331881c16bb8c0e6f7b94e0025f2edbdea6f4e16443d2dfd9d61246"
+    },
+    {
+      "ref": "[^20]",
+      "title": "ChatGPT: OpenAI riapre la piattaforma in Italia garantendo più... - Garante Privacy",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9881490",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5a4f53e9a43fa6ff785783d587d9c36a21c67271b0c93e05c2c1448e151ebeea"
     }
   ],
   "updated_at": "2026-12-31"

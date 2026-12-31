@@ -8,6 +8,22 @@
       "snapshot": "arxiv-1801-06146.html",
       "archived_at": "2026-12-31",
       "file_size": 40704
+    },
+    {
+      "ref": "[^2]",
+      "title": "OpenAI，Scaling Kubernetes to 2,500 nodes",
+      "url": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2b0f763994935319c709502e667b214f1dfbcbdc3d8dd76cad22de9fd58c60f2"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Generating Wikipedia by Summarizing Long Sequences（arXiv 初稿提交于 2018-01-30）",
+      "url": "https://arxiv.org/abs/1801.10198",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8d801c65e64d2fe3206ca3f2c7f49702ea7871e0b4a3a989f4f43c1c9c210315"
     }
   ],
   "updated_at": "2026-12-31"

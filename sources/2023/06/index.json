@@ -68,6 +68,102 @@
       "title": "[2306.09212] CMMLU: Measuring massive multitask language understanding in Chinese",
       "snapshot": "../../志/中文考卷/arxiv-2306-09212.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^9]",
+      "title": "The Falcon has landed in the Hugging Face ecosystem",
+      "url": "https://huggingface.co/blog/falcon",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db5b8baf9fb824d1ba2d64100f90fb8bffb2e2a67f192550ffda269ea57a11dc"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[2306.02707] Orca: Progressive Learning from Complex Explanation Traces of GPT-4（初稿递交于2023-06-05）",
+      "url": "https://arxiv.org/abs/2306.02707",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6aa5e5703d9efaabe6d304aab0c14b14896c9b22a630154f5253ec8dcd0bd116"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2306.05685] Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena（初稿递交于2023-06-09）",
+      "url": "https://arxiv.org/abs/2306.05685",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c82b38b4d3338b229edfa93fbb09b37b03dad210306106f5b270741706f54006"
+    },
+    {
+      "ref": "[^12]",
+      "title": "[2306.07899] Artificial Artificial Artificial Intelligence: Crowd Workers Widely Use Large Language Models for Text Production Tasks（日期取 arXiv 初稿提交记录）",
+      "url": "https://arxiv.org/abs/2306.07899",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0e3bf1d5c7d32920778c3ffce70d1c360fb3d1dea7add2f857cae0bb76a9254d"
+    },
+    {
+      "ref": "[^13]",
+      "title": "THUDM/ChatGLM-6B 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/ChatGLM-6B/main/README.md",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dfa56b7b049bb7f7b77a6e49187a4ed0b7fde187a656550418f54ed17d4ab11b"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2306.11644] Textbooks Are All You Need（初稿递交于2023-06-20）",
+      "url": "https://arxiv.org/abs/2306.11644",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "71110ada53dc4b944de378892731c7519073f00b01c56da8373e639c14134772"
+    },
+    {
+      "ref": "[^15]",
+      "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes（arXiv 初稿提交于 2023-06-23）",
+      "url": "https://arxiv.org/abs/2306.13649",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e13ebc21a2729d5e14d274876ea1582a25f960a687404a334c5e7455a8bb9f7f"
+    },
+    {
+      "ref": "[^16]",
+      "title": "H$_2$O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models（arXiv 初稿提交于 2023-06-24）",
+      "url": "https://arxiv.org/abs/2306.14048",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "333636d4d05f9f45de6f04ea423666843d2b9cc21bbeadee59f859080121fdbf"
+    },
+    {
+      "ref": "[^17]",
+      "title": "THUDM/ChatGLM2-6B 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/ChatGLM2-6B/main/README.md",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e743e4e33d2ca26f2f7f13b4c92bab84c0a75d14f6b34a46dc6c10b0f3f79fb3"
+    },
+    {
+      "ref": "[^18]",
+      "title": "[2306.14824] Kosmos-2: Grounding Multimodal Large Language Models to the World（初稿递交于2023-06-26）",
+      "url": "https://arxiv.org/abs/2306.14824",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0be40c762b6c6336d85531bdb9d2f25abb4f9198b4377dba9a76c5bd8fd8a0a3"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Extending Context Window of Large Language Models via Positional Interpolation（arXiv 初稿提交于 2023-06-27）",
+      "url": "https://arxiv.org/abs/2306.15595",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5cfc45643de5d61ad4ed549470efade48bdd5b7988205061bd9881e04b769c11"
+    },
+    {
+      "ref": "[^20]",
+      "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models（arXiv 初稿提交于 2023-06-27）",
+      "url": "https://arxiv.org/abs/2306.15626",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a4dfe084480acf672792efc043bee39aa6155c59b463b446239b65bf3027ef01"
     }
   ]
 }

@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>How Meta Movie Gen could usher in a new AI-enabled era for content creators</title></head><body>
+<p>How Meta Movie Gen could usher in a new AI-enabled era for content creators</p>
+<p>Products</p>
+<p>AI Research</p>
+<p>Resources</p>
+<p>About</p>
+<p>AI Developers</p>
+<p>Try Muse</p>
+<p>FEATURED</p>
+<p>Research</p>
+<p>How Meta Movie Gen could usher in a new AI-enabled era for content creators</p>
+<p>October 4, 2024</p>
+<p>•</p>
+<p>6 minute read</p>
+<p>Whether a person is an aspiring filmmaker hoping to make it in Hollywood or a creator who enjoys making videos for their audience, we believe everyone should have access to tools that help enhance their creativity. Today, we’re excited to premiere Meta Movie Gen, our breakthrough generative AI research for media, which includes modalities like image, video, and audio. Our latest research demonstrates how you can use simple text inputs to produce custom videos and sounds, edit existing videos, and transform your personal image into a unique video. Movie Gen outperforms similar models in the industry across these tasks when evaluated by humans.</p>
+<p>This work is part of our long and proven track record of sharing fundamental AI research with the community. Our first wave of generative AI work started with the</p>
+<p>Make-A-Scene</p>
+<p>series of models that enabled the creation of</p>
+<p>image</p>
+<p>,</p>
+<p>audio</p>
+<p>,</p>
+<p>video</p>
+<p>, and</p>
+<p>3D animation</p>
+<p>.</p>
+<p>With the advent of diffusion models, we had a second wave of work with</p>
+<p>Llama Image</p>
+<p>foundation models, which enabled higher quality generation of</p>
+<p>images</p>
+<p>and</p>
+<p>video</p>
+<p>, as well as</p>
+<p>image editing</p>
+<p>. Movie Gen is our third wave, combining all of these modalities and enabling further fine-grained control for the people who use the models in a way that’s never before been possible. Similar to previous generations, we anticipate these models enabling various new products that could accelerate creativity.</p>
+<p>While there are many exciting use cases for these foundation models, it’s important to note that generative AI isn’t a replacement for the work of artists and animators. We’re sharing this research because we believe in the power of this technology to help people express themselves in new ways and to provide opportunities to people who might not otherwise have them. Our hope is that perhaps one day in the future, everyone will have the opportunity to bring their artistic visions to life and create high-definition videos and audio using Movie Gen.</p>
+<p>Behind the curtain</p>
+<p>As the most advanced and immersive storytelling suite of models, Movie Gen has four capabilities: video generation, personalized video generation, precise video editing, and audio generation. We’ve trained these models on a combination of licensed and publicly available datasets. While we’re sharing more technical detail in our</p>
+<p>research paper</p>
+<p>, we’re excited to share in this blog post how each of these capabilities performs.</p>
+<p>Video generation</p>
+<p>Given a text prompt, we can leverage a joint model that has been optimized for both text-to-image and text-to-video to create high-quality and high-definition images and videos. This 30B parameter transformer model has the ability to generate videos of up to 16 seconds at a rate of 16 frames per second. We find that these models can reason about object motion, subject-object interactions, and camera motion, and they can learn plausible motions for a wide variety of concepts—making them state-of-the-art models in their category.</p>
+<p>Personalized Videos</p>
+<p>We also expanded the above foundation model to support personalized video generation. We take as input a person’s image and combine it with a text prompt to generate a video that contains the reference person and rich visual details informed by the text prompt. Our model achieves state-of-the-art results when it comes to creating personalized videos that preserve human identity and motion.</p>
+<p>Precise video editing</p>
+<p>The editing variant of the same foundation model takes both video and text prompt as input, executing tasks with precision to generate the desired output. It combines video generation with advanced image editing, performing localized edits like adding, removing, or replacing elements, and global changes such as background or style modifications. Unlike traditional tools that require specialized skills or generative ones that lack precision, Movie Gen preserves the original content, targeting only the relevant pixels.</p>
+<p>Audio generation</p>
+<p>Finally, we trained a 13B parameter audio generation model that can take a video and optional text prompts and generate high-quality and high-fidelity audio up to 45 seconds, including ambient sound, sound effects (Foley), and instrumental background music—all synced to the video content. Further, we introduce an audio extension technique that can generate coherent audio for videos of arbitrary lengths—overall achieving state-of-the-art performance in audio quality, video-to-audio alignment, and text-to-audio alignment.</p>
+<p>Results</p>
+<p>These foundation models required us to push on multiple technical innovations on architecture, training objectives, data recipes, evaluation protocols, and inference optimizations.</p>
+<p>Below, we present A/B human evaluation comparisons across our four capabilities. Positive net win rates correspond to humans preferring the results of our model against competing industry models. For further details and evaluation, please refer to our</p>
+<p>paper</p>
+<p>.</p>
+<p>While the research we&#x27;re sharing today shows tremendous potential for future applications, we acknowledge that our current models have limitations. Notably, there are lots of optimizations we can do to further decrease inference time and improve the quality of the models by scaling up further.</p>
+<p>The road ahead</p>
+<p>As we continue to improve our models and move toward a potential future release, we’ll work closely with filmmakers and creators to integrate their feedback. By taking a collaborative approach, we want to ensure we’re creating tools that help people enhance their inherent creativity in new ways they may have never dreamed would be possible. Imagine animating a “day in the life” video to share on Reels and editing it using text prompts, or creating a customized animated birthday greeting for a friend and sending it to them on WhatsApp. With creativity and self-expression taking charge, the possibilities are infinite.</p>
+<p>Read the paper</p>
+<p>Share:</p>
+<p>Our latest updates delivered to your inbox</p>
+<p>Subscribe</p>
+<p>to our newsletter to keep up with Meta AI news, events, research breakthroughs, and more.</p>
+<p>Join us in the pursuit of what’s possible with AI.</p>
+<p>See all open positions</p>
+<p>Related Posts</p>
+<p>Responsible AI</p>
+<p>Connect 2024: The responsible approach we’re taking to generative AI</p>
+<p>September 25, 2024</p>
+<p>Read post</p>
+<p>FEATURED</p>
+<p>Open Source</p>
+<p>Llama 3.2: Revolutionizing edge AI and vision with open, customizable models</p>
+<p>September 25, 2024</p>
+<p>Read post</p>
+<p>Research</p>
+<p>Sharing new research, models, and datasets from Meta FAIR</p>
+<p>June 18, 2024</p>
+<p>Read post</p>
+<p>Meta AI</p>
+<p>Assistant</p>
+<p>Media Generation</p>
+<p>Muse</p>
+<p>Agent</p>
+<p>AI agents explained</p>
+<p>What is agentic AI</p>
+<p>Agentic AI examples</p>
+<p>AI Research</p>
+<p>Overview</p>
+<p>Projects</p>
+<p>Resources &amp; tools</p>
+<p>Publications</p>
+<p>GitHub</p>
+<p>Resources</p>
+<p>Blog</p>
+<p>Learning Hub</p>
+<p>Demos</p>
+<p>About</p>
+<p>Overview</p>
+<p>Open Source</p>
+<p>Careers</p>
+<p>Meta AI</p>
+<p>Meta AI</p>
+<p>Assistant</p>
+<p>Media Generation</p>
+<p>Muse</p>
+<p>Muse</p>
+<p>Agent</p>
+<p>AI agents explained</p>
+<p>What is agentic AI</p>
+<p>Agentic AI examples</p>
+<p>AI Research</p>
+<p>AI Research</p>
+<p>Overview</p>
+<p>Projects</p>
+<p>Resources &amp; tools</p>
+<p>Publications</p>
+<p>GitHub</p>
+<p>Resources</p>
+<p>Blog</p>
+<p>Learning Hub</p>
+<p>Demos</p>
+<p>About</p>
+<p>About</p>
+<p>Overview</p>
+<p>Open Source</p>
+<p>Careers</p>
+<p>Privacy Policy</p>
+<p>Terms</p>
+<p>Cookies</p>
+<p>Meta © 2026</p>
+</body></html>

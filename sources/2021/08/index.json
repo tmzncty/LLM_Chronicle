@@ -42,6 +42,22 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^5]",
+      "title": "On the Opportunities and Risks of Foundation Models（arXiv 初稿提交于 2021-08-16）",
+      "url": "https://arxiv.org/abs/2108.07258",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "99e7f6a9b06c51650e8078e1716263f19a83fd766368bb9ac1bf4a6363bbc9fa"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation（arXiv 初稿提交于 2021-08-27）",
+      "url": "https://arxiv.org/abs/2108.12409",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3ff3e29ff5ccc37823693b740a3447cc36754117f6b8e3aa8e2b5f027de00ffe"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,186 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>OLMo: Open Language Model | Ai2</title></head><body>
+<p>OLMo: Open Language Model | Ai2</p>
+<p>Our</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>are changing on January 1, 2027.</p>
+<p>We’re updating our</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>. The updates take effect on January 1, 2027. They explain how we use third-party AI model providers to power AI features, where your information may be processed, and how to exercise your privacy rights. From that date, it applies to your use of our Sites and Services. Read the updated</p>
+<p>Privacy Notice</p>
+<p>and</p>
+<p>Terms and Conditions</p>
+<p>.</p>
+<p>Skip to main content -&gt;</p>
+<p>Ai2</p>
+<p>Open models</p>
+<p>Open models</p>
+<p>Olmo</p>
+<p>Tülu 3</p>
+<p>Molmo</p>
+<p>Playground</p>
+<p>Language models</p>
+<p>Multimodal models</p>
+<p>Evaluation frameworks</p>
+<p>Open data</p>
+<p>Applications</p>
+<p>AI for science</p>
+<p>Asta</p>
+<p>AstaBench</p>
+<p>Research with Asta</p>
+<p>Asta leaderboards</p>
+<p>Semantic Scholar</p>
+<p>All projects</p>
+<p>AI for the planet</p>
+<p>OlmoEarth</p>
+<p>EarthRanger</p>
+<p>Skylight</p>
+<p>Climate Modeling</p>
+<p>All projects</p>
+<p>AI for robotics</p>
+<p>Robotics</p>
+<p>Research</p>
+<p>Research</p>
+<p>Latest</p>
+<p>Papers</p>
+<p>Research principles</p>
+<p>News</p>
+<p>Institute</p>
+<p>Institute</p>
+<p>About</p>
+<p>Careers</p>
+<p>Media center</p>
+<p>Navigation Menu</p>
+<p>OLMo: Open Language Model</p>
+<p>A State-Of-The-Art, Truly Open LLM and Framework</p>
+<p>February 1, 2024</p>
+<p>Ai2</p>
+<p>Share</p>
+<p>Ai2 opens its framework for training and experimenting with large language models on Hugging Face and GitHub with the launch of our first</p>
+<p>O</p>
+<p>pen</p>
+<p>L</p>
+<p>anguage</p>
+<p>Mo</p>
+<p>del (OLMo). The Ai2 LLM framework is intentionally designed to provide access to data, training code, models, and evaluation code necessary to advance AI through open research to empower academics and researchers to study the science of language models collectively. This approach enables the AI community to access a broader range of research questions, such as understanding the specific impact of certain subsets of pretraining data on downstream performance or investigating new pretraining methods and understanding instabilities.</p>
+<p>This effort&#x27;s first batch of models includes four final variants of our language model at the 7B scale corresponding to different architectures, optimizers, and training hardware, and one model at the 1B scale, all trained on at least 2T tokens. This is the first step in a long series of planned releases, continuing with larger models, instruction-tuned models, and more variants down the line.</p>
+<p>Each model comes with the following:</p>
+<p>Full training data used for these models, including code that produces the training data, from Ai2&#x27;s</p>
+<p>Dolma</p>
+<p>, and</p>
+<p>WIMBD</p>
+<p>for analyzing pretraining data.</p>
+<p>Full model weights,</p>
+<p>training code</p>
+<p>, training logs, training metrics in the form of Weights &amp; Biases logs, and inference code.</p>
+<p>500+ checkpoints per base model, from every 1000 steps during the training process, available as revisions on HuggingFace.</p>
+<p>Adapted versions of the 7 billion parameter model, OLMo-7B-Instruct, and an intermediate checkpoint before preference-tuning, OLMo-7B-SFT.</p>
+<p>Evaluation code under the umbrella of Ai2&#x27;s</p>
+<p>Catwalk</p>
+<p>and</p>
+<p>Paloma</p>
+<p>.</p>
+<p>Fine-tuning code and adapted models with</p>
+<p>Open Instruct</p>
+<p>.</p>
+<p>All code, weights, and intermediate checkpoints are released under the Apache 2.0 License.</p>
+<p>Read the full</p>
+<p>OLMo paper on arxiv</p>
+<p>.</p>
+<p>In creating strong open models, we learned from many other open and partially open models, comparing to them throughout as competitive baselines for OLMo - EleutherAI&#x27;s Pythia Suite, MosaicML&#x27;s MPT models, TII&#x27;s Falcon models, and Meta&#x27;s Llama series of models all served as benchmarks throughout the project. We believe the OLMo 7B model is a compelling and strong alternative to popular models like Llama 2, with different strengths and weaknesses.</p>
+<p>The evaluation of OLMo 7B with its peer models is shown below. The top 9 tasks indicate our current internal evaluations of choice for pretrained models, with the bottom three included to round out those on HuggingFace&#x27;s Open LLM leaderboard. Note that some of the evaluations in the bottom section are being compared with different methodologies, so not all the numbers are precisely comparable.</p>
+<p>OLMo 7b is on par with Llama 2 on many generative and reading comprehension tasks (such as truthfulQA), but is slightly behind on popular question-answering tasks such as MMLU or Big-bench Hard.*</p>
+<p>And for the 1B OLMo model:</p>
+<p>Using Ai2&#x27;s</p>
+<p>Paloma</p>
+<p>and available checkpoints (code available on</p>
+<p>GitHub</p>
+<p>), we analyze the relationship between how well models predict language and factors of model scale such as how many tokens they have been trained on. Paloma attempts to more evenly represent the many domains one would use an LLM in by sampling from each equally. This provides a different view than evaluating the widely varying amounts of each domain confounded together in popular web-scraped datasets like</p>
+<p>C4</p>
+<p>that are curated from Common Crawl. As we can see below where lower Bits per Byte is better, OLMo 7B is right in line with popular models, with the Llamas being on the training path of OLMo.</p>
+<p>We performed many experiments with the architecture, data, and everything in between to arrive at this first version. The model architecture follows many trends in recent literature: no biases are used (for stability, as in PaLM), the SwiGLU activation function used by PaLM and Llama, Rotary positional embeddings (RoPE), and a modified version of the BPE-based tokenizer from GPT-NeoX-20B designed to reduce personally identifiable information. For the details of what went wrong, the model architectures we considered, and how to train great LLMs in the future, we recommend you read the OLMo 7B technical report.</p>
+<p>Using our Open Instruct and Tulu 2, we adapt OLMo to acquire different capabilities and safety measures through fine-tuning and Direct Preference Optimization (DPO). The adapted models demonstrate quick improvement to popular reasoning tasks such as MMLU and TruthfulQA and safety datasets such as ToxicGen. The SFT checkpoint is a result of supervised fine-tuning on the OLMo 7B model with Open Instruct, the Tulu 2 dataset, and slightly different hyperparameters than were used with the Llama 2 base model versions (labeled AI2&#x27;s Tulu below). The Instruct version includes additional training with DPO.</p>
+<p>This release is just the beginning for OLMo and the framework. Work is already underway on different model sizes, modalities, datasets, safety measures, and evaluations for the OLMo family. Our goal is to collaboratively build the best open language model in the world, and today we have taken the first step.</p>
+<p>Getting Started</p>
+<p>OLMo models are easy to use everywhere you&#x27;d expect to find and use an LLM today. To use the weights, you must install the OLMo custom modeling code.</p>
+<p>pip install ai2-olmo</p>
+<p>The weights are available on HuggingFace and can be used with standard inference code:</p>
+<p>import hf_olmo</p>
+<p>from transformers import pipeline</p>
+<p>olmo_pipe = pipeline(&quot;text-generation&quot;, model=&quot;allenai/OLMo-7B&quot;)</p>
+<p>print(olmo_pipe(&quot;Language modeling is &quot;))</p>
+<p>&gt;&gt;&gt; Language modeling is the task of …</p>
+<p>For fine-tuning and more advanced use cases, see the</p>
+<p>GitHub repository</p>
+<p>.</p>
+<p>Coming soon to the Ai2 framework:</p>
+<p>instruction-tuned variants of OLMo models, full training logs, and wandb reports, and more.</p>
+<p>Contact us:</p>
+<p>For questions or feedback you can reach us at</p>
+<p>olmo@allenai.org</p>
+<p>or open an issue on GitHub!</p>
+<p>For more on this release, please see the</p>
+<p>press release</p>
+<p>with information on the open framework we&#x27;re building and comments from our partners.</p>
+<p>Acknowledgments</p>
+<p>OLMo is built on the shoulders of many great efforts before ours. We took particular inspiration from</p>
+<p>BigScience&#x27;s BLOOM</p>
+<p>efforts, and</p>
+<p>Eleuther AI&#x27;s Pythia</p>
+<p>project, two great efforts leading the way in the open language modeling ecosystem.</p>
+<p>Thank you to our awesome partners!</p>
+<p>OLMo would not have been possible without the collaborative effort from</p>
+<p>AMD</p>
+<p>,</p>
+<p>CSC - IT Center for Science (Finland)</p>
+<p>,</p>
+<p>Mosaic/Databricks</p>
+<p>,</p>
+<p>Kempner Institute at Harvard University</p>
+<p>, and the</p>
+<p>Allen School at the University of Washington</p>
+<p>. Additional thanks to</p>
+<p>EleutherAI</p>
+<p>,</p>
+<p>Meta</p>
+<p>,</p>
+<p>Stanford CRFM</p>
+<p>,</p>
+<p>TogetherAI</p>
+<p>and</p>
+<p>HuggingFace</p>
+<p>.</p>
+<p>*In an earlier version of this post, the Llama and Llama 2 numbers were slightly lower, due to a tokenizer spacing issue which introduced an extra space character before each answer being scored.</p>
+<p>Subscribe to receive monthly updates about the latest Ai2 news.</p>
+<p>First Name</p>
+<p>Last Name</p>
+<p>Email</p>
+<p>Sign up</p>
+<p>Contact us</p>
+<p>Questions about our work, or need support with one of our technologies?</p>
+<p>Get in touch</p>
+<p>Resources</p>
+<p>Media center</p>
+<p>Documentation</p>
+<p>Careers</p>
+<p>Team directory</p>
+<p>Community</p>
+<p>Discord</p>
+<p>Reddit</p>
+<p>X/Twitter</p>
+<p>GitHub</p>
+<p>Hugging Face</p>
+<p>LinkedIn</p>
+<p>Bluesky</p>
+<p>Legal</p>
+<p>Terms of use</p>
+<p>Privacy notice</p>
+<p>DMCA policy</p>
+<p>Business code of conduct</p>
+<p>Responsible use</p>
+<p>Update consent</p>
+<p>© The Allen Institute for Artificial Intelligence - All Rights Reserved.</p>
+</body></html>

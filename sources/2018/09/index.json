@@ -1,0 +1,22 @@
+{
+  "month": "2018-09",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "XNLI: Evaluating Cross-lingual Sentence Representations（arXiv 初稿提交于 2018-09-13）",
+      "url": "https://arxiv.org/abs/1809.05053",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ac5e4153ec40b80d1c6e21f46da898827529649466fda5f1742b64e70a46ba09"
+    },
+    {
+      "ref": "[^2]",
+      "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering（arXiv 初稿提交于 2018-09-25）",
+      "url": "https://arxiv.org/abs/1809.09600",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "335698e9e01ff533fa7bdb551f6922110064a61b18f4504ea5a2966e8fc48905"
+    }
+  ]
+}

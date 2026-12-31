@@ -8,6 +8,22 @@
       "snapshot": "arxiv-1901-08746.html",
       "archived_at": "2026-12-31",
       "file_size": 46950
+    },
+    {
+      "ref": "[^2]",
+      "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context（arXiv 初稿提交于 2019-01-09）",
+      "url": "https://arxiv.org/abs/1901.02860",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8babf5bfc47105ff05e2e49b767d8f29ddc46245e814fb6fb90f328332b24b71"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Cross-lingual Language Model Pretraining（arXiv 初稿提交于 2019-01-22）",
+      "url": "https://arxiv.org/abs/1901.07291",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "905e110ce79dc9183cd049b4b8304ebbbfa6f04fc4fa7d01b06ffcb5d464602a"
     }
   ],
   "updated_at": "2026-12-31"

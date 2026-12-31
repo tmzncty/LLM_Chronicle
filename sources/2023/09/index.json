@@ -60,6 +60,166 @@
       "title": "Can Large Language Model Comprehend Ancient Chinese? A Preliminary Test on ACLUE - ACL Anthology",
       "snapshot": "../../志/中文考卷/acl-aclue.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^8]",
+      "title": "baichuan-inc/Baichuan-7B 项目更新记录",
+      "url": "https://raw.githubusercontent.com/baichuan-inc/Baichuan-7B/main/README.md",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8eb0f50330eebe0263d33dd4da890c8d97da3bbfa1dd348bcf14a37f11d9b6b2"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2309.10305] Baichuan 2: Open Large-scale Language Models（初稿递交于2023-09-19）",
+      "url": "https://arxiv.org/abs/2309.10305",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e1a70789f3212651a15d39add36737b53782434dca199151dc8e42c482cafff1"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Spread Your Wings: Falcon 180B is here",
+      "url": "https://huggingface.co/blog/falcon-180b",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e7d9aa786e52975c5264dd6c6dcf82e1a0c05f277039af19d0c4a47543515e80"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Anthropic，Introducing Claude Pro",
+      "url": "https://www.anthropic.com/news/claude-pro",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "828b83f322704bf0d48aab6e5ab82d23dda9e0948f984b56a01450e468aa2864"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Scientific sleuths spot dishonest ChatGPT use in papers | Nature（据公开导语）",
+      "url": "https://www.nature.com/articles/d41586-023-02477-w",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b49c2ceaf51454c25e8f8ec2bc650fad0005a1ba18fd54da1a5f36a20e14d10e"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2309.05463] Textbooks Are All You Need II: phi-1.5 technical report（初稿递交于2023-09-11）",
+      "url": "https://arxiv.org/abs/2309.05463",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "90c6facb743ad58acd86ea4c0e67b22c1cfa26b9d9236b09d9a250126375db4b"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Anthropic，Introducing Anthropic's Responsible Scaling Policy",
+      "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2fe702c9064518a3283913d50de43d4f915d2a3e637cba9ebdf6198e3981a6c8"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Google Bard September update: App extensions and new features",
+      "url": "https://blog.google/products/bard/google-bard-new-features-update-sept-2023/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "83261de859d35085aa27bd568f087ba9ee1d4a9293e98bbf7d80d9acb9c79cb9"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Language Modeling Is Compression（arXiv 初稿提交于 2023-09-19）",
+      "url": "https://arxiv.org/abs/2309.10668",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "451330ab1293e90e04d3de27793ffd3d8b4b2c12b855a8145057c314881363c4"
+    },
+    {
+      "ref": "[^17]",
+      "title": "InternLM/InternLM 项目更新记录",
+      "url": "https://raw.githubusercontent.com/InternLM/InternLM/main/README.md",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "70d6aba209baa7cc8ea50a140b8c5700dc9b8f239fabe1fa821515565263213e"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Chain-of-Verification Reduces Hallucination in Large Language Models（arXiv 初稿提交于 2023-09-20）",
+      "url": "https://arxiv.org/abs/2309.11495",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8fb0aebde8f2c940fec0c4722c3d3ee3144351ba2e29e67df6050a7411b4db6a"
+    },
+    {
+      "ref": "[^19]",
+      "title": "GitHub Copilot Chat beta now available for all individuals - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-chat-beta-now-available-for-all-individuals/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ffe652cf0bd718547a9752c1262296141859ab86a8f442caa10f300b01cc83b3"
+    },
+    {
+      "ref": "[^20]",
+      "title": "The Reversal Curse: LLMs trained on \"A is B\" fail to learn \"B is A\"（arXiv 初稿提交于 2023-09-21）",
+      "url": "https://arxiv.org/abs/2309.12288",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "000dd8f29064c74e73515476a76b4f9458d46c0808d8e103f719925f26d8c741"
+    },
+    {
+      "ref": "[^21]",
+      "title": "OpenAI，ChatGPT can now see, hear, and speak",
+      "url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "22f3529dcbe00a4159c623f2db12a3fe313e272444a09f50a10ea214ecd0cd76"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Anthropic，Expanding access to safer AI with Amazon",
+      "url": "https://www.anthropic.com/news/anthropic-amazon",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d8a36b5f9d8291387c5e1f195eec932b6e3d90ceb74d2961b06c596f93d921d2"
+    },
+    {
+      "ref": "[^23]",
+      "title": "QwenLM/Qwen 项目更新记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen/main/README_CN.md",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbf766559e14cf0cd12515b685fdf9132186ec650bce9dff6ec4d30307d851ba"
+    },
+    {
+      "ref": "[^24]",
+      "title": "InternLM/InternLM-XComposer 项目更新记录",
+      "url": "https://raw.githubusercontent.com/InternLM/InternLM-XComposer/main/README.md",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5fc619bf8b67a48feee7d570f01e136b758e30cb4da989eb7b86ef52f17e4744"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2309.15112] InternLM-XComposer: A Vision-Language Large Model for Advanced Text-image Comprehension and Composition（初稿递交于2023-09-26）",
+      "url": "https://arxiv.org/abs/2309.15112",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6965d0387725d1de9df31b0acfc0b6cbad9b2d229fa64b58cda8bda5d9e3774d"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Amazon Bedrock Is Now Generally Available – Build and Scale Generative AI Applications with Foundation Models | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-bedrock-is-now-generally-available-build-and-scale-generative-ai-applications-with-foundation-models/",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aa1347c2f8e3f93299fbef94a31a776212e43cd7af26bd0abe57bee91ebdb091"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Efficient Streaming Language Models with Attention Sinks（arXiv 初稿提交于 2023-09-29）",
+      "url": "https://arxiv.org/abs/2309.17453",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1bb7e742cd3a7213e8a6d465b4d1f71ea71333806a3b601744d6eded11191f1d"
     }
   ],
   "updated_at": "2026-12-31"
