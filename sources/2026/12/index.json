@@ -4135,9 +4135,201 @@
       "snapshot": null,
       "checked_at": "2026-12-30",
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^634]",
+      "title": "阿里云百炼，模型发布记录，2026-12-30 四个 Qwen-Audio-4 API",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^635]",
+      "title": "阿里云，Qwen-Audio-Live 文档，2026-12-31 更新",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^636]",
+      "title": "阿里云，百炼模型定价，2026-12-31 核读",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing?tool=qwen",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^637]",
+      "title": "KARASUKAMI，12月31日发布与社交公告转述",
+      "url": "https://karasukami.com/news/alibaba-qwen-audio-4-live-asr-tts-multilingual-speech/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "secondary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^638]",
+      "title": "Artificial Analysis，Controlled Voice 英语榜单，2026-12-31 核读",
+      "url": "https://artificialanalysis.ai/embed/text-to-speech-leaderboard/leaderboard/controlled-voice",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^639]",
+      "title": "Artificial Analysis，Provider Voice 英语榜单，2026-12-31 核读",
+      "url": "https://artificialanalysis.ai/embed/text-to-speech-leaderboard/leaderboard/provider-voice",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^640]",
+      "title": "Artificial Analysis，ASR 横向 API 数据与分段口径",
+      "url": "https://artificialanalysis.ai/speech-to-text/models/nvidia-nemotron-asr-streaming",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^641]",
+      "title": "Artificial Analysis，评测与端点更新日志，12月28—30日",
+      "url": "https://artificialanalysis.ai/changelog",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^642]",
+      "title": "Reddit，r/digialps，12月31日价格对照，非实测",
+      "url": "https://www.reddit.com/r/digialps/comments/1yxuhn4/qwen_audio_4_prices_next_to_elevenlabs_openai_and/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "community_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^643]",
+      "title": "QwenTeam，Qwen-Image-3.5 发布，2026-12-30",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^644]",
+      "title": "QwenCloud，qwen-image-3.5 模型与分区域定价文档",
+      "url": "https://docs.qwencloud.com/models/qwen-image-3-5",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^645]",
+      "title": "Arena，单图编辑榜，2026-12-29 数据",
+      "url": "https://arena.ai/leaderboard/image/image-edit/single-image/models/qwen-image-3.5-xom5",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^646]",
+      "title": "Arena，文生图榜，2026-12-29 数据",
+      "url": "https://arena.ai/leaderboard/image/text-to-image/models/qwen-image-3.5-d33h",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^647]",
+      "title": "Arena，Agentic 编辑分项，2026-12-29 数据",
+      "url": "https://arena.ai/leaderboard/image/image-edit/single-image-agentic/models/qwen-image-3.5-xom5",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "independent_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^648]",
+      "title": "Xiaomi Robotics，XR-2 研究发布，2026-12-30",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^649]",
+      "title": "Xiaomi Robotics，首页（部分数字与专题页不同）",
+      "url": "https://robotics.xiaomi.com/index.html",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^650]",
+      "title": "SK hynix，Form 6-K，2026-12-30 董事会决定",
+      "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^651]",
+      "title": "Reuters，SK hynix 采购 ASML DUV 设备，2026-12-30",
+      "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "secondary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^652]",
+      "title": "Claude Status，12月27日事故与恢复说明",
+      "url": "https://status.claude.com/history",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^653]",
+      "title": "OnlineOrNot，Claude 12月27日事故镜像",
+      "url": "https://onlineornot.com/status/anthropic/incidents/rrhmx2s43kph",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "secondary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^654]",
+      "title": "GitHub Docs，Copilot Fusion 计费与优惠期限",
+      "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^655]",
+      "title": "GitHub Docs，自动 Adaptive 审查节日优惠条款",
+      "url": "https://docs.github.com/en/site-policy/promotional-discount-terms/copilot-code-review-holiday-promotion-2026",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^656]",
+      "title": "Zefan Cai，LastKV 技术说明，发布日期与权重开放时间待分别核实",
+      "url": "https://zefancai.com/en/blog/lastkv/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^657]",
+      "title": "Hugging Face，LastKV-H3 模型仓库（模型卡为空）",
+      "url": "https://huggingface.co/ZefanCai/LastKV-H3",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "previous_citations": [
     {
       "ref": "[^59]",
