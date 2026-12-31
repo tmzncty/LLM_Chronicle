@@ -297,6 +297,16 @@
       "status": "video_metadata_and_notes_snapshot_pending",
       "local_note": "../../志/模型上了荧幕/README.md",
       "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^34]",
+      "title": "SolsticeSpectrum，Horizon #4187，2026-10-30",
+      "url": "https://github.com/horizon-rust/horizon/issues/4187",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_record_reviewed_snapshot_pending",
+      "local_note": "../../志/半格高的铁锭/README.md",
+      "evidence": "查 Summary、§1、Builds must be mapped by people first，属于提案。"
     }
   ],
   "updated_at": "2026-12-31"

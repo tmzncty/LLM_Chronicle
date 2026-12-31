@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-31",
+  "records": [
+    {
+      "ref": 2,
+      "title": "Mozilla Development Roadmap",
+      "page_bytes": 17037,
+      "sha256": "238e5e0f171a62ed2889e769c891525566ebd05733b12960f6db2f3d8394bd73"
+    },
+    {
+      "ref": 3,
+      "title": "Things You Should Never Do, Part I – Joel on Software",
+      "page_bytes": 59498,
+      "sha256": "3ab86494054a079d48782c0aff583cb2bdcd3b4b8a853b72629196cd2cac37cb"
+    },
+    {
+      "ref": 27,
+      "title": "别他妈使用 Rust 重写 Minecraft 的东西了 - cubk's homepage",
+      "page_bytes": 225420,
+      "sha256": "744c3fa21d2b6da5ce93793216612693dcb9b4fe36068e9096055774f2c593f0"
+    },
+    {
+      "ref": 28,
+      "title": "回应关于 Rust 性能的评论 - cubk's homepage",
+      "page_bytes": 204780,
+      "sha256": "426ccd9d87d68ab7c5ef6318d826a73c2b33bd30d293935af415b087f481bd7d"
+    },
+    {
+      "ref": 29,
+      "title": "不知为何很多人认为我是LLM Hater - cubk's homepage",
+      "page_bytes": 131820,
+      "sha256": "99e75832050bddc7c40091029d8278e4aa65b971c1af20901706dd847be129f6"
+    },
+    {
+      "ref": 31,
+      "title": "Modpacks in Horizon: what carries over from Java packs",
+      "page_bytes": 169606,
+      "sha256": "f588b7919514e751fc2be508892475f6624caefc379f54175906e50b4383eee0"
+    },
+    {
+      "ref": 36,
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+      "page_bytes": 245186,
+      "sha256": "8c37e67818f5c4d8bd711b497445a1ea9ce5811fadc3ef4f64af181ccc4feea3"
+    }
+  ]
+}

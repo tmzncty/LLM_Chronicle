@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-31",
+  "records": [
+    {
+      "file": "horizon-win-9800x3d-5080-rd32.json",
+      "created": "2026-10-29T18:55:59Z",
+      "conditions": {
+        "scenario": "perf_bench:village,forest,ocean,mountain",
+        "seed": "1234",
+        "render_distance": 32,
+        "simulation_distance": 12,
+        "vsync": false,
+        "offscreen": false,
+        "repeats": 3,
+        "warmup_s": 2,
+        "window": [
+          1280,
+          720
+        ]
+      },
+      "metrics": {
+        "startup.world_ms": 10503.454,
+        "chunks.village.load_ms": 3717.47,
+        "chunks.forest.load_ms": 5455.049,
+        "chunks.ocean.load_ms": 4504.145,
+        "fps.ocean.avg_fps": 1188.639,
+        "fps.ocean.low_1pct_fps": 154.773,
+        "chunks.mountain.load_ms": 9048.431
+      }
+    },
+    {
+      "file": "vanilla-mods-win-9800x3d-5080-rd32.json",
+      "created": "2026-10-29T19:27:56Z",
+      "conditions": {
+        "scenario": "perf_bench:village,forest,ocean,mountain",
+        "seed": "1234",
+        "render_distance": 32,
+        "simulation_distance": 12,
+        "vsync": false,
+        "offscreen": false,
+        "repeats": 3,
+        "warmup_s": 2,
+        "window": [
+          1280,
+          720
+        ]
+      },
+      "metrics": {
+        "startup.world_ms": 39248.588,
+        "chunks.village.load_ms": 11176.953,
+        "chunks.forest.load_ms": 17335.638,
+        "chunks.ocean.load_ms": 12601.063,
+        "fps.ocean.avg_fps": 1016.598,
+        "fps.ocean.low_1pct_fps": 325.361,
+        "chunks.mountain.load_ms": 38513.008
+      }
+    },
+    {
+      "file": "vanilla-win-9800x3d-5080-rd32.json",
+      "created": "2026-10-29T19:06:49Z",
+      "conditions": {
+        "scenario": "perf_bench:village,forest,ocean,mountain",
+        "seed": "1234",
+        "render_distance": 32,
+        "simulation_distance": 12,
+        "vsync": false,
+        "offscreen": false,
+        "repeats": 3,
+        "warmup_s": 2,
+        "window": [
+          1280,
+          720
+        ]
+      },
+      "metrics": {
+        "startup.world_ms": 35424.207,
+        "chunks.village.load_ms": 11146.828,
+        "chunks.forest.load_ms": 18184.002,
+        "chunks.ocean.load_ms": 13146.632,
+        "fps.ocean.avg_fps": 1223.169,
+        "fps.ocean.low_1pct_fps": 236.27,
+        "chunks.mountain.load_ms": 41846.641
+      }
+    }
+  ]
+}
