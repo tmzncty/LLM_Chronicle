@@ -66,6 +66,42 @@ AI 对创作者经济的冲击不是从某一款产品发布开始的，而是�
 
 演员谈的是另一件事。制片方如果想用演员的数字替身，要取得什么样的同意，怎样付报酬？12 月 5 日，美国演员工会 SAG-AFTRA 公布会员批准电影电视合同的消息。这两次表决不能合并成一次。[^14][^17]
 
+<a id="vader"></a>
+
+### 维达开口以后
+
+2025 年 5 月 16 日，《堡垒之夜》给玩家添了一个按钮。谁先把达斯·维达招进队，谁那一队的人就能轮流按键跟他讲话。问什么呢？《星球大战》官网提了几个建议：问原力，问银河帝国，或者就问眼下这局，最后一个圈该怎么打。[^18]
+
+最后这个问题，电影里没有现成的台词。Epic 在公告中列出两款模型，Google 的 Gemini 2.0 Flash 和 ElevenLabs 的 Flash v2.5。片中给维达配音的詹姆斯·厄尔·琼斯已经去世。公告感谢他的遗产管理方，还附了家人支持这次合作的声明。[^19]
+
+三天后，演员工会提出了异议。[^21]
+
+#### 还有谁演过维达？
+
+早在 2019 年，《星球大战》官网介绍虚拟现实游戏《Vader Immortal》的演员时，列在维达名下的是斯科特·劳伦斯。一个人从电影里听熟了维达的声音，换到游戏里，可能听见的是另一个演员揣摩出来的节奏和音色。没有材料表明劳伦斯本人原定为这次活动配音。[^20]
+
+工会在 5 月 19 日的声明里，先肯定演员和遗产管理方有权决定怎样使用本人的数字替身，随后谈到这些替角色接着演下去的人。工会指称，签约公司 Llama Productions 把原来由演员做的活交给了 AI，事前没有通知工会，也没有就工作条件与工会谈判。家属答应了什么，雇主该同谁谈，是两件事。[^21]
+
+工会与一批游戏公司另有一场劳资争议。游戏演员罢工早在 2024 年 7 月 26 日就开始了。维达登场时，罢工已经持续了九个多月。2025 年 6 月 11 日，工会暂停罢工，演员可以复工。7 月 9 日，新协议以 95.04% 的赞成票通过，罢工结束。[^22][^23][^24]
+
+要找维达这件事的下文，得拿着案号翻到协议附件。美国国家劳资关系委员会把 5 月 19 日收到的指控编为 31-CA-366007。协议附件 B 第五条逐一列出工会同意撤回且不再重提的案件，其中就有这个号码。案卷里，7 月 16 日最后一项是批准撤回的信。这件案子就此结案，委员会没有裁定工会的指控是否成立。[^25][^26]
+
+#### 录音棚里还数得清有几句
+
+按协议里一种计算语音报酬的办法，平均十个词算一句。怪物叫一声，或角色使劲时哼一声，也可以单算一句。可是玩家按下按钮，能跟角色说上多少句，录音那天谁也数不出来。[^26]
+
+新协议特地分开了两种情形。制作期间预先生成的台词，和游戏公开发行后随玩家的话当场生成的回答，适用的条款不同。书面授权要说明是否用演员的数字替身实时生成对话。对“数字替身使用报酬”第 2(b) 项所说的实时语音表演，双方须协商报酬，底线是适用最低标准的 7.5 倍。这一条算不出琼斯家人收到了多少钱。[^26]
+
+连罢工时暂停授权，条文也留了一道时间界线。暂停以前已经生成的材料不受影响。此前已经装进游戏、用来实时生成对话的数字替身，也在例外之列。也就是说，罢工期间玩家仍可能听到刚生成的新台词。[^26]
+
+#### 下一位是来买车的
+
+2026 年 7 月 16 日，Epic 介绍了给创作者做游戏地图用的 36 个角色。按公司的说法，独立职业演员为此录了音，同意用这些表演制作声音模型。至于请原先给大逃杀模式配音的演员回来，公告把它写在下一步打算里。[^27]
+
+7 月 30 日起，创作者可以发布带有这类对话角色的地图了。后台还添了两项统计：有过至少一次互动的玩家占多大比例，参与过的人平均互动了几次。公告只交代怎么算，没给出有多少人愿意聊。[^28]
+
+到 10 月 1 日，Epic 在编辑器里放进了一个可试玩的教学样例。这次玩家是二手车销售员，来买车的顾客由语言模型扮演。上一年，玩家得先抢着把银河帝国的维达请进队。现在轮到玩家费口舌，劝顾客多买个选装件。[^29]
+
 ### 适应：拥抱工具、提升不可替代性
 
 另一批创作者选择适应——将 AI 作为工具而非对手。在《Midjourney 列传》中记录的 Midjourney 产品化路线表明，Midjourney 最终被接受为"设计流程中的一个环节"而非"设计师的替代品"——它用于快速生成方案、激发灵感、降低初稿成本，但最终的审美判断和创意决策仍由人类完成。
@@ -128,3 +164,15 @@ AI 对创作者经济的冲击是一条不可逆的河流。技术不会倒退�
 [^15]: 美国编剧工会，2023 MBA Contract Changes FAQ，人工智能一节，含按初稿或改稿付费的例子。https://www.wgacontract2023.org/the-campaign/2023-mba-contract-changes-faq
 [^16]: 美国编剧工会，2023 MBA Ratified，2023-10-09。https://www.wgacontract2023.org/announcements/2023-mba-ratified
 [^17]: SAG-AFTRA，Artificial Intelligence Resources，2023 年电影电视合同有关数字替身、同意与报酬的说明。https://www.sagaftra.org/contracts-industry-resources/contracts/2023-tvtheatrical-contracts/artificial-intelligence-resources
+[^18]: 《星球大战》官网，2025-05-16，如何招募维达及与队友轮流对话。https://www.starwars.com/news/speak-with-darth-vader-in-fortnite
+[^19]: Epic Games，2025-05-16，活动公告、琼斯家人的声明及所用模型。https://www.fortnite.com/news/this-will-be-a-day-long-remembered-speak-with-darth-vader-in-fortnite
+[^20]: 《星球大战》官网，2019-04-12，《Vader Immortal》座谈纪要第二项，Scott Lawrence 的角色。https://www.starwars.com/news/swcc-2019-7-things-we-learned-from-the-vader-immortal-panel
+[^21]: SAG-AFTRA，2025-05-19，工会就《堡垒之夜》维达配音及提出指控所作的声明。https://www.sagaftra.org/sag-aftra-statement-fortnites-use-ai-darth-vader-voice-and-ulp-filing
+[^22]: SAG-AFTRA，2024-08-16，回顾 7 月 25 日宣布、26 日生效的游戏演员罢工。https://www.sagaftra.org/sag-aftra-strikes-video-games-over-ai
+[^23]: SAG-AFTRA，2025-06-11，暂停游戏演员罢工的通知。https://www.sagaftra.org/sag-aftra-video-game-strike-suspended-noon-pt-today
+[^24]: SAG-AFTRA，2025-07-09，互动媒体协议表决结果。https://www.sagaftra.org/sag-aftra-members-approve-2025-video-game-agreement
+[^25]: 美国国家劳资关系委员会，Llama Productions LLC，31-CA-366007，立案及撤回记录。https://www.nlrb.gov/case/31-CA-366007
+[^26]: SAG-AFTRA，2022–2028 Interactive Media Agreement 协议备忘录，印刷页 10 至 13 的定义、授权与报酬，第 17 页附件 B 第五条。https://www.sagaftra.org/sites/default/files/2022-2028%20SAG-AFTRA%20IMA%20MOA%20FINAL%2020251218.pdf#page=17
+[^27]: Epic Games，2026-07-16，创作者地图中 36 个角色的声音来源及授权说明。https://www.fortnite.com/news/publish-islands-with-llm-conversations-starting-july-30
+[^28]: Epic Games，《堡垒之夜》41.30 版说明，2026-07-30，对话功能开放发布及两项统计的定义。https://dev.epicgames.com/documentation/en-us/fortnite/41-30-fortnite-ecosystem-updates-and-release-notes
+[^29]: Epic Games，《堡垒之夜》42.30 版说明，2026-10-01，二手车销售对话模板。https://dev.epicgames.com/documentation/fortnite/42-30-fortnite-ecosystem-updates-and-release-notes?lang=en-US
