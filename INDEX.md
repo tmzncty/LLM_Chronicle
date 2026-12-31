@@ -66,7 +66,7 @@
 | 2025/05 | Coding Agent 获得自己的云电脑：Codex、Terminal-Bench、Remote MCP 与 Claude 4 | 见《志·AI Agent 生态》、见《志·AI 编程助手》、见《Codex / GitHub Copilot 列传》、见《表·Agent 发展大事表》 |
 | 2025/06 | 「Linear Transformer 世子之争」：Peng Bo vs Songlin Yang | 见《志·书脊切掉以后》、见《志·AI Agent 生态》、见《表·Agent 发展大事表》、见《论·后 Transformer》 |
 | 2025/07 | ChatGPT Agent：Research 与 Action 第一次在大众产品中合流 | 见《志·向 AI 许愿》、见《志·AI Agent 生态》、见《论·Agent 时代》、见《表·Agent 发展大事表》、见《志·AI 产品化演进》、见《志·用 AI 打样》 |
-| 2025/08 | GPT-5：OpenAI 的第五代基座模型 | 见《GPT 世家》、见《GPT-4 列传》、见《Claude 世家》、见《Anthropic 本纪》、见《DeepSeek-R1 列传》、见《DeepSeek 世家》、见《DeepSeek 本纪》 |
+| 2025/08 | GPT-5：OpenAI 的第五代基座模型 | 见《GPT 世家》、见《GPT-4 列传》、见《Claude 世家》、见《Anthropic 本纪》、见《DeepSeek-R1 列传》、见《DeepSeek 世家》、见《DeepSeek 本纪》、见《GPT-4o 列传》 |
 | 2025/09 | Anthropic 将中国列为受限地区 | 见《编年·2026年3月》、见《Claude 世家》、见《Anthropic 本纪》、见《DeepSeek 世家》、见《DeepSeek 本纪》 |
 | 2025/10 | Claude Haiku 4.5 与 Claude Code 网页版 | 见《Claude 世家》、见《Anthropic 本纪》 |
 | 2025/11 | Clawd：后来引爆中国“龙虾潮”的个人 Agent 前身出生 | 见《志·OpenClaw 与中国 Agent“龙虾潮”》、见《志·AI Agent 生态》、见《表·Agent 发展大事表》 |

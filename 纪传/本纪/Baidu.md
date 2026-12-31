@@ -149,7 +149,7 @@ DeepSeek R1 对中国 AI 产业的冲击是结构性的。它证明了一件事�
 [^2]: Sun et al., "ERNIE: Enhanced Representation through Knowledge Integration", arXiv:1904.09223, 2019-03. https://arxiv.org/abs/1904.09223
 [^3]: 澎湃新闻, "李彦宏发布首个'中国版ChatGPT'，百度文心一言能否一战？", 2023-03-17. https://www.thepaper.cn/newsDetail_forward_22343209
 [^4]: 百度港股（9888.HK）2023-03-16 收盘数据。股价从约 142 港元跌至约 133 港元。
-[^5]: 百度, "文心一言全面开放", 2023-08-31. https://yiyan.baidu.com/
+[^5]: 《北京日报》，《首批AI大模型面向公众开放》，2023-09-01，北京国际科技创新中心转载。https://www.ncsti.gov.cn/kjdt/ztbd/rgzndyyyqs/202309/t20230901_132676.html 另见[八月编年](../../编年/2023/08.md#public-models)，对照三月邀测和八月的实际使用入口。
 [^6]: 百度 2024 年 Q2 财报电话会议，2024-08.
 [^7]: PyTorch vs PaddlePaddle 开发者社区对比，基于 GitHub star、Stack Overflow 问题数等公开数据。
 [^8]: DeepSeek, "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning", 2025-01. https://arxiv.org/abs/2501.12948

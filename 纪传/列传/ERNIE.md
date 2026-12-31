@@ -127,7 +127,7 @@ ERNIE 3.0 在 50 余项中文 NLP 任务上取得最优结果，其中包括文�
 [^4]: Sun et al., "ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training for Language Understanding and Generation", arXiv:2107.02137, 2021-07-05. https://arxiv.org/abs/2107.02137
 [^5]: Wang et al., "ERNIE 3.0 Titan: Exploring Larger-scale Knowledge Enhanced Pre-training for Language Understanding and Generation", arXiv:2112.12731, 2021-12-23. https://arxiv.org/abs/2112.12731
 [^6]: 百度官方, "文心一言新闻发布会", 2023-03-16. （李彦宏亲自发布文心一言，会上坦承产品尚未完善但百度必须第一个站出来）
-[^7]: 百度官方, "文心一言全面开放服务公告", 2023-08-31. （文心一言正式面向全社会开放，无需内测申请）
+[^7]: 《北京日报》，《首批AI大模型面向公众开放》，2023-09-01，北京国际科技创新中心转载。https://www.ncsti.gov.cn/kjdt/ztbd/rgzndyyyqs/202309/t20230901_132676.html 另见[八月编年](../../编年/2023/08.md#public-models)，对照三月邀测和八月的实际使用入口。
 [^8]: 百度 Baidu World 2023, "文心大模型 4.0 发布", 2023-10-17. （李彦宏在百度世界大会上发布文心 4.0，称综合水平与 GPT-4 相当）
 [^9]: 百度 2024 年 Q3 财报及官方数据, 2024-11. （文心一言用户突破 4.3 亿，日均调用超 15 亿次）
 [^10]: Sun et al., "ERNIE 2.0: A Continual Pre-training Framework for Language Understanding", arXiv:1907.12412, 2019-07-29. https://arxiv.org/abs/1907.12412

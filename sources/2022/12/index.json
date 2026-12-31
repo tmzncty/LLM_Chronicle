@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 310661,
       "file_size_human": "303.4 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://www.vice.com/en/article/neuro-sama-ai-vtuber/",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^2]"
     },
     {
       "url": "https://kotaku.com/neuro-sama-ai-vtuber-twitch-holocaust-1849948436",
@@ -35,8 +37,39 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^3]"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Cheri Faulkner/PCGamesN, \"An AI VTuber just beat an impressive Twitch world record\", 2025-01-02.",
+      "local_note": "../../sources/2022/12/旧注.md",
+      "snapshot": null,
+      "status": "legacy_citation_unverified"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Cheri Faulkner/GameSpot, \"AI VTuber Neuro-Sama Just Obliterated Her Own Massive Twitch World Record\", 2025-12-23.",
+      "local_note": "../../sources/2022/12/旧注.md",
+      "snapshot": null,
+      "status": "legacy_citation_unverified"
+    },
+    {
+      "ref": "[^6]",
+      "title": "GeekWire，OpenAI’s ChatGPT bot sparks excitement and concern from investors, entrepreneurs, researchers，2022-12-05，链接当时的用户数公告",
+      "url": "https://www.geekwire.com/2022/openais-chatgpt-bot-sparks-excitement-and-concern-from-investors-entrepreneurs-researchers/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Meta Stack Overflow，临时禁用 ChatGPT 生成帖子，2022-12-05 第 1 版，非后来改题的通行本",
+      "url": "https://meta.stackoverflow.com/revisions/421831/1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }
