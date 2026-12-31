@@ -90,6 +90,56 @@
       "snapshot": "arxiv-2501-19393.html",
       "archived_at": "2026-12-31",
       "file_size": 42313
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://openai.com/index/announcing-the-stargate-project/",
+      "title": "Announcing The Stargate Project",
+      "snapshot": "audit-star.html",
+      "archived_at": "2026-12-31",
+      "file_size": 5230,
+      "sha256": "c31efdd5c8fa264debfddcb64420421bbef7afae5bbb3a9565984f7850c00894",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://openai.com/index/introducing-operator/",
+      "title": "Introducing Operator",
+      "snapshot": "audit-operator.html",
+      "archived_at": "2026-12-31",
+      "file_size": 15038,
+      "sha256": "e4f4b28ca3ada6918be5932196ffa1f000db60bded664d35ff6e44ce8ea9a72c",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-vl/",
+      "title": "Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!",
+      "snapshot": "audit-qvl.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42387,
+      "sha256": "f3cbc8381e17b3a24d5d4341c7df582025d9ceea308f0fed1661e494ae123d1e",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-1m/",
+      "title": "Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens",
+      "snapshot": "audit-q1m.html",
+      "archived_at": "2026-12-31",
+      "file_size": 12228,
+      "sha256": "1964ab4ed4a1e9c5fbe99fa27e63c396b9d7f8b7dc75361bbb89fc0ba987d9d4",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^20]",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-max/",
+      "title": "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model",
+      "snapshot": "audit-qmax.html",
+      "archived_at": "2026-12-31",
+      "file_size": 4944,
+      "sha256": "13cc6f5216d60d455adce17e2ada624e58bd4cfdc3e185171df5f393841d8e8e",
+      "snapshot_type": "visible_text_html"
     }
   ],
   "updated_at": "2026-12-31",

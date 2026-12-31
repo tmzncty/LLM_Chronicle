@@ -1,22 +1,170 @@
 {
   "month": "2026-04",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-31",
   "archive_note": "保留此前 DeepSeek V4 等已归档来源的事实背景；2026-08 Agent 主线再补订新增 x402、A2A、Agents SDK sandbox、Kimi Agent Swarm 等一手资料。新增活链 HTML snapshot 待补。",
   "sources": [
-    {"ref":"[^1]","url":"https://deepseek.com/en/news/v4-preview/","title":"DeepSeek-V4 Preview: Entering the Era of Affordable Million-Token Context — DeepSeek","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^2]","url":"https://api-docs.deepseek.com/updates/","title":"DeepSeek API Change Log — 2026-04-24","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://www.anthropic.com/news/claude-opus-4-7","title":"Introducing Claude Opus 4.7 — Anthropic","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^4]","url":"https://www.anthropic.com/news/claude-design-anthropic-labs","title":"Introducing Claude Design by Anthropic Labs","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^5]","url":"https://openai.com/index/introducing-gpt-5-5/","title":"Introducing GPT-5.5 — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^6]","url":"https://openai.com/index/gpt-5-5-system-card/","title":"GPT-5.5 System Card — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^7]","url":"https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol","title":"Launching the x402 Foundation — Linux Foundation","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^8]","url":"https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year","title":"A2A Protocol Surpasses 150 Organizations — Linux Foundation","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^9]","url":"https://openai.com/index/the-next-evolution-of-the-agents-sdk/","title":"The next evolution of the Agents SDK — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^10]","url":"https://www.kimi.com/en/help/agent/agent-swarm","title":"Agent Swarm Capabilities — Kimi Help Center","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^11]","title":"Meta，Introducing Muse Spark，2026-04-08，首发渠道与技术说明","url":"https://ai.meta.com/blog/introducing-model-meta-superintelligence-labs/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
-    {"ref":"[^12]","title":"Meta，Introducing Muse Glimmer，2026-08-10，权重许可","url":"https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
-    {"ref":"[^13]","title":"Google，Gemma 4，2026-04-02，四个型号、许可与开发者硬件段","url":"https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/","kind":"项目方发布","checked_at":"2026-12-27","snapshot":null,"status":"reviewed_snapshot_pending"},
-    {"ref":"[^14]","title":"实战产品说，《本地部署大模型的春天，真的来了！》，人人都是产品经理，2026-04-03，标题与第二、三节","url":"https://www.woshipm.com/ai/6369958.html","kind":"媒体或署名评论","checked_at":"2026-12-27","snapshot":null,"status":"reviewed_snapshot_pending"},
-    {"ref":"[^15]","title":"潮新闻涌金楼，《我参加了一场没有程序员的“开发者大会”》，搜狐转载页署 2026-04-22，见慕白、黎之晗、蔡伟三段","url":"https://www.sohu.com/a/1013063088_121620820","kind":"现场报道及受访者自述","checked_at":"2026-12-27","snapshot":null,"status":"reviewed_snapshot_pending"}
+    {
+      "ref": "[^1]",
+      "url": "https://deepseek.com/en/news/v4-preview/",
+      "title": "DeepSeek-V4 Preview: Entering the Era of Affordable Million-Token Context — DeepSeek",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "title": "DeepSeek API Change Log — 2026-04-24",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://www.anthropic.com/news/claude-opus-4-7",
+      "title": "Introducing Claude Opus 4.7 — Anthropic",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "title": "Introducing Claude Design by Anthropic Labs",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://openai.com/index/introducing-gpt-5-5/",
+      "title": "Introducing GPT-5.5 — OpenAI",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://openai.com/index/gpt-5-5-system-card/",
+      "title": "GPT-5.5 System Card — OpenAI",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol",
+      "title": "Launching the x402 Foundation — Linux Foundation",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year",
+      "title": "A2A Protocol Surpasses 150 Organizations — Linux Foundation",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+      "title": "The next evolution of the Agents SDK — OpenAI",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://www.kimi.com/en/help/agent/agent-swarm",
+      "title": "Agent Swarm Capabilities — Kimi Help Center",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Meta，Introducing Muse Spark，2026-04-08，首发渠道与技术说明",
+      "url": "https://ai.meta.com/blog/introducing-model-meta-superintelligence-labs/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Meta，Introducing Muse Glimmer，2026-08-10，权重许可",
+      "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Google，Gemma 4，2026-04-02，四个型号、许可与开发者硬件段",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+      "kind": "项目方发布",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "实战产品说，《本地部署大模型的春天，真的来了！》，人人都是产品经理，2026-04-03，标题与第二、三节",
+      "url": "https://www.woshipm.com/ai/6369958.html",
+      "kind": "媒体或署名评论",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "潮新闻涌金楼，《我参加了一场没有程序员的“开发者大会”》，搜狐转载页署 2026-04-22，见慕白、黎之晗、蔡伟三段",
+      "url": "https://www.sohu.com/a/1013063088_121620820",
+      "kind": "现场报道及受访者自述",
+      "checked_at": "2026-12-27",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts/",
+      "title": "Gemini 3.1 Flash TTS: New text-to-speech AI model",
+      "snapshot": "audit-2026-04-15-tts.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 13756,
+      "sha256": "994ca2852201f166ff764e395fbc5b7d72313b70d1997b9a782abf96f321ec79"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://github.com/QwenLM/Qwen3.5",
+      "title": "GitHub - QwenLM/Qwen3.8: Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group. · GitHub",
+      "snapshot": "audit-2026-04-16-qwen36.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 18175,
+      "sha256": "4f790c4a2ed9eb11340f44064faae99db150ccadc21073bd78d9aaf6c9ad4a63"
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://openai.com/index/introducing-openai-privacy-filter",
+      "title": "Introducing OpenAI Privacy Filter | OpenAI",
+      "snapshot": "audit-2026-04-22-privacy.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 15259,
+      "sha256": "4703779824bbeef9c51cf34545b495759533880e75943058ddd203e34a0c7413"
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership",
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "snapshot": "audit-2026-04-27-microsoft.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 6256,
+      "sha256": "ded60708a52871b26e2dc25e6e77ab635b9ff694f9ef808da883a07e7f3d69fc"
+    },
+    {
+      "ref": "[^20]",
+      "url": "https://openai.com/index/where-the-goblins-came-from",
+      "title": "Where the goblins came from | OpenAI",
+      "snapshot": "audit-2026-04-29-goblin.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 12423,
+      "sha256": "4b2ef23e26f3722c81e35d4d2c91aa10bd4d4b3093afdf8d27718734f40fc8dc"
+    }
   ]
 }

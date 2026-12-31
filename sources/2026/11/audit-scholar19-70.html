@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>  <title>[2611.22115] TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/browse/0.3.4/images/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/browse/0.3.4/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/browse/0.3.4/images/icons/favicon-16x16.png">
+  <link rel="manifest" href="/static/browse/0.3.4/images/icons/site.webmanifest">
+  <link rel="mask-icon" href="/static/browse/0.3.4/images/icons/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" type="text/css" media="screen" href="/static/browse/0.3.4/css/arXiv.css?v=20260318" />
+  <link rel="stylesheet" type="text/css" media="print" href="/static/browse/0.3.4/css/arXiv-print.css?v=20260924" />
+  <link rel="stylesheet" type="text/css" media="screen" href="/static/browse/0.3.4/css/browse_search.css" />
+<link rel="stylesheet" href="https://static.arxiv.org/static/design-system/latest/design-system-components.css">
+<link rel="stylesheet" href="https://static.arxiv.org/static/design-system/latest/fonts.css">  
+  <link rel="canonical" href="https://arxiv.org/abs/2611.22115"/>
+  <meta name="description" content="Abstract page for arXiv paper 2611.22115: TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks"><meta property="og:type" content="website" />
+<meta property="og:site_name" content="arXiv.org" />
+<meta property="og:title" content="TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks" />
+<meta property="og:url" content="https://arxiv.org/abs/2611.22115v3" />
+<meta property="og:image" content="/static/browse/0.3.4/images/arxiv-logo-fb.png" />
+<meta property="og:image:secure_url" content="/static/browse/0.3.4/images/arxiv-logo-fb.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="700" />
+<meta property="og:image:alt" content="arXiv logo"/>
+<meta property="og:description" content="We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the series, spanning architecture selection, large-scale pretraining, and reasoning and agentic post-training. We study how sparse activation, attention design, model depth and width, and speculative decoding balance model capacity with computation, memory access, and execution overhead. Our pretraining infrastructure builds on MindSpore HyperParallel, combining topology-aware hybrid sharding, efficient distributed optimizer execution, and coordinated management of long-sequence workloads and activation memory. CPU affinity and core isolation further reduce host scheduling interference. Together, these mechanisms support the pretraining of a 285B-parameter model on 8,192 Ascend 910C cards, providing a concrete setting for the architectural and systems studies. For post-training, we introduce TeleGym, a unified agent execution platform that connects execution, evaluation, and trajectory construction to policy optimization. Disaggregated asynchronous execution, bounded oversampling, and partial rollout accommodate heterogeneous task durations while preserving trajectory continuity across policy updates. Together, these advances establish an Ascend-oriented training foundation for the continued development of Xing 4 across model scales and increasingly demanding reasoning and agent workloads."/>
+<meta name="twitter:site" content="@arxiv"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic..."/>
+<meta name="twitter:description" content="We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report..."/>
+<meta name="twitter:image" content="https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png"/>
+<meta name="twitter:image:alt" content="arXiv logo"/>
+  <link rel="stylesheet" media="screen" type="text/css" href="/static/browse/0.3.4/css/tooltip.css"/><link rel="stylesheet" media="screen" type="text/css" href="https://static.arxiv.org/js/bibex-dev/bibex.css?20200709"/>    
+  
+  
+  
+  <meta name="citation_title" content="TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks" /><meta name="citation_author" content="Lab, Xingchen AGI" /><meta name="citation_author" content=":" /><meta name="citation_author" content="Hu, Baotian" /><meta name="citation_author" content="Yang, Bingkai" /><meta name="citation_author" content="Wang, Boyang" /><meta name="citation_author" content="Pan, Changzai" /><meta name="citation_author" content="Lyu, Chao" /><meta name="citation_author" content="Wang, Chao" /><meta name="citation_author" content="Li, Chen" /><meta name="citation_author" content="Pan, Chenshuo" /><meta name="citation_author" content="Lin, Chenyu" /><meta name="citation_author" content="Zhang, Chenyuan" /><meta name="citation_author" content="Liu, Chongming" /><meta name="citation_author" content="Fan, Dawei" /><meta name="citation_author" content="Wu, Di" /><meta name="citation_author" content="Guo, Dong" /><meta name="citation_author" content="Li, Dong" /><meta name="citation_author" content="Li, Dongfang" /><meta name="citation_author" content="Liu, Enlin" /><meta name="citation_author" content="Li, Fengkai" /><meta name="citation_author" content="Yao, Fubei" /><meta name="citation_author" content="Lin, Gang" /><meta name="citation_author" content="Gao, Han" /><meta name="citation_author" content="Wu, Hanming" /><meta name="citation_author" content="He, Haowei" /><meta name="citation_author" content="Liu, Huapeng" /><meta name="citation_author" content="Wang, Hua" /><meta name="citation_author" content="Xu, Huinan" /><meta name="citation_author" content="Xiong, Jiahong" /><meta name="citation_author" content="Peng, Jiaxin" /><meta name="citation_author" content="Ma, Jianxiang" /><meta name="citation_author" content="Zhuge, Jianxing" /><meta name="citation_author" content="Zhang, Jie" /><meta name="citation_author" content="Xiong, Ji" /><meta name="citation_author" content="Chen, Jinglin" /><meta name="citation_author" content="Li, Jingqi" /><meta name="citation_author" content="Li, Jingxuan" /><meta name="citation_author" content="Li, Jinhao" /><meta name="citation_author" content="Ye, Jiwang" /><meta name="citation_author" content="Li, Junchen" /><meta name="citation_author" content="Li, Junbiao" /><meta name="citation_author" content="Wu, Junyang" /><meta name="citation_author" content="Yu, Kaidong" /><meta name="citation_author" content="Jia, Kaipeng" /><meta name="citation_author" content="Chen, Kehai" /><meta name="citation_author" content="Li, Kuai" /><meta name="citation_author" content="Liu, Laobin" /><meta name="citation_author" content="Li, Lei" /><meta name="citation_author" content="Qin, Libo" /><meta name="citation_author" content="Shi, Lingling" /><meta name="citation_author" content="Pu, Luwen" /><meta name="citation_author" content="Xu, Menghao" /><meta name="citation_author" content="Bao, Mengjiao" /><meta name="citation_author" content="Chen, Mengqi" /><meta name="citation_author" content="Zhang, Min" /><meta name="citation_author" content="Wang, Mingrui" /><meta name="citation_author" content="Wang, Naying" /><meta name="citation_author" content="Han, Peicong" /><meta name="citation_author" content="Guo, Peiming" /><meta name="citation_author" content="Li, Pengfei" /><meta name="citation_author" content="Wang, Pengyu" /><meta name="citation_author" content="Feng, Qiang" /><meta name="citation_author" content="Wang, Qi" /><meta name="citation_author" content="Zhu, Qingjun" /><meta name="citation_author" content="Li, Qingli" /><meta name="citation_author" content="Ding, Qitai" /><meta name="citation_author" content="Xie, Qiyi" /><meta name="citation_author" content="Zhao, Quanchao" /><meta name="citation_author" content="Han, Rongbao" /><meta name="citation_author" content="Xue, Rui" /><meta name="citation_author" content="Fang, Ruiyu" /><meta name="citation_author" content="Song, Ruiting" /><meta name="citation_author" content="Li, Shijie" /><meta name="citation_author" content="Wang, Shiquan" /><meta name="citation_author" content="Song, Shuangyong" /><meta name="citation_author" content="Xiong, Sishi" /><meta name="citation_author" content="Su, Teng" /><meta name="citation_author" content="Bao, Wankang" /><meta name="citation_author" content="Zhang, Weijie" /><meta name="citation_author" content="Mao, Wei" /><meta name="citation_author" content="Fu, Weiwei" /><meta name="citation_author" content="Huang, Weiyang" /><meta name="citation_author" content="Deng, Wenmin" /><meta name="citation_author" content="Hu, Wenqing" /><meta name="citation_author" content="Zhong, Wujie" /><meta name="citation_author" content="Yu, Xi" /><meta name="citation_author" content="Hu, Xiaohui" /><meta name="citation_author" content="Fang, Xiaomin" /><meta name="citation_author" content="Huang, Xiaomeng" /><meta name="citation_author" content="Shi, Xiaoqiong" /><meta name="citation_author" content="Shang, Xiaotong" /><meta name="citation_author" content="Li, Xiaoyu" /><meta name="citation_author" content="Xu, Xinglei" /><meta name="citation_author" content="Jiang, Xin" /><meta name="citation_author" content="Wang, Xin" /><meta name="citation_author" content="Zhang, Xin" /><meta name="citation_author" content="Liu, Xinzhang" /><meta name="citation_author" content="Liu, Xue" /><meta name="citation_author" content="Bai, Xuefeng" /><meta name="citation_author" content="He, Xuewei" /><meta name="citation_author" content="Li, Yahan" /><meta name="citation_author" content="Zhang, Yanhan" /><meta name="citation_author" content="Xue, Yanlei" /><meta name="citation_author" content="Wu, Yanzhang" /><meta name="citation_author" content="Yu, Yang" /><meta name="citation_author" content="Xiao, Yefan" /><meta name="citation_author" content="Liu, Yi" /><meta name="citation_author" content="Zhang, Yin" /><meta name="citation_author" content="Li, Yingyan" /><meta name="citation_author" content="Yao, Yitong" /><meta name="citation_author" content="Li, Yixuan" /><meta name="citation_author" content="Xia, Yongqiang" /><meta name="citation_author" content="Li, Yongxiang" /><meta name="citation_author" content="Zhu, Yinzhou" /><meta name="citation_author" content="Zhao, Yu" /><meta name="citation_author" content="Jiang, Yuhao" /><meta name="citation_author" content="Zhang, Yunpeng" /><meta name="citation_author" content="Lin, Yuting" /><meta name="citation_author" content="Wu, Yuxuan" /><meta name="citation_author" content="Huang, Yuyao" /><meta name="citation_author" content="Wang, Yuyi" /><meta name="citation_author" content="Peng, Zebo" /><meta name="citation_author" content="Pei, Zhenwu" /><meta name="citation_author" content="Li, Zhenxiong" /><meta name="citation_author" content="Wang, Zhao" /><meta name="citation_author" content="Zhang, Zhaoxi" /><meta name="citation_author" content="Yang, Zhihao" /><meta name="citation_author" content="Dong, Zhiqiang" /><meta name="citation_author" content="Yan, Zhiwei" /><meta name="citation_author" content="Lu, Zhilong" /><meta name="citation_author" content="Guo, Zhonghao" /><meta name="citation_author" content="Wu, Zhongheng" /><meta name="citation_author" content="He, Zhongjiang" /><meta name="citation_author" content="Li, Zhongqiu" /><meta name="citation_author" content="Yuan, Zhu" /><meta name="citation_author" content="Jiang, Zhuoru" /><meta name="citation_author" content="Wei, Zhuoyi" /><meta name="citation_author" content="Guo, Zijia" /><meta name="citation_author" content="Huang, Zilu" /><meta name="citation_author" content="Guo, Zhipeng" /><meta name="citation_author" content="Li, Zirui" /><meta name="citation_author" content="Wang, Zihan" /><meta name="citation_date" content="2026/11/17" /><meta name="citation_online_date" content="2026/11/29" /><meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.22115" /><meta name="citation_arxiv_id" content="2611.22115" /><meta name="citation_abstract" content="We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the series, spanning architecture selection, large-scale pretraining, and reasoning and agentic post-training. We study how sparse activation, attention design, model depth and width, and speculative decoding balance model capacity with computation, memory access, and execution overhead. Our pretraining infrastructure builds on MindSpore HyperParallel, combining topology-aware hybrid sharding, efficient distributed optimizer execution, and coordinated management of long-sequence workloads and activation memory. CPU affinity and core isolation further reduce host scheduling interference. Together, these mechanisms support the pretraining of a 285B-parameter model on 8,192 Ascend 910C cards, providing a concrete setting for the architectural and systems studies. For post-training, we introduce TeleGym, a unified agent execution platform that connects execution, evaluation, and trajectory construction to policy optimization. Disaggregated asynchronous execution, bounded oversampling, and partial rollout accommodate heterogeneous task durations while preserving trajectory continuity across policy updates. Together, these advances establish an Ascend-oriented training foundation for the continued development of Xing 4 across model scales and increasingly demanding reasoning and agent workloads." />
+</head>
+
+<body ><div class="flex-wrap-footer">
+    <a href="#content" class="ds-skip-link">Skip to main content</a>
+<div id="ds-announcement"></div>
+
+
+<header class="ds-site-header ">
+  <a aria-hidden="true" tabindex="-1" href="https://arxiv.org/IgnoreMe" class="is-sr-only"></a>
+  <a href="https://arxiv.org/" class="ds-site-header-logo" aria-label="archive home">
+    <img src="https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg" alt="archive">
+  </a>
+  <a id="ds-search-toggle" class="ds-site-header-search-link" href="https://arxiv.org/search" aria-controls="ds-search-overlay" aria-expanded="false">
+    
+    <span>Search</span>
+  </a>
+  <button type="button" id="ds-nav-toggle" class="ds-site-header-nav-toggle"
+    aria-label="Open menu" aria-controls="ds-site-header-nav" aria-expanded="false">
+    
+  </button>
+  <nav class="ds-site-header-nav" id="ds-site-header-nav" aria-label="Main navigation">
+    <a href="https://arxiv.org/submit">Submit</a>
+    <a href="https://info.arxiv.org/about/donate.html">Donate</a>
+    <span class="ds-site-header-divider" aria-hidden="true"></span>
+<a href="https://arxiv.org/login" class="ds-site-header-login">Log in</a>  </nav>
+</header>
+<div class="ds-search-overlay" id="ds-search-overlay" hidden>
+  <div class="ds-search-overlay-panel" role="search">
+    <form method="GET" action="https://arxiv.org/search">
+      <label for="ds-search-input" class="is-sr-only">Search arXiv</label>
+      <input type="text" name="query" id="ds-search-input" class="ds-input" autocomplete="off"
+        placeholder="Search papers by title, author, abstract, or ID...">
+      <input type="hidden" name="searchtype" value="all">
+      <input type="hidden" name="source" value="header">
+    </form>
+    <p class="ds-hint">
+      Press Enter to search &middot; <a href="https://arxiv.org/search/advanced">Advanced search</a>
+    </p>
+  </div>
+</div>
+
+    <main>
+      <div id="content">
+<!--
+rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:trackback="http://madskills.com/public/xml/rss/module/trackback/">
+    <rdf:Description
+        rdf:about="/abs/2611.22115"
+        dc:identifier="/abs/2611.22115"
+        dc:title="TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks"
+        trackback:ping="/trackback/2611.22115" />
+    </rdf:RDF>
+--><div id="abs-outer">
+
+  <div class="leftcolumn">
+    <div class="subheader">
+      <h1>Computer Science > Artificial Intelligence</h1>
+    </div>
+
+    <div class="header-breadcrumbs-mobile">
+      <strong>arXiv:2611.22115</strong> (cs)
+    </div>
+<link rel="stylesheet" type="text/css" href="/static/base/1.0.1/css/abs.css">
+<div id="content-inner">
+  <div id="abs">
+    <div class="dateline">
+  [Submitted on 17 Nov 2026 (<a href="https://arxiv.org/abs/2611.22115v1">v1</a>), last revised 29 Nov 2026 (this version, v3)]</div>
+    <h1 class="title mathjax"><span class="descriptor">Title:</span>TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks</h1>
+    <div class="authors"><span class="descriptor">Authors:</span><a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lab,+X+A" rel="nofollow">Xingchen AGI Lab</a>: <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Hu,+B" rel="nofollow">Baotian Hu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yang,+B" rel="nofollow">Bingkai Yang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+B" rel="nofollow">Boyang Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Pan,+C" rel="nofollow">Changzai Pan</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lyu,+C" rel="nofollow">Chao Lyu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+C" rel="nofollow">Chao Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+C" rel="nofollow">Chen Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Pan,+C" rel="nofollow">Chenshuo Pan</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lin,+C" rel="nofollow">Chenyu Lin</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+C" rel="nofollow">Chenyuan Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+C" rel="nofollow">Chongming Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Fan,+D" rel="nofollow">Dawei Fan</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+D" rel="nofollow">Di Wu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Guo,+D" rel="nofollow">Dong Guo</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+D" rel="nofollow">Dong Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+D" rel="nofollow">Dongfang Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+E" rel="nofollow">Enlin Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+F" rel="nofollow">Fengkai Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yao,+F" rel="nofollow">Fubei Yao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lin,+G" rel="nofollow">Gang Lin</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Gao,+H" rel="nofollow">Han Gao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+H" rel="nofollow">Hanming Wu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=He,+H" rel="nofollow">Haowei He</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+H" rel="nofollow">Huapeng Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+H" rel="nofollow">Hua Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xu,+H" rel="nofollow">Huinan Xu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xiong,+J" rel="nofollow">Jiahong Xiong</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Peng,+J" rel="nofollow">Jiaxin Peng</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ma,+J" rel="nofollow">Jianxiang Ma</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhuge,+J" rel="nofollow">Jianxing Zhuge</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+J" rel="nofollow">Jie Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xiong,+J" rel="nofollow">Ji Xiong</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chen,+J" rel="nofollow">Jinglin Chen</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+J" rel="nofollow">Jingqi Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+J" rel="nofollow">Jingxuan Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+J" rel="nofollow">Jinhao Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ye,+J" rel="nofollow">Jiwang Ye</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+J" rel="nofollow">Junchen Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+J" rel="nofollow">Junbiao Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+J" rel="nofollow">Junyang Wu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yu,+K" rel="nofollow">Kaidong Yu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Jia,+K" rel="nofollow">Kaipeng Jia</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chen,+K" rel="nofollow">Kehai Chen</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+K" rel="nofollow">Kuai Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+L" rel="nofollow">Laobin Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+L" rel="nofollow">Lei Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Qin,+L" rel="nofollow">Libo Qin</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Shi,+L" rel="nofollow">Lingling Shi</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Pu,+L" rel="nofollow">Luwen Pu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xu,+M" rel="nofollow">Menghao Xu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Bao,+M" rel="nofollow">Mengjiao Bao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chen,+M" rel="nofollow">Mengqi Chen</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+M" rel="nofollow">Min Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+M" rel="nofollow">Mingrui Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+N" rel="nofollow">Naying Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Han,+P" rel="nofollow">Peicong Han</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Guo,+P" rel="nofollow">Peiming Guo</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+P" rel="nofollow">Pengfei Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+P" rel="nofollow">Pengyu Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Feng,+Q" rel="nofollow">Qiang Feng</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+Q" rel="nofollow">Qi Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhu,+Q" rel="nofollow">Qingjun Zhu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Q" rel="nofollow">Qingli Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ding,+Q" rel="nofollow">Qitai Ding</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xie,+Q" rel="nofollow">Qiyi Xie</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhao,+Q" rel="nofollow">Quanchao Zhao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Han,+R" rel="nofollow">Rongbao Han</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xue,+R" rel="nofollow">Rui Xue</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Fang,+R" rel="nofollow">Ruiyu Fang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Song,+R" rel="nofollow">Ruiting Song</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+S" rel="nofollow">Shijie Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+S" rel="nofollow">Shiquan Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Song,+S" rel="nofollow">Shuangyong Song</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xiong,+S" rel="nofollow">Sishi Xiong</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Su,+T" rel="nofollow">Teng Su</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Bao,+W" rel="nofollow">Wankang Bao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+W" rel="nofollow">Weijie Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Mao,+W" rel="nofollow">Wei Mao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Fu,+W" rel="nofollow">Weiwei Fu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+W" rel="nofollow">Weiyang Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Deng,+W" rel="nofollow">Wenmin Deng</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Hu,+W" rel="nofollow">Wenqing Hu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhong,+W" rel="nofollow">Wujie Zhong</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yu,+X" rel="nofollow">Xi Yu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Hu,+X" rel="nofollow">Xiaohui Hu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Fang,+X" rel="nofollow">Xiaomin Fang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+X" rel="nofollow">Xiaomeng Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Shi,+X" rel="nofollow">Xiaoqiong Shi</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Shang,+X" rel="nofollow">Xiaotong Shang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+X" rel="nofollow">Xiaoyu Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xu,+X" rel="nofollow">Xinglei Xu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Jiang,+X" rel="nofollow">Xin Jiang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+X" rel="nofollow">Xin Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+X" rel="nofollow">Xin Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+X" rel="nofollow">Xinzhang Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+X" rel="nofollow">Xue Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Bai,+X" rel="nofollow">Xuefeng Bai</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=He,+X" rel="nofollow">Xuewei He</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Y" rel="nofollow">Yahan Li</a>
+
+
+  <div id="long-author-list" style="display: none;">
+        , <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Y" rel="nofollow">Yanhan Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xue,+Y" rel="nofollow">Yanlei Xue</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+Y" rel="nofollow">Yanzhang Wu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yu,+Y" rel="nofollow">Yang Yu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xiao,+Y" rel="nofollow">Yefan Xiao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Liu,+Y" rel="nofollow">Yi Liu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Y" rel="nofollow">Yin Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Y" rel="nofollow">Yingyan Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yao,+Y" rel="nofollow">Yitong Yao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Y" rel="nofollow">Yixuan Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xia,+Y" rel="nofollow">Yongqiang Xia</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Y" rel="nofollow">Yongxiang Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhu,+Y" rel="nofollow">Yinzhou Zhu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhao,+Y" rel="nofollow">Yu Zhao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Jiang,+Y" rel="nofollow">Yuhao Jiang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Y" rel="nofollow">Yunpeng Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lin,+Y" rel="nofollow">Yuting Lin</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+Y" rel="nofollow">Yuxuan Wu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+Y" rel="nofollow">Yuyao Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+Y" rel="nofollow">Yuyi Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Peng,+Z" rel="nofollow">Zebo Peng</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Pei,+Z" rel="nofollow">Zhenwu Pei</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Z" rel="nofollow">Zhenxiong Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+Z" rel="nofollow">Zhao Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+Z" rel="nofollow">Zhaoxi Zhang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yang,+Z" rel="nofollow">Zhihao Yang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Dong,+Z" rel="nofollow">Zhiqiang Dong</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yan,+Z" rel="nofollow">Zhiwei Yan</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lu,+Z" rel="nofollow">Zhilong Lu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Guo,+Z" rel="nofollow">Zhonghao Guo</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wu,+Z" rel="nofollow">Zhongheng Wu</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=He,+Z" rel="nofollow">Zhongjiang He</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Z" rel="nofollow">Zhongqiu Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yuan,+Z" rel="nofollow">Zhu Yuan</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Jiang,+Z" rel="nofollow">Zhuoru Jiang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wei,+Z" rel="nofollow">Zhuoyi Wei</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Guo,+Z" rel="nofollow">Zijia Guo</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+Z" rel="nofollow">Zilu Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Guo,+Z" rel="nofollow">Zhipeng Guo</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+Z" rel="nofollow">Zirui Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+Z" rel="nofollow">Zihan Wang</a>
+  </div>
+  <a href="javascript:toggleAuthorList('long-author-list','et al. (41 additional authors not shown)');"
+     title="Show Entire Author List" id="toggle">
+    et al. (41 additional authors not shown)</a>
+  <noscript>&nbsp;You must enable JavaScript to view entire author list.</noscript></div>            <div id="download-button-info" hidden>View a PDF of the paper titled TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks, by Xingchen AGI Lab: Baotian Hu and 139 other authors</div>
+    <a class="mobile-submission-download" href="/pdf/2611.22115">View PDF</a>
+    <a class="mobile-submission-download" href="https://arxiv.org/html/2611.22115v3">HTML (experimental)</a>
+
+
+
+    <blockquote class="abstract mathjax">
+            <span class="descriptor">Abstract:</span>We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the series, spanning architecture selection, large-scale pretraining, and reasoning and agentic post-training. We study how sparse activation, attention design, model depth and width, and speculative decoding balance model capacity with computation, memory access, and execution overhead. Our pretraining infrastructure builds on MindSpore HyperParallel, combining topology-aware hybrid sharding, efficient distributed optimizer execution, and coordinated management of long-sequence workloads and activation memory. CPU affinity and core isolation further reduce host scheduling interference. Together, these mechanisms support the pretraining of a 285B-parameter model on 8,192 Ascend 910C cards, providing a concrete setting for the architectural and systems studies. For post-training, we introduce TeleGym, a unified agent execution platform that connects execution, evaluation, and trajectory construction to policy optimization. Disaggregated asynchronous execution, bounded oversampling, and partial rollout accommodate heterogeneous task durations while preserving trajectory continuity across policy updates. Together, these advances establish an Ascend-oriented training foundation for the continued development of Xing 4 across model scales and increasingly demanding reasoning and agent workloads.
+    </blockquote>
+
+    <!--CONTEXT-->
+    <div class="metatable">
+      <table summary="Additional metadata"><tr>
+          <td class="tablecell label">Subjects:</td>
+          <td class="tablecell subjects">
+            <span class="primary-subject">Artificial Intelligence (cs.AI)</span></td>
+        </tr><tr>
+          <td class="tablecell label">Cite as:</td>
+          <td class="tablecell arxivid"><span class="arxivid"><a href="https://arxiv.org/abs/2611.22115">arXiv:2611.22115</a> [cs.AI]</span></td>
+        </tr>
+        <tr>
+          <td class="tablecell label">&nbsp;</td>
+          <td class="tablecell arxividv">(or <span class="arxivid">
+              <a href="https://arxiv.org/abs/2611.22115v3">arXiv:2611.22115v3</a> [cs.AI]</span> for this version)
+          </td>
+        </tr>
+        <tr>
+          <td class="tablecell label">&nbsp;</td>
+          <td class="tablecell arxivdoi">              <a href="https://doi.org/10.48550/arXiv.2611.22115"  id="arxiv-doi-link">https://doi.org/10.48550/arXiv.2611.22115</a><div class="button-and-tooltip">
+              <button class="more-info" aria-describedby="more-info-desc-1">
+                
+                <span class="visually-hidden">Focus to learn more</span>
+              </button>
+              <!-- tooltip description -->
+              <div role="tooltip" id="more-info-desc-1">
+                <span class="left-corner"></span>                  arXiv-issued DOI via DataCite</div>
+            </div>
+          </td>
+        </tr></table>
+    </div>
+  </div>
+</div>
+    <div class="submission-history">
+      <h2>Submission history</h2> From: Di Wu [<a href="/show-email/63b6079e/2611.22115" rel="nofollow">view email</a>]      <br/>            <strong><a href="/abs/2611.22115v1" rel="nofollow">[v1]</a></strong>
+        Tue, 17 Nov 2026 02:58:31 UTC (8,023 KB)<br/>
+            <strong><a href="/abs/2611.22115v2" rel="nofollow">[v2]</a></strong>
+        Mon, 23 Nov 2026 04:07:31 UTC (8,128 KB)<br/>
+    <strong>[v3]</strong>
+        Sun, 29 Nov 2026 15:18:47 UTC (8,154 KB)<br/>
+</div>
+  </div>
+  <!--end leftcolumn-->
+<div class="extra-services">    <div class="full-text">
+      <a name="other"></a>
+      <span class="descriptor">Full-text links:</span>
+      <h2>Access Paper:</h2>
+      <ul>
+  <div id="download-button-info" hidden>
+View a PDF of the paper titled TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks, by Xingchen AGI Lab: Baotian Hu and 139 other authors</div><li><a href="/pdf/2611.22115" aria-describedby="download-button-info" accesskey="f" class="abs-button download-pdf">View PDF</a></li><li><a href="https://arxiv.org/html/2611.22115v3" class="abs-button" id="latexml-download-link">HTML (experimental)</a></li><li><a href="/src/2611.22115" class="abs-button download-eprint">TeX Source
+ </a></li></ul>
+      <div class="abs-license"><a href="http://arxiv.org/licenses/nonexclusive-distrib/1.0/" title="Rights to this article">view license</a></div>
+    </div>
+    <!--end full-text-->    <div class="extra-third-party">
+      <h3>Additional Features</h3>
+      <ul>
+        <li><a href="/audio/2611.22115" class="abs-button download-audio">Audio Summary</a></li>
+      </ul>
+    </div>
+    <div class="browse">
+    <h3 class="browse-context-heading">Current browse context:</h3>
+  <div class="current">cs.AI</div>
+
+  <div class="prevnext">
+<span class="arrow">
+      <a class="abs-button prev-url" href="/prevnext?id=2611.22115&amp;function=prev&amp;context=cs.AI"
+         accesskey="p" title="previous in cs.AI (accesskey p)" rel="nofollow">&lt;&nbsp;prev</a>
+    </span>
+    <span class="is-hidden-mobile">&nbsp; | &nbsp;</span>    <span class="arrow">
+      <a class="abs-button next-url" href="/prevnext?id=2611.22115&amp;function=next&amp;context=cs.AI" accesskey="n"
+         title="next in cs.AI (accesskey n)"  rel="nofollow">next&nbsp;&gt;</a>
+    </span><br/>
+  </div><div class="list">
+    <a class="abs-button abs-button-grey abs-button-small context-new" href="/list/cs.AI/new"  rel="nofollow">new</a>
+    <span class="is-hidden-mobile"> | </span>
+    <a class="abs-button abs-button-grey abs-button-small context-recent" href="/list/cs.AI/recent" rel="nofollow">recent</a>
+    <span class="is-hidden-mobile"> | </span><a class="abs-button abs-button-grey abs-button-small context-id" href="/list/cs.AI/2026-11" rel="nofollow">2026-11</a>
+  </div><div class="abs-switch-cat">
+    Change to browse by:
+    <div class="switch context-change">
+        <a href="/abs/2611.22115?context=cs" rel="nofollow">cs</a><br class="is-hidden-mobile">
+    </div>
+  </div>
+
+    </div>
+      <div class="extra-ref-cite">
+        <h3>References &amp; Citations</h3>
+        <ul>
+          <li><a  class="abs-button abs-button-small cite-ads" href="https://scixplorer.org/abs/arXiv:2611.22115">SciX</a></li><li><a  class="abs-button abs-button-small cite-google-scholar" href="https://scholar.google.com/scholar_lookup?arxiv_id=2611.22115" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a  class="abs-button abs-button-small cite-semantic-scholar" href="https://api.semanticscholar.org/arXiv:2611.22115" target="_blank" rel="noopener">Semantic Scholar</a></li>
+        </ul>
+        <div style="clear:both;"></div>
+      </div>
+
+<div class='extra-ref-cite'>
+    <button type="button" id='bib-cite-trigger' class="bib-cite-button abs-button">export BibTeX citation</button>
+    <span id='bib-cite-loading' hidden='true'>Loading...</span>
+</div>
+
+<div id='bib-cite-modal' class='bib-modal' hidden='true'>
+    <div class='bib-modal-content'>
+        <div class='bib-modal-title'>
+            <h2>BibTeX formatted citation</h2>
+            <button type="button" class='bib-modal-close' aria-label="Close">&times;</button>
+        </div>
+        <div>
+            <textarea id='bib-cite-target' class="bib-citation-content" aria-label="loading the citation">loading...</textarea>
+        </div>
+        <div>
+            <span>Data provided by: </span>
+            <a id='bib-cite-source-api'></a>
+        </div>
+    </div>
+</div><div class="bookmarks">
+  <div><h3>Bookmark</h3></div><a class="abs-button abs-button-grey abs-button-small" href="http://www.bibsonomy.org/BibtexHandler?requTask=upload&amp;url=https://arxiv.org/abs/2611.22115&amp;description=TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks"
+     title="Bookmark on BibSonomy">
+    <img src="/static/browse/0.3.4/images/icons/social/bibsonomy.png"
+         alt="BibSonomy"/>
+  </a>
+  <a class="abs-button abs-button-grey abs-button-small" href="https://reddit.com/submit?url=https://arxiv.org/abs/2611.22115&amp;title=TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks"
+     title="Bookmark on Reddit">
+    <img src="/static/browse/0.3.4/images/icons/social/reddit.png"
+         alt="Reddit"/>
+  </a>
+</div>  </div>
+  <!--end extra-services-->
+<!-- LABS AREA -->
+<div id="labstabs">
+  <div class="labstabs" role="tablist" aria-label="arXivLabs tools"><input type="radio" name="tabs" id="tabone"checked="checked"class="labs-tab-input">
+    <label for="tabone" role="tab" aria-selected="true" aria-controls="tabpanel-one" id="tab-label-one">Bibliographic Tools</label>
+    <div class="tab labs-display-bib" role="tabpanel" id="tabpanel-one" aria-labelledby="tab-label-one">
+      <h1>Bibliographic and Citation Tools</h1>
+      <div class="toggle">
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input id="bibex-toggle" type="checkbox" class="lab-toggle"
+                     data-script-url="/static/browse/0.3.4/bibex/bibex.js?20261013">
+              <span class="slider"></span>
+              <span class="is-sr-only">Bibliographic Explorer Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-bibex">Bibliographic Explorer</span> <em>(<a href="https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer">What is the Explorer?</a>)</em>
+          </div>
+        </div>
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="connectedpapers-toggle"
+                type="checkbox"
+                class="lab-toggle"
+                data-script-url="/static/browse/0.3.4/js/connectedpapers.js"
+                aria-labelledby="label-for-connected-papers">
+              <span class="slider"></span>
+              <span class="is-sr-only">Connected Papers Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-connected-papers">Connected Papers</span> <em>(<a href="https://www.connectedpapers.com/about" target="_blank">What is Connected Papers?</a>)</em>
+          </div>
+        </div><div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="litmaps-toggle"
+                type="checkbox"
+                class="lab-toggle"
+                data-script-url="/static/browse/0.3.4/js/litmaps.js?20210617"
+                aria-labelledby="label-for-litmaps">
+              <span class="slider"></span>
+              <span class="is-sr-only">Litmaps Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-litmaps">Litmaps</span> <em>(<a href="https://www.litmaps.co/" target="_blank">What is Litmaps?</a>)</em>
+          </div>
+        </div>
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="scite-toggle"
+                type="checkbox"
+                class="lab-toggle"
+                data-script-url="/static/browse/0.3.4/js/scite.js?20210617"
+                aria-labelledby="label-for-scite">
+              <span class="slider"></span>
+              <span class="is-sr-only">scite.ai Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-scite">scite Smart Citations</span> <em>(<a href="https://www.scite.ai/" target="_blank">What are Smart Citations?</a>)</em>
+          </div>
+        </div>
+      </div>
+        <div class="labs-content-placeholder labs-display" style="display: none;"></div>
+        <div style="min-height: 15px" id="connectedpapers-output"></div>
+        <div style="min-height: 15px" id="litmaps-open-in"></div>
+        <div style="min-height: 15px" id="scite-open-in"></div>
+    </div>
+
+
+    <input type="radio" name="tabs" id="tabtwo" class="labs-tab-input">
+    <label for="tabtwo" role="tab" aria-selected="false" aria-controls="tabpanel-two" id="tab-label-two">Code, Data, Media</label>
+    <div class="tab" role="tabpanel" id="tabpanel-two" aria-labelledby="tab-label-two">
+      <h1>Code, Data and Media Associated with this Article</h1>
+      <div class="toggle">
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="alphaxiv-toggle"
+                data-script-url="/static/browse/0.3.4/js/alphaxiv.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-alphaxiv">
+              <span class="slider"></span>
+              <span class="is-sr-only">alphaXiv Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-alphaxiv">alphaXiv</span> <em>(<a href="https://alphaxiv.org/" target="_blank">What is alphaXiv?</a>)</em>
+          </div>
+        </div>
+
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input        
+                id="catalyzex-toggle"
+                data-script-url="/static/browse/0.3.4/js/catalyzex.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-cx">
+              <span class="slider"></span>
+              <span class="is-sr-only">Links to Code Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-cx">CatalyzeX Code Finder for Papers</span> <em>(<a href="https://www.catalyzex.com" target="_blank">What is CatalyzeX?</a>)</em>
+          </div>
+        </div>
+
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="dagshub-toggle"
+                data-script-url="/static/browse/0.3.4/js/dagshub.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-dagshub">
+              <span class="slider"></span>
+              <span class="is-sr-only">DagsHub Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-dagshub">DagsHub</span> <em>(<a href="https://dagshub.com/" target="_blank">What is DagsHub?</a>)</em>
+          </div>
+        </div>
+  
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="gotitpub-toggle"
+                data-script-url="/static/browse/0.3.4/js/gotitpub.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-gotitpub">
+              <span class="slider"></span>
+              <span class="is-sr-only">GotitPub Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-gotitpub">Gotit.pub</span> <em>(<a href="http://gotit.pub/faq" target="_blank">What is GotitPub?</a>)</em>
+          </div>
+        </div>
+
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="huggingface-toggle"
+                data-script-url="/static/browse/0.3.4/js/huggingface.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-huggingface">
+              <span class="slider"></span>
+              <span class="is-sr-only">Huggingface Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-huggingface">Hugging Face</span> <em>(<a href="https://huggingface.co/huggingface" target="_blank">What is Huggingface?</a>)</em>
+          </div>
+        </div>
+
+        <div class="columns is-mobile lab-row">
+          <div class="column lab-switch">
+            <label class="switch">
+              <input
+                id="sciencecast-toggle"
+                data-script-url="/static/browse/0.3.4/js/sciencecast.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-sciencecast">
+              <span class="slider"></span>
+              <span class="is-sr-only">ScienceCast Toggle</span>
+            </label>
+          </div>
+          <div class="column lab-name">
+            <span id="label-for-sciencecast">ScienceCast</span> <em>(<a href="https://sciencecast.org/welcome" target="_blank">What is ScienceCast?</a>)</em>
+          </div>
+        </div>
+      </div>
+
+      <div id="alphaxiv-output" style="display:none"></div>
+      <div id="catalyzex-output" style="display:none"></div>
+      <div id="dagshub-output" style="display:none"></div>
+      <div id="gotitpub-output" style="display:none"></div>
+      <div id="sciencecast-output" style="display:none"></div>
+      <div id="huggingface-output" style="display:none"></div>
+    </div>
+
+
+      <input type="radio" name="tabs" id="labstabs-demos-input" class="labs-tab-input">
+      <label for="labstabs-demos-input" id="labstabs-demos-label" role="tab" aria-selected="false" aria-controls="tabpanel-demos">Demos</label>
+      <div class="tab" role="tabpanel" id="tabpanel-demos" aria-labelledby="labstabs-demos-label">
+        <h1>Demos</h1>
+        <div class="toggle">
+          <div class="columns is-mobile lab-row">
+            <div class="column lab-switch">
+              <label class="switch">
+                <input
+                  id="replicate-toggle"
+                  data-script-url="/static/browse/0.3.4/js/replicate.js"
+                  type="checkbox" class="lab-toggle" aria-labelledby="label-for-replicate">
+                <span class="slider"></span>
+                <span class="is-sr-only">Replicate Toggle</span>
+              </label>
+            </div>
+            <div class="column lab-name">
+              <span id="label-for-replicate">Replicate</span> <em>(<a href="https://replicate.com/docs/arxiv/about" target="_blank">What is Replicate?</a>)</em>
+            </div>
+          </div>
+          <div class="columns is-mobile lab-row">
+            <div class="column lab-switch">
+              <label class="switch">
+                <input
+                  id="spaces-toggle"
+                  data-script-url="/static/browse/0.3.4/js/spaces.js"
+                  type="checkbox" class="lab-toggle" aria-labelledby="label-for-spaces">
+                <span class="slider"></span>
+                <span class="is-sr-only">Spaces Toggle</span>
+              </label>
+            </div>
+            <div class="column lab-name">
+              <span id="label-for-spaces">Hugging Face Spaces</span> <em>(<a href="https://huggingface.co/docs/hub/spaces" target="_blank">What is Spaces?</a>)</em>
+            </div>
+          </div>
+          <div class="columns is-mobile lab-row">
+            <div class="column lab-switch">
+              <label class="switch">
+                <input
+                  id="txyz-toggle"
+                  data-script-url="/static/browse/0.3.4/js/txyz.js"
+                  type="checkbox" class="lab-toggle" aria-labelledby="label-for-txyz">
+                <span class="slider"></span>
+                <span class="is-sr-only">Spaces Toggle</span>
+              </label>
+            </div>
+            <div class="column lab-name">
+              <span id="label-for-txyz">TXYZ.AI</span> <em>(<a href="https://txyz.ai" target="_blank">What is TXYZ.AI?</a>)</em>
+            </div>
+          </div>
+        </div>
+        <div id="replicate-output"></div>
+        <div id="spaces-output"></div>
+        <div id="txyz-output"></div>
+      </div>
+      <input type="radio" name="tabs" id="tabfour" class="labs-tab-input">
+      <label for="tabfour" role="tab" aria-selected="false" aria-controls="tabpanel-four" id="tab-label-four">Related Papers</label>
+      <div class="tab" role="tabpanel" id="tabpanel-four" aria-labelledby="tab-label-four">
+        <h1>Recommenders and Search Tools</h1>
+        <div class="toggle">
+          <div class="columns is-mobile lab-row">
+            <div class="column lab-switch">
+              <label class="switch">
+                <input id="influenceflower-toggle"
+                data-script-url="/static/browse/0.3.4/js/influenceflower.js"
+                type="checkbox" class="lab-toggle" aria-labelledby="label-for-influenceflower">
+                <span class="slider"></span>
+                <span class="is-sr-only">Link to Influence Flower</span>
+              </label>
+            </div>
+            <div class="column lab-name">
+              <span id="label-for-influenceflower">Influence Flower</span> <em>(<a href="https://influencemap.cmlab.dev/" target="_blank">What are Influence Flowers?</a>)</em>
+            </div>
+          </div>
+          <div class="columns is-mobile lab-row">
+            <div class="column lab-switch">
+              <label class="switch">
+                <input id="core-recommender-toggle" type="checkbox" class="lab-toggle" aria-labelledby="label-for-core">
+                <span class="slider"></span>
+                <span class="is-sr-only">Core recommender toggle</span>
+              </label>
+            </div>
+            <div class="column lab-name">
+              <span id="label-for-core">CORE Recommender</span> <em>(<a href="https://core.ac.uk/services/recommender">What is CORE?</a>)</em>
+            </div>
+          </div></div>
+        <div id="influenceflower-output"></div>
+        <div id="influenceflower-output-graph" style="display:none">
+          <ul class="flower-tabs">
+            <li class="active"><a class="btn tab-btn" onclick="openTab(event, 'tab-author')">Author</a></li>
+            <li><a class="btn tab-btn" onclick="openTab(event, 'tab-venue')">Venue</a></li>
+            <li><a class="btn tab-btn" onclick="openTab(event, 'tab-inst')">Institution</a></li>
+            <li><a class="btn tab-btn" onclick="openTab(event, 'tab-topic')">Topic</a></li>
+          </ul>
+          <div class="flower-tab-content">
+            <div class="tab-flower active" id="tab-author"></div>
+            <div class="tab-flower" id="tab-venue"></div>
+            <div class="tab-flower" id="tab-inst"></div>
+            <div class="tab-flower" id="tab-topic"></div>
+          </div>
+        </div>
+        <div id="coreRecommenderOutput"></div>
+        <div id="iarxivOutput"></div>
+      </div>
+
+      <input type="radio" name="tabs" id="tabfive" class="labs-tab-input">
+      <label for="tabfive" role="tab" aria-selected="false" aria-controls="tabpanel-five" id="tab-label-five">
+        About arXivLabs
+      </label>
+      <div class="tab" role="tabpanel" id="tabpanel-five" aria-labelledby="tab-label-five">
+        <div class="columns">
+          <div class="column">
+            <h1>arXivLabs: experimental projects with community collaborators</h1>
+            <p>arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.</p>
+            <p>Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.</p>
+            <p>Have an idea for a project that will add value for arXiv's community? <a href="https://info.arxiv.org/labs/index.html"><strong>Learn more about arXivLabs</strong></a>.</p>
+          </div>
+          <div class="column is-narrow is-full-mobile">
+            <p class="icon-labs"></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+</div>
+<!-- END LABS AREA -->
+  <div class="endorsers">
+    <a href="/auth/show-endorsers/2611.22115" class="endorser-who" rel="nofollow">Which authors of this paper are endorsers?</a> |
+    <a id="mathjax_toggle" href="javascript:setMathjaxCookie()">Disable MathJax</a> (<a href="https://info.arxiv.org/help/mathjax.html">What is MathJax?</a>)
+    <span class="help" style="font-style: normal; float: right; margin-top: 0; margin-right: 1em;"></span>
+  </div>
+  
+</div>
+      </div>
+    </main>
+
+<footer class="ds-site-footer">
+  <div class="ds-site-footer-grid">
+    <div class="ds-site-footer-main">
+      <div class="ds-site-footer-ack">
+        We gratefully acknowledge support from our <a href="https://info.arxiv.org/about/major_funders.html"><strong>major funders</strong></a>,
+        <a href="https://info.arxiv.org/about/ourmembers.html"><strong>member institutions</strong></a><span class="ack-member-inline" hidden>, <strong></strong></span>,
+        and all contributors.
+      </div>
+      <nav class="ds-site-footer-links" aria-label="Site navigation">
+        <a href="https://info.arxiv.org/about">About</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help">Help</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/contact.html">Contact</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/subscribe.html">Subscribe</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/license/index.html">Copyright</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/policies/privacy_policy.html">Privacy</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://info.arxiv.org/help/web_accessibility.html">Accessibility</a> <span class="ds-site-footer-sep" aria-hidden="true">&middot;</span>
+        <a href="https://status.arxiv.org/" target="_blank" rel="noopener noreferrer">Operational Status<span class="is-sr-only"> (opens in new tab)</span></a>
+      </nav>
+    </div>
+  </div>
+</footer>  </div>
+
+</body>
+
+</html>

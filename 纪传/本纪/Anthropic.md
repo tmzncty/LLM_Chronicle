@@ -168,6 +168,24 @@ Anthropic 的真正路线更接近四层同时推进：
 
 ---
 
+## 七、上市时的三份股数
+
+2026 年 10 月 26 日，Anthropic 递交公开上市登记表。到十一月，读者在十天里先后看到了三个数。十日路演时拟售 8.25 亿股。十八日定价时变成 9.8 亿股，每股 83 美元。十九日，公司股票开始以 ANT 为代码在纳斯达克交易。二十日交割公告写的是 11.27 亿股。最后多出的 1.47 亿股，恰好是承销商依约另外买下的数量。[^14][^15][^16][^17]
+
+### 一张总账，三个收款项目
+
+| 谁卖了什么 | 股数 | 按每股 83 美元计算的毛额 |
+|---|---:|---:|
+| 公司公开发行 A 类股 | 1,103,351,354 | 约 915.78 亿美元 |
+| 原股东出售 A 类股 | 23,648,646 | 约 19.63 亿美元 |
+| 公司向七家机构另售 N 类股 | 313,253,007 | 约 260.00 亿美元 |
+
+两项发行合起来，公告报了约 1195 亿美元。先划掉归老股东的那一行，才是公司可得的约 1176 亿美元。承销折扣、佣金等费用还没扣。这里的总数按原始股数计算，不能把已经四舍五入的各行再相加。[^17][^18]
+
+第三行的买家值得另记。AMD、博通、Google、美光、微软、NVIDIA 和 TSMC Partners 出现在同一张名单上。读者在算力采购和云服务合同里见过其中好几家公司。到这次交割，它们又以购买股份的身份同日入账。若要算 Anthropic 一年买了多少钱的算力，这 260 亿美元不能算进去。[^17]
+
+> 📖 对读[主要融资与估值表](../../表/主要融资与估值表.md)与[十一月交割记录](../../编年/2026/11.md#audit-2026-11-20-a17)。
+
 ## 评曰
 
 Anthropic 最初的问题是：
@@ -210,3 +228,8 @@ Fable / Mythos 给出的答案则更激进：
 [^11]: Anthropic, “Improving Fable 5's biology safeguards”, 2026-08. https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards
 [^12]: Anthropic, “How Claude’s text watermark works”, 2026-08-14. https://www.anthropic.com/news/claude-text-watermark
 [^13]: Reuters, “Anthropic launches Model Hardware Standard research preview”, 2026-08-27. 单源节点；官方一手链接待 sources/ 补档。
+[^14]: Anthropic，2026-10-26，递交登记表。https://www.anthropic.com/news/s1-sec
+[^15]: Anthropic，2026-11-10，启动路演。https://www.anthropic.com/news/roadshow-launch
+[^16]: Anthropic，2026-11-18，发行定价。https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+[^17]: Anthropic，2026-11-20，交割公告。https://www.anthropic.com/news/ipo-close
+[^18]: Anthropic，2026-11-25 递交 Form 8-K，第 3.02、8.01 项。https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm

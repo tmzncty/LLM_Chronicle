@@ -75,6 +75,26 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://www.anthropic.com/news/anthropic-education-report-how-university-students-use-claude",
+      "title": "Anthropic Education Report: How University Students Use Claude \\ Anthropic",
+      "snapshot": "audit-fire.html",
+      "archived_at": "2026-12-31",
+      "file_size": 20800,
+      "sha256": "d73524d8f1c7415f4d0e0e152d12d2cf9671d19ea17648243ea1d639e6aa544e",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://openai.com/index/gpt-4-1/",
+      "title": "Introducing GPT-4.1 in the API",
+      "snapshot": "audit-g41.html",
+      "archived_at": "2026-12-31",
+      "file_size": 32202,
+      "sha256": "f738da46ceaa630c202ed5db23f4a4bc6e64ea135bd30f31032d122263965bfe",
+      "snapshot_type": "visible_text_html"
     }
   ]
 }

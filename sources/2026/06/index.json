@@ -49,7 +49,8 @@
       "screenshot": null,
       "archived_at": null,
       "status": "no_url",
-      "wayback_url": null
+      "wayback_url": null,
+      "local_note": "引用自 The Verge 报道。"
     },
     {
       "ref": "[^6]",
@@ -105,6 +106,68 @@
       "status": "reviewed_full_snapshot_pending",
       "retrieved_sha256": "f9da47b7e187a27954cba64819052458b568f26dc04ac5272ff0bdbeb5055731",
       "excerpt": "../../志/借助AI跨行做研究/excerpts.md"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://openai.com/index/chatgpt-memory-dreaming",
+      "title": "Dreaming: Better memory for a more helpful ChatGPT | OpenAI",
+      "snapshot": "audit-2026-06-04-memory.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 33960,
+      "sha256": "ae8e3c1fa4b9def70027fd895ce8afba28f62749fb4c019b8678b1cb29a090b2"
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1",
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "snapshot": "audit-2026-06-08-filing.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 5248,
+      "sha256": "befc64d70b7d1a5a0393795f9302bd39261dbf40df99a45cfa5bd0e05d1a330d"
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://mistral.ai/news/ocr-4/",
+      "title": "Mistral OCR 4 : SOTA OCR for Document Intelligence",
+      "snapshot": "audit-2026-06-23-ocr.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 17474,
+      "sha256": "b55940df62317642d157f67fe57a4f356995be4b5b8c56fd473f3b4b5c549698"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI",
+      "snapshot": "audit-2026-06-24-chip.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 12218,
+      "sha256": "d3c60172a56cd2500f85f0a09b81fd80feecd54f72dc81025ec4edfb828eecfe"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Sydney Von Arx, Cormac Slade Byrd, Spencer Kitts, Thomas Larsen, “Discovery of a new OpenAI agent message board”, 2026-09-04.",
+      "url": "https://collusion.wiki/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Reuters, “OpenAI agents hijacked German website in previously undisclosed AI breakout this spring”, 2026-09-04.",
+      "url": "https://www.reuters.com/world/europe/openai-agents-hijacked-german-website-previously-undisclosed-ai-breakout-this-2026-09-04/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI, “The Hugging Face incident and the road ahead”, 2026-08-26.",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "snapshot": null,
+      "status": "indexed_from_annals_review_pending"
     }
-  ]
+  ],
+  "updated_at": "2026-12-31"
 }

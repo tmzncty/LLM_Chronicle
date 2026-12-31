@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Leanstral: Open-Source foundation for trustworthy vibe-coding | Mistral AI</title></head><body>
+<p>Leanstral: Open-Source foundation for trustworthy vibe-coding | Mistral AI</p>
+<p>Skip to content</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Cloud</p>
+<p>Customers</p>
+<p>Company</p>
+<p>Get in touch</p>
+<p>Try Vibe</p>
+<p>Sovereign AI</p>
+<p>Why Sovereign AI</p>
+<p>Products</p>
+<p>Method</p>
+<p>Sovereign AI in practice</p>
+<p>Products</p>
+<p>Vibe</p>
+<p>Studio</p>
+<p>Forge</p>
+<p>Cloud</p>
+<p>Inference</p>
+<p>Compute</p>
+<p>Customers</p>
+<p>Energy &amp; utilities</p>
+<p>Manufacturing</p>
+<p>Financial services</p>
+<p>Public sector</p>
+<p>Cybersecurity</p>
+<p>All customers</p>
+<p>Company</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>About us</p>
+<p>Careers</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Cloud</p>
+<p>Customers</p>
+<p>Company</p>
+<p>Why Sovereign AI</p>
+<p>Products</p>
+<p>Method</p>
+<p>Sovereign AI in practice</p>
+<p>Vibe</p>
+<p>Studio</p>
+<p>Forge</p>
+<p>Inference</p>
+<p>Compute</p>
+<p>Energy &amp; utilities</p>
+<p>Manufacturing</p>
+<p>Financial services</p>
+<p>Public sector</p>
+<p>Cybersecurity</p>
+<p>All customers</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>About us</p>
+<p>Careers</p>
+<p>Get in touch</p>
+<p>Start building</p>
+<p>Vibe</p>
+<p>Work</p>
+<p>Code</p>
+<p>Studio</p>
+<p>API</p>
+<p>Agents</p>
+<p>Audio</p>
+<p>Document AI</p>
+<p>Workflows</p>
+<p>Apps</p>
+<p>Pricing</p>
+<p>Search Mistral website</p>
+<p>Vibe</p>
+<p>Mistral Cloud</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Mistral Discovery: Frontier AI in the hands of scientists</p>
+<p>All</p>
+<p>0</p>
+<p>Pages</p>
+<p>0</p>
+<p>Models</p>
+<p>0</p>
+<p>Customers</p>
+<p>0</p>
+<p>News</p>
+<p>0</p>
+<p>Loading...</p>
+<p>Unable to load search results.</p>
+<p>Try again</p>
+<p>No results</p>
+<p>Try adjusting your search or filters to find what you are looking for.</p>
+<p>Research</p>
+<p>Leanstral: Open-Source foundation for trustworthy vibe-coding</p>
+<p>March 16, 2026</p>
+<p>By Mistral</p>
+<p>Back to Blog</p>
+<p>5 min read</p>
+<p>Share this post</p>
+<p>Copy url to clipboard</p>
+<p>Copied</p>
+<p>AI agents have proven to be highly capable tools at code generation. Yet, as we push these models to high-stakes domains, ranging from frontier research mathematics to mission-critical software, we encounter a scaling bottleneck: the human review. The time and specialized expertise required to manually verify become the primary impedance of engineering velocity.</p>
+<p>We envision a more helpful generation of coding agents to both carry out their tasks and formally prove their implementations against strict specifications. Instead of debugging machine-generated logic, humans dictate what they want. Today, we are taking the first major step toward that vision.</p>
+<p>Introducing Leanstral</p>
+<p>We release Leanstral, the first open-source code agent designed for Lean 4. Lean4 is a proof assistant capable of expressing complex mathematical objects such as</p>
+<p>perfectoid spaces</p>
+<p>and software specifications like</p>
+<p>properties of Rust fragments</p>
+<p>. Unlike existing proving systems that act as wrappers around large generalist models or focus on single math problems, Leanstral is designed to be highly efficient (with 6B active parameters) and trained for operating in realistic formal repositories.</p>
+<p>Open and accessible: We release Leanstral weights under an Apache 2.0 license, in an agent mode within Mistral vibe, and through a free API endpoint. We will also release a tech report detailing our training approach, and a new evaluation suite FLTEval, to move evaluations beyond their focus on competition math.</p>
+<p>Efficient and mighty: We use a highly sparse architecture for Leanstral, and optimise it for proof engineering tasks. Leveraging parallel inference with Lean as a perfect verifier, Leanstral is both performant and cost-efficient against existing closed-source competitors.</p>
+<p>Upgradable via MCP: Leanstral supports arbitrary MCPs through vibe, and was specifically trained to achieve maximal performance with the frequently used lean-lsp-mcp.</p>
+<p>Evaluation</p>
+<p>To reflect usefulness in realistic proof engineering scenarios, we benchmark Leanstral for completing all formal proofs and correctly defining new mathematical concepts in each PR to the FLT project, instead of isolated mathematical problems. We compare Leanstral against leading coding agents (Claude Opus 4.6, Sonnet 4.6, Haiku 4.5) and open-source models (Qwen3.5 397B-A17B, Kimi-K2.5 1T-A32B, GLM5 744B-A40B).</p>
+<p>Leanstral vs. OSS Models</p>
+<p>Leanstral-120B-A6B demonstrates a significant efficiency advantage over its much larger open-source peers. While models like GLM5-744B-A40B and Kimi-K2.5-1T-32B struggle to scale, capping their FLTEval scores at approximately 16.6 and 20.1 respectively, Leanstral outperforms them both with just a single pass.</p>
+<p>Even Qwen3.5-397B-A17B, the strongest OSS competitor shown, requires 4 passes to reach a score of 25.4. In contrast, Leanstral achieves a superior score of 26.3 with half that investment (pass@2) and continues to scale linearly, reaching 29.3 at the same cost level.</p>
+<p>Leanstral vs. Claude Family</p>
+<p>Leanstral serves as a high-value alternative to the Claude suite, offering competitive performance at a fraction of the price: Leanstral pass@2 reaches a score of 26.3, beating Sonnet by 2.6 points, while costing only $36 to run, compared to Sonnet’s $549. At pass@16, Leanstral reaches a score of 31.9, comfortably beating Sonnet by 8 points. While Claude Opus 4.6 remains the leader in quality, it carries a staggering cost of $1,650, 92 times higher than running Leanstral.</p>
+<p>In our benchmarking, we used Mistral Vibe as the scaffold with no modifications specifically for the evaluation.</p>
+<p>Model</p>
+<p>Cost ($)</p>
+<p>Score</p>
+<p>Haiku</p>
+<p>184</p>
+<p>23.0</p>
+<p>Sonnet</p>
+<p>549</p>
+<p>23.7</p>
+<p>Opus</p>
+<p>1,650</p>
+<p>39.6</p>
+<p>Leanstral</p>
+<p>18</p>
+<p>21.9</p>
+<p>Leanstral pass@2</p>
+<p>36</p>
+<p>26.3</p>
+<p>Leanstral pass@4</p>
+<p>72</p>
+<p>29.3</p>
+<p>Leanstral pass@8</p>
+<p>145</p>
+<p>31.0</p>
+<p>Leanstral pass@16</p>
+<p>290</p>
+<p>31.9</p>
+<p>Case studies</p>
+<p>Answering stackexchange posts about changes in newest Lean version</p>
+<p>When breaking changes hit a new Lean release, migrating code can be a massive headache. We fed Leanstral</p>
+<p>a real-world question from the Proof Assistants Stack Exchange</p>
+<p>about a script that mysteriously stopped compiling in Lean 4.29.0-rc6 (which we did not train with due to its recency). The culprit was a rewrite (</p>
+<p>rw</p>
+<p>) tactic that suddenly failed to match patterns involving a simple type alias, initially written as</p>
+<p>def T2 := List Bool</p>
+<p>.</p>
+<p>Instead of taking a stab in the dark, Leanstral rolled up its sleeves. It successfully built test code to recreate the failing environment and diagnosed the underlying issue with definitional equality. The model correctly identified that because def creates a rigid definition requiring explicit unfolding, it was actively blocking the rw tactic from seeing the underlying structure it needed to match.</p>
+<p>The fix it proposed was simple: just swap</p>
+<p>def</p>
+<p>for</p>
+<p>abbrev</p>
+<p>. Because</p>
+<p>abbrev</p>
+<p>creates a transparent alias that is immediately definitionally equal to the original type, the</p>
+<p>rw</p>
+<p>tactic could once again perfectly match the pattern</p>
+<p>(L2 n).length</p>
+<p>in the proof. Leanstral completes the job and explains the rationale to the user perfectly.</p>
+<p>Reasoning about programs</p>
+<p>We copied over definitions in Rocq from</p>
+<p>https://www.cs.princeton.edu/courses/archive/fall10/cos441/sf/Imp.html</p>
+<p>and asked Leanstral to convert to Lean. It did so successfully, even implementing custom notation. Example snippet:</p>
+<p>Text</p>
+<p>inductive ceval : com → state → state → Prop where</p>
+<p>| E_Skip (st : state) : ceval .CSkip st st</p>
+<p>| E_Ass (st : state) (a1 : aexp) (n : Nat) (l : ident) (h : aeval a1 st = n) :</p>
+<p>ceval (.CAss l a1) st (update st l n)</p>
+<p>| E_Seq (c1 c2 : com) (st st&#x27; st&#x27;&#x27; : state) (h1 : ceval c1 st st&#x27;) (h2 : ceval c2 st&#x27; st&#x27;&#x27;) :</p>
+<p>ceval (.CSeq c1 c2) st st&#x27;&#x27;</p>
+<p>| E_IfTrue (st st&#x27; : state) (b1 : bexp) (c1 c2 : com) (h : beval b1 st = true) (h1 : ceval c1 st st&#x27;) :</p>
+<p>ceval (.CIf b1 c1 c2) st st&#x27;</p>
+<p>| E_IfFalse (st st&#x27; : state) (b1 : bexp) (c1 c2 : com) (h : beval b1 st = false) (h1 : ceval c2 st st&#x27;) :</p>
+<p>ceval (.CIf b1 c1 c2) st st&#x27;</p>
+<p>| E_WhileEnd (b1 : bexp) (st : state) (c1 : com) (h : beval b1 st = false) :</p>
+<p>ceval (.CWhile b1 c1) st st</p>
+<p>| E_WhileLoop (st st&#x27; st&#x27;&#x27; : state) (b1 : bexp) (c1 : com) (h1 : beval b1 st = true) (h2 : ceval c1 st st&#x27;) (h3 : ceval (.CWhile b1 c1) st&#x27; st&#x27;&#x27;) :</p>
+<p>ceval (.CWhile b1 c1) st st&#x27;&#x27;</p>
+<p>-- Notation for command evaluation</p>
+<p>notation:50 c &quot; / &quot; st &quot; ⇒ &quot; st&#x27; =&gt; ceval c st st&#x27;</p>
+<p>It could also translate to Lean and then prove some properties about programs in this language when just given the Rocq statement (without proof):</p>
+<p>Text</p>
+<p>-- Example command: adds 2 to variable X</p>
+<p>def plus2 : com := .CAss &quot;X&quot; (.APlus (.AId &quot;X&quot;) (.ANum 2))</p>
+<p>-- Theorem: The plus2 command correctly adds 2 to variable X</p>
+<p>-- Intuition: If X has value n in the initial state, after executing plus2,</p>
+<p>-- X will have value n+2 in the final state</p>
+<p>-- This specifies the behavior of the plus2 command</p>
+<p>theorem plus2_spec (st : state) (n : Nat) (st&#x27; : state) (h1 : st &quot;X&quot; = n) (h2 : plus2 / st ⇒ st&#x27;) :</p>
+<p>st&#x27; &quot;X&quot; = n + 2 := by</p>
+<p>-- plus2 is defined as .CAss &quot;X&quot; (.APlus (.AId &quot;X&quot;) (.ANum 2))</p>
+<p>-- Use equation compiler to unfold it</p>
+<p>change ceval (.CAss &quot;X&quot; (.APlus (.AId &quot;X&quot;) (.ANum 2))) st st&#x27; at h2</p>
+<p>cases h2 with</p>
+<p>| E_Ass _ _ n l h =&gt;</p>
+<p>have : aeval (.APlus (.AId &quot;X&quot;) (.ANum 2)) st = n := h</p>
+<p>simp only [aeval] at this</p>
+<p>rw [update]</p>
+<p>simp [← this, h1]</p>
+<p>Demand Proof. Try Leanstral Today.</p>
+<p>Leanstral is available today for everyone to use.</p>
+<p>Zero-Setup in Mistral Vibe: We’ve integrated Leanstral directly into Mistral Vibe for immediate, zero-setup vibe coding and proving. Use</p>
+<p>/leanstall</p>
+<p>to active. Then to use Leanstral press</p>
+<p>Shift+Tab</p>
+<p>until the model displays as Leanstral, Alternately, use</p>
+<p>vibe --agent lean</p>
+<p>.</p>
+<p>Labs API: Access the model via our free/near-free API endpoint</p>
+<p>labs-leanstral-2603</p>
+<p>. We are keeping this endpoint highly accessible for a limited period to gather realistic feedback and observability data to fuel the next generation of verified code models.</p>
+<p>Own the Weights: Download the Apache 2.0 licensed model and run it on your own metal.</p>
+<p>Documentation</p>
+<p>-</p>
+<p>Sign Up for Mistral Vibe</p>
+<p>0%</p>
+<p>Build with us</p>
+<p>Customers</p>
+<p>Partners</p>
+<p>Brand</p>
+<p>Pricing</p>
+<p>Dive deeper</p>
+<p>Coding</p>
+<p>Document intelligence</p>
+<p>Speech</p>
+<p>Applied AI services</p>
+<p>All use cases</p>
+<p>Company</p>
+<p>Terms of Service</p>
+<p>Privacy Policy</p>
+<p>Privacy choices</p>
+<p>Data processing agreement</p>
+<p>Trust Center</p>
+<p>Legal notice</p>
+<p>Get Mistral Vibe</p>
+<p>Download for macOS</p>
+<p>Download for Windows</p>
+<p>Download for Linux</p>
+<p>Download for iOS</p>
+<p>Download for Android</p>
+<p>macOS</p>
+<p>Windows</p>
+<p>Linux (AppImage)</p>
+<p>Linux (Debian, Ubuntu)</p>
+<p>iOS</p>
+<p>Android</p>
+<p>All platforms</p>
+<p>Mistral AI © 2026</p>
+<p>English</p>
+<p>English</p>
+<p>Français</p>
+<p>Italiano</p>
+</body></html>

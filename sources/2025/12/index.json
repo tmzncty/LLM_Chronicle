@@ -60,6 +60,26 @@
       "snapshot": "arxiv-2512-24880.html",
       "archived_at": "2026-12-31",
       "file_size": 44345
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://api-docs.deepseek.com/news/news251201",
+      "title": "DeepSeek-V3.2 Release | DeepSeek API Docs",
+      "snapshot": "audit-deep12.html",
+      "archived_at": "2026-12-31",
+      "file_size": 3335,
+      "sha256": "c1cf800845f28cf05191b70bd166270f984ec7d12601d0866f12e03141eddda0",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://mistral.ai/news/mistral-3",
+      "title": "Introducing Mistral 3 | Mistral AI",
+      "snapshot": "audit-m.html",
+      "archived_at": "2026-12-31",
+      "file_size": 9367,
+      "sha256": "c7fec833497ade76fb9473b8ac93b645f3ccfe206fc2b828d81ca8fcdaf227e3",
+      "snapshot_type": "visible_text_html"
     }
   ]
 }

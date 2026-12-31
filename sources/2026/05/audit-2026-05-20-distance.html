@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>An OpenAI model has disproved a central conjecture in discrete geometry | OpenAI</title></head><body>
+<p>An OpenAI model has disproved a central conjecture in discrete geometry | OpenAI</p>
+<p>Skip to main content</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Log in</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Login</p>
+<p>OpenAI</p>
+<p>May 20, 2026</p>
+<p>Research</p>
+<p>Milestone</p>
+<p>An OpenAI model has disproved a central conjecture in discrete geometry</p>
+<p>Read the proof</p>
+<p>(opens in a new window)</p>
+<p>Read the companion remarks</p>
+<p>(opens in a new window)</p>
+<p>Share</p>
+<p>The unit distance problem</p>
+<p>The unit distance problem</p>
+<p>New techniques from algebraic number theory</p>
+<p>What this means for mathematics</p>
+<p>Why this matters</p>
+<p>For nearly 80 years, mathematicians have studied a deceptively simple question: if you place</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>points in the plane, how many pairs of points can be exactly distance</p>
+<p>1</p>
+<p>1</p>
+<p>1</p>
+<p>apart?</p>
+<p>This is the planar unit distance problem, first posed by Paul Erdős in 1946. It is one of the best-known questions in combinatorial geometry, easy to state and remarkably difficult to resolve. The 2005 book</p>
+<p>Research Problems in Discrete Geometry</p>
+<p>, by Brass, Moser, and Pach, calls it “possibly the best known (and simplest to explain) problem in combinatorial geometry.” Noga Alon, a leading combinatorialist at Princeton, describes it as “one of Erdős’ favorite problems.” Erdős even offered a monetary prize for resolving this problem.</p>
+<p>Today, we share a breakthrough on the unit distance problem. Since Erdős’s original work, the prevailing belief has been that the “square grid” constructions depicted further below were essentially optimal for maximizing the number of unit-distance pairs. An internal OpenAI model has disproved this longstanding conjecture, providing an infinite family of examples that yield a polynomial improvement. The proof has been checked by a group of external mathematicians. They have also written a companion paper explaining the argument and providing further background and context for the significance of the result.</p>
+<p>The result is also notable for how it was found. The proof came from a new general-purpose reasoning model, rather than from a system trained specifically for mathematics, scaffolded to search through proof strategies, or targeted at the unit distance problem in particular. As part of a broader effort to test whether advanced models can contribute to frontier research, we evaluated it on a collection of Erdős problems. In this case, it produced a proof resolving the open problem.</p>
+<p>This proof is an important milestone for the math and AI communities. It marks the first time that a prominent open problem, central to a subfield of mathematics, has been solved autonomously by AI. It also demonstrates the depth of reasoning these systems now support. Mathematics provides a particularly clear testbed for reasoning: the problems are precise, potential proofs can be checked, and a long argument only works if the reasoning holds together from beginning to end. The method by which the problem was solved is also notable. The proof brings unexpected, sophisticated ideas from algebraic number theory to bear on an elementary geometric question.</p>
+<p>Fields medalist Tim Gowers, writing in the companion paper, calls the result “a milestone in AI mathematics.” According to leading number theorist Arul Shankar, “In my opinion this paper demonstrates that current AI models go beyond just helpers to human mathematicians – they are capable of having original ingenious ideas, and then carrying them out to fruition”.</p>
+<p>Mathematicians on the result</p>
+<p>1 of 4</p>
+<p>“</p>
+<p>This has been one of Erdős&#x27; favorite problems, I have heard him myself mentioning the problem multiple times in his lectures. I believe it would be fair to say that every mathematician working in Combinatorial Geometry thought about this problem, and lots of mathematicians working in other areas spent at least some time thinking about it… The solution of the problem by the internal model of Open AI is, in my opinion, an outstanding achievement, settling a long-standing open problem. The fact that the correct answer is not</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>o</p>
+<p>(</p>
+<p>1</p>
+<p>)</p>
+<p>n^{1+o(1)}</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>o</p>
+<p>(</p>
+<p>1</p>
+<p>)</p>
+<p>is surprising, and the construction and its analysis apply fairly sophisticated tools from algebraic number theory in an elegant and clever way.</p>
+<p>”</p>
+<p>Noga Alon</p>
+<p>“</p>
+<p>There is no doubt that the solution to the unit-distance problem is a milestone in AI mathematics: if a human had written the paper and submitted it to the Annals of Mathematics and I had been asked for a quick opinion, I would have recommended acceptance without any hesitation. No previous AI-generated proof has come close to that.</p>
+<p>”</p>
+<p>Tim Gowers</p>
+<p>“</p>
+<p>The model’s CoT is deeply interesting. It is noteworthy that a significant majority of the thoughts are trying to construct a counterexample to the widely believed upper bound, rather than trying to prove it. This argues that the model has some combination of good intuition, willingness to try approaches considered long-shot by the community, and a predisposition to attempt constructions.… In my opinion this paper demonstrates that current AI models go beyond just helpers to human mathematicians – they are capable of having original ingenious ideas, and then carrying them out to fruition.</p>
+<p>”</p>
+<p>Arul Shankar</p>
+<p>“</p>
+<p>This is a really impressive piece of work, and I would accept it for any journal without hesitation. I actually briefly worked on this problem and tried to make a counterexample, but failed to make progress… It is definitely an intimidating construction to see through even if you know what is going on, and even harder to go play for yourself.</p>
+<p>”</p>
+<p>Jacob Tsimerman</p>
+<p>Noga Alon</p>
+<p>Tim Gowers</p>
+<p>Arul Shankar</p>
+<p>Jacob Tsimerman</p>
+<p>Noga Alon</p>
+<p>Tim Gowers</p>
+<p>Arul Shankar</p>
+<p>Jacob Tsimerman</p>
+<p>The proof is available</p>
+<p>here</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. The companion paper by leading external mathematicians is available</p>
+<p>here</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. You can find an abridged version of the model’s chain of thought</p>
+<p>here</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>.</p>
+<p>Previously known construction of many unit distances from a rescaled square grid.</p>
+<p>The unit distance problem</p>
+<p>Let</p>
+<p>u</p>
+<p>(</p>
+<p>n</p>
+<p>)</p>
+<p>u(n)</p>
+<p>u</p>
+<p>(</p>
+<p>n</p>
+<p>)</p>
+<p>be the largest possible number of unit-distance pairs among</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>points in the plane. Examples attaining linear growth rate are easy to construct: placing</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>points in a line gives</p>
+<p>n</p>
+<p>−</p>
+<p>1</p>
+<p>n-1</p>
+<p>n</p>
+<p>−</p>
+<p>1</p>
+<p>pairs, while a square grid gives about</p>
+<p>2</p>
+<p>n</p>
+<p>2n</p>
+<p>2</p>
+<p>n</p>
+<p>pairs. The previously best known construction, coming from a rescaled square grid, turns out to give even more:</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>C</p>
+<p>/</p>
+<p>log</p>
+<p>⁡</p>
+<p>log</p>
+<p>⁡</p>
+<p>(</p>
+<p>n</p>
+<p>)</p>
+<p>n^{1 + C / \log \log(n)}</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>C</p>
+<p>/</p>
+<p>l</p>
+<p>o</p>
+<p>g</p>
+<p>l</p>
+<p>o</p>
+<p>g</p>
+<p>(</p>
+<p>n</p>
+<p>)</p>
+<p>for a constant</p>
+<p>C</p>
+<p>C</p>
+<p>C</p>
+<p>. Since</p>
+<p>log</p>
+<p>⁡</p>
+<p>log</p>
+<p>⁡</p>
+<p>(</p>
+<p>n</p>
+<p>)</p>
+<p>\log \log(n)</p>
+<p>lo</p>
+<p>g</p>
+<p>lo</p>
+<p>g</p>
+<p>(</p>
+<p>n</p>
+<p>)</p>
+<p>tends to infinity with</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>, the additional term in the exponent tends to</p>
+<p>0</p>
+<p>0</p>
+<p>0</p>
+<p>, meaning these constructions achieve growth only slightly faster than linear. For decades, it was widely believed that this rate was essentially the best possible, and no construction could improve significantly over the square grid. In technical terms, Erdős conjectured an upper bound of</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>o</p>
+<p>(</p>
+<p>1</p>
+<p>)</p>
+<p>n^{1+o(1)}</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>o</p>
+<p>(</p>
+<p>1</p>
+<p>)</p>
+<p>in which the additional</p>
+<p>o</p>
+<p>(</p>
+<p>1</p>
+<p>)</p>
+<p>o(1)</p>
+<p>o</p>
+<p>(</p>
+<p>1</p>
+<p>)</p>
+<p>indicates a term tending to</p>
+<p>0</p>
+<p>0</p>
+<p>0</p>
+<p>with</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>.</p>
+<p>Our new result disproves this conjecture. More precisely, for infinitely many values of</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>, the proof constructs configurations of</p>
+<p>n</p>
+<p>n</p>
+<p>n</p>
+<p>points with at least</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>δ</p>
+<p>n^{1+\delta}</p>
+<p>n</p>
+<p>1</p>
+<p>+</p>
+<p>δ</p>
+<p>unit-distance pairs, for some fixed exponent</p>
+<p>δ</p>
+<p>&gt;</p>
+<p>0</p>
+<p>\delta &gt; 0</p>
+<p>δ</p>
+<p>&gt;</p>
+<p>0</p>
+<p>. (The original AI proof does not give an explicit</p>
+<p>δ</p>
+<p>\delta</p>
+<p>δ</p>
+<p>, but a forthcoming refinement due to Princeton mathematics professor Will Sawin has shown one can take</p>
+<p>δ</p>
+<p>=</p>
+<p>0.014</p>
+<p>\delta=0.014</p>
+<p>δ</p>
+<p>=</p>
+<p>0.014</p>
+<p>.)</p>
+<p>The history of the problem helps to see why the result is surprising. The best known lower bound had been essentially unchanged since Erdős’s original 1946 construction. The best upper bound,</p>
+<p>O</p>
+<p>(</p>
+<p>n</p>
+<p>4</p>
+<p>/</p>
+<p>3</p>
+<p>)</p>
+<p>O(n^{4/3})</p>
+<p>O</p>
+<p>(</p>
+<p>n</p>
+<p>4/3</p>
+<p>)</p>
+<p>, dates to work by Spencer, Szemerédi, and Trotter in 1984, and despite later refinements and related structural work by Székely, Katz and Silier, Pach, Raz, and Solymosi and by others, the upper bound has remained essentially unchanged. As evidence in favor of the conjecture, Matoušek and Alon-Bucić-Sauermann studied the problem with non-Euclidean distances in the plane, and proved that &quot;most&quot; of these non-Euclidean distances obey the conjecture in some sense.</p>
+<p>Surprisingly, the key ingredients of the construction come from a very different part of mathematics known as algebraic number theory, which studies concepts like factorization in extensions of the integers known as algebraic number fields.</p>
+<p>After verifying the initial proof, we investigated the success rate of our models on this problem with varying amounts of test-time compute. The results are shown here.</p>
+<p>New techniques from algebraic number theory</p>
+<p>At a high level, the proof begins with a familiar geometric idea and pushes it in an unexpected direction.</p>
+<p>Erdős’s original lower bound can be understood through the Gaussian integers: numbers of the form</p>
+<p>a</p>
+<p>+</p>
+<p>b</p>
+<p>i</p>
+<p>a+bi</p>
+<p>a</p>
+<p>+</p>
+<p>bi</p>
+<p>, where</p>
+<p>a</p>
+<p>a</p>
+<p>a</p>
+<p>and</p>
+<p>b</p>
+<p>b</p>
+<p>b</p>
+<p>are integers and</p>
+<p>i</p>
+<p>i</p>
+<p>i</p>
+<p>is the square root of</p>
+<p>−</p>
+<p>1</p>
+<p>-1</p>
+<p>−</p>
+<p>1</p>
+<p>. The Gaussian integers extend the ordinary integers and, like them, enjoy properties such a unique factorization into primes. Such extensions of the ordinary integers or rationals are known as algebraic number fields. The new argument replaces the Gaussian integers by more complicated generalizations from algebraic number theory with richer symmetries that can create many more unit-length differences.</p>
+<p>The precise argument uses tools such as infinite class field towers and Golod–Shafarevich theory to show the number fields required for the argument actually exist. These ideas were well-known to algebraic number theorists, but it came as a great surprise that these concepts have implications for geometric questions in the Euclidean plane.</p>
+<p>What this means for mathematics</p>
+<p>This result marks an important moment in the interaction between AI and mathematics: an AI system has autonomously resolved a longstanding open problem at the center of an active field. It also offers an early glimpse of a new kind of collaboration between AI and human mathematicians. In this case, the companion work by external mathematicians paints a substantially richer picture than the original solution alone.</p>
+<p>As Thomas Bloom writes in the companion note:</p>
+<p>“</p>
+<p>When assessing the importance and influence of an AI-generated proof, a question I ask myself is: has this taught us something new about the problem? Do we understand discrete geometry better now? I think the answer is a moderated yes: this shows that there is a lot more that number theoretic constructions have to say about these sorts of questions than we suspected; moreover, that the number theory required can be very deep. No doubt many algebraic number theorists will be taking a close look at other open problems in discrete geometry in the coming months.</p>
+<p>”</p>
+<p>The unexpected connection between algebraic number theory and discrete geometry revealed by the solution is part of what makes the result notable. It does not simply settle a specific conjecture, but may provide mathematicians with a bridge to begin exploring further related problems.</p>
+<p>Bloom also points toward a broader possibility:</p>
+<p>“</p>
+<p>The frontiers of knowledge are very spiky, and no doubt the coming months and years will see similar successes in many other areas of mathematics, where long-standing open problems are resolved by an AI revealing unexpected connections and pushing the existing technical machinery to its limit. AI is helping us to more fully explore the cathedral of mathematics we have build over the centuries; what other unseen wonders are waiting in the wings?</p>
+<p>”</p>
+<p>This result provides a promising example: AI contributing not only a solution, but a mathematical discovery whose significance becomes clearer and richer through subsequent human understanding.</p>
+<p>Why this matters</p>
+<p>The takeaway is bigger than this particular result. Better mathematical reasoning can make AI a stronger research partner: something that can hold together difficult lines of thought, connect ideas across distant areas of knowledge, surface promising paths experts may not have prioritized, and help researchers make progress on problems that would otherwise be too complex or time-intensive to tackle.</p>
+<p>Those capabilities matter beyond mathematics. If a model can keep a complicated argument coherent, connect ideas across distant areas of knowledge, and produce work that survives expert scrutiny, those are also useful abilities in biology, physics, materials science, engineering, and medicine, and they are part of our longer-term path toward more automated research: systems that can help scientists and engineers explore more ideas and pursue harder technical questions.</p>
+<p>AI is about to start taking a very serious role in the creative parts of research, and most importantly AI research itself. While this progress is not unexpected, it reinforces the urgency we feel about understanding this next phase of AI development, the challenges of aligning very intelligent systems, and the future of human-AI collaboration.</p>
+<p>That future still depends on human judgment. Expertise becomes more valuable, not less. AI can help search, suggest, and verify. People choose the problems that matter, interpret the results, and decide what questions to pursue next.</p>
+<p>2026</p>
+<p>Author</p>
+<p>OpenAI</p>
+<p>Keep reading</p>
+<p>View all</p>
+<p>Animating worlds</p>
+<p>Dec 23, 2026</p>
+<p>Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+<p>Dec 18, 2026</p>
+<p>Dynamic Weird Machine Programming</p>
+<p>Dec 15, 2026</p>
+<p>Research</p>
+<p>Research</p>
+<p>Research Index</p>
+<p>Research Overview</p>
+<p>Economic Research</p>
+<p>Latest Advancements</p>
+<p>Latest Advancements</p>
+<p>GPT-6.3 Astra</p>
+<p>GPT-6.2</p>
+<p>GPT-6.1 Sol</p>
+<p>GPT-6 Astra</p>
+<p>Safety</p>
+<p>Safety</p>
+<p>Deployment Safety</p>
+<p>(opens in a new window)</p>
+<p>Security &amp; Privacy</p>
+<p>Trust &amp; Transparency</p>
+<p>Products</p>
+<p>Products</p>
+<p>ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Business</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Enterprise</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT for Education</p>
+<p>(opens in a new window)</p>
+<p>Codex</p>
+<p>Dots</p>
+<p>(opens in a new window)</p>
+<p>Release Notes</p>
+<p>API Platform</p>
+<p>API Platform</p>
+<p>Overview</p>
+<p>API Log In</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Business</p>
+<p>Business</p>
+<p>Overview</p>
+<p>Solutions</p>
+<p>Resources</p>
+<p>Plugins</p>
+<p>Customer Stories</p>
+<p>Partner Network</p>
+<p>Contact Sales</p>
+<p>Developers</p>
+<p>Developers</p>
+<p>Plugins</p>
+<p>(opens in a new window)</p>
+<p>Models</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Resources</p>
+<p>(opens in a new window)</p>
+<p>Developer Forum</p>
+<p>(opens in a new window)</p>
+<p>Company</p>
+<p>Company</p>
+<p>About Us</p>
+<p>Our Charter</p>
+<p>Careers</p>
+<p>News</p>
+<p>Support</p>
+<p>Support</p>
+<p>Help Center</p>
+<p>(opens in a new window)</p>
+<p>OpenAI Status</p>
+<p>(opens in a new window)</p>
+<p>More</p>
+<p>More</p>
+<p>Stories</p>
+<p>Academy</p>
+<p>Supply Co.</p>
+<p>Livestreams</p>
+<p>Podcast</p>
+<p>RSS</p>
+<p>Terms &amp; Policies</p>
+<p>Terms &amp; Policies</p>
+<p>Terms of Use</p>
+<p>Privacy Policy</p>
+<p>Other Policies</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>OpenAI © 2015–2026</p>
+<p>Your privacy choices</p>
+<p>shqip</p>
+<p>አማርኛ</p>
+<p>العربية</p>
+<p>հայերեն</p>
+<p>বাংলা</p>
+<p>bosanski</p>
+<p>български</p>
+<p>မြန်မာ</p>
+<p>català</p>
+<p>中文 中国</p>
+<p>中文 中國香港特別行政區</p>
+<p>中文 台灣</p>
+<p>hrvatski</p>
+<p>čeština</p>
+<p>dansk</p>
+<p>Nederlands</p>
+<p>English United States</p>
+<p>eesti</p>
+<p>Filipino</p>
+<p>suomi</p>
+<p>français Canada</p>
+<p>français France</p>
+<p>ქართული</p>
+<p>Deutsch</p>
+<p>Ελληνικά</p>
+<p>ગુજરાતી</p>
+<p>עברית</p>
+<p>हिन्दी</p>
+<p>magyar</p>
+<p>íslenska</p>
+<p>Indonesia</p>
+<p>Gaeilge</p>
+<p>italiano</p>
+<p>日本語</p>
+<p>Jawa</p>
+<p>ಕನ್ನಡ</p>
+<p>қазақ тілі</p>
+<p>한국어</p>
+<p>latviešu</p>
+<p>lietuvių</p>
+<p>македонски</p>
+<p>Melayu</p>
+<p>മലയാളം</p>
+<p>Malti</p>
+<p>मराठी</p>
+<p>монгол</p>
+<p>norsk bokmål</p>
+<p>فارسی</p>
+<p>polski</p>
+<p>português Brasil</p>
+<p>português Portugal</p>
+<p>ਪੰਜਾਬੀ</p>
+<p>română</p>
+<p>русский</p>
+<p>српски</p>
+<p>slovenčina</p>
+<p>slovenščina</p>
+<p>Soomaali</p>
+<p>español España</p>
+<p>español Latinoamérica</p>
+<p>Kiswahili</p>
+<p>svenska</p>
+<p>தமிழ்</p>
+<p>తెలుగు</p>
+<p>ไทย</p>
+<p>Türkçe</p>
+<p>українська</p>
+<p>اردو</p>
+<p>Tiếng Việt</p>
+<p>English</p>
+<p>United States</p>
+</body></html>

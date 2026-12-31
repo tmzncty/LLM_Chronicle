@@ -307,6 +307,278 @@
       "status": "primary_record_reviewed_snapshot_pending",
       "local_note": "../../志/半格高的铁锭/README.md",
       "evidence": "查 Summary、§1、Builds must be mapped by people first，属于提案。"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation（arXiv 初稿 2026-10-04）",
+      "url": "https://arxiv.org/abs/2610.05608",
+      "snapshot": "audit-scholar9-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5860ba4ce4d21853474dccb76a38b5d9a90b3105089198de034e1d329e2a11a0"
+    },
+    {
+      "ref": "[^36]",
+      "title": "kandinskylab/kandinsky-6 项目说明与日志",
+      "url": "https://github.com/kandinskylab/kandinsky-6",
+      "snapshot": "audit-scholar9-36.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "e447c15de811a20cfda127df6444b93c3d858c6c3a419667ffbf32ae63b03466"
+    },
+    {
+      "ref": "[^37]",
+      "title": "OpenAI，GPT-6 and Intelligent UI for everyone，2026-10-07",
+      "url": "https://openai.com/index/gpt-6-for-everyone",
+      "snapshot": "audit-o212-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "106622fb1fa4a8974cdf3758d982afda431869679762b6fc9011aa1fa6f1c932"
+    },
+    {
+      "ref": "[^38]",
+      "title": "TokenRouter: Efficient Serving System for Token-Level LLM Routing（arXiv 初稿 2026-10-08）",
+      "url": "https://arxiv.org/abs/2610.12242",
+      "snapshot": "audit-scholar10-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2028841a025d647d02e37b23e1630fa1d27f0f9c02d2badf31c610eed01f0730"
+    },
+    {
+      "ref": "[^39]",
+      "title": "thu-nics/TokenRouter 项目说明与日志",
+      "url": "https://github.com/thu-nics/TokenRouter",
+      "snapshot": "audit-scholar10-39.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "340a07ae841546396b4921b1b9f4cfb8aa8dc6d439d60517743c87b6799e9b0f"
+    },
+    {
+      "ref": "[^40]",
+      "title": "Jeva: System One Models from First Principles（arXiv 初稿 2026-10-13）",
+      "url": "https://arxiv.org/abs/2610.18773",
+      "snapshot": "audit-scholar11-40.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f24f58420c50811475b56d8c3039c217cdc361ac325e6efbdfd8f90ddf1607d0"
+    },
+    {
+      "ref": "[^41]",
+      "title": "Anthropic，Anthropic update on independent evaluators，2026-10-15",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "snapshot": "audit-a29-41.html",
+      "archived_at": "2026-12-31",
+      "sha256": "978e5f47b0b8177dbdcccaa0c35f140852c9a60aa6a0119d7f0de6a249c4878c"
+    },
+    {
+      "ref": "[^42]",
+      "title": "MOSS-Image Technical Report（arXiv 初稿 2026-10-16）",
+      "url": "https://arxiv.org/abs/2610.23374",
+      "snapshot": "audit-scholar12-42.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2c85ad0d43aa68d27801e0752db785687f31d0173ef1736f31d53db63cf19fc8"
+    },
+    {
+      "ref": "[^43]",
+      "title": "OpenMOSS/MOSS-Image 项目说明与日志",
+      "url": "https://github.com/OpenMOSS/MOSS-Image",
+      "snapshot": "audit-scholar12-43.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "afc6676ee91db002668d241b1478a1845f78a7be1a3d69e6735570add0bbe8d5"
+    },
+    {
+      "ref": "[^44]",
+      "title": "Anthropic，Investing in the public benefit，2026-10-18",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "snapshot": "audit-a28-44.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6da2482fd2134a2e71202d718e1e6bcb921151358afc540701334c87c9394019"
+    },
+    {
+      "ref": "[^45]",
+      "title": "MemT-1.0: Towards Memory-Native Evolution（arXiv 初稿 2026-10-19）",
+      "url": "https://arxiv.org/abs/2610.26825",
+      "snapshot": "audit-scholar13-45.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3d435ce4f3a981a8cd9302cabf88057528b69f39ce2353b367730cfd0a7b6b17"
+    },
+    {
+      "ref": "[^46]",
+      "title": "OpenAI，ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform，2026-10-21",
+      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+      "snapshot": "audit-o181-46.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2178a11a48f183d81a7e29fc74f2c734835fd34ae6cc481b80fcaa11b1f4ed80"
+    },
+    {
+      "ref": "[^47]",
+      "title": "Anthropic，Donating Agent Skills to the Agentic AI Foundation，2026-10-22",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "snapshot": "audit-a24-47.html",
+      "archived_at": "2026-12-31",
+      "sha256": "85a48dabeb63e121ec856cd07db8fcd1e4e88795f7ba3b1d4e64f3203b5b646b"
+    },
+    {
+      "ref": "[^48]",
+      "title": "Anthropic，Anthropic files S-1 with the SEC for proposed initial public offering，2026-10-26",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "snapshot": "audit-a23-48.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e0ee48f5c5dd025907538e1baddab29f0544be9cd9d46ac986a661c59c370132"
+    },
+    {
+      "ref": "[^49]",
+      "title": "SEC，Anthropic 申报目录，CIK 2130357，2026-12-31",
+      "url": "https://data.sec.gov/submissions/CIK0002130357.json",
+      "snapshot": "audit-a23-49.json",
+      "archived_at": "2026-12-31",
+      "sha256": "da5ede6adc37f3d52bc53cbf7f631f45f8f2a38eb2159ca8d346f3af7306a899"
+    },
+    {
+      "ref": "[^50]",
+      "title": "OpenAI，Introducing GPT-6.1 Terra，2026-10-26",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+      "snapshot": "audit-o164-50.html",
+      "archived_at": "2026-12-31",
+      "sha256": "34835d686d9fec5c9087e58e3c8b611ba433116ad6f5b93a6d38ee5396ac8386"
+    },
+    {
+      "ref": "[^51]",
+      "title": "OpenAI 官方 RSS，Terra 条目，取 pubDate",
+      "url": "https://openai.com/news/rss.xml",
+      "snapshot": "audit-o164-51.xml",
+      "archived_at": "2026-12-31",
+      "sha256": "6ef3d54147852be52cfacbef6df5bd2b6c14175f2574d4a4ff1387ddbb5c3859"
+    },
+    {
+      "ref": "[^52]",
+      "title": "GitHub，github copilot assisted permissions generally available，2026-10-26",
+      "url": "https://blog.github.com/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available/",
+      "snapshot": "audit-g196-52.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2f948471991aed3216d413e400d7e59e30d42c5409ffc45101851894b2f65702"
+    },
+    {
+      "ref": "[^53]",
+      "title": "Anthropic，Expanding our partnership with GSA to bring Claude to all levels of government，2026-10-27",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "snapshot": "audit-a21-53.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5371bbae245816fa0bdb05b0c2dce141bda1ad7abb31f346f2769b8a01bd3559"
+    },
+    {
+      "ref": "[^54]",
+      "title": "Hy-Nomas: Towards Free-form Interactive World Generation（arXiv 初稿 2026-10-27）",
+      "url": "https://arxiv.org/abs/2610.36729",
+      "snapshot": "audit-scholar14-54.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8083f483f9ac5b30e480125ae475115a2a6d674d426d700b64284d3c4115d644"
+    },
+    {
+      "ref": "[^55]",
+      "title": "GitHub，github agentic workflows generally available，2026-10-28",
+      "url": "https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/",
+      "snapshot": "audit-g174-55.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5b77e8f9aeb91eca22b966e4cc29bb4fc8037663edaf8c8232153334cd6ae64d"
+    },
+    {
+      "ref": "[^56]",
+      "title": "GitHub，build shared workflows for your team with copilot automations，2026-10-28",
+      "url": "https://blog.github.com/changelog/2026-10-28-build-shared-workflows-for-your-team-with-copilot-automations/",
+      "snapshot": "audit-g169-56.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ce8b2984de3864cb81e65296b668aee2d0f274623265b45e28a2741f1aaf74b"
+    },
+    {
+      "ref": "[^57]",
+      "title": "GitHub，copilot automations now learn from outcomes and self improve，2026-10-28",
+      "url": "https://blog.github.com/changelog/2026-10-28-copilot-automations-now-learn-from-outcomes-and-self-improve/",
+      "snapshot": "audit-g169-57.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6a4727c86a1c9d243296a475137e0a16d27592196251c7f7d4a3d4cec62c5e69"
+    },
+    {
+      "ref": "[^58]",
+      "title": "OpenAI，Community safety report and new protections for teens，2026-10-30",
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+      "snapshot": "audit-o150-58.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6826ecba312c99646c0434104b45de1ec64df8f1edf9fa08c0cde724b54c9f08"
+    },
+    {
+      "ref": "[^59]",
+      "title": "Aleph Alpha veröffentlicht Bienenelfe — Aleph Alpha",
+      "url": "https://aleph-alpha.com/news/bienenelfe-souveraene-ki-made-in-germany/",
+      "snapshot": "audit-other10-59.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5637d4966b5a15ad8e10c98a1d753a1909e7b527b238eb40b37fe38fc85035c6"
+    },
+    {
+      "ref": "[^60]",
+      "title": "Introducing Mistral Large 4 | Mistral",
+      "url": "https://mistral.ai/news/mistral-large-4/",
+      "snapshot": "audit-other11-60.html",
+      "archived_at": "2026-12-31",
+      "sha256": "014ad422dc23c012de1eb31e9a4bfbc10d24f0f5aa29961eaf18f096ba55eb93"
+    },
+    {
+      "ref": "[^61]",
+      "title": "Google，Gemini API 更新日志",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "snapshot": "audit-other12-61.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c478b6a1883ef5cab6a67318b1fd4f269dce8b114ff9a919774153019ad3129"
+    },
+    {
+      "ref": "[^62]",
+      "title": "Timestral: Mistral's time-series foundation models | Mistral",
+      "url": "https://mistral.ai/news/timestral/",
+      "snapshot": "audit-other13-62.html",
+      "archived_at": "2026-12-31",
+      "sha256": "684a5d31c82254061c6c7777f4bd66ab5c45fef34a0d8d8a96fb91bff041d5ff"
+    },
+    {
+      "ref": "[^63]",
+      "title": "更新日志 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "snapshot": "audit-china2-63.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6ca726db033d5034564f28f2202aec01306cee7e4eb660be2c6871a3a2dd7c69"
+    },
+    {
+      "ref": "[^64]",
+      "title": "模型发布 - MiniMax 开放平台文档中心",
+      "url": "https://platform.minimaxi.com/docs/release-notes",
+      "snapshot": "audit-china3-64.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4f232f5dd8a1926c5e8f82e054068eb1fe02eed015118fe01c335439f77643e4"
+    },
+    {
+      "ref": "[^65]",
+      "title": "Voxtral 3: Speech-to-Text, TTS & Voice Agents | Mistral",
+      "url": "https://mistral.ai/news/voxtral-3/",
+      "snapshot": "audit-other14-65.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ff6cfbf4b9681d1d80784b4c75bc3d448eca6c7f226bb189b6c6b88863d4951"
+    },
+    {
+      "ref": "[^66]",
+      "title": "Latest news | Mistral",
+      "url": "https://mistral.ai/news",
+      "snapshot": "audit-other14-66.html",
+      "archived_at": "2026-12-31",
+      "sha256": "211ab94945996b386fa31ca92aa2f5da37605feffd507768e7ce81befa50e9ab"
+    },
+    {
+      "ref": "[^67]",
+      "title": "Introducing Eleven Realtime: A Simpler Way To Build Natural Voice Agents",
+      "url": "https://elevenlabs.io/blog/realtime",
+      "snapshot": "audit-other15-67.html",
+      "archived_at": "2026-12-31",
+      "sha256": "116c7e28b976b1248c74afcecf7fb419fc2b6f36ffbfcacb7d0527a71fc1b7b2"
+    },
+    {
+      "ref": "[^68]",
+      "title": "Mistral Large 4 (Le Chonk) is now open weight | Mistral",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "snapshot": "audit-other17-68.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1090af81279c83366c4be1990b0925740fad4de028b788cbf067248118393257"
     }
   ],
   "updated_at": "2026-12-31"

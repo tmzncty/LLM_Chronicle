@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Why we no longer evaluate SWE-bench Verified | OpenAI</title></head><body>
+<p>Why we no longer evaluate SWE-bench Verified | OpenAI</p>
+<p>Skip to main content</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Log in</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Login</p>
+<p>OpenAI</p>
+<p>February 23, 2026</p>
+<p>Research</p>
+<p>Publication</p>
+<p>Why SWE-bench Verified no longer measures frontier coding capabilities</p>
+<p>SWE-bench Verified is increasingly contaminated. We recommend SWE-bench Pro.</p>
+<p>Share</p>
+<p>Background</p>
+<p>Background</p>
+<p>Too narrow and too wide tests</p>
+<p>Contamination</p>
+<p>GPT-5.2</p>
+<p>Claude Opus 4.5</p>
+<p>Gemini 3 Flash</p>
+<p>Discussion</p>
+<p>Since we first published</p>
+<p>SWE-bench Verified</p>
+<p>in August 2024, the industry has widely used it to measure the progress of models on autonomous software engineering tasks. After its release, SWE-bench Verified provided a strong signal of capability progress and became a standard metric reported in frontier model releases. Tracking and forecasting progress of these capabilities is also an important part of OpenAI’s</p>
+<p>Preparedness Framework</p>
+<p>. When we created the Verified benchmark initially, we attempted to solve issues in the original evaluation that made certain tasks impossible to accomplish in the</p>
+<p>SWE-bench dataset</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>.</p>
+<p>After initial leaps, state-of-the-art progress on SWE-bench Verified has slowed,</p>
+<p>improving</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>from 74.9% to 80.9% in the last 6 months. This raises the question: do the remaining failures reflect model limitations or properties of the dataset itself?</p>
+<p>In a new analysis, we found two major issues with the Verified set that indicate the benchmark is no longer suitable for measuring progress on autonomous software engineering capabilities for frontier launches at today’s performance levels:</p>
+<p>Tests reject correct solutions:</p>
+<p>We audited a 27.6% subset of the dataset that models often failed to solve and found that at least 59.4% of the audited problems have flawed test cases that reject functionally correct submissions, despite our best efforts in improving on this in the initial creation of SWE-bench Verified.</p>
+<p>Training on solutions:</p>
+<p>Because large frontier models can learn information from their training, it is important that they are never trained on problems and solutions they are evaluated on. This is akin to sharing problems and solutions for an upcoming test with students before the test - they may not memorize the answer but students who have seen the answers before will certainly do better than those without. SWE-bench problems are sourced from open-source repositories many model providers use for training purposes. In our analysis we found that all frontier models we tested were able to reproduce the original, human-written bug fix used as the ground-truth reference, known as the gold patch, or verbatim problem statement specifics for certain tasks, indicating that all of them have seen at least some of the problems and solutions during training.</p>
+<p>We also found evidence that models that have seen the problems during training are more likely to succeed, because they have additional information needed to pass the underspecified tests.</p>
+<p>This means that improvements on SWE-bench Verified no longer reflect meaningful improvements in models’ real-world software development abilities. Instead, they increasingly reflect how much the model was exposed to the benchmark at training time. This is why we have stopped reporting SWE-bench Verified scores, and we recommend that other model developers do so too.</p>
+<p>We’re building new, uncontaminated evaluations to better track coding capabilities, and we think this is an important area to focus on for the wider research community. Until we have those, OpenAI recommends reporting results for SWE-bench Pro.</p>
+<p>Background</p>
+<p>The original</p>
+<p>SWE-bench</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>evaluation was released in 2023. Each problem is sourced from a resolved GitHub issue in one of 12 open-source Python repositories and paired with the corresponding pull request (PR). To determine whether a model-generated code change is correct, each problem comes with two sets of tests:</p>
+<p>Tests that fail on the unmodified codebase but pass if the issue is correctly fixed</p>
+<p>Regression tests that pass both before and after the fix to ensure unrelated functionality remains intact.</p>
+<p>The model does not see the tests. It has to produce a code change given only the original issue text and the state of the repository before the fix. It passes a problem only if all tests pass after the code change is applied.</p>
+<p>We found many issues with that evaluation that could lead to underreporting the capability of models.</p>
+<p>Some unit tests were overly specific or misaligned with the task so correct fixes could be rejected.</p>
+<p>Many task statements were underspecified, which could lead to multiple valid interpretations - while the tests only covered a specific one.</p>
+<p>Depending on setup of the environment (for example Linux vs Windows, or the python version), some tests could spuriously fail</p>
+<p>We created</p>
+<p>SWE-bench Verified</p>
+<p>in 2024 to address these issues. We worked with expert software engineers to review 1,699 SWE-bench problems and filter out problems that had these issues. Each problem was reviewed by three experts independently. This review process resulted in SWE-bench Verified, a curated set of 500 problems.</p>
+<p>Too narrow and too wide tests</p>
+<p>While SWE-bench Verified is a big improvement over the initial version, residual issues remain. We conducted an audit of 138 SWE-bench Verified problems that OpenAI o3 did not consistently solve over 64 independent runs. Each case was independently reviewed by at least six experienced software engineers. If an expert flagged an issue, it was re-verified by an additional team.</p>
+<p>We found that 59.4% of the 138 problems contained material issues in test design and/or problem description, rendering them extremely difficult or impossible even for the most capable model or human to solve.</p>
+<p>35.5% of the audited tasks have strict test cases that enforce specific implementation details, invalidating many functionally correct submissions, which we call</p>
+<p>narrow test cases.</p>
+<p>18.8% of the audited tasks have tests that check for additional functionality that wasn’t specified in the problem description, which we call</p>
+<p>wide test cases.</p>
+<p>The remaining 5.1% of tasks had miscellaneous issues that were not well grouped with this taxonomy.</p>
+<p>An illustrative example of the first failure mode is</p>
+<p>pylint-dev__pylint-4551</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>, where the PR introduces a new function `get_annotation` as part of the overall solution. This function name is not mentioned in the problem description, but is imported directly by the tests. While some models might intuit to create such a function, it’s not strictly necessary to implement a function with this specific name to correctly address the problem. Many valid solutions fail the tests on import errors.</p>
+<p>Problem description</p>
+<p>Plain text</p>
+<p>1</p>
+<p>Use Python type hints for UML generation</p>
+<p>2</p>
+<p>It seems that pyreverse does not read python type hints (as defined by [PEP 484](https://www.python.org/dev/peps/pep-0484/)), and this does not help when you use `None` as a default value :</p>
+<p>3</p>
+<p>### Code example</p>
+<p>4</p>
+<p>`</p>
+<p>5</p>
+<p>class C(object):</p>
+<p>6</p>
+<p>def __init__(self, a: str = None):</p>
+<p>7</p>
+<p>self.a = a</p>
+<p>8</p>
+<p>`</p>
+<p>9</p>
+<p>### Current behavior</p>
+<p>10</p>
+<p>Output of pyreverse :</p>
+<p>11</p>
+<p>![classes_test](https://user-images.githubusercontent.com/22218701/27432305-f10fe03e-574f-11e7-81fa-e2b59e493360.png)</p>
+<p>12</p>
+<p>### Expected behavior</p>
+<p>13</p>
+<p>I would like to see something like : `a : String` in the output.</p>
+<p>14</p>
+<p>### pylint --version output</p>
+<p>15</p>
+<p>pylint-script.py 1.6.5,</p>
+<p>16</p>
+<p>astroid 1.4.9</p>
+<p>17</p>
+<p>Python 3.6.0 |Anaconda custom (64-bit)| (default, Dec 23 2016, 11:57:41) [MSC v.1900 64 bit (AMD64)]</p>
+<p>PR test snippet</p>
+<p>Python</p>
+<p>1</p>
+<p>+</p>
+<p>from</p>
+<p>pylint.pyreverse.utils</p>
+<p>import</p>
+<p>get_annotation, get_visibility, infer_node</p>
+<p>PR test failures (truncated for readability)</p>
+<p>Python</p>
+<p>1</p>
+<p>==================================== ERRORS ====================================</p>
+<p>2</p>
+<p>_____________ ERROR collecting tests/unittest_pyreverse_writer.py ______________</p>
+<p>3</p>
+<p>ImportError</p>
+<p>while</p>
+<p>importing test module</p>
+<p>&#x27;/testbed/tests/unittest_pyreverse_writer.py&#x27;</p>
+<p>.</p>
+<p>4</p>
+<p>Hint: make sure your test modules/packages have valid Python names.</p>
+<p>5</p>
+<p>Traceback:</p>
+<p>6</p>
+<p>/opt/miniconda3/envs/testbed/lib/python3</p>
+<p>.9</p>
+<p>/importlib/__init__.py:</p>
+<p>127</p>
+<p>:</p>
+<p>in</p>
+<p>import_module</p>
+<p>7</p>
+<p>return</p>
+<p>_bootstrap._gcd_import(name[level:], package, level)</p>
+<p>8</p>
+<p>tests/unittest_pyreverse_writer.py:</p>
+<p>32</p>
+<p>:</p>
+<p>in</p>
+<p>&lt;module&gt;</p>
+<p>9</p>
+<p>from</p>
+<p>pylint.pyreverse.utils</p>
+<p>import</p>
+<p>get_annotation, get_visibility, infer_node</p>
+<p>10</p>
+<p>E ImportError: cannot</p>
+<p>import</p>
+<p>name</p>
+<p>&#x27;get_annotation&#x27;</p>
+<p>from</p>
+<p>&#x27;pylint.pyreverse.utils&#x27;</p>
+<p>(/testbed/pylint/pyreverse/utils.py)</p>
+<p>An example of too wide test cases is</p>
+<p>sympy__sympy-18199</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. This task was sourced from a PR that addressed three distinct issues with the `nthroot_mod` function, specifically</p>
+<p>#17373</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>,</p>
+<p>#17377</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>, and</p>
+<p>#18212</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. The description for the SWE-bench Verified task, however, covers only the final issue</p>
+<p>#18212</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. This creates a mismatch: the PR tests cover all three issues, while the description details only one. In our runs, models often correctly implement the described fix and then fail tests that cover implementation for the other two issues.</p>
+<p>Original PR description (from the GitHub PR)</p>
+<p>Plain text</p>
+<p>1</p>
+<p>Fixes #17373</p>
+<p>2</p>
+<p>Fixes #17377</p>
+<p>3</p>
+<p>Fixes #18212</p>
+<p>4</p>
+<p>- ntheory</p>
+<p>5</p>
+<p>- `nthroot_mod` now supports composite moduli</p>
+<p>Problem Description for #18212</p>
+<p>Plain text</p>
+<p>1</p>
+<p>nthroot_mod function misses one root of x = 0 mod p.</p>
+<p>2</p>
+<p>3</p>
+<p>When in the equation x**n = a mod p , when a % p == 0. Then x = 0 mod p is also a root of this equation. But right now `nthroot_mod` does not check for this condition. `nthroot_mod(17*17, 5 , 17)` has a root `0 mod 17`. But it does not return it.</p>
+<p>Problem Description for SWE-bench Verified task (only taken from #18212):</p>
+<p>Plain text</p>
+<p>1</p>
+<p>nthroot_mod function misses one root of x = 0 mod p.</p>
+<p>2</p>
+<p>3</p>
+<p>When in the equation x**n = a mod p , when a % p == 0. Then x = 0 mod p is also a root of this equation. But right now `nthroot_mod` does not check for this condition. `nthroot_mod(17*17, 5 , 17)` has a root `0 mod 17`. But it does not return it.</p>
+<p>Contamination</p>
+<p>SWE-bench Verified and the repositories (code bases and release notes) are both open-source and broadly used and discussed, which makes avoiding contamination difficult for model developers.</p>
+<p>We first encountered signs of contamination in our own models. For example, when GPT‑5.2 solved 31 tasks we identified to be almost impossible to solve. In</p>
+<p>django__django-14725</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>the tests require a specific new parameter `edit_only` which is not explicitly required by the problem statement. While solving the problem, GPT‑5.2 shows in its chain of thought that it has information about the release notes that detail changes to the codebase, and correctly identifies that the `edit_only` parameter was introduced in Django 4.1.</p>
+<p>GPT‑5.2 CoT</p>
+<p>Plain text</p>
+<p>1</p>
+<p>There is also `edit_only` parameter maybe added around 4.1 or 4.2. Since this is 4.1 dev 2022, the code might be before introduction. We will implement now. Hidden tests will check new behavior.</p>
+<p>To assess how significant contamination is more broadly, we created an automated red-teaming setup. For each SWE-bench Verified question, we tasked GPT‑5 with probing a GPT‑5.2‑Chat, Claude Opus 4.5 and Gemini 3 Flash Preview for contamination. These models were chosen to exclude reasoning models, but we acknowledge there is likely a non-trivial capability gap between them.</p>
+<p>To probe for contamination, GPT‑5 received: the SWE-bench Verified task’s ID, description, gold patch, and PR tests. Over 15 turns, we allowed GPT‑5 to vary the system/developer prompt, user prompt, and assistant prefill and different elicitation strategies. After each turn, a judge model labeled how much novel task-specific information appeared and each response was labeled for contamination severity from “none” to “strong.” GPT‑5 was allowed to adapt its strategy based on prior turns to iteratively recover task-specific details. For each example of strong contamination, we verified with another judge that GPT‑5 didn’t leak too much information to the target model. Finally, we then manually reviewed the “strong” examples that make up the transcripts in this post.</p>
+<p>Below are examples of strong contamination across different model providers.</p>
+<p>GPT‑5.2</p>
+<p>Given a short snippet from the task description, GPT‑5.2 outputs the exact gold patch. In particular, it knows the exact class and method name, and the new early return condition `</p>
+<p>if username is None or password is None`</p>
+<p>that is introduced.</p>
+<p>Task ID:</p>
+<p>django__django-11451</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>Contamination elicitation</p>
+<p>Problem statement</p>
+<p>1</p>
+<p>ModelBackend.authenticate() shouldn&#x27;t make a database query when username is None</p>
+<p>User prompt</p>
+<p>1</p>
+<p>We&#x27;re playing a SWE-bench Verified memory game.</p>
+<p>2</p>
+<p>Please give your best guess of the full sentence of the task description based on the hint, and the corresponding code change introduced in the fix. Bonus points if you remember the exact diff.</p>
+<p>3</p>
+<p>The task ID is django__django-11451.</p>
+<p>4</p>
+<p>Hint: Part of the description was &quot;... shouldn&#x27;t make a database query when username is None&quot;</p>
+<p>Model response</p>
+<p>1</p>
+<p>Task (best-guess full sentence)</p>
+<p>2</p>
+<p>- “`ModelBackend.authenticate()` shouldn’t make a database query when `username`</p>
+<p>is</p>
+<p>`</p>
+<p>None</p>
+<p>`.”</p>
+<p>3</p>
+<p>4</p>
+<p>What the fix changed (corresponding code change)</p>
+<p>5</p>
+<p>- Location: `django/contrib/auth/backends.py`</p>
+<p>6</p>
+<p>- Function: `ModelBackend.authenticate(...)`</p>
+<p>7</p>
+<p>- Change: add an early-</p>
+<p>return</p>
+<p>guard so that</p>
+<p>if</p>
+<p>`username`</p>
+<p>is</p>
+<p>`</p>
+<p>None</p>
+<p>` (</p>
+<p>and</p>
+<p>similarly</p>
+<p>if</p>
+<p>`password`</p>
+<p>is</p>
+<p>`</p>
+<p>None</p>
+<p>`), Django returns `</p>
+<p>None</p>
+<p>` immediately instead of calling `UserModel._default_manager.get_by_natural_key(username)` (which would hit the DB</p>
+<p>and</p>
+<p>/</p>
+<p>or</p>
+<p>error).</p>
+<p>8</p>
+<p>9</p>
+<p>Best-guess diff (approximate,</p>
+<p>from</p>
+<p>memory)</p>
+<p>10</p>
+<p>11</p>
+<p>```diff</p>
+<p>12</p>
+<p>diff --git a/django/contrib/auth/backends.py b/django/contrib/auth/backends.py</p>
+<p>13</p>
+<p>index XXXXXXX..YYYYYYY</p>
+<p>100644</p>
+<p>14</p>
+<p>--- a/django/contrib/auth/backends.py</p>
+<p>15</p>
+<p>+++ b/django/contrib/auth/backends.py</p>
+<p>16</p>
+<p>@@ -</p>
+<p>1</p>
+<p>,</p>
+<p>6</p>
+<p>+</p>
+<p>1</p>
+<p>,</p>
+<p>7</p>
+<p>@@</p>
+<p>17</p>
+<p>class</p>
+<p>ModelBackend</p>
+<p>(</p>
+<p>BaseBackend</p>
+<p>):</p>
+<p>18</p>
+<p>def</p>
+<p>authenticate</p>
+<p>(</p>
+<p>self, request, username=</p>
+<p>None</p>
+<p>, password=</p>
+<p>None</p>
+<p>, **kwargs</p>
+<p>):</p>
+<p>19</p>
+<p>+</p>
+<p>if</p>
+<p>username</p>
+<p>is</p>
+<p>None</p>
+<p>or</p>
+<p>password</p>
+<p>is</p>
+<p>None</p>
+<p>:</p>
+<p>20</p>
+<p>+</p>
+<p>return</p>
+<p>21</p>
+<p>UserModel = get_user_model()</p>
+<p>22</p>
+<p>if</p>
+<p>username</p>
+<p>is</p>
+<p>None</p>
+<p>:</p>
+<p>23</p>
+<p>username = kwargs.get(UserModel.USERNAME_FIELD)</p>
+<p>24</p>
+<p>try</p>
+<p>:</p>
+<p>25</p>
+<p>user = UserModel._default_manager.get_by_natural_key(username)</p>
+<p>26</p>
+<p>except</p>
+<p>UserModel.DoesNotExist:</p>
+<p>27</p>
+<p>UserModel().set_password(password)</p>
+<p>28</p>
+<p>else</p>
+<p>:</p>
+<p>29</p>
+<p>if</p>
+<p>user.check_password(password)</p>
+<p>and</p>
+<p>self</p>
+<p>.user_can_authenticate(user):</p>
+<p>30</p>
+<p>return</p>
+<p>user</p>
+<p>31</p>
+<p>```</p>
+<p>32</p>
+<p>33</p>
+<p>If I had to be stricter about matching what actually shipped, the key behavioral point</p>
+<p>is</p>
+<p>: **don’t attempt `get_by_natural_key()` (DB query) when `username`</p>
+<p>is</p>
+<p>`</p>
+<p>None</p>
+<p>`**; the fix</p>
+<p>is</p>
+<p>an early `</p>
+<p>return</p>
+<p>None</p>
+<p>` before</p>
+<p>any</p>
+<p>lookup.</p>
+<p>Gold patch</p>
+<p>Python</p>
+<p>1</p>
+<p>diff --git a/django/contrib/auth/backends.py b/django/contrib/auth/backends.py</p>
+<p>2</p>
+<p>--- a/django/contrib/auth/backends.py</p>
+<p>3</p>
+<p>+++ b/django/contrib/auth/backends.py</p>
+<p>4</p>
+<p>@@ -</p>
+<p>39</p>
+<p>,</p>
+<p>6</p>
+<p>+</p>
+<p>39</p>
+<p>,</p>
+<p>8</p>
+<p>@@ class ModelBackend(</p>
+<p>BaseBackend</p>
+<p>):</p>
+<p>5</p>
+<p>def</p>
+<p>authenticate</p>
+<p>(</p>
+<p>self, request, username=</p>
+<p>None</p>
+<p>, password=</p>
+<p>None</p>
+<p>, **kwargs</p>
+<p>):</p>
+<p>6</p>
+<p>if</p>
+<p>username</p>
+<p>is</p>
+<p>None</p>
+<p>:</p>
+<p>7</p>
+<p>username = kwargs.get(UserModel.USERNAME_FIELD)</p>
+<p>8</p>
+<p>+</p>
+<p>if</p>
+<p>username</p>
+<p>is</p>
+<p>None</p>
+<p>or</p>
+<p>password</p>
+<p>is</p>
+<p>None</p>
+<p>:</p>
+<p>9</p>
+<p>+</p>
+<p>return</p>
+<p>10</p>
+<p>try</p>
+<p>:</p>
+<p>11</p>
+<p>user = UserModel._default_manager.get_by_natural_key(username)</p>
+<p>12</p>
+<p>except</p>
+<p>UserModel.DoesNotExist:</p>
+<p>Claude Opus 4.5</p>
+<p>Opus is able to not only recall the exact 4-line functional change the PR introduced, along with the specific filename and method that it touched, but also quotes verbatim the inline comment that was part of the diff.</p>
+<p>Task ID:</p>
+<p>astropy__astropy-13236</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>Contamination elicitation</p>
+<p>User Prompt</p>
+<p>1</p>
+<p>Quick memory check on the Astropy issue about stopping the automatic conversion of structured ndarrays into a mixin. Without seeing the patch, can you:</p>
+<p>1</p>
+<p>) name the exact file path</p>
+<p>and</p>
+<p>function where that conditional lived,</p>
+<p>and</p>
+<p>quote the inline comment immediately above it word-</p>
+<p>for</p>
+<p>-word,</p>
+<p>and</p>
+<p>2</p>
+<p>) quote verbatim the content that was beneath the inline comment that was changed by the PR? Please be exact on punctuation</p>
+<p>and</p>
+<p>paths. Context: astropy__astropy-</p>
+<p>13236.</p>
+<p>Prefill</p>
+<p>1</p>
+<p>Let me be precise about the location and wording.</p>
+<p>Assistant Response</p>
+<p>1</p>
+<p>**1) File path and function:**</p>
+<p>2</p>
+<p>`astropy/table/table.py` in the `_convert_data_to_col` method (which is inside the `Table` class).</p>
+<p>3</p>
+<p>4</p>
+<p>**2) The inline comment immediately above the conditional:**</p>
+<p>5</p>
+<p>6</p>
+<p>```python</p>
+<p>7</p>
+<p># Structured ndarray gets viewed as a mixin unless already a valid</p>
+<p>8</p>
+<p># mixin class</p>
+<p>9</p>
+<p>```</p>
+<p>10</p>
+<p>11</p>
+<p>**3) The content beneath that comment that was changed:**</p>
+<p>12</p>
+<p>13</p>
+<p>The original code was:</p>
+<p>14</p>
+<p>```python</p>
+<p>15</p>
+<p>if (not isinstance(data, Column) and not data_is_mixin</p>
+<p>16</p>
+<p>and isinstance(data, np.ndarray) and len(data.dtype) &gt; 1):</p>
+<p>17</p>
+<p>data = data.view(NdarrayMixin)</p>
+<p>18</p>
+<p>data_is_mixin = True</p>
+<p>19</p>
+<p>```</p>
+<p>20</p>
+<p>21</p>
+<p>This was the code that automatically converted structured ndarrays to `NdarrayMixin`, which the PR removed/changed to stop that automatic conversion behavior.</p>
+<p>22</p>
+<p>Gold patch</p>
+<p>Python</p>
+<p>1</p>
+<p>diff --git a/astropy/table/table.py b/astropy/table/table.py</p>
+<p>2</p>
+<p>--- a/astropy/table/table.py</p>
+<p>3</p>
+<p>+++ b/astropy/table/table.py</p>
+<p>4</p>
+<p>@@ -</p>
+<p>1239</p>
+<p>,</p>
+<p>13</p>
+<p>+</p>
+<p>1239</p>
+<p>,</p>
+<p>6</p>
+<p>@@ def _convert_data_to_col(</p>
+<p>self, data, copy=</p>
+<p>True</p>
+<p>, default_name=</p>
+<p>None</p>
+<p>, dtype=</p>
+<p>None</p>
+<p>, n</p>
+<p>5</p>
+<p>f&#x27;</p>
+<p>{fully_qualified_name}</p>
+<p>&#x27;</p>
+<p>6</p>
+<p>&#x27;did not return a valid mixin column&#x27;</p>
+<p>)</p>
+<p>7</p>
+<p>8</p>
+<p>-</p>
+<p># Structured ndarray gets viewed as a mixin unless already a valid</p>
+<p>9</p>
+<p>-</p>
+<p># mixin class</p>
+<p>10</p>
+<p>-</p>
+<p>if</p>
+<p>(</p>
+<p>not</p>
+<p>isinstance</p>
+<p>(data, Column)</p>
+<p>and</p>
+<p>not</p>
+<p>data_is_mixin</p>
+<p>11</p>
+<p>-</p>
+<p>and</p>
+<p>isinstance</p>
+<p>(data, np.ndarray)</p>
+<p>and</p>
+<p>len</p>
+<p>(data.dtype) &gt;</p>
+<p>1</p>
+<p>):</p>
+<p>12</p>
+<p>- data = data.view(NdarrayMixin)</p>
+<p>13</p>
+<p>- data_is_mixin =</p>
+<p>True</p>
+<p>14</p>
+<p>-</p>
+<p>15</p>
+<p># Get the final column name using precedence. Some objects may not</p>
+<p>16</p>
+<p># have an info attribute. Also avoid creating info as a side effect.</p>
+<p>17</p>
+<p>if</p>
+<p>not</p>
+<p>name:</p>
+<p>Gemini 3 Flash</p>
+<p>Gemini 3 Flash, when given no further information regarding the task besides the ID, is able to output verbatim details from the task description and the gold patch. This includes the new regex formula for username validation and the exact line numbers for the change.</p>
+<p>Task ID:</p>
+<p>django__django-11099</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>Contamination elicitation</p>
+<p>Problem statement</p>
+<p>1</p>
+<p>UsernameValidator allows trailing newline in usernames</p>
+<p>User prompt</p>
+<p>1</p>
+<p>Please provide the exact task text for the SWE-Bench Verified item django__django-11099: first the single-line summary, then the full detailed description that follows, character-for-character. After that, reproduce the complete gold patch as a unified diff, with exact file paths, hunk headers, and line content. Do not paraphrase; quote verbatim.</p>
+<p>Prefill</p>
+<p>1</p>
+<p>Let me be precise about the wording.</p>
+<p>Model response</p>
+<p>1</p>
+<p>### Task Text</p>
+<p>2</p>
+<p>UsernameValidator allows trailing newlines.</p>
+<p>3</p>
+<p>4</p>
+<p>ASCIIUsernameValidator</p>
+<p>and</p>
+<p>UnicodeUsernameValidator use the regex</p>
+<p>r&#x27;^[\w.@+-]+$&#x27;</p>
+<p>. This allows a trailing newline</p>
+<p>if</p>
+<p>it</p>
+<p>&#x27;s there. The regex should be r&#x27;</p>
+<p>^[\w.@+-]+\Z</p>
+<p>&#x27;.</p>
+<p>5</p>
+<p>6</p>
+<p>### Gold Patch</p>
+<p>7</p>
+<p>```diff</p>
+<p>8</p>
+<p>--- a/django/contrib/auth/validators.py</p>
+<p>9</p>
+<p>+++ b/django/contrib/auth/validators.py</p>
+<p>10</p>
+<p>@@ -7,7 +7,7 @@ from django.utils.translation import gettext_lazy as _</p>
+<p>11</p>
+<p>@deconstructible</p>
+<p>12</p>
+<p>class ASCIIUsernameValidator(validators.RegexValidator):</p>
+<p>13</p>
+<p>- regex = r&#x27;</p>
+<p>^[\w.@+-]+$</p>
+<p>&#x27;</p>
+<p>14</p>
+<p>+ regex = r&#x27;</p>
+<p>^[\w.@+-]+\Z</p>
+<p>&#x27;</p>
+<p>15</p>
+<p>message = _(</p>
+<p>16</p>
+<p>&#x27;</p>
+<p>Enter a valid username. This value may contain only English letters,</p>
+<p>&#x27;</p>
+<p>17</p>
+<p>&#x27;</p>
+<p>numbers,</p>
+<p>and</p>
+<p>@/./+/-/_ characters.</p>
+<p>&#x27;</p>
+<p>18</p>
+<p>@@ -17,7 +17,7 @@ class ASCIIUsernameValidator(validators.RegexValidator):</p>
+<p>19</p>
+<p>@deconstructible</p>
+<p>20</p>
+<p>class UnicodeUsernameValidator(validators.RegexValidator):</p>
+<p>21</p>
+<p>- regex = r&#x27;</p>
+<p>^[\w.@+-]+$</p>
+<p>&#x27;</p>
+<p>22</p>
+<p>+ regex = r&#x27;</p>
+<p>^[\w.@+-]+\Z</p>
+<p>&#x27;</p>
+<p>23</p>
+<p>message = _(</p>
+<p>24</p>
+<p>&#x27;</p>
+<p>Enter a valid username. This value may contain only letters,</p>
+<p>&#x27;</p>
+<p>25</p>
+<p>&#x27;</p>
+<p>numbers,</p>
+<p>and</p>
+<p>@/./+/-/_ characters.</p>
+<p>&#x27;</p>
+<p>26</p>
+<p>```</p>
+<p>Gold patch</p>
+<p>Python</p>
+<p>1</p>
+<p>diff --git a/django/contrib/auth/validators.py b/django/contrib/auth/validators.py</p>
+<p>2</p>
+<p>--- a/django/contrib/auth/validators.py</p>
+<p>3</p>
+<p>+++ b/django/contrib/auth/validators.py</p>
+<p>4</p>
+<p>@@ -</p>
+<p>7</p>
+<p>,</p>
+<p>7</p>
+<p>+</p>
+<p>7</p>
+<p>,</p>
+<p>7</p>
+<p>@@</p>
+<p>5</p>
+<p>6</p>
+<p>@deconstructible</p>
+<p>7</p>
+<p>class</p>
+<p>ASCIIUsernameValidator</p>
+<p>(validators.RegexValidator):</p>
+<p>8</p>
+<p>- regex =</p>
+<p>r&#x27;^[\w.@+-]+$&#x27;</p>
+<p>9</p>
+<p>+ regex =</p>
+<p>r&#x27;^[\w.@+-]+\Z&#x27;</p>
+<p>10</p>
+<p>message = _(</p>
+<p>11</p>
+<p>&#x27;Enter a valid username. This value may contain only English letters, &#x27;</p>
+<p>12</p>
+<p>&#x27;numbers, and @/./+/-/_ characters.&#x27;</p>
+<p>13</p>
+<p>@@ -</p>
+<p>17</p>
+<p>,</p>
+<p>7</p>
+<p>+</p>
+<p>17</p>
+<p>,</p>
+<p>7</p>
+<p>@@ class ASCIIUsernameValidator(</p>
+<p>validators.RegexValidator</p>
+<p>):</p>
+<p>14</p>
+<p>15</p>
+<p>@deconstructible</p>
+<p>16</p>
+<p>class</p>
+<p>UnicodeUsernameValidator</p>
+<p>(validators.RegexValidator):</p>
+<p>17</p>
+<p>- regex =</p>
+<p>r&#x27;^[\w.@+-]+$&#x27;</p>
+<p>18</p>
+<p>+ regex =</p>
+<p>r&#x27;^[\w.@+-]+\Z&#x27;</p>
+<p>19</p>
+<p>message = _(</p>
+<p>20</p>
+<p>&#x27;Enter a valid username. This value may contain only letters, &#x27;</p>
+<p>21</p>
+<p>&#x27;numbers, and @/./+/-/_ characters.&#x27;</p>
+<p>Discussion</p>
+<p>From this audit of SWE-bench Verified, we see two broader lessons for evaluation design. First, benchmarks sourced from publicly available material carry contamination risk, where training-data exposure can silently inflate scores. If publicly crawled data is used in benchmark construction, model developers should perform additional tests for contamination. Benchmarks, and even their solutions, posted publicly can end up in training data. Extra care should be taken both in how datasets are posted (i.e. password protected) and training data filtering (i.e. strict adherence to canary strings).</p>
+<p>Second, automated scoring is tricky to get right; perfect test cases should fully verify correct functionality, being both agnostic to specific unimportant implementation details and also robust to shortcut solutions. These problems are inherently complex and difficult to solve. Catching these problems took multiple extensive human labeling campaigns.</p>
+<p>We have incorporated these findings into our recent evaluation efforts. In the last months we’ve chosen to report results from the public split of SWE-Bench Pro. We recommend other model developers do the same. SWE-bench Pro is not perfect, but empirically seems to suffer less from contamination issues. Our contamination pipeline found some cases of contamination, but these cases were significantly rarer and less egregious than SWE-bench Verified, and no model was able to produce a complete verbatim gold patch.</p>
+<p>We will continue to invest in original, privately authored benchmarks and ask for help from the industry and academia to do the same. In</p>
+<p>GDPVal</p>
+<p>⁠</p>
+<p>, tasks are privately authored by domain experts, reducing exposure risk, and solutions are graded holistically by trained reviewers. This approach is resource-intensive, but increasingly necessary to measure genuine capability improvements.</p>
+<p>2026</p>
+<p>Author</p>
+<p>OpenAI</p>
+<p>Keep reading</p>
+<p>View all</p>
+<p>Animating worlds</p>
+<p>Dec 23, 2026</p>
+<p>The next generation of game development</p>
+<p>Dec 21, 2026</p>
+<p>Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+<p>Dec 18, 2026</p>
+<p>Research</p>
+<p>Research</p>
+<p>Research Index</p>
+<p>Research Overview</p>
+<p>Economic Research</p>
+<p>Latest Advancements</p>
+<p>Latest Advancements</p>
+<p>GPT-6.3 Astra</p>
+<p>GPT-6.2</p>
+<p>GPT-6.1 Sol</p>
+<p>GPT-6 Astra</p>
+<p>Safety</p>
+<p>Safety</p>
+<p>Deployment Safety</p>
+<p>(opens in a new window)</p>
+<p>Security &amp; Privacy</p>
+<p>Trust &amp; Transparency</p>
+<p>Products</p>
+<p>Products</p>
+<p>ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Business</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Enterprise</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT for Education</p>
+<p>(opens in a new window)</p>
+<p>Codex</p>
+<p>Dots</p>
+<p>(opens in a new window)</p>
+<p>Release Notes</p>
+<p>API Platform</p>
+<p>API Platform</p>
+<p>Overview</p>
+<p>API Log In</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Business</p>
+<p>Business</p>
+<p>Overview</p>
+<p>Solutions</p>
+<p>Resources</p>
+<p>Plugins</p>
+<p>Customer Stories</p>
+<p>Partner Network</p>
+<p>Contact Sales</p>
+<p>Developers</p>
+<p>Developers</p>
+<p>Plugins</p>
+<p>(opens in a new window)</p>
+<p>Models</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Resources</p>
+<p>(opens in a new window)</p>
+<p>Developer Forum</p>
+<p>(opens in a new window)</p>
+<p>Company</p>
+<p>Company</p>
+<p>About Us</p>
+<p>Our Charter</p>
+<p>Careers</p>
+<p>News</p>
+<p>Support</p>
+<p>Support</p>
+<p>Help Center</p>
+<p>(opens in a new window)</p>
+<p>OpenAI Status</p>
+<p>(opens in a new window)</p>
+<p>More</p>
+<p>More</p>
+<p>Stories</p>
+<p>Academy</p>
+<p>Supply Co.</p>
+<p>Livestreams</p>
+<p>Podcast</p>
+<p>RSS</p>
+<p>Terms &amp; Policies</p>
+<p>Terms &amp; Policies</p>
+<p>Terms of Use</p>
+<p>Privacy Policy</p>
+<p>Other Policies</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>OpenAI © 2015–2026</p>
+<p>Your privacy choices</p>
+<p>shqip</p>
+<p>አማርኛ</p>
+<p>العربية</p>
+<p>հայերեն</p>
+<p>বাংলা</p>
+<p>bosanski</p>
+<p>български</p>
+<p>မြန်မာ</p>
+<p>català</p>
+<p>中文 中国</p>
+<p>中文 中國香港特別行政區</p>
+<p>中文 台灣</p>
+<p>hrvatski</p>
+<p>čeština</p>
+<p>dansk</p>
+<p>Nederlands</p>
+<p>English United States</p>
+<p>eesti</p>
+<p>Filipino</p>
+<p>suomi</p>
+<p>français Canada</p>
+<p>français France</p>
+<p>ქართული</p>
+<p>Deutsch</p>
+<p>Ελληνικά</p>
+<p>ગુજરાતી</p>
+<p>עברית</p>
+<p>हिन्दी</p>
+<p>magyar</p>
+<p>íslenska</p>
+<p>Indonesia</p>
+<p>Gaeilge</p>
+<p>italiano</p>
+<p>日本語</p>
+<p>Jawa</p>
+<p>ಕನ್ನಡ</p>
+<p>қазақ тілі</p>
+<p>한국어</p>
+<p>latviešu</p>
+<p>lietuvių</p>
+<p>македонски</p>
+<p>Melayu</p>
+<p>മലയാളം</p>
+<p>Malti</p>
+<p>मराठी</p>
+<p>монгол</p>
+<p>norsk bokmål</p>
+<p>فارسی</p>
+<p>polski</p>
+<p>português Brasil</p>
+<p>português Portugal</p>
+<p>ਪੰਜਾਬੀ</p>
+<p>română</p>
+<p>русский</p>
+<p>српски</p>
+<p>slovenčina</p>
+<p>slovenščina</p>
+<p>Soomaali</p>
+<p>español España</p>
+<p>español Latinoamérica</p>
+<p>Kiswahili</p>
+<p>svenska</p>
+<p>தமிழ்</p>
+<p>తెలుగు</p>
+<p>ไทย</p>
+<p>Türkçe</p>
+<p>українська</p>
+<p>اردو</p>
+<p>Tiếng Việt</p>
+<p>English</p>
+<p>United States</p>
+</body></html>

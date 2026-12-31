@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Introducing GPT-Live | OpenAI</title></head><body>
+<p>Introducing GPT-Live | OpenAI</p>
+<p>Skip to main content</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Log in</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Login</p>
+<p>OpenAI</p>
+<p>July 8, 2026</p>
+<p>Product</p>
+<p>Release</p>
+<p>Introducing GPT‑Live</p>
+<p>A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.</p>
+<p>This post introduced GPT‑Live.</p>
+<p>For current capabilities:</p>
+<p>Explore the model catalog</p>
+<p>(opens in a new window)</p>
+<p>Compare models</p>
+<p>(opens in a new window)</p>
+<p>Share</p>
+<p>Update July 31, 2026:</p>
+<p>Supported audio generated with GPT‑Live through ChatGPT Voice and the OpenAI API now includes SynthID watermarking.</p>
+<p>Our public verification tool</p>
+<p>can now detect OpenAI provenance signals in supported audio files, and we’ve introduced API access for verification so developers and organizations can incorporate provenance checks into their own workflows. These updates build on the safety approach described below and our broader work to make OpenAI-generated content easier to identify.</p>
+<p>We’re launching GPT‑Live, a new generation of voice models that make talking with AI feel much more like having a real conversation.</p>
+<p>GPT‑Live is built on a full-duplex architecture, meaning it can listen and speak at the same time. During conversations, GPT‑Live can show it’s paying attention with phrases like “mhmm” or “yeah”, engage in quick back-and-forth, or just stay quiet when you need a moment to think. The result is a voice experience that is refreshingly easy to talk to.</p>
+<p>GPT‑Live is also our smartest voice model yet. For questions that require web search, deeper reasoning, or more complex work, it delegates to our latest frontier model behind the scenes and brings the result back into the conversation when it’s ready. While it works, GPT‑Live can keep talking with you and maintain the flow of conversation. At launch, GPT‑Live will use GPT‑5.5 in the background. As we release new frontier models, we’ll continuously update the model used by GPT‑Live.</p>
+<p>These advances power a new ChatGPT Voice experience that is more intelligent and natural to use. Over time, we believe this research will also unlock the ability to use voice for increasingly complex, longer-running, and more agentic work.</p>
+<p>We’re beginning to roll out two versions of GPT‑Live –</p>
+<p>GPT‑Live‑1</p>
+<p>and</p>
+<p>GPT‑Live‑1 mini</p>
+<p>– to ChatGPT users globally today. We also plan to bring them to the API soon, and developers and enterprises can sign up to be notified using this</p>
+<p>form</p>
+<p>⁠</p>
+<p>.</p>
+<p>Entering a new era of human-AI interaction</p>
+<p>Our vision is to enable truly natural human–AI interaction: a world where collaborating with AI feels as fluid and responsive as working with another person, while reasoning and complex task execution happen seamlessly in the background.</p>
+<p>Previous approaches</p>
+<p>Older generations of voice AI systems brought us closer to that vision, but with important tradeoffs.</p>
+<p>Cascaded voice systems</p>
+<p>Cascaded voice systems rely on a series of models acting one after another to process each turn. The</p>
+<p>original ChatGPT Voice</p>
+<p>chained three models together: a speech-to-text model to transcribe your speech, a large language model to produce a response, and a text-to-speech model to convert it back into speech. This approach enabled us to talk to frontier AI models for the first time, but the complexity came at a cost: information could be lost across models, and responses were slow and stilted.</p>
+<p>Cascaded voice system</p>
+<p>Slow and stilted responses, long pauses</p>
+<p>STT</p>
+<p>GPT-5.5</p>
+<p>TTS</p>
+<p>STT</p>
+<p>GPT-5.5</p>
+<p>TTS</p>
+<p>Transcript</p>
+<p>Example conversation with Standard Voice Mode, using GPT-5.5 Instant</p>
+<p>Turn-based voice models</p>
+<p>Turn-based voice models like</p>
+<p>ChatGPT Advanced Voice Mode</p>
+<p>processed and generated audio within a single model, reducing latency and making conversations smoother — but they still operated through discrete turns. The model had to wait for the user to stop speaking before responding, resulting in rigid back-and-forth. In addition, because turn detection is based on silence, even a brief pause or background noise could be mistaken for the end of turn — causing the model to interrupt at unnatural times.</p>
+<p>Turn-based voice model</p>
+<p>Slightly faster and smoother responses, but back-and-forth with the model still feels rigid</p>
+<p>Transcript</p>
+<p>Example conversation with ChatGPT Advanced Voice Mode</p>
+<p>Our new approach</p>
+<p>GPT‑Live</p>
+<p>addresses these limitations through two architectural changes.</p>
+<p>Continuous interaction</p>
+<p>First, we built GPT‑Live for continuous interaction using a full-duplex architecture</p>
+<p>.</p>
+<p>Instead of processing a sequence of separate messages, GPT‑Live continuously processes input while generating output. The model can therefore make interaction decisions many times per second: whether to speak, continue listening, pause, interrupt, or invoke a tool.</p>
+<p>This allows the model to engage in more natural back-and-forth, maintain a better sense of time, and even perform live translation.</p>
+<p>Continuous interaction</p>
+<p>Fast, natural, expressive responses and more active listening</p>
+<p>User</p>
+<p>GPT-Live-1</p>
+<p>Transcript</p>
+<p>Example conversation with GPT-Live-1, using GPT-5.5 Instant</p>
+<p>Delegation for deeper work</p>
+<p>Second, we decoupled GPT‑Live — which handles continuous interaction — from deeper work. When a question requires search, reasoning, or more agentic capabilities, GPT‑Live can delegate the task to another model like GPT‑5.5. This allows it to keep the conversation going, even as it handles multiple tasks in the background.</p>
+<p>This architectural change also allows GPT‑Live to continuously use the latest models and agents, combining frontier intelligence with natural interaction.</p>
+<p>Delegation for deeper work</p>
+<p>GPT-Live provides fast, natural responses, while GPT-5.5 handles search in the background</p>
+<p>User</p>
+<p>GPT-Live-1</p>
+<p>GPT-5.5</p>
+<p>Search + reason</p>
+<p>Transcript</p>
+<p>Example conversation with GPT-Live-1, using GPT-5.5 Instant</p>
+<p>Evaluations</p>
+<p>We built new human evaluations to measure pleasantness and the flow of conversation. In these head-to-head comparisons, GPT‑Live‑1 and GPT‑Live‑1 mini are strongly preferred over Advanced Voice Mode in matched 5–10 minute conversations that measure overall preference, turn-taking, interruptions, conversational flow, and how natural each interaction felt.</p>
+<p>GPQA: GPT‑Live‑1 substantially outperforms Advanced Voice Mode on GPQA, which tests expert-level scientific reasoning across biology, chemistry, and physics.</p>
+<p>BrowseComp: GPT‑Live‑1 shows strong gains over Advanced Voice Mode on BrowseComp, which tests agentic web search and the ability to find difficult-to-locate information.</p>
+<p>τ³-Voice Telecom (internal variant)**: GPT‑Live‑1 outperforms Advanced Voice Mode on τ³-Voice Telecom, which tests voice agents on realistic, multi-turn telecom support tasks.</p>
+<p>* GPT‑Live‑1 (instant) and GPT‑Live‑1 mini use the GPT‑5.5 Instant model in the background, while GPT‑Live‑1 Medium and GPT‑Live‑1 High use the GPT‑5.5 Thinking model with medium and high reasoning effort.</p>
+<p>**</p>
+<p>We used a customized user model, powered by our latest reasoning models, for this eval.</p>
+<p>A new ChatGPT Voice experience</p>
+<p>Each week, more than 150 million people talk to ChatGPT using features like Voice and Dictation. They use it to get hands-free everyday help, to practice languages, tell bedtime stories, or just chat during their commute.</p>
+<p>Starting today, when you tap the Voice button to talk with ChatGPT, you’ll get an improved experience powered by GPT‑Live—with more natural conversations, smarter answers, better listening, and visual responses.</p>
+<p>More natural conversations</p>
+<p>Talking with ChatGPT should now feel much more like a real conversation. You can interrupt with a question, pause to gather your thoughts, or ask ChatGPT to slow down. It naturally acknowledges what you’re saying with phrases like “mhmm” or “got it,” so you know it’s following along. We’ve also remastered the nine distinct voices in ChatGPT for GPT‑Live.</p>
+<p>Smarter answers</p>
+<p>ChatGPT Voice can now draw on our latest frontier models, giving you smarter answers when you need them. You can also choose the level of reasoning that fits your needs: Instant for fast responses, or Medium and High when you want ChatGPT to spend more time thinking.</p>
+<p>Better listening</p>
+<p>If you take a moment to think, ChatGPT Voice now waits instead of jumping in and interrupting. If you ask it to stay quiet and listen, it will. And when there’s background noise, like passing traffic or nearby conversations, ChatGPT is better at focusing on your voice instead of getting distracted.</p>
+<p>Visual answers at a glance</p>
+<p>Some answers are more useful when you can see them. While you’re talking, ChatGPT can now show rich visual cards for topics like weather, stocks, sports, and more. Voice also continues to support search, memory, images, and file uploads.</p>
+<p>The result is a ChatGPT Voice experience that feels more natural, more capable, and more useful in everyday life.</p>
+<p>Safety designed for voice</p>
+<p>GPT‑Live was designed to be safe by default. It builds on the safety advances from our latest models while adding dedicated safety training across key risk areas and new safeguards designed specifically for voice.</p>
+<p>Expanded safety testing</p>
+<p>To better reflect how people use voice in real-life settings, we began by expanding our safety testing to include new audio-native evaluations. We also created synthetic evaluations that use generated audio to focus more intensively on key safety areas, drawing on what we learned from Advanced Voice Mode. Those areas include self-harm, psychosis and mania,</p>
+<p>emotional reliance on AI</p>
+<p>, violence, and sexual content. Internal experts also red-teamed the model for risks unique to voice.</p>
+<p>In our testing, GPT‑Live performed comparably to or better than Advanced Voice Mode across nearly all of the areas we evaluated. You can read more about our testing and safeguards in the GPT‑Live</p>
+<p>system card</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>.</p>
+<p>Built-in safeguards</p>
+<p>Because voice conversations unfold in real time, we also built safeguards that can act while the model is speaking. When the system detects potentially unsafe output, it can steer the model toward a safer response, surface additional safety messaging or resources, or end the voice conversation in higher-risk cases. For conversations involving self-harm, we adapted ChatGPT’s support flows for voice, including offering expert-vetted crisis helpline support.</p>
+<p>We designed additional protections to support teen users, and trained age-appropriate behavior directly into the model to reduce the risk of inappropriate responses. Parents can choose whether their teen can use ChatGPT Voice through Parental Controls, and linked parents may be notified in higher-risk situations involving signs of potential self-harm or suicidal intent.</p>
+<p>Learning from real-world use</p>
+<p>We’re also rolling out longer-term measurement and post-launch monitoring focused on emotional reliance to continue improving our understanding and refining safeguards. Building on our previous research into</p>
+<p>affective use and emotional well-being</p>
+<p>, this will help us identify emerging patterns and improve how the system responds in emotionally sensitive interactions.</p>
+<p>Finally, GPT‑Live is designed for conversation, not voice impersonation. It uses a set of predefined voices in ChatGPT, with safeguards to prevent it from imitating a real person’s voice.</p>
+<p>We’re committed to supporting safety and well-being and will keep strengthening these protections as we learn from real-world use.</p>
+<p>Availability &amp; limitations</p>
+<p>GPT‑Live is rolling out now to ChatGPT users globally across iOS, Android, and</p>
+<p>ChatGPT.com</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. GPT‑Live‑1 will become the default model powering ChatGPT Voice for Go, Plus, and Pro users, and GPT‑Live‑1 mini will become the default for Free users. More availability details can be found in our</p>
+<p>Help Center</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>.</p>
+<p>We’ve optimized GPT‑Live for some of the most popular languages in ChatGPT. For certain languages, the model may have a non-native accent or gaps in fluency. We’re actively working to improve the experience across languages.</p>
+<p>At launch, GPT‑Live will not support voice with video or screen sharing in ChatGPT, but we’re working to introduce these capabilities soon. You can still access legacy versions of ChatGPT Voice, including Standard and Advanced Voice Mode, where these features are available.</p>
+<p>2026</p>
+<p>ChatGPT</p>
+<p>Author</p>
+<p>OpenAI</p>
+<p>Keep reading</p>
+<p>View all</p>
+<p>ChatGPT for Financial Services</p>
+<p>Dec 22, 2026</p>
+<p>Introducing OpenAI Voyager</p>
+<p>Dec 21, 2026</p>
+<p>Introducing GPT-6.2 Cyber</p>
+<p>Dec 21, 2026</p>
+<p>Research</p>
+<p>Research</p>
+<p>Research Index</p>
+<p>Research Overview</p>
+<p>Economic Research</p>
+<p>Latest Advancements</p>
+<p>Latest Advancements</p>
+<p>GPT-6.3 Astra</p>
+<p>GPT-6.2</p>
+<p>GPT-6.1 Sol</p>
+<p>GPT-6 Astra</p>
+<p>Safety</p>
+<p>Safety</p>
+<p>Deployment Safety</p>
+<p>(opens in a new window)</p>
+<p>Security &amp; Privacy</p>
+<p>Trust &amp; Transparency</p>
+<p>Products</p>
+<p>Products</p>
+<p>ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Business</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Enterprise</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT for Education</p>
+<p>(opens in a new window)</p>
+<p>Codex</p>
+<p>Dots</p>
+<p>(opens in a new window)</p>
+<p>Release Notes</p>
+<p>API Platform</p>
+<p>API Platform</p>
+<p>Overview</p>
+<p>API Log In</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Business</p>
+<p>Business</p>
+<p>Overview</p>
+<p>Solutions</p>
+<p>Resources</p>
+<p>Plugins</p>
+<p>Customer Stories</p>
+<p>Partner Network</p>
+<p>Contact Sales</p>
+<p>Developers</p>
+<p>Developers</p>
+<p>Plugins</p>
+<p>(opens in a new window)</p>
+<p>Models</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Resources</p>
+<p>(opens in a new window)</p>
+<p>Developer Forum</p>
+<p>(opens in a new window)</p>
+<p>Company</p>
+<p>Company</p>
+<p>About Us</p>
+<p>Our Charter</p>
+<p>Careers</p>
+<p>News</p>
+<p>Support</p>
+<p>Support</p>
+<p>Help Center</p>
+<p>(opens in a new window)</p>
+<p>OpenAI Status</p>
+<p>(opens in a new window)</p>
+<p>More</p>
+<p>More</p>
+<p>Stories</p>
+<p>Academy</p>
+<p>Supply Co.</p>
+<p>Livestreams</p>
+<p>Podcast</p>
+<p>RSS</p>
+<p>Terms &amp; Policies</p>
+<p>Terms &amp; Policies</p>
+<p>Terms of Use</p>
+<p>Privacy Policy</p>
+<p>Other Policies</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>OpenAI © 2015–2026</p>
+<p>Your privacy choices</p>
+<p>shqip</p>
+<p>አማርኛ</p>
+<p>العربية</p>
+<p>հայերեն</p>
+<p>বাংলা</p>
+<p>bosanski</p>
+<p>български</p>
+<p>မြန်မာ</p>
+<p>català</p>
+<p>中文 中国</p>
+<p>中文 中國香港特別行政區</p>
+<p>中文 台灣</p>
+<p>hrvatski</p>
+<p>čeština</p>
+<p>dansk</p>
+<p>Nederlands</p>
+<p>English United States</p>
+<p>eesti</p>
+<p>Filipino</p>
+<p>suomi</p>
+<p>français Canada</p>
+<p>français France</p>
+<p>ქართული</p>
+<p>Deutsch</p>
+<p>Ελληνικά</p>
+<p>ગુજરાતી</p>
+<p>עברית</p>
+<p>हिन्दी</p>
+<p>magyar</p>
+<p>íslenska</p>
+<p>Indonesia</p>
+<p>Gaeilge</p>
+<p>italiano</p>
+<p>日本語</p>
+<p>Jawa</p>
+<p>ಕನ್ನಡ</p>
+<p>қазақ тілі</p>
+<p>한국어</p>
+<p>latviešu</p>
+<p>lietuvių</p>
+<p>македонски</p>
+<p>Melayu</p>
+<p>മലയാളം</p>
+<p>Malti</p>
+<p>मराठी</p>
+<p>монгол</p>
+<p>norsk bokmål</p>
+<p>فارسی</p>
+<p>polski</p>
+<p>português Brasil</p>
+<p>português Portugal</p>
+<p>ਪੰਜਾਬੀ</p>
+<p>română</p>
+<p>русский</p>
+<p>српски</p>
+<p>slovenčina</p>
+<p>slovenščina</p>
+<p>Soomaali</p>
+<p>español España</p>
+<p>español Latinoamérica</p>
+<p>Kiswahili</p>
+<p>svenska</p>
+<p>தமிழ்</p>
+<p>తెలుగు</p>
+<p>ไทย</p>
+<p>Türkçe</p>
+<p>українська</p>
+<p>اردو</p>
+<p>Tiếng Việt</p>
+<p>English</p>
+<p>United States</p>
+</body></html>

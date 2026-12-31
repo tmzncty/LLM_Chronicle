@@ -97,6 +97,76 @@
       "snapshot": "arxiv-2601-20802.html",
       "archived_at": "2026-12-31",
       "file_size": 44909
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://openai.com/index/introducing-chatgpt-health",
+      "title": "Introducing ChatGPT Health | OpenAI",
+      "snapshot": "audit-2026-01-07-health.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 17005,
+      "sha256": "d85fadab807077f9847d00b7aa4653114f8fd45b082c9b8c9693ff3f092e320f"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://openai.com/index/cerebras-partnership",
+      "title": "OpenAI partners with Cerebras | OpenAI",
+      "snapshot": "audit-2026-01-14-cerebras.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 6050,
+      "sha256": "6e894cb7326be46ee29fd1e549c3f401ebdc876f83b3710ac6aee001a34f4d2f"
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
+      "title": "Our approach to advertising and expanding access to ChatGPT | OpenAI",
+      "snapshot": "audit-2026-01-16-ads.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 9379,
+      "sha256": "0ec66ebbad2851d3d0881a1e5ce9ca9ef59ab6d11092bb7504dc6181ee19a3ad"
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://openai.com/index/our-approach-to-age-prediction",
+      "title": "Rolling out age prediction | OpenAI",
+      "snapshot": "audit-2026-01-20-age.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 8816,
+      "sha256": "7d4fb3f4dacd15696e103e9a7bacb46de4d1579557c6cbb50b4796641895251a"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://www.anthropic.com/news/claude-new-constitution",
+      "title": "Claude's new constitution \\ Anthropic",
+      "snapshot": "audit-2026-01-22-constitution.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 14161,
+      "sha256": "51c1f6ca266258100923d8f801da92e79fc0f4072768faecf403790dd627402b"
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://openai.com/index/introducing-prism",
+      "title": "Introducing Prism | OpenAI",
+      "snapshot": "audit-2026-01-27-prism.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 10885,
+      "sha256": "eced20e650d18199e7d1ee6e4831b5c29b55f77556f8d8efe0faa1cf32991f1f"
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://arxiv.org/abs/2601.20552",
+      "title": "[2601.20552] DeepSeek-OCR 2: Visual Causal Flow",
+      "snapshot": "audit-2026-01-28-ocr.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 5918,
+      "sha256": "f431537d522d728796b5445574dc77e44aafd99e17c6c0ef212d202b796caa3a"
     }
   ]
 }

@@ -4599,6 +4599,630 @@
       "status": "primary_record_reviewed_snapshot_pending",
       "local_note": "../../志/半格高的铁锭/README.md",
       "evidence": "核阅两个父提交与文件差异。第二父提交为 525dfc1533e75ae6a619a4181139e3df26132321。"
+    },
+    {
+      "ref": "[^704]",
+      "title": "OpenAI，Bringing dots to more people in ChatGPT，2026-12-02",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "snapshot": "audit-o57-704.html",
+      "archived_at": "2026-12-31",
+      "sha256": "848f4ec3791298f73b0811003a548487f828cc362d0f7e859fd75c296815c77e"
+    },
+    {
+      "ref": "[^705]",
+      "title": "OpenAI，OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots，2026-12-02",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "snapshot": "audit-o53-705.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18c53f8fcce6f7125f569e12392f06f1f5feec7c36ffe552d67df3b47b8f9110"
+    },
+    {
+      "ref": "[^706]",
+      "title": "GitHub，per model token breakdown in the ai usage rest api，2026-12-02",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "snapshot": "audit-g75-706.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6067039c6cb8595649c0993ac29a884239f5b8167119fc58a22e6ce4b54bad03"
+    },
+    {
+      "ref": "[^707]",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens（arXiv 初稿 2026-12-02）",
+      "url": "https://arxiv.org/abs/2612.03907",
+      "snapshot": "audit-scholar24-707.html",
+      "archived_at": "2026-12-31",
+      "sha256": "57ca1388d548c050f80eefb9beb972e167fe2cdf52f4189595e1a5522672d3f8"
+    },
+    {
+      "ref": "[^708]",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming（arXiv 初稿 2026-12-03）",
+      "url": "https://arxiv.org/abs/2612.05429",
+      "snapshot": "audit-scholar25-708.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5c9ffe3b69d56c56ce20ac5c2f5a332595d76bfdf6c6b4a0b649c58155a6bb9c"
+    },
+    {
+      "ref": "[^709]",
+      "title": "GensPI/Vidu-S3 模型卡",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "snapshot": "audit-scholar25-709.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "030feb34c83799a381b7f68f91da54f6e0e8cc8f2437fb7960747d7d435d6a0f"
+    },
+    {
+      "ref": "[^710]",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale（arXiv 初稿 2026-12-04）",
+      "url": "https://arxiv.org/abs/2612.07395",
+      "snapshot": "audit-scholar26-710.html",
+      "archived_at": "2026-12-31",
+      "sha256": "20756807baa93389b9fc7e526c25ab364893b251c67ed8f89d611d5f36d2dcd3"
+    },
+    {
+      "ref": "[^711]",
+      "title": "OpenAI，How much water and electricity does AI use?，2026-12-09",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "snapshot": "audit-o41-711.html",
+      "archived_at": "2026-12-31",
+      "sha256": "395703f10d65400eb05f2a104090ae539bbff4dbeebb11fca3acdbb1650e47d1"
+    },
+    {
+      "ref": "[^712]",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation（arXiv 初稿 2026-12-09）",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "snapshot": "audit-scholar27-712.html",
+      "archived_at": "2026-12-31",
+      "sha256": "59c52710c61c43803e41aab915ddb0d6f8f93ebabe41d8f539237a3e23aabde0"
+    },
+    {
+      "ref": "[^713]",
+      "title": "QwenLM/Qwen-SVG 项目说明与日志",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "snapshot": "audit-scholar27-713.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "6916b220e6583d098a9fa6ee839bd812af77d0820d9fb265e682b1e14467bcf7"
+    },
+    {
+      "ref": "[^714]",
+      "title": "GitHub，two fixes to copilot usage reporting ga，2026-12-11",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "snapshot": "audit-g48-714.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a8cd67c8226e1ccccba819e5e039e153e24aea4aa7c1f0e8a806df47df58bfd1"
+    },
+    {
+      "ref": "[^715]",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics（arXiv 初稿 2026-12-11）",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "snapshot": "audit-scholar28-715.html",
+      "archived_at": "2026-12-31",
+      "sha256": "41f72c49991d6f7a9ae262a53ed9b928491904ad1c1423a7cec059e7e5b00313"
+    },
+    {
+      "ref": "[^716]",
+      "title": "360°-JEPA: Latent Prediction Is All You Need（arXiv 初稿 2026-12-14）",
+      "url": "https://arxiv.org/abs/2612.22573",
+      "snapshot": "audit-scholar29-716.html",
+      "archived_at": "2026-12-31",
+      "sha256": "95fe94a7db346e36e623166b202c3d3396bffd2c74308e86ce176728d123c1ef"
+    },
+    {
+      "ref": "[^717]",
+      "title": "Anthropic，Policy principles for embedding independent evaluators in frontier AI companies，2026-12-15",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "snapshot": "audit-a14-717.html",
+      "archived_at": "2026-12-31",
+      "sha256": "02640e449e2b75199de5e17157d96dbb8152500501a636baff96abe7b42ad568"
+    },
+    {
+      "ref": "[^718]",
+      "title": "Anthropic，Anthropic Economic Index report: Undercurrents，2026-12-15",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "snapshot": "audit-a31-718.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f26df2a980fda492a68dce340d6f93384037ad6a761363b814a6cf34ae4978dc"
+    },
+    {
+      "ref": "[^719]",
+      "title": "Anthropic，Anthropic Economic Index data release: December 2026，2026-12-15",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "snapshot": "audit-a31-719.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8a6972916664f9eccc057456c75f347d35e23aa786d9261073583ba3bcb051af"
+    },
+    {
+      "ref": "[^720]",
+      "title": "GitHub，github copilot models deprecated on december 14 2026，2026-12-15",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "snapshot": "audit-g32-720.html",
+      "archived_at": "2026-12-31",
+      "sha256": "80ca0c230bcc8040942d975233f56d7277362ea20a314d742e8a68e373ff00c7"
+    },
+    {
+      "ref": "[^721]",
+      "title": "GitHub，kimi k3 1 pro is now available in github copilot，2026-12-15",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "snapshot": "audit-g33-721.html",
+      "archived_at": "2026-12-31",
+      "sha256": "468576cc4212899ee934e9166270ac01c5e248293adb082c039addb1eb6d7e55"
+    },
+    {
+      "ref": "[^722]",
+      "title": "GitHub，github copilot computer use available on linux and in the cloud select an option，2026-12-15",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "snapshot": "audit-g36-722.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cd028e619fe13ac63ecbff8437dee3d26c8efd79a3f768e47c0d51ca6e9ce47b"
+    },
+    {
+      "ref": "[^723]",
+      "title": "GitHub，agent merge in the cloud adds review fixes and easier rollout at scale，2026-12-15",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "snapshot": "audit-g38-723.html",
+      "archived_at": "2026-12-31",
+      "sha256": "433975d3a41c5ae59ef1364b539572974eb3cd019861c837ba2e79bd606f550d"
+    },
+    {
+      "ref": "[^724]",
+      "title": "OpenAI，Staying in the loop: Measuring human oversight of agent-mediated AI research，2026-12-18",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "snapshot": "audit-o10-724.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b46b6b167e35050ebb6e9c22fdd6f8ce19b04869d5bdbdc6a149fc7e0f879fc2"
+    },
+    {
+      "ref": "[^725]",
+      "title": "OpenAI，How we built Intelligent UI in ChatGPT，2026-12-18",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "snapshot": "audit-o11-725.html",
+      "archived_at": "2026-12-31",
+      "sha256": "758c58a02040f49f3454dc7411b25f3313810465458ae595d5300d3147d9ffbd"
+    },
+    {
+      "ref": "[^726]",
+      "title": "OpenAI，From better models to faster inference with Etched，2026-12-18",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "snapshot": "audit-o16-726.html",
+      "archived_at": "2026-12-31",
+      "sha256": "371bad6fd8e10d7ad2b9382f2ae156d97d337293b3da43356b5e19cbeda4fa21"
+    },
+    {
+      "ref": "[^727]",
+      "title": "GitHub，standalone policy for copilot in github mobile ga，2026-12-18",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "snapshot": "audit-g14-727.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d922e624fc4bddd07b0559cf0b8bee8b7d73888238c4f0472a240d6a56c15ac0"
+    },
+    {
+      "ref": "[^728]",
+      "title": "Anthropic，Piloting a speed limit on AI self-improvement，2026-12-21",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "snapshot": "audit-a8-728.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e62c9c7cb7391c7156e86f9a80f507dd526e4f32a153c09666c63bb36fc6c894"
+    },
+    {
+      "ref": "[^729]",
+      "title": "Anthropic，Updating Claude’s constitution，2026-12-21",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "snapshot": "audit-a5-729.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1b2b8ebc56db73d9edcb63844a34a1b4c9efdda2aa6a478e7955fe10cc03036f"
+    },
+    {
+      "ref": "[^730]",
+      "title": "GitHub，gpt ada is now in private preview for github copilot，2026-12-21",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "snapshot": "audit-g8-730.html",
+      "archived_at": "2026-12-31",
+      "sha256": "74bf171d743a3975ec4bd95a14ebc07886c719fab900e258c8e60c58f4968c93"
+    },
+    {
+      "ref": "[^731]",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction（arXiv 初稿 2026-12-21）",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "snapshot": "audit-scholar30-731.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d7aeef38a4553ba4695bba0ad74c55542e4073ee0835d2b6ee03469713c90fa1"
+    },
+    {
+      "ref": "[^732]",
+      "title": "MiG-NJU/MiniSkydive 项目说明与日志",
+      "url": "https://github.com/MiG-NJU/MiniSkydive",
+      "snapshot": "audit-scholar30-732.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "02c08c8059c4daf51a01196f658ad755fca75fa99c817c92a0442ea8b86509f8"
+    },
+    {
+      "ref": "[^733]",
+      "title": "OpenAI，The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra，2026-12-22",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "snapshot": "audit-o2-733.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8be341e8d3bbb38d9335c83a509f5cfdbb6d1c7c813d3e293eacb20ddd6c52ca"
+    },
+    {
+      "ref": "[^734]",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents（arXiv 初稿 2026-12-22）",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "snapshot": "audit-scholar31-734.html",
+      "archived_at": "2026-12-31",
+      "sha256": "77429cbe3b0a8d19a875c4ec4a700586aecb7f672ba31c310cacb6bf566735d7"
+    },
+    {
+      "ref": "[^735]",
+      "title": "GitHub，automations cron trigger and more in copilot for jetbrains，2026-12-24",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "snapshot": "audit-g1-735.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bcdccbb3650c3610d4b6c992a13875b24b79b8c90af04d8f50ed69ad800020d1"
+    },
+    {
+      "ref": "[^736]",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?（arXiv 初稿 2026-12-24）",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "snapshot": "audit-scholar32-736.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6a13b26a7e580e5029cc97be8a725568e8c3a1e937c953d8206b4db2e80b692c"
+    },
+    {
+      "ref": "[^737]",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction（arXiv 初稿 2026-12-28）",
+      "url": "https://arxiv.org/abs/2612.45408",
+      "snapshot": "audit-scholar33-737.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7b97d809a96831dbf5d153a67167defc260f68cd3cb93ccc09f6b1f991eb002e"
+    },
+    {
+      "ref": "[^738]",
+      "title": "Content authenticity and detection tools for generative AI transparency | Mistral",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "snapshot": "audit-other27-738.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d50bd81f799b87c00d4fd1d59bcdfedb6af68543c9a52699c3712d54ef42a3fb"
+    },
+    {
+      "ref": "[^739]",
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "snapshot": "audit-other28-739.html",
+      "archived_at": "2026-12-31",
+      "sha256": "60a1d798ca3c9888393576f5c336a46d542ef8a53b85462d9e201931bc796fa9"
+    },
+    {
+      "ref": "[^740]",
+      "title": "Release notes | Mistral documentation",
+      "url": "https://docs.mistral.ai/getting-started/changelog",
+      "snapshot": "audit-other28-740.html",
+      "archived_at": "2026-12-31",
+      "sha256": "38a3ff2663544d200a65e9d47f011b650e991b638e001d57294b62a90d705bd7"
+    },
+    {
+      "ref": "[^741]",
+      "title": "Google，Gemini API 更新日志",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "snapshot": "audit-other29-741.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c478b6a1883ef5cab6a67318b1fd4f269dce8b114ff9a919774153019ad3129"
+    },
+    {
+      "ref": "[^742]",
+      "title": "Aleph Alpha x Opper — Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/news/aleph-alpha-x-opper/",
+      "snapshot": "audit-other31-742.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d93ec584810faa4533b6e17e2bf6358f27b8164fbdf11627fd4d58356017c569"
+    },
+    {
+      "ref": "[^743]",
+      "title": "模型发布 - MiniMax 开放平台文档中心",
+      "url": "https://platform.minimaxi.com/docs/release-notes",
+      "snapshot": "audit-china6-743.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4f232f5dd8a1926c5e8f82e054068eb1fe02eed015118fe01c335439f77643e4"
+    },
+    {
+      "ref": "[^744]",
+      "title": "‎Gemini Apps’ release updates & improvements",
+      "url": "https://gemini.google/release-notes/",
+      "snapshot": "audit-other34-744.html",
+      "archived_at": "2026-12-31",
+      "sha256": "868143baf4f34250de7fef57005cbd78d3d2f2b0f8c8d28a657e9fb903f6b935"
+    },
+    {
+      "ref": "[^745]",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "snapshot": "audit-other35-745.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f325262ef6dcc169d99e98874235a80f5a1ca131e82622a4a420740482148bea"
+    },
+    {
+      "ref": "[^746]",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "snapshot": "audit-other36-746.html",
+      "archived_at": "2026-12-31",
+      "sha256": "84e3d0f52a372e8617be2667d0ef67a8a5461f96fb6831c1279f16c483193959"
+    },
+    {
+      "ref": "[^747]",
+      "title": "苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo - IT之家",
+      "url": "https://www.ithome.com/1/041/820.htm",
+      "snapshot": "audit-china7-747.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e57eb91341e5a1333f87867513aad6c0bb5abac69d1131780c39905695588bf"
+    },
+    {
+      "ref": "[^748]",
+      "title": "开始使用新一代 Apple 智能 - 官方 Apple 支持 (中国)",
+      "url": "https://support.apple.com/zh-cn/121115",
+      "snapshot": "audit-china7-748.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c8017660cfebbc889108427ae046cec1c7f0b24bf48d04ca50f77559137d8a14"
+    },
+    {
+      "ref": "[^749]",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "snapshot": "audit-other37-749.html",
+      "archived_at": "2026-12-31",
+      "sha256": "64dea84ff9c60f48e3e5897466c215fced67ee7584280921af38a22ef0793d2a"
+    },
+    {
+      "ref": "[^750]",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "snapshot": "audit-other38-750.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b5e091f332e318915b0080146567c9b243241f0f604ab2d3945a613d854801b7"
+    },
+    {
+      "ref": "[^751]",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "snapshot": "audit-other39-751.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4461613e619ac40c457afd6310ace27fc3ed9f960368e67192c94b6a22c1f012"
+    },
+    {
+      "ref": "[^752]",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "snapshot": "audit-other40-752.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8bc3bbaacb0a00f0d08eed5eb6bdbbd2a675630a9fa9175e26ac28ea5c5a40c5"
+    },
+    {
+      "ref": "[^753]",
+      "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署 - IT之家",
+      "url": "https://www.ithome.com/1/050/653.htm",
+      "snapshot": "audit-china8-753.html",
+      "archived_at": "2026-12-31",
+      "sha256": "028677c32a63690b00e84b4cb9a1fa6f2c7547acf28406e32e488cc4fba378be"
+    },
+    {
+      "ref": "[^754]",
+      "title": "Mistral Discovery: Open Science Research Team | Mistral",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "snapshot": "audit-other42-754.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1c801ae4028983f86291d98b6dc33983f110a7330b95c428d108647d4f279067"
+    },
+    {
+      "ref": "[^755]",
+      "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse — Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+      "snapshot": "audit-other43-755.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3fcc2abd0a8f71b0f92a454c606caadbceb4aa88482e2e651c5d85a902f16151"
+    },
+    {
+      "ref": "[^756]",
+      "title": "更新日志 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "snapshot": "audit-china9-756.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6ca726db033d5034564f28f2202aec01306cee7e4eb660be2c6871a3a2dd7c69"
+    },
+    {
+      "ref": "[^757]",
+      "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台 - IT之家",
+      "url": "https://www.ithome.com/1/048/175.htm",
+      "snapshot": "audit-china10-757.html",
+      "archived_at": "2026-12-31",
+      "sha256": "107acff1a08cf025acdec035e96e706cd3e7bc5f4676fde1867834173b5da947"
+    },
+    {
+      "ref": "[^758]",
+      "title": "超4000名北大学生用Qoder实操AI编程:阿里捐赠万亿级Token，师生活跃率超90%",
+      "url": "https://www.aibase.com/zh/news/43213",
+      "snapshot": "audit-china11-758.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dd7575d5568207903d165832d5e9ed224a23361a066bafcc7e43da9f76f1dba2"
+    },
+    {
+      "ref": "[^759]",
+      "title": "字节回应Seedance传闻:近期国产算力未用于推理，否认ARR近45亿美元",
+      "url": "https://www.aibase.com/zh/news/43206",
+      "snapshot": "audit-china12-759.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e86f7fe02584082e390832132f7a5d91bc7c45bd26592a812ac96dee723db34c"
+    },
+    {
+      "ref": "[^760]",
+      "title": "边聊边查单还不断麦，OpenBMB 开源全模态模型 MiniCPM-o 5.5",
+      "url": "https://www.aibase.com/zh/news/43215",
+      "snapshot": "audit-china13-760.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5d9d41581ebab30e88f57823bd1c58d5d80b5cd1002dcbca20dfa84a99df1d3c"
+    },
+    {
+      "ref": "[^761]",
+      "title": "OpenBMB，MiniCPM-o 5.5 模型说明",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5/raw/main/README.md",
+      "snapshot": "audit-china13-761.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed9251b243934c9e0b5c89df842722860d07bdcfe4048ab8a0ce27ce689da0c4"
+    },
+    {
+      "ref": "[^762]",
+      "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动 - IT之家",
+      "url": "https://www.ithome.com/1/050/193.htm",
+      "snapshot": "audit-china14-762.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b3aa1fb26fa3a646500c63edfe0badc22a5d9aa54437d2ad1d0c0297cfcd9e92"
+    },
+    {
+      "ref": "[^763]",
+      "title": "腾讯总办新年全员信：混元进入第一梯队，WorkBuddy 成为行业第一，所有核心业务站上 AI 革命最前线 - IT之家",
+      "url": "https://www.ithome.com/1/050/232.htm",
+      "snapshot": "audit-china15-763.html",
+      "archived_at": "2026-12-31",
+      "sha256": "03b15281c72b355ad01b332bc7b3c88f5801ee20a6a5da97a7f648d2b13cb126"
+    },
+    {
+      "ref": "[^764]",
+      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线 - IT之家",
+      "url": "https://www.ithome.com/1/050/217.htm",
+      "snapshot": "audit-china16-764.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e99342ff3c2d8fbb95c3a065fa308b3a3bfb872e92e82020c43ef25e0937aac3"
+    },
+    {
+      "ref": "[^765]",
+      "title": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业 - IT之家",
+      "url": "https://www.ithome.com/1/050/243.htm",
+      "snapshot": "audit-china17-765.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b07c4b44bdd9ca1e7f5a40123a0cea770432fb8280525f70cf6740273c61ff78"
+    },
+    {
+      "ref": "[^766]",
+      "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼” - IT之家",
+      "url": "https://www.ithome.com/1/050/412.htm",
+      "snapshot": "audit-china18-766.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7daed8f19d81cbb5a1675c9871cdb0dc7d1760af08c9ffd2ced91e072911482b"
+    },
+    {
+      "ref": "[^767]",
+      "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能 - IT之家",
+      "url": "https://www.ithome.com/1/050/652.htm",
+      "snapshot": "audit-china19-767.html",
+      "archived_at": "2026-12-31",
+      "sha256": "83b2bd02327651dcc99b2fc416f89459b5b66733900128f5bdb87cc7d3aab9c8"
+    },
+    {
+      "ref": "[^768]",
+      "title": "Comment: You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "snapshot": "audit-late1-768.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0911660917297502483e9f9fd8e038a7c58d56ef7edb971fbd034e82881b3168"
+    },
+    {
+      "ref": "[^769]",
+      "title": "Endings and Beginnings | Armin Ronacher's Thoughts and Writings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "snapshot": "audit-late1-769.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dbdb6cff0d02a2b99592d0166ab2174f56cd018322ff884f85946953168c6091"
+    },
+    {
+      "ref": "[^770]",
+      "title": "fix: keep completed replies when the Gateway restarts by roboclaw-bot · Pull Request #235422 · openclaw/openclaw · GitHub",
+      "url": "https://github.com/openclaw/openclaw/pull/235422",
+      "snapshot": "audit-late2-770.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dbfb382886bc28dce4f08063546351e20dce96c590f673fca330fa7b54f81a74"
+    },
+    {
+      "ref": "[^771]",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint (N.D. Cal. No. 3:26-cv-17205) | Hall Attorneys",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "snapshot": "audit-late3-771.html",
+      "archived_at": "2026-12-31",
+      "sha256": "763c29e5f427e00a58cb518e0e43e070c24533ca2131f6b81bb95742f09b3dfe"
+    },
+    {
+      "ref": "[^772]",
+      "title": "Hall Attorneys Announces Anthropic Claude Desktop Privacy Class Action | Hall Attorneys",
+      "url": "https://www.hallattorneys.com/news/anthropic-class-action",
+      "snapshot": "audit-late3-772.html",
+      "archived_at": "2026-12-31",
+      "sha256": "369ed565c2cc1efd411454c4b2beae77bd6bb95e1e6faac3b4559942741ed238"
+    },
+    {
+      "ref": "[^773]",
+      "title": "Removing a fraud prevention test from Claude | Claude Help Center",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "snapshot": "audit-late3-773.html",
+      "archived_at": "2026-12-31",
+      "sha256": "64dae136f906347dd22bca1d4e6881ad8f87072baf55e5093e9552d25e964186"
+    },
+    {
+      "ref": "[^774]",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "snapshot": "audit-late4-774.html",
+      "archived_at": "2026-12-31",
+      "sha256": "416dd4a166e2cb877e0897a7d4aed21e583399537a99d29168a74efed922cc5f"
+    },
+    {
+      "ref": "[^775]",
+      "title": "California is giving customers the right to speak to a human - The Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "snapshot": "audit-late5-775.html",
+      "archived_at": "2026-12-31",
+      "sha256": "177a2b2e3f508f990b75049f460767bc8064a273211db631fae14e3eca8155d6"
+    },
+    {
+      "ref": "[^776]",
+      "title": "Bill Text - AB-1609 Customer service chatbots.",
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+      "snapshot": "audit-late5-776.html",
+      "archived_at": "2026-12-31",
+      "sha256": "30f884be8ac6ce825f595662108e85aa37f7b28f819fba7ed1791f1274a618e4"
+    },
+    {
+      "ref": "[^777]",
+      "title": "Release opencode-native 0.1.0-preview.11 · anomalyco/opencode · GitHub",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+      "snapshot": "audit-late6-777.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0e15852b0792ec30ab4feb5a97a84ef8b90c040fa75331a53544efd9b04ed3bf"
+    },
+    {
+      "ref": "[^778]",
+      "title": "metal : use F32 accumulator for BF16 flash attention by ggerganov · Pull Request #36385 · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36385",
+      "snapshot": "audit-late7-778.html",
+      "archived_at": "2026-12-31",
+      "sha256": "172f4f73800c4c6f60f38207a92be5d2e53fabe117f8b23943c1ebff9a51d79c"
+    },
+    {
+      "ref": "[^779]",
+      "title": "metal : fix misaligned MUL_MAT views by ggerganov · Pull Request #36384 · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36384",
+      "snapshot": "audit-late7-779.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bc64c1381fd3035e74abc9637180f6c70f6e94575db4ba43fb775920765fc379"
+    },
+    {
+      "ref": "[^780]",
+      "title": "Release openclaw 2026.12.25 · openclaw/openclaw · GitHub",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+      "snapshot": "audit-late8-780.html",
+      "archived_at": "2026-12-31",
+      "sha256": "df92ec2b17e79c6a258255215112a6b6f1dc4a28d5106c463929cd0bcfce7c5a"
+    },
+    {
+      "ref": "[^781]",
+      "title": "fix: keep owner tools from sub-agents of automations on command-line models by daniel-lxs · Pull Request #235245 · openclaw/openclaw · GitHub",
+      "url": "https://github.com/openclaw/openclaw/pull/235245",
+      "snapshot": "audit-late8-781.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c3b7fdc2881f784e4a56cdf7779d7701224de1571005df7e53de8db6bea11adb"
     }
   ],
   "updated_at": "2026-12-31",

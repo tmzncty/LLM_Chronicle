@@ -271,6 +271,190 @@
       "checked_at": "2026-12-31",
       "status": "reviewed_snapshot_pending",
       "kind": "作者声明"
+    },
+    {
+      "ref": "[^39]",
+      "title": "AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing（arXiv 初稿 2026-09-08）",
+      "url": "https://arxiv.org/abs/2609.08936",
+      "snapshot": "audit-scholar1-39.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b18c71dd55307aee77ded42474276e5b348506bf11c81941ed7f6087642a50ce"
+    },
+    {
+      "ref": "[^40]",
+      "title": "Tencent-Hunyuan/AuK 项目说明与日志",
+      "url": "https://github.com/Tencent-Hunyuan/AuK",
+      "snapshot": "audit-scholar1-40.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "a774a54e63227f155b99721e144f6a9e67505982fa066184e0c23d8ad4160732"
+    },
+    {
+      "ref": "[^41]",
+      "title": "NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction（arXiv 初稿 2026-09-09）",
+      "url": "https://arxiv.org/abs/2609.10715",
+      "snapshot": "audit-scholar2-41.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7e42bdf9905a92d896cfead7acc40480e3acaea554d9f23e96013870b1c73e8a"
+    },
+    {
+      "ref": "[^42]",
+      "title": "OpenAI，Introducing the Agents API，2026-09-10",
+      "url": "https://openai.com/index/introducing-the-agents-api",
+      "snapshot": "audit-o273-42.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8b7df4545f86003da79ce2ba5fc3bec675c72695998a8082bb4e8d6313c43878"
+    },
+    {
+      "ref": "[^43]",
+      "title": "OpenAI，Build more natural voice experiences with GPT‑Live‑1 in the API，2026-09-10",
+      "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
+      "snapshot": "audit-o274-43.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d3f6fb67904a54a6786e046008b65b5eb526217888a7c118fda866da210069f7"
+    },
+    {
+      "ref": "[^44]",
+      "title": "OpenAI，Introducing ChatGPT for Financial Services，2026-09-10",
+      "url": "https://openai.com/index/introducing-chatgpt-financial-services",
+      "snapshot": "audit-o271-44.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dbf30bc21f6631d3a45c1823c589e854016e9f7a3c9a4b63bd96963f94062e4b"
+    },
+    {
+      "ref": "[^45]",
+      "title": "Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation（arXiv 初稿 2026-09-10）",
+      "url": "https://arxiv.org/abs/2609.11638",
+      "snapshot": "audit-scholar3-45.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3c3597d5226f10ed6cd0101f3b55e3f16230eae2dc031a3cba61041b6a3bdf73"
+    },
+    {
+      "ref": "[^46]",
+      "title": "ZGCM-1: A Fully Open and Extremely Efficient Foundation Model for Math and Agentic Search（arXiv 初稿 2026-09-11）",
+      "url": "https://arxiv.org/abs/2609.13356",
+      "snapshot": "audit-scholar4-46.html",
+      "archived_at": "2026-12-31",
+      "sha256": "adbe93425c40945eba261565adf950710b7db912b856a8c6292c16a93e9f8fa7"
+    },
+    {
+      "ref": "[^47]",
+      "title": "StepAudio 3 Realtime Technical Report（arXiv 初稿 2026-09-12）",
+      "url": "https://arxiv.org/abs/2609.14005",
+      "snapshot": "audit-scholar5-47.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8f82b28c4985c3a16bdf0902a847b2b701785b581b524c767c9c912c269b3e65"
+    },
+    {
+      "ref": "[^48]",
+      "title": "OpenAI，Introducing Astra for Law，2026-09-17",
+      "url": "https://openai.com/index/astra-for-law",
+      "snapshot": "audit-o258-48.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0b603c216fcaec50163680e287dd65afdaf6b12f40246fffa3b9f5a6fe2eb62c"
+    },
+    {
+      "ref": "[^49]",
+      "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression（arXiv 初稿 2026-09-17）",
+      "url": "https://arxiv.org/abs/2609.19969",
+      "snapshot": "audit-scholar6-49.html",
+      "archived_at": "2026-12-31",
+      "sha256": "463180681a828b0cde049dbd109b936bc3a5354f75295708c291fc8423e5645f"
+    },
+    {
+      "ref": "[^50]",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash 模型卡",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "snapshot": "audit-scholar6-50.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "65dad7c17b70f913236d36f191c888fd45f7a115462e9074d9b3b4f97ace5b12"
+    },
+    {
+      "ref": "[^51]",
+      "title": "OpenAI，Introducing MentalHealthBench，2026-09-23",
+      "url": "https://openai.com/index/introducing-mentalhealthbench",
+      "snapshot": "audit-o243-51.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d31489eeba0aae8c79ecb87fa3ed951d2fd45744764132117f1dc160276f7682"
+    },
+    {
+      "ref": "[^52]",
+      "title": "QwenGyre: An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents（arXiv 初稿 2026-09-27）",
+      "url": "https://arxiv.org/abs/2609.33848",
+      "snapshot": "audit-scholar7-52.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ea84ca6ab2959d7549a389ec85ea4d4b6dac294f51f60747907ca182bd76b9c1"
+    },
+    {
+      "ref": "[^53]",
+      "title": "LongCat-DeepResearch Technical Report（arXiv 初稿 2026-09-28）",
+      "url": "https://arxiv.org/abs/2609.36071",
+      "snapshot": "audit-scholar8-53.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f31f72c152bbdf69cfb03d1f6308d63474506408f7d41914ae8bc016636ee87e"
+    },
+    {
+      "ref": "[^54]",
+      "title": "OpenAI，Introducing dots，2026-09-29",
+      "url": "https://openai.com/index/introducing-dots",
+      "snapshot": "audit-o228-54.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1f9edbaa0dfd594cdb37909c2d75d623870d2121662855698c45e25fcf09a33f"
+    },
+    {
+      "ref": "[^55]",
+      "title": "Google，Gemini API 更新日志",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "snapshot": "audit-other1-55.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c478b6a1883ef5cab6a67318b1fd4f269dce8b114ff9a919774153019ad3129"
+    },
+    {
+      "ref": "[^56]",
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+      "snapshot": "audit-other4-56.html",
+      "archived_at": "2026-12-31",
+      "sha256": "003e8b4e460e71719e6aaae03ba7e4aaaf823ccab332579d275c852d8bc1d32a"
+    },
+    {
+      "ref": "[^57]",
+      "title": "Latest news | Mistral",
+      "url": "https://mistral.ai/news",
+      "snapshot": "audit-other4-57.html",
+      "archived_at": "2026-12-31",
+      "sha256": "211ab94945996b386fa31ca92aa2f5da37605feffd507768e7ce81befa50e9ab"
+    },
+    {
+      "ref": "[^58]",
+      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡 - IT之家",
+      "url": "https://www.ithome.com/1/048/403.htm",
+      "snapshot": "audit-china1-58.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a76dcf251e64f828d991c34d63ae48aaf3f7be459591af3830907e0a40479073"
+    },
+    {
+      "ref": "[^59]",
+      "title": "Cohere und Aleph Alpha unterzeichnen Vereinbarung und schaffen die erste transatlantische souveräne KI-Lösung — Aleph Alpha",
+      "url": "https://aleph-alpha.com/news/cohere-vereinbarung-transatlantische-souveraene-ki/",
+      "snapshot": "audit-other6-59.html",
+      "archived_at": "2026-12-31",
+      "sha256": "96a8c8dc6b3bfab25ff61b99507a7bdbd727eee36d1e842298fc91bc44bfbc34"
+    },
+    {
+      "ref": "[^60]",
+      "title": "Mistral x Mozilla: Private, Multilingual AI Browsing",
+      "url": "https://mistral.ai/news/mistral-x-mozilla/",
+      "snapshot": "audit-other7-60.html",
+      "archived_at": "2026-12-31",
+      "sha256": "156babdf13a9131ddf93ec0b5c99100b857afc920c2f03959de4fc39059a59da"
+    },
+    {
+      "ref": "[^61]",
+      "title": "Eleven V4: Our Most Expressive Text-to-speech AI Model Yet",
+      "url": "https://elevenlabs.io/blog/eleven-v4",
+      "snapshot": "audit-other9-61.html",
+      "archived_at": "2026-12-31",
+      "sha256": "661b0e82960dd923dc30584222da0487915ece00a0fcae94b0be3d46bc7fb9a8"
     }
   ],
   "updated_at": "2026-12-31"
