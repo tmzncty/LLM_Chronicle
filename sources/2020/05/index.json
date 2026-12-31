@@ -1,0 +1,22 @@
+{
+  "month": "2020-05",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Lewis 等，arXiv:2005.11401，初稿提交记录及摘要",
+      "url": "https://arxiv.org/abs/2005.11401v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Lewis 等，Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks，2020-05-22 初稿，见图 2 及第 7 至 8 页对海明威例子的讨论",
+      "url": "https://arxiv.org/pdf/2005.11401v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

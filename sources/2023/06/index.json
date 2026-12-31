@@ -9,6 +9,7 @@
     {"ref":"[^4]","url":"https://openai.com/index/chatgpt-plugins/","title":"ChatGPT plugins — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^4]","url":"https://github.com/Significant-Gravitas/AutoGPT","title":"AutoGPT — GitHub","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^5]","title":"Meta Stack Exchange，Moderation Strike，2023-06-05，罢工方公开信","url":"https://meta.stackexchange.com/questions/389811/moderation-strike-stack-overflow-inc-cannot-consistently-ignore-mistreat-an","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
-    {"ref":"[^6]","title":"Stack Overflow，Statement from SO: June 5, 2023 Moderator Action，2023-06-05，公司回应","url":"https://meta.stackexchange.com/questions/389834/statement-from-so-june-5-2023-moderator-action","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"}
+    {"ref":"[^6]","title":"Stack Overflow，Statement from SO: June 5, 2023 Moderator Action，2023-06-05，公司回应","url":"https://meta.stackexchange.com/questions/389834/statement-from-so-june-5-2023-moderator-action","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^7]","title":"纽约南区联邦地区法院，Mata v. Avianca, Inc.，案号 22-cv-1461 (PKC)，2023-06-22 制裁令。见第 1 至 2 页、事实认定第 5 至 7、44 至 47 段，末页及附录 B；康涅狄格区法院存本","url":"https://ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"}
   ]
 }

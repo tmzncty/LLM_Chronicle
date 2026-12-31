@@ -3,7 +3,7 @@
   "sources": [
     {
       "url": "https://mistral.ai/news/announcing-mistral-7b/",
-      "title": null,
+      "title": "Mistral AI Blog, \"Mistral 7B\", 2023-09-27.",
       "snapshot": "mistral-ai-news-announcing-mistral-7b.html",
       "screenshot": null,
       "screenshot_status": null,
@@ -11,8 +11,33 @@
       "wayback_url": null,
       "file_size": 212661,
       "file_size_human": "207.7 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "美国编剧工会谈判委员会，2023-09-26 复工及表决安排",
+      "url": "https://www.wgacontract2023.org/announcements/negotiations-update-end-of-the-strike-deal-points-member-meetings",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "title": "美国编剧工会，2023 MBA Contract Changes FAQ，人工智能一节，含按初稿或改稿付费的例子",
+      "url": "https://www.wgacontract2023.org/the-campaign/2023-mba-contract-changes-faq",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "美国编剧工会，2023 MBA Ratified，2023-10-09",
+      "url": "https://www.wgacontract2023.org/announcements/2023-mba-ratified",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }
