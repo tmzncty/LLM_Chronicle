@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Announcing TensorFlow Lite - Google Developers Blog</title></head><body>
+<p>Announcing TensorFlow Lite - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Announcing TensorFlow Lite</p>
+<p>NOV. 14, 2017</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>Posted by the TensorFlow team</p>
+<p>Today, we&#x27;re happy to announce the developer preview of TensorFlow Lite, TensorFlow’s lightweight solution for mobile and embedded devices! TensorFlow has always run on many platforms, from racks of servers to tiny IoT devices, but as the adoption of machine learning models has grown exponentially over the last few years, so has the need to deploy them on mobile and embedded devices. TensorFlow Lite enables low-latency inference of on-device machine learning models.</p>
+<p>It is designed from scratch to be:</p>
+<p>Lightweight</p>
+<p>Enables inference of on-device machine learning models with a small binary size and fast initialization/startup</p>
+<p>Cross-platform</p>
+<p>A runtime designed to run on many different platforms, starting with Android and iOS</p>
+<p>Fast</p>
+<p>Optimized for mobile devices, including dramatically improved model loading times, and supporting hardware acceleration</p>
+<p>More and more mobile devices today incorporate purpose-built custom hardware to process ML workloads more efficiently. TensorFlow Lite supports the</p>
+<p>Android Neural Networks API</p>
+<p>to take advantage of these new accelerators as they come available.</p>
+<p>TensorFlow Lite falls back to optimized CPU execution when accelerator hardware is not available, which ensures your models can still run fast on a large set of devices.</p>
+<p>Architecture</p>
+<p>The following diagram shows the architectural design of TensorFlow Lite:</p>
+<p>The individual components are:</p>
+<p>TensorFlow Model</p>
+<p>: A trained TensorFlow model saved on disk.</p>
+<p>TensorFlow Lite Converter</p>
+<p>: A program that converts the model to the TensorFlow Lite file format.</p>
+<p>TensorFlow Lite Model File</p>
+<p>: A model file format based on</p>
+<p>FlatBuffers</p>
+<p>, that has been optimized for maximum speed and minimum size.</p>
+<p>The TensorFlow Lite Model File is then deployed within a Mobile App, where:</p>
+<p>Java API:</p>
+<p>A convenience wrapper around the C++ API on Android</p>
+<p>C++ API</p>
+<p>: Loads the TensorFlow Lite Model File and invokes the Interpreter. The same library is available on both Android and iOS</p>
+<p>Interpreter</p>
+<p>: Executes the model using a set of operators. The interpreter supports selective operator loading; without operators it is only 70KB, and 300KB with all the operators loaded. This is a significant reduction from the 1.5M required by TensorFlow Mobile (with a normal set of operators).</p>
+<p>On select Android devices, the Interpreter will use the</p>
+<p>Android Neural Networks API</p>
+<p>for hardware acceleration, or default to CPU execution if none are available.</p>
+<p>Developers can also implement custom kernels using the C++ API, that can be used by the Interpreter.</p>
+<p>Models</p>
+<p>TensorFlow Lite already has support for a number of models that have been trained and optimized for mobile:</p>
+<p>MobileNet</p>
+<p>: A class of vision models able to identify across 1000 different object classes, specifically designed for efficient execution on mobile and embedded devices</p>
+<p>Inception v3</p>
+<p>: An image recognition model, similar in functionality to MobileNet, that offers higher accuracy but also has a larger size</p>
+<p>Smart Reply</p>
+<p>: An on-device conversational model that provides one-touch replies to incoming conversational chat messages. First-party and third-party messaging apps use this feature on</p>
+<p>Android Wear</p>
+<p>.</p>
+<p>Inception v3 and MobileNets have been trained on the ImageNet dataset. You can easily retrain these on your own image datasets through</p>
+<p>transfer learning</p>
+<p>.</p>
+<p>What About TensorFlow Mobile?</p>
+<p>As you may know, TensorFlow already supports mobile and embedded deployment of models through the</p>
+<p>TensorFlow Mobile</p>
+<p>API. Going forward, TensorFlow Lite should be seen as the evolution of TensorFlow Mobile, and as it matures it will become the recommended solution for deploying models on mobile and embedded devices. With this announcement, TensorFlow Lite is made available as a developer preview, and TensorFlow Mobile is still there to support production apps.</p>
+<p>The scope of TensorFlow Lite is large and still under active development. With this developer preview, we have intentionally started with a constrained platform to ensure performance on some of the most important common models. We plan to prioritize future functional expansion based on the needs of our users. The goals for our continued development are to simplify the developer experience, and enable model deployment for a range of mobile and embedded devices.</p>
+<p>We are excited that developers are getting their hands on TensorFlow Lite. We plan to support and address our external community with the same intensity as the rest of the TensorFlow project. We can&#x27;t wait to see what you can do with TensorFlow Lite.</p>
+<p>For more information, check out the</p>
+<p>TensorFlow Lite documentation pages</p>
+<p>.</p>
+<p>Stay tuned for more updates.</p>
+<p>Happy TensorFlow Lite coding!</p>
+<p>posted in:</p>
+<p>TensorFlow</p>
+<p>TensorFlow Lite</p>
+<p>TFLite</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

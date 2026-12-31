@@ -1,0 +1,1066 @@
+<!doctype html>
+<html lang="en-US" id="html">
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="shortcut icon" href="https://developer-blogs.nvidia.com/wp-content/themes/nvidia/dist/images/favicon_300a1064.ico" type="image/vnd.microsoft.icon">
+  
+  <meta name="color-scheme" content="light dark">
+<link media="all" href="https://developer-blogs.nvidia.com/wp-content/uploads/autoptimize/1/css/aggregated_4a93782ff19bbf07666ca3e58626b663.css" rel="stylesheet"><title>Train Generative AI Models More Efficiently with New NVIDIA Megatron&#x2d;Core Functionalities | NVIDIA Technical Blog</title>
+<!-- OneTrust Cookies Consent Notice start for nvidia.com -->
+
+
+<!-- OneTrust Cookies Consent Notice end for nvidia.com --><link rel="preload" href="https://developer-blogs.nvidia.com/wp-content/themes/nvidia/dist/scripts/main_f868c7af.js" as="script"><meta property="interest" content="Agentic AI / Generative AI"><meta property="estimated-read-time" content="11 MIN">
+<!-- The SEO Framework by Sybre Waaijer -->
+<meta name="robots" content="max-snippet:-1,max-image-preview:standard,max-video-preview:-1" />
+<link rel="canonical" href="https://developer.nvidia.com/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/" />
+<link rel="shortlink" href="https://developer.nvidia.com/blog/?p=84953" />
+<meta name="description" content="First introduced in 2019, NVIDIA Megatron&#x2d;LM sparked a wave of innovation in the AI community, enabling researchers and developers to use the underpinnings of&#8230;" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="NVIDIA Technical Blog" />
+<meta property="og:title" content="Train Generative AI Models More Efficiently with New NVIDIA Megatron&#x2d;Core Functionalities | NVIDIA Technical Blog" />
+<meta property="og:description" content="First introduced in 2019, NVIDIA Megatron&#x2d;LM sparked a wave of innovation in the AI community, enabling researchers and developers to use the underpinnings of this open&#x2d;source library to further large&#8230;" />
+<meta property="og:url" content="https://developer.nvidia.com/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/" />
+<meta property="og:image" content="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1.jpg" />
+<meta property="og:image:width" content="1209" />
+<meta property="og:image:height" content="680" />
+<meta property="og:image" content="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-660x370.jpg" />
+<meta property="og:image:width" content="660" />
+<meta property="og:image:height" content="370" />
+<meta property="article:published_time" content="2024-07-12T22:25:42+00:00" />
+<meta property="article:modified_time" content="2026-03-05T17:53:03+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Train Generative AI Models More Efficiently with New NVIDIA Megatron&#x2d;Core Functionalities | NVIDIA Technical Blog" />
+<meta name="twitter:description" content="First introduced in 2019, NVIDIA Megatron&#x2d;LM sparked a wave of innovation in the AI community, enabling researchers and developers to use the underpinnings of this open&#x2d;source library to further large&#8230;" />
+<meta name="twitter:image" content="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1.jpg" />
+
+
+<!-- / The SEO Framework by Sybre Waaijer | 19.85ms meta | 0.42ms boot -->
+
+<link rel='dns-prefetch' href='//secure.gravatar.com' />
+<link rel='dns-prefetch' href='//widgets.wp.com' />
+<link rel='dns-prefetch' href='//s0.wp.com' />
+<link rel='dns-prefetch' href='//0.gravatar.com' />
+<link rel='dns-prefetch' href='//1.gravatar.com' />
+<link rel='dns-prefetch' href='//2.gravatar.com' />
+<link rel='dns-prefetch' href='//v0.wordpress.com' />
+<link href='https://assets.adobedtm.com' rel='preconnect' />
+<link href='https://cdn.cookielaw.org' rel='preconnect' />
+<link href='https://munchkin.marketo.net' rel='preconnect' />
+<link href='https://nvidia.tt.omtrdc.net' rel='preconnect' />
+<link href='https://unpkg.com' rel='preconnect' />
+<link href='https://j.6sc.co' rel='preconnect' />
+<link href='https://ipv6.6sc.co' rel='preconnect' />
+<link href='https://156-ofn-742.mktoresp.com' rel='preconnect' />
+<link href='https://cdnjs.cloudflare.com' rel='preconnect' />
+<link href='https://d29g4g2dyqv443.cloudfront.net' rel='preconnect' />
+<meta name="nv-amplitude-config" data-api-key="62e77336fe0b9fc4d3e2b679e0a6c742" data-blog-locale="en-US" data-sdk-url="https://developer-blogs.nvidia.com/wp-content/mu-plugins/nv-amplitude/vendor/analytics-browser-2.54.0.min.js">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://developer-blogs.nvidia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://developer-blogs.nvidia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F&#038;format=xml" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="https://api.w.org/" href="https://developer-blogs.nvidia.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://developer-blogs.nvidia.com/wp-json/wp/v2/posts/84953" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://developer-blogs.nvidia.com/xmlrpc.php?rsd" />
+<link rel="alternate" hreflang="en" href="https://developer.nvidia.com/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/" title="en_US" />
+<link rel="alternate" hreflang="zh" href="https://developer.nvidia.cn/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/" title="zh_CN" />
+<!-- Stream WordPress user activity plugin v4.1.1 -->
+<meta name="generator" content="webp-uploads 2.7.1">
+
+	<!--wp code prettify-->  
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.12.1/css/all.css" integrity="sha384-TxKWSXbsweFt0o2WqfkfJRRNVaPdzXJ/YLqgStggBVRREXkwU7OKz+xXtqOU4u8+" crossorigin="anonymous" media="none">
+    </head>
+  <body class="wp-singular post-template-default single single-post postid-84953 single-format-standard wp-theme-nvidiaresources metaslider-plugin train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities app-data index-data singular-data single-data single-post-data single-post-train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities-data">
+            
+
+  <header class="page-header">
+    <div class="container">
+      <button class="navbar-toggle" type="button">
+  <span class="icon-bar"></span>
+  <span class="icon-bar"></span>
+  <span class="icon-bar"></span>
+</button>
+      <div class="logo">
+  <a class="primary-logo" href="/" title="Home" data-wpel-link="internal" target="_self" rel="follow">
+    <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20142%2032%22%3E%3C/svg%3E' class="lazyload" alt="Home" width="142" height="32" data-src="https://developer-blogs.nvidia.com/wp-content/themes/nvidia/dist/images/nvidia-logo_28b633c7.svg">
+  </a>
+  <a class="secondary-logo" href="/" title="Home" data-wpel-link="internal" target="_self" rel="follow">DEVELOPER</a>
+</div>
+      <nav class="navbar primary navbar-expand-md navbar-inverse">
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <div class="menu-top-menu-container"><ul id="menu-top-menu" class="menu nav navbar-nav primary mr-auto"><li id="menu-item-25291" class="menu-item menu-item-type-custom menu-item-object-custom nav-item nav-item-25291"><a title="Home" href="/" class="nav-link" data-wpel-link="internal" target="_self" rel="follow">Home</a></li><li id="menu-item-25292" class="menu-item menu-item-type-custom menu-item-object-custom nav-item nav-item-25292"><a title="Blog" href="/blog" class="nav-link active" data-wpel-link="internal" target="_self" rel="follow">Blog</a></li><li id="menu-item-25293" class="menu-item menu-item-type-custom menu-item-object-custom nav-item nav-item-25293"><a title="Forums" href="https://forums.developer.nvidia.com/" class="nav-link" data-wpel-link="internal" target="_self" rel="follow">Forums</a></li><li id="menu-item-25294" class="menu-item menu-item-type-custom menu-item-object-custom nav-item nav-item-25294"><a title="Docs" href="https://docs.nvidia.com/" class="nav-link" data-wpel-link="internal" target="_self" rel="follow">Docs</a></li><li id="menu-item-25295" class="menu-item menu-item-type-custom menu-item-object-custom nav-item nav-item-25295"><a title="Downloads" href="https://developer.nvidia.com/downloads" class="nav-link" data-wpel-link="internal" target="_self" rel="follow">Downloads</a></li><li id="menu-item-25296" class="menu-item menu-item-type-custom menu-item-object-custom nav-item nav-item-25296"><a title="Training" href="https://www.nvidia.com/en-us/training/" class="nav-link" data-wpel-link="internal" target="_self" rel="follow">Training</a></li></ul></div>
+      </div>
+</nav>
+      <nav class="navbar navbar-right" id="topRightNavbar">
+  <ul class="nav navbar-nav navbar-margin navbar-right navbar-margin-media login-nav">
+    <li class="search" id="search-top">
+      <div class="search-form" id="search-top-form">
+        <form id="nvidia-site-search-form" class="gss form-search content-search" action="https://developer.nvidia.com/search">
+  <div class="input-group">
+    <div id="top-site-search-form">
+      <input
+        class="form-control form-text"
+        placeholder="Search"
+        type="text"
+        id="edit-term"
+        name="q"
+        value=""
+        size="15"
+        maxlength="128">
+      <input type="hidden" name="page" value="1">
+    </div>
+    <span class="input-group-btn">
+      <button type="submit" class="btn btn-default" aria-label="Search">
+        <i class="fa fa-search" aria-hidden="true"></i>
+      </button>
+    </span>
+  </div>
+</form>
+          </div>
+    </li>
+        <li class="leaf" id="dzauth_join_link">
+      <a href="https://developer.nvidia.com/login" class="cta--prim nv-join" data-wpel-link="internal" target="_self" rel="follow">
+        Join
+      </a>
+    </li>
+    <li class="leaf last" id="dzauth_login_link">
+      <a href="https://developer.nvidia.com/login" class="nv-login" data-wpel-link="internal" target="_self" rel="follow">
+        
+      </a>
+    </li>
+      </ul>
+</nav>
+    </div>
+  </header>
+    <section class="main">
+      <div class="faceted-search-top-wrapper">
+        <div class="container">
+          <div class="row">
+            <div class="col col-lg-12 faceted-search-component-wrapper">
+              <div class="librarian-search-bar">
+    <div class="librarian-search-bar__header">
+        <div class="librarian-search-bar__sitename">
+            <a href="https://developer.nvidia.com/blog" data-wpel-link="internal" target="_self" rel="follow">Technical Blog</a>
+        </div>
+        <div class="librarian-search-bar__input">
+            <div class="glass">
+    
+</div>
+            <form action="https://developer.nvidia.com/search" method="GET">
+    <input type="text" placeholder="Search blog" name="q" value="">
+    <input type="hidden" name="page" value="1">
+    <input type="hidden" name="filters" value="techblogs">
+</form>
+        </div>
+    </div>
+    <div class="librarian-search-bar__subscribe">
+        <a href="https://developer.nvidia.com/email-signup" data-wpel-link="internal" target="_self" rel="follow">
+            Subscribe
+            
+        </a>
+    </div>
+</div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+              <div class="search-filters-component-wrapper--inner-page position-fixed w-100">
+          <div class="container">
+            <div class="row">
+              <faceted-search-filters endpoint="https://developer.nvidia.com/blog/wp-json/faceted-search/v1/select/" redirectUrl="https://developer.nvidia.com/blog/search-posts/" data-expanded="false" data-with-redirect="true" data-with-overlay="false" sortBy="post_date" locale="en-US" handleURls="false"></faceted-search-filters>
+            </div>
+          </div>
+        </div>
+        <div class="container single-page">
+          <div id="main-content" class="row">
+                       
+      <div class="col-sm-12 d-none text-right sidebar-toggle-link-wrapper">
+  <a class="sidebar-toggle sidebar-toggle-link" href="#main-content-end">
+    Related Resources <i class="fa fa-angle-right" aria-hidden="true"></i>
+  </a>
+</div>
+<main class="main-content col-lg-9 col-md-9 mt-0">
+  <div class="post-card--single">
+    
+    <div class="row">
+      <div class="col-lg-12 mb-0">
+        <div class="card--post-attributes">
+          <span class="category-name content-s">
+                        <a href="https://developer.nvidia.com/blog/category/generative-ai/" data-wpel-link="internal" target="_self" rel="follow">Agentic AI / Generative AI</a>
+          </span>
+
+          
+          <span class="post-rate-widget content-s"></span>
+          <span class="post-lang-switcher">
+                        <div class="posts-filter-form"><div class="filter-item form-type-select"><select aria-label="Select language" class="msls_languages"><option value="https://developer.nvidia.com/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/" selected>English</option><option value="https://developer.nvidia.cn/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/">中文</option></select></div></div>
+                      </span>
+        </div>
+
+        <h1 class="h--large txt-clr--blck mt-2 mb-0">Train Generative AI Models More Efficiently with New NVIDIA Megatron-Core Functionalities</h1>
+
+        
+        <img width="1024" height="576" src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-1024x576.jpg" class="attachment-full-page-width size-full-page-width wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-1024x576.jpg 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-300x169.jpg 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-625x352.jpg 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-179x101.jpg 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-768x432.jpg 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-645x363.jpg 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-660x370.jpg 660w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-500x281.jpg 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-160x90.jpg 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-362x204.jpg 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-196x110.jpg 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-960x540.jpg 960w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1.jpg 1209w" sizes="(max-width: 1024px) 100vw, 1024px" />
+        <div class="post-info">
+          <div class="post-published-date">
+            Jul 12, 2024
+          </div>
+
+          <div class="post-authors">
+            By <a href="https://developer.nvidia.com/blog/author/erinh/" title="Posts by Erin Ho" class="author url fn" rel="author follow" data-wpel-link="internal" target="_self">Erin Ho</a>, <a href="https://developer.nvidia.com/blog/author/dnarayanan/" title="Posts by Deepak Narayanan" class="author url fn" rel="author follow" data-wpel-link="internal" target="_self">Deepak Narayanan</a>, <a href="https://developer.nvidia.com/blog/author/sbak/" title="Posts by Seonmyeong Bak" class="author url fn" rel="author follow" data-wpel-link="internal" target="_self">Seonmyeong Bak</a>, <a href="https://developer.nvidia.com/blog/author/zijiey/" title="Posts by Zijie Yan" class="author url fn" rel="author follow" data-wpel-link="internal" target="_self">Zijie Yan</a>, <a href="https://developer.nvidia.com/blog/author/shiqingf/" title="Posts by Shiqing Fan" class="author url fn" rel="author follow" data-wpel-link="internal" target="_self">Shiqing Fan</a> and <a href="https://developer.nvidia.com/blog/author/mblaz/" title="Posts by Mikolaj Blaz" class="author url fn" rel="author follow" data-wpel-link="internal" target="_self">Mikolaj Blaz</a>          </div>
+
+          <div class="card--post-attributes-secondary card--post-attributes-header">
+            <div class="post--rate secondary--attribute">
+              		<div class="wpulike wpulike-heart " ><div class="wp_ulike_general_class wp_ulike_is_not_liked"><button type="button"
+					aria-label="Like Button"
+					data-ulike-id="84953"
+					data-ulike-nonce="a81e4cb0bd"
+					data-ulike-type="post"
+					data-ulike-template="wpulike-heart"
+					data-ulike-display-likers=""
+					data-ulike-likers-style="popover"
+					class="wp_ulike_btn wp_ulike_put_text wp_post_btn_84953"><span><i class="far fa-thumbs-up"></i></span>				</button><span class="count-box wp_ulike_counter_up" data-ulike-counter-value="+27"></span>			</div></div>
+	
+              <button type="button" class="js-like-click like-click" aria-label="Like this post">
+  Like
+</button>
+            </div>
+
+                                    <div class="post--comments-count secondary--attribute">
+              <a href="#entry-content-comments">
+                <i class="fad fa-comment-alt-lines"></i> Discuss (0)
+              </a>
+            </div>
+                      </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="entry-meta-social">
+    <ul class="entry-meta-social-links-list">
+                     <li><a data-wpel-link="external" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-linkedin" target="_blank" rel="follow">L</a></li>
+			         <li><a data-wpel-link="external" href="https://twitter.com/intent/tweet?text=Train+Generative+AI+Models+More+Efficiently+with+New+NVIDIA+Megatron-Core+Functionalities+%7C+NVIDIA+Technical+Blog+https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-twitter" target="_blank" rel="follow">T</a></li>
+			         <li><a data-wpel-link="external" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-facebook" target="_blank" rel="follow">F</a></li>
+                     <li><a data-wpel-link="external" href="https://www.reddit.com/submit?url=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F&amp;title=Train+Generative+AI+Models+More+Efficiently+with+New+NVIDIA+Megatron-Core+Functionalities+%7C+NVIDIA+Technical+Blog" class="for-reddit" target="_blank" rel="follow">R</a></li>
+			         <li><a href="mailto:?subject=I'd like to share a link with you&body=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-mail">E</a></li>
+			       </ul>  </div>
+
+  
+  <details class="nv-ai-summary">
+	<summary class="nv-ai-summary__header">
+	
+	<h2 class="nv-ai-summary__title">AI-Generated Summary</h2>
+	
+	</summary>
+
+	<div class="nv-ai-summary__body">
+	<div class="nv-ai-summary__content">
+		<ul><li><a href="https://github.com/NVIDIA/Megatron-LM/tree/main/megatron/core" data-wpel-link="external" target="_blank" rel="follow">NVIDIA Megatron-Core</a> provides a modular, open-source PyTorch library with GPU-optimized techniques and composable APIs for training transformer models at large scale.</li><li>Megatron-Core v0.7 adds multimodal training support through a LLaVA pipeline example that uses the <a href="https://github.com/NVIDIA/Megatron-Energon" data-wpel-link="external" target="_blank" rel="follow">multimodal data loader</a> for deterministic dataset blending across checkpoint saves and loads.</li><li>The release expands mixture-of-experts functionality with token dropping, enhanced GroupedGEMM, gradient accumulation fusion, and expert parallelism combinable with tensor, data, sequence, and pipeline parallelism.</li><li>Fully parallel and asynchronous distributed checkpointing reduces overhead by up to 50x for Nemotron-4 15B and 42x for Nemotron-4 340B while enabling resume from checkpoints with different tensor and pipeline parallelism degrees.</li><li>Scalability improvements include fine-grained gradient all-reduce overlap, distributed optimizer with reduce-scatter and all-gather overlap, and better bucket-sizing heuristics that sustain bandwidth-bound communication at data-parallel sizes beyond 300.</li></ul><h3>Next Steps</h3><ul><li>Explore the <a href="https://github.com/NVIDIA/Megatron-LM/tree/main/megatron/core" data-wpel-link="external" target="_blank" rel="follow">Megatron-Core repository</a> to begin using the library.</li><li>Review the <a href="https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html" data-wpel-link="internal" target="_self" rel="follow">Megatron-Core documentation</a> for detailed API guides and usage examples.</li><li>Learn more about the <a href="https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/" data-wpel-link="internal" target="_self" rel="follow">NVIDIA NeMo framework</a> for enterprise-grade AI development with integrated Megatron-Core capabilities.</li></ul>	</div>
+
+	
+			<div class="nv-ai-summary__disclosure">Powered by NVIDIA Nemotron. AI-generated content may summarize information incompletely. Verify important information. <a rel="noreferrer noopener follow" target="_self" href="https://www.nvidia.com/en-us/agreements/trustworthy-ai/terms/" data-wpel-link="internal">Learn more</a></div>
+		</div>
+</details>
+
+  <div class="entry-content">
+<p class="wp-block-paragraph">First <a href="https://arxiv.org/abs/1909.08053" data-wpel-link="exclude">introduced in 2019</a>, NVIDIA Megatron-LM sparked a wave of innovation in the AI community, enabling researchers and developers to use the underpinnings of this open-source library to further large language model (LLM) advancements. Today, many of the most popular LLM developer frameworks have been inspired by and built using the Megatron-LM library, spurring a wave of foundation models and AI startups. Some of the most popular LLM frameworks built on top of Megatron-LM include <a href="https://github.com/hpcaitech/ColossalAI" data-wpel-link="external" target="_blank" rel="follow">Colossal-AI</a>, <a href="https://github.com/huggingface/accelerate" data-wpel-link="external" target="_blank" rel="follow">Hugging Face Accelerate</a>, and <a href="https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/" data-wpel-link="internal" target="_self" rel="follow">NVIDIA NeMo</a>.</p>
+
+
+
+<p class="wp-block-paragraph">To facilitate easy migration and enable researchers and model developers to access the latest research in distributed training, NVIDIA has recently revamped <a href="https://github.com/NVIDIA/Megatron-LM#megatron-overview" data-wpel-link="external" target="_blank" rel="follow">Megatron-LM</a>. This resulted in <a href="https://github.com/NVIDIA/Megatron-LM/tree/main/megatron/core" data-wpel-link="external" target="_blank" rel="follow">NVIDIA Megatron-Core</a>, an open-source PyTorch-based library with a collection of GPU-optimized techniques, cutting-edge system-level innovations, and modular APIs for training models at large scale.</p>
+
+
+
+<p class="wp-block-paragraph">Megatron-Core continues to advance large-scale distributed training. This post highlights some of the recent advancements, including the new <a href="https://llava-vl.github.io/" data-wpel-link="external" target="_blank" rel="follow">Large Language and Vision Assistant (LLaVA)</a> pipeline for multimodal training.</p>
+
+
+
+<h2 id="nvidia_megatron-core"  class="wp-block-heading">NVIDIA Megatron-Core<a href="#nvidia_megatron-core" aria-label="Scroll to NVIDIA Megatron-Core section" class="heading-anchor-link"><i class="fas fa-link"></i></a></h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/NVIDIA/Megatron-LM/tree/main/megatron/core" data-wpel-link="external" target="_blank" rel="follow">Megatron-Core</a> contains GPU-optimized techniques with cutting-edge system-level innovations. It abstracts these techniques into composable and modular APIs, providing full flexibility for framework developers and researchers to train custom transformers at scale on NVIDIA accelerated computing infrastructure. </p>
+
+
+
+<p class="wp-block-paragraph">The Megatron-Core library offers the core building blocks for transformer models, such as attention mechanisms, transformer blocks and layers, normalization layers, and embedding techniques. Additional functionality, including activation recomputation and distributed checkpointing, is also natively built into this library.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Popular LLM architectures such as GPT, BERT, T5, and RETRO can be efficiently built at large compute scales using Megatron-Core. Furthermore, Megatron-Core is compatible with all NVIDIA Tensor Core GPUs and can take advantage of the FP8 data format supported by the <a href="https://www.nvidia.com/en-us/data-center/technologies/hopper-architecture/" data-wpel-link="internal" target="_self" rel="follow">NVIDIA Hopper architecture</a> to further boost compute throughput and reduce memory footprint. Megatron-Core has enabled customers like <a href="https://www.reka.ai/" data-wpel-link="external" target="_blank" rel="follow">Reka AI</a> and <a href="https://codeium.com/" data-wpel-link="external" target="_blank" rel="follow">Codeium</a> to train models at large scale.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Megatron-Core’s modular, composable design seamlessly integrates into our multimodal LLM architecture,” said Deyu Fu, a technical staff member at Reka AI. “With optimized GPU kernels and parallelism techniques, it helps us handle very large models and extensive contexts with ease, all while enabling dense and sparse training to scale efficiently at cluster levels.”</p>
+
+
+
+<p class="wp-block-paragraph">“By using Megatron-Core, we&#8217;re able to stay on the frontier of techniques for training large language models by simply turning on a flag in the library,” said Devin Chotzen-Hartzell, a machine learning engineer at Codeium. “This enables us to focus on our differentiators in data and alignment.&#8221;</p>
+
+
+
+<h2 id="multimodal_training_is_now_supported_in_megatron-core&nbsp;&nbsp;"  class="wp-block-heading">Multimodal training is now supported in Megatron-Core&nbsp;&nbsp;<a href="#multimodal_training_is_now_supported_in_megatron-core&nbsp;&nbsp;" aria-label="Scroll to Multimodal training is now supported in Megatron-Core&nbsp;&nbsp; section" class="heading-anchor-link"><i class="fas fa-link"></i></a></h2>
+
+
+
+<p class="wp-block-paragraph">With the introduction of <a href="https://arxiv.org/abs/2304.08485" data-wpel-link="exclude">visual instruction tuning</a>, large multimodal models have garnered widespread interest from both researchers and industries. These models leverage various types of data to generate comprehensive and context-aware responses, using multiple sensory inputs to understand and interact with their environment. This advancement brings generative AI models closer to how humans process the world.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">We&#8217;re excited to announce that <a href="https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.7.0" data-wpel-link="external" target="_blank" rel="follow">Megatron-Core v0.7</a> now supports multimodality. For a complete multimodality reference pipeline with LLaVA, visit <a href="https://github.com/NVIDIA/Megatron-LM/tree/main/examples/multimodal" data-wpel-link="external" target="_blank" rel="follow">NVIDIA/Megatron-LM</a> on GitHub. Model developers can easily blend multimodal datasets with determinism and reproducibility using the open-source <a href="https://github.com/NVIDIA/Megatron-Energon" data-wpel-link="external" target="_blank" rel="follow">multimodal data loader</a> under Megatron. This also works across checkpoint saves and loads.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/NVIDIA/Megatron-LM/tree/main/examples/multimodal" data-wpel-link="external" target="_blank" rel="follow">The LLaVA pipeline example</a> walks you through how to:&nbsp;</p>
+
+
+
+<ul class="wp-block-list">
+<li>Prepare pretraining and supervised fine-tuning (SFT) datasets for Megatron webdataset-based formats.</li>
+
+
+
+<li>Leverage Megatron Core parallelism and memory-saving techniques to train a LLaVA architecture model initialized from Mistral and CLIP.</li>
+
+
+
+<li>Evaluate with different tasks like COCO captioning and VQAv2.&nbsp;</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The Megatron-Core v0.7 release focuses on functional aspects of the LLaVA pipeline, with a <a href="https://arxiv.org/abs/2311.16502" data-wpel-link="exclude">Massive Multidiscipline Multimodal Understanding (MMMU)</a> score of 38, which is in the expected range for a 7B-parameter LLM-based LLaVA architecture.</p>
+
+
+
+<p class="wp-block-paragraph">Additionally, with the <a href="https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/nlp/nemo_megatron/mcore_customization.html" data-wpel-link="internal" target="_self" rel="follow">Megatron-Core (Mcore) spec system</a>, researchers can easily customize submodules in the PyTorch model definition. Within the next few releases, Megatron-Core will enable the use of heterogeneous parallelism strategies for different models. This approach is particularly beneficial because vision models, which are often smaller, typically require less complex sharding techniques compared to large language models in multimodal training.</p>
+
+
+
+<p class="wp-block-paragraph">All Megatron-Core multimodal training capabilities, including the <a href="https://github.com/NVIDIA/Megatron-Energon" data-wpel-link="external" target="_blank" rel="follow">multimodal data loader</a>, will soon be integrated into <a href="https://www.nvidia.com/en-us/ai-data-science/products/nemo/" data-wpel-link="internal" target="_self" rel="follow">NVIDIA NeMo</a>, enhancing the current multimodal features in NeMo for models like <a href="https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/multimodal/mllm/neva.html" data-wpel-link="internal" target="_self" rel="follow">NeVa</a>.&nbsp;</p>
+
+
+
+<h2 id="training_throughput_optimization_for_mixture_of_experts&nbsp;"  class="wp-block-heading">Training throughput optimization for mixture of experts&nbsp;<a href="#training_throughput_optimization_for_mixture_of_experts&nbsp;" aria-label="Scroll to Training throughput optimization for mixture of experts&nbsp; section" class="heading-anchor-link"><i class="fas fa-link"></i></a></h2>
+
+
+
+<p class="wp-block-paragraph">In the rapidly evolving landscape of generative AI, <a href="https://developer.nvidia.com/blog/applying-mixture-of-experts-in-llm-architectures/" data-wpel-link="internal" target="_self" rel="follow">mixture of experts (MoE)</a> models have become an attractive option, as they can be pretrained to achieve better accuracy without increasing the number of floating-point operations. In MoEs, the dense FFN layer is replaced with an MoE layer where each token is routed to a few experts, chosen by a router. </p>
+
+
+
+<p class="wp-block-paragraph">Megatron-Core v0.7 expands MoE functionality and adds various training speed and memory optimizations, making Megatron-Core the most comprehensive solution for training MoEs at large scale. Specifically, Megatron-Core now supports MoE training with token dropping as used in <a href="https://arxiv.org/pdf/2006.16668" data-wpel-link="exclude">GShard</a>, and has training speed optimizations such as an enhanced GroupedGEMM with multi-CUDA stream computation and gradient accumulation fusion. </p>
+
+
+
+<p class="wp-block-paragraph">Table 1 shows that Megatron-Core achieves throughput of over 400 TFLOP/s per-GPU throughput when training in BF16 precision, with an all-to-all dispatcher and sequence length = 4096. Each token is routed to (&#8211;moe-router-topk) two experts. We continue to optimize our FP8 recipes for MoE and will make them available in upcoming Megatron-Core releases.</p>
+
+
+
+<p class="wp-block-paragraph">Megatron-Core also supports <a href="https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/features/parallelisms.html?q=expert&amp;text=%20ParallelismEnable%20Context%20ParallelismImplement%20Context%20Parallelismexpert%20ParallelismEnable%20...#expert-parallelism" data-wpel-link="internal" target="_self" rel="follow">expert parallelism</a> for MoEs, which can be combined with other parallelism techniques such as tensor, data, sequence, and pipeline parallelism already supported by Megatron-Core. For more details, see the <a href="https://github.com/NVIDIA/Megatron-LM/tree/main/megatron/core/transformer/moe" data-wpel-link="external" target="_blank" rel="follow">User Guide</a>. </p>
+
+
+
+<figure class="wp-block-table aligncenter"><table><tbody><tr><td><strong>Model</strong></td><td class="has-text-align-center" data-align="center"><strong>Precision</strong></td><td class="has-text-align-center" data-align="center"><strong># of GPUs</strong></td><td class="has-text-align-center" data-align="center"><strong>MBS</strong></td><td class="has-text-align-center" data-align="center"><strong>GBS</strong></td><td class="has-text-align-center" data-align="center"><strong>TP</strong></td><td class="has-text-align-center" data-align="center"><strong>EP</strong></td><td class="has-text-align-center" data-align="center"><strong>PP</strong></td><td class="has-text-align-center" data-align="center"><strong>Gradient accumulation</strong></td><td class="has-text-align-center" data-align="center"><strong>Per-GPU throughput (TFLOP/s/GPU)</strong></td></tr><tr><td>Mistral 7B (Dense model baseline)</td><td class="has-text-align-center" data-align="center">BF16</td><td class="has-text-align-center" data-align="center">128</td><td class="has-text-align-center" data-align="center">4</td><td class="has-text-align-center" data-align="center">256</td><td class="has-text-align-center" data-align="center">2</td><td class="has-text-align-center" data-align="center">N/A</td><td class="has-text-align-center" data-align="center">1</td><td class="has-text-align-center" data-align="center">1</td><td class="has-text-align-center" data-align="center">492</td></tr><tr><td>Mixtral 8x7B</td><td class="has-text-align-center" data-align="center">BF16</td><td class="has-text-align-center" data-align="center">128</td><td class="has-text-align-center" data-align="center">1</td><td class="has-text-align-center" data-align="center">256</td><td class="has-text-align-center" data-align="center">1</td><td class="has-text-align-center" data-align="center">8</td><td class="has-text-align-center" data-align="center">4</td><td class="has-text-align-center" data-align="center">8</td><td class="has-text-align-center" data-align="center">402</td></tr></tbody></table><figcaption class="wp-element-caption"><em>Table 1. Per-GPU throughput for Mixtral 8x7B on NVIDIA H100 GPUs with dropless-token implementation in Megatron-Core v0.7</em></figcaption></figure>
+
+
+
+<h2 id="fast_distributed_checkpointing_for_better_training_resiliency"  class="wp-block-heading">Fast distributed checkpointing for better training resiliency<a href="#fast_distributed_checkpointing_for_better_training_resiliency" aria-label="Scroll to Fast distributed checkpointing for better training resiliency section" class="heading-anchor-link"><i class="fas fa-link"></i></a></h2>
+
+
+
+<p class="wp-block-paragraph">Distributed checkpointing is crucial for maintaining resiliency in large-scale training. The PyTorch native solution <code>torch.save</code> often lacks efficiency and scalability, leading to the development of more efficient solutions. For example, Azure Nebula and AWS Gemini offer asynchronous checkpointing, and the PyTorch <a href="https://pytorch.org/docs/stable/distributed.checkpoint.html" data-wpel-link="external" target="_blank" rel="follow">Distributed Checkpoint (DCP)</a> saves checkpoints per rank using threads. While these methods are faster than the vanilla `torch.save` by leveraging parallelism and asynchrony, challenges remain in achieving efficient asynchronous checkpointing.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Specifically, these solutions perform asynchronous checkpointing either without parallelism within a multi-GPU server or by using Python threads (which can be inefficient due to the Python Global Interpreter Lock), leading to increased checkpointing times and lower training speed.&nbsp; These solutions also force users to load a checkpoint with the same parallelism configuration (PP and TP size, for example) used to store the checkpoint, preventing easy dynamic parallelism reconfiguration during a long training run.</p>
+
+
+
+<p class="wp-block-paragraph">Megatron-Core v0.7 addresses these issues by introducing fully parallel and asynchronous saving capabilities. With fully parallel saving (FPS), data-parallel replicas perform parallel writes, enabling better utilization of the available file system bandwidth. Asynchronous parallel saving further speeds up distributed checkpointing by copying model parameters to the CPU (or local storage in the future) first before persisting the checkpoint to stable storage in the background, with minimal interruption to the main training process.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b366185bf5c9&quot;}" data-wp-interactive="core/image" data-wp-key="6b366185bf5c9" class="aligncenter size-full wp-lightbox-container"><img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201999%20909%22%3E%3C/svg%3E' decoding="async" width="1999" height="909" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1.png" alt="Illustration of fully parallel saving (FPS) in Megatron-Core at TP size 2, PP size 2, and DP size 4, with a total of 16 processes." class="lazyload wp-image-85035" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1.png 1999w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-300x136.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-625x284.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-179x81.png 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-768x349.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-1536x698.png 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-645x293.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-500x227.png 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-160x73.png 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-362x165.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-242x110.png 242w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-1024x466.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/fully-parallel-saving-megatron-core-1-960x437.png 960w" data-sizes="(max-width: 1999px) 100vw, 1999px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			
+		</button><figcaption class="wp-element-caption"><em>Figure 1. Fully parallel saving in Megatron-Core uses the data-parallel replicas for parallel writing across nodes</em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Most importantly, Megatron-Core enables users to resume training from a checkpoint saved with different tensor and pipeline parallelism degrees, providing the flexibility to change training configurations as needed during training.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The save and load APIs in Megatron-Core are designed to be highly similar to PyTorch native APIs, making it easy to adopt Megatron-Core distributed checkpointing. When not using a distributed optimizer, this improvement reduces checkpointing overhead by 26x for <a href="https://developer.nvidia.com/blog/leverage-our-latest-open-models-for-synthetic-data-generation-with-nvidia-nemotron-4-340b/" data-wpel-link="internal" target="_self" rel="follow">Nemotron-4 340B</a> compared to the native PyTorch solution, and by 50x for <a href="https://arxiv.org/abs/2402.16819" data-wpel-link="exclude">Nemotron-4 15B</a>. With the distributed optimizer, users can achieve a 42x reduction in checkpoint overhead for Nemotron-4 340B (Figure 2).&nbsp;</p>
+
+
+<div class="wp-block-image">
+<div><figure data-wp-context="{&quot;imageId&quot;:&quot;6b366185c0313&quot;}" data-wp-interactive="core/image" data-wp-key="6b366185c0313" class="aligncenter size-large wp-lightbox-container"><img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20625%20547%22%3E%3C/svg%3E' decoding="async" width="625" height="547" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-625x547.png" alt="Checkpoint overhead comparison across Pytorch native and the recent Megatron-Core releases for a Nemotron-4 340B model. With the distributed optimizer, users can achieve a 42x reduction in checkpoint overhead for Nemotron-4 340B. " class="lazyload wp-image-85039" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-625x547.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-300x262.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-132x115.png 132w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-768x672.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-1536x1343.png 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-645x564.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-343x300.png 343w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-103x90.png 103w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-362x317.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-126x110.png 126w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-1024x895.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2-618x540.png 618w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/checkpoint-overhead-comparison-nemotron-4-340b-megatron-core-2.png 1999w" data-sizes="(max-width: 625px) 100vw, 625px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			
+		</button><figcaption class="wp-element-caption"><em>Figure 2. Checkpoint overhead comparison for a Nemotron-4 340B model across PyTorch native and the recent Megatron-Core releases&nbsp;<br></em></figcaption></figure></div>
+</div>
+
+
+<h2 id="improved_scalability"  class="wp-block-heading">Improved scalability<a href="#improved_scalability" aria-label="Scroll to Improved scalability section" class="heading-anchor-link"><i class="fas fa-link"></i></a></h2>
+
+
+
+<p class="wp-block-paragraph">Since the v0.5 release, Megatron-Core supports fine-grained overlapping of the data parallelism gradient all-reduce with the backward pass. This happens by grouping parameters into buckets and initiating asynchronous communication collectives for a bucket when all gradients for the bucket’s parameters are ready. This improves Megatron-Core throughput by reducing the amount of exposed data-parallel communication, and is especially useful when running configurations with a small batch size per GPU (and less gradient accumulation).&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Figure 3 shows per-GPU throughput for the Nemotron-4 15B model in a weak scaling experiment, where the batch size is increased as the data-parallel size is also increased (global batch size is 3*data_parallel_size), and a tensor-parallel size of 8. We observe that this optimization improves throughput by 34% with data-parallel size 32 and a batch size of 96. The <code>--overlap-grad-reduce</code> flag can enable this overlapping technique when using data parallelism. For more details, see the <a href="https://docs.nvidia.com/megatron-core/developer-guide/latest/api-guide/distributed.html" data-wpel-link="internal" target="_self" rel="follow">Megatron-Core documentation</a>.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b366185c1169&quot;}" data-wp-interactive="core/image" data-wp-key="6b366185c1169" class="aligncenter size-large wp-lightbox-container"><img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20625%20433%22%3E%3C/svg%3E' decoding="async" width="625" height="433" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-625x433.png" alt="Graph showing the effect of the --overlap-grad-reduce optimization for Nemotron-4 15B using NVIDIA H100 GPUs. With a data-parallel size of 32, the --overlap-grad-reduce optimization improves throughput by 34%.
+" class="lazyload wp-image-84973" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-625x433.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-300x208.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-166x115.png 166w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-768x532.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-645x447.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-433x300.png 433w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-130x90.png 130w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-362x251.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-159x110.png 159w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-1024x710.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results-779x540.png 779w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-overlap-grad-reduce-optimization-results.png 1200w" data-sizes="(max-width: 625px) 100vw, 625px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			
+		</button><figcaption class="wp-element-caption"><em><em>Figure 3. Effect of the <code>--overlap-grad-reduce</code> optimization for Nemotron-4 15B using NVIDIA H100 GPUs</em></em> <em><em>and BF16 precision</em></em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In the Megatron-Core v0.6 release, we introduced distributed optimizer support where the optimizer state is split over data-parallel replicas, reducing peak memory footprint. The distributed optimizer also breaks up the gradient all-reduce that was previously required into a gradient reduce-scatter (RS) and parameter all-gather (AG). Megatron-Core overlaps the reduce-scatter with the backward pass computation and the all-gather with the forward pass computation. These optimizations facilitate near-linear scaling for Nemotron-4 15B. Figure 4 shows per-GPU throughput for the 15B model with these optimizations enabled using a similar experiment setup to Figure 3.</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b366185c1f05&quot;}" data-wp-interactive="core/image" data-wp-key="6b366185c1f05" class="aligncenter size-large wp-lightbox-container"><img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20625%20433%22%3E%3C/svg%3E' decoding="async" width="625" height="433" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-625x433.png" alt="Graph showing the effect of overlapping the reduce-scatter (RS) collective with the backward pass and all-gather (AG) collective with the forward pass for the Nemotron-4 15B model using NVIDIA H100 GPUs. Throughput scales nearly linearly with both of these optimizations.
+" class="lazyload wp-image-84975" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-625x433.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-300x208.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-166x115.png 166w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-768x532.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-645x447.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-433x300.png 433w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-130x90.png 130w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-362x251.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-159x110.png 159w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-1024x710.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance-779x540.png 779w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nemotron-4-15b-reduce-scatter-all-gather-performance.png 1200w" data-sizes="(max-width: 625px) 100vw, 625px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			
+		</button><figcaption class="wp-element-caption"><em><em>Figure 4. Effect of overlapping the reduce-scatter (RS) collective with the backward pass and all-gather (AG) collective with the forward pass for the Nemotron-4 15B model using NVIDIA H100 GPUs</em></em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In addition, the v0.7 release further improves the speed of Megatron-Core at large data-parallel sizes by providing better in-built heuristics on how to size buckets. This enables communication to remain bandwidth-bound and not latency-bound even at DP sizes of &gt;300 (GPU count of &gt;3,000). Figure 5 shows per-GPU throughput for the 15B model up to a data-parallel size of 384 with the same weak scaling experiment setup and all optimizations enabled (distributed optimizer with both reduce-scatter and all-gather overlapping).</p>
+
+
+<div class="wp-block-image">
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b366185c2cbc&quot;}" data-wp-interactive="core/image" data-wp-key="6b366185c2cbc" class="aligncenter size-large wp-lightbox-container"><img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20625%20433%22%3E%3C/svg%3E' decoding="async" width="625" height="433" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-625x433.png" alt="Comparison of Megatron-Core 0.6 and 0.7 releases on the Nemotron-4 15B model using H100 GPUs. Megatron-Core v0.7 has improved scalability.
+" class="lazyload wp-image-84978" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-625x433.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-300x208.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-166x115.png 166w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-768x532.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-645x447.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-433x300.png 433w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-130x90.png 130w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-362x251.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-159x110.png 159w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-1024x710.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison-779x540.png 779w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/megatron-core-0.6-0.7-comparison.png 1200w" data-sizes="(max-width: 625px) 100vw, 625px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			
+		</button><figcaption class="wp-element-caption"><em><em>Figure 5. Comparison of Megatron-Core 0.6 and 0.7 releases on Nemotron-4 15B using NVIDIA H100 GPUs up to a data-parallel size of 384</em></em></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Megatron-Core optimizations also work out of the box for larger models that require other parallelism dimensions, including pipeline parallelism. The <a href="https://developer.nvidia.com/blog/leverage-our-latest-open-models-for-synthetic-data-generation-with-nvidia-nemotron-4-340b/" data-wpel-link="internal" target="_self" rel="follow">Nemotron-4 340B model</a> uses these optimizations in Megatron-Core to achieve high training throughput at large GPU scales with BF16. Table 2 shows per-GPU throughput of Megatron-Core on the Nemotron-4 340B base model with different batch sizes. TP size is 8, PP size is 12, the number of virtual pipeline stages is 8, and sequence length is 4096. For more details, see the <a href="https://arxiv.org/html/2406.11704v1" data-wpel-link="exclude">Nemotron-4 340B Technical Report</a>. Note that other parallelism configurations can result in slightly higher throughputs.</p>
+
+
+
+<figure class="wp-block-table aligncenter"><table><tbody><tr><td class="has-text-align-center" data-align="center"><strong>Precision</strong></td><td class="has-text-align-center" data-align="center"><strong># of GPUs (H100)</strong></td><td class="has-text-align-center" data-align="center"><strong>Data-parallel size</strong></td><td class="has-text-align-center" data-align="center"><strong>Batch size</strong></td><td class="has-text-align-center" data-align="center"><strong>Per-GPU throughput (TFLOP/s/GPU)</strong></td></tr><tr><td class="has-text-align-center" data-align="center">BF16</td><td class="has-text-align-center" data-align="center">1536</td><td class="has-text-align-center" data-align="center">16</td><td class="has-text-align-center" data-align="center">768</td><td class="has-text-align-center" data-align="center">419.3</td></tr><tr><td class="has-text-align-center" data-align="center">BF16</td><td class="has-text-align-center" data-align="center">3072</td><td class="has-text-align-center" data-align="center">32</td><td class="has-text-align-center" data-align="center">1536</td><td class="has-text-align-center" data-align="center">418.3</td></tr><tr><td class="has-text-align-center" data-align="center">BF16</td><td class="has-text-align-center" data-align="center">6144</td><td class="has-text-align-center" data-align="center">64</td><td class="has-text-align-center" data-align="center">2304</td><td class="has-text-align-center" data-align="center">405.0</td></tr></tbody></table><figcaption class="wp-element-caption"><em>Table 2. Per-GPU throughput of Megatron-Core on the Nemotron-4 340B base model with different batch sizes&nbsp;</em></figcaption></figure>
+
+
+
+<h2 id="get_started"  class="wp-block-heading">Get started<a href="#get_started" aria-label="Scroll to Get started section" class="heading-anchor-link"><i class="fas fa-link"></i></a></h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/NVIDIA/Megatron-LM/tree/main/megatron/core" data-wpel-link="external" target="_blank" rel="follow">Megatron-Core</a> is available as open source in the <a href="https://github.com/NVIDIA/Megatron-LM" data-wpel-link="external" target="_blank" rel="follow">NVIDIA/Megatron-LM repository</a> on GitHub and can be used with <a href="https://github.com/NVIDIA/Megatron-LM/tree/main" data-wpel-link="external" target="_blank" rel="follow">Megatron-LM</a> or <a href="https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/" data-wpel-link="internal" target="_self" rel="follow">NVIDIA NeMo</a>. Megatron-LM, a lightweight training framework, offers a customizable native PyTorch training loop, ideal for users preferring fewer abstraction layers. It serves as a straightforward entry point for exploring Megatron-Core. For more details, see the <a href="https://docs.nvidia.com/megatron-core/developer-guide/latest/index.html" data-wpel-link="internal" target="_self" rel="follow">Megatron-Core documentation</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Megatron-Core is deeply integrated into <a href="https://www.nvidia.com/en-us/ai-data-science/generative-ai/nemo-framework/" data-wpel-link="internal" target="_self" rel="follow">NVIDIA NeMo</a>, an enterprise-grade AI software platform with security, stability, manageability, and support. It incorporates Megatron-Core for LLM capabilities and provides a more extensive set of tools for multimodal and speech AI. To learn more, see the <a href="https://docs.nvidia.com/nemo-framework/index.html" data-wpel-link="internal" target="_self" rel="follow">NVIDIA NeMo framework documentation</a>.</p>
+</div>
+
+  <div class="card--post-attributes-secondary">
+            <div class="post--comments-count secondary--attribute">
+      <a href="#entry-content-comments">
+        <i class="fad fa-comment-alt-lines"></i> Discuss (0)
+      </a>
+    </div>
+    
+    <div class="post--rate secondary--attribute">
+      		<div class="wpulike wpulike-heart " ><div class="wp_ulike_general_class wp_ulike_is_not_liked"><button type="button"
+					aria-label="Like Button"
+					data-ulike-id="84953"
+					data-ulike-nonce="a81e4cb0bd"
+					data-ulike-type="post"
+					data-ulike-template="wpulike-heart"
+					data-ulike-display-likers=""
+					data-ulike-likers-style="popover"
+					class="wp_ulike_btn wp_ulike_put_text wp_post_btn_84953"><span><i class="far fa-thumbs-up"></i></span>				</button><span class="count-box wp_ulike_counter_up" data-ulike-counter-value="+27"></span>			</div></div>
+	
+      <button type="button" class="js-like-click like-click" aria-label="Like this post">
+  Like
+</button>
+    </div>
+  </div>
+
+  <div class="card--post-attributes-secondary tags">
+    <div class="caption">
+      <h2 class="h--smaller txt-clr--blck">Tags</h2>
+    </div>
+    <div class="content-s post-tags--list mt-0">
+             <a href="https://developer.nvidia.com/blog/category/generative-ai/" data-wpel-link="internal" target="_self" rel="follow">Agentic AI / Generative AI</a> | <a href="https://developer.nvidia.com/blog/recent-posts/?industry=HPC+%2F+Scientific+Computing" data-wpel-link="internal" target="_self" rel="follow">HPC / Scientific Computing</a> | <a href="https://developer.nvidia.com/blog/recent-posts/?products=NeMo" data-wpel-link="internal" target="_self" rel="follow">NeMo</a> | <a href="https://developer.nvidia.com/blog/recent-posts/?learning_levels=Intermediate+Technical" data-wpel-link="internal" target="_self" rel="follow">Intermediate Technical</a> | <a href="https://developer.nvidia.com/blog/recent-posts/?content_types=Deep+dive" data-wpel-link="internal" target="_self" rel="follow">Deep dive</a> | <a href="https://developer.nvidia.com/blog/tag/featured/" data-wpel-link="internal" target="_self" rel="follow">featured</a> | <a href="https://developer.nvidia.com/blog/tag/large-language-models/" data-wpel-link="internal" target="_self" rel="follow">LLMs</a> | <a href="https://developer.nvidia.com/blog/tag/megatron/" data-wpel-link="internal" target="_self" rel="follow">Megatron</a>     </div>
+  </div>
+
+  <div class="post-authors-list">
+    <div class="entry-content-author">
+  <div class="caption">
+    <h2 class="h--smaller txt-clr--blck">
+                About the Authors
+          </h2>
+  </div>
+                          <div class="media author-info">
+          <div class="author-media-left media-left">
+                        <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20131%20131%22%3E%3C/svg%3E' alt='Erin Ho' data-src='https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/erinh-headshot-131x131.webp' data-srcset='https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/erinh-headshot-262x262.webp 2x' class='lazyload avatar avatar-131 photo' height='131' width='131' decoding='async'/>
+          </div>
+          <div class="author-media-body media-body">
+
+                                          <b>
+                  About Erin Ho
+                </b>
+                <br/>
+                
+                          Erin Ho is a member of the TensorRT LLM engineering team at NVIDIA, focusing on AI inference. Her recent work spans reinforcement learning, including frameworks such as NeMo RL. She holds an M.S. in Computer Science from National Tsing Hua University and a degree in business from Carnegie Mellon University.
+            
+                                                    
+                          <div id="author-link">
+                <a href="https://developer.nvidia.com/blog/author/erinh/" rel="author follow" data-wpel-link="internal" target="_self">
+                                            View all posts by Erin Ho
+                                    </a>
+              </div>
+                      </div>
+        </div>
+              <div class="media author-info">
+          <div class="author-media-left media-left">
+                        <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20131%20131%22%3E%3C/svg%3E' alt='Avatar photo' data-src='https://developer-blogs.nvidia.com/wp-content/uploads/2021/03/deepak_narayanan-scaled-131x131.jpg' data-srcset='https://developer-blogs.nvidia.com/wp-content/uploads/2021/03/deepak_narayanan-scaled-262x262.jpg 2x' class='lazyload avatar avatar-131 photo' height='131' width='131' decoding='async'/>
+          </div>
+          <div class="author-media-body media-body">
+
+                                          <b>
+                  About Deepak Narayanan
+                </b>
+                <br/>
+                
+                          Deepak Narayanan is a senior applied deep learning research scientist in the ADLR group at NVIDIA, where he looks at making the training and inference of LLMs faster and more reliable. He holds a PhD in Computer Science from Stanford University.
+            
+                                                    
+                          <div id="author-link">
+                <a href="https://developer.nvidia.com/blog/author/dnarayanan/" rel="author follow" data-wpel-link="internal" target="_self">
+                                            View all posts by Deepak Narayanan
+                                    </a>
+              </div>
+                      </div>
+        </div>
+              <div class="media author-info">
+          <div class="author-media-left media-left">
+                        <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20131%20131%22%3E%3C/svg%3E' alt='Avatar photo' data-src='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/cropped-seonmyeong-bak-131x131.png' data-srcset='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/cropped-seonmyeong-bak-262x262.png 2x' class='lazyload avatar avatar-131 photo' height='131' width='131' decoding='async'/>
+          </div>
+          <div class="author-media-body media-body">
+
+                                          <b>
+                  About Seonmyeong Bak
+                </b>
+                <br/>
+                
+                          Seonmyeong Bak is a senior system software engineer at NVIDIA, specializing in optimizing large-scale deep learning (DL) training performance on supercomputers. His expertise lies in analyzing and improving the communication and storage performance of DL training workloads. Before joining NVIDIA, Seonmyeong researched task-level parallel programming models for supercomputing. He holds a PhD in Computer Science from Georgia Institute of Technology and a bachelor’s degree in Computer Science from Sungkyunkwan University.
+            
+                                                    
+                          <div id="author-link">
+                <a href="https://developer.nvidia.com/blog/author/sbak/" rel="author follow" data-wpel-link="internal" target="_self">
+                                            View all posts by Seonmyeong Bak
+                                    </a>
+              </div>
+                      </div>
+        </div>
+              <div class="media author-info">
+          <div class="author-media-left media-left">
+                        <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20131%20131%22%3E%3C/svg%3E' alt='Avatar photo' data-src='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/cropped-zijie-yan-131x131.png' data-srcset='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/cropped-zijie-yan-262x262.png 2x' class='lazyload avatar avatar-131 photo' height='131' width='131' decoding='async'/>
+          </div>
+          <div class="author-media-body media-body">
+
+                                          <b>
+                  About Zijie Yan
+                </b>
+                <br/>
+                
+                          Zijie Yan is a senior DevTech engineer at NVIDIA, having joined the DevTech team in 2021. He specializes in improving the efficiency and scalability of large language model (LLM) training systems. Currently, Zijie drives the engineering initiatives for MoE support in Megatron-Core, where he collaborates closely with the team on the engineering development and performance enhancement of the MoE training system. Before joining NVIDIA, Zijie conducted research on communication optimization for distributed deep learning during his master's studies at Sun Yat-sen University.
+            
+                                                    
+                          <div id="author-link">
+                <a href="https://developer.nvidia.com/blog/author/zijiey/" rel="author follow" data-wpel-link="internal" target="_self">
+                                            View all posts by Zijie Yan
+                                    </a>
+              </div>
+                      </div>
+        </div>
+              <div class="media author-info">
+          <div class="author-media-left media-left">
+                        <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20131%20131%22%3E%3C/svg%3E' alt='Avatar photo' data-src='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/shiqing-fan-131x131.png' data-srcset='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/shiqing-fan.png 2x' class='lazyload avatar avatar-131 photo' height='131' width='131' decoding='async'/>
+          </div>
+          <div class="author-media-body media-body">
+
+                                          <b>
+                  About Shiqing Fan
+                </b>
+                <br/>
+                
+                          Shiqing Fan is a senior architect in Compute Architecture at NVIDIA, where he works on improving the end-to-end performance of neural network training both at single-node scale and supercomputer scale. He received his M.S. and B.S. from Nanjing University.
+            
+                                                    
+                          <div id="author-link">
+                <a href="https://developer.nvidia.com/blog/author/shiqingf/" rel="author follow" data-wpel-link="internal" target="_self">
+                                            View all posts by Shiqing Fan
+                                    </a>
+              </div>
+                      </div>
+        </div>
+              <div class="media author-info">
+          <div class="author-media-left media-left">
+                        <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20131%20131%22%3E%3C/svg%3E' alt='Avatar photo' data-src='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/cropped-mikolaj-blaz-131x131.jpg' data-srcset='https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/cropped-mikolaj-blaz-262x262.jpg 2x' class='lazyload avatar avatar-131 photo' height='131' width='131' decoding='async'/>
+          </div>
+          <div class="author-media-body media-body">
+
+                                          <b>
+                  About Mikolaj Blaz
+                </b>
+                <br/>
+                
+                          Mikolaj Blaz is a senior software engineer working on the efficiency of DL workloads at NVIDIA. He specializes in checkpointing, improving resiliency for large-scale LLM training. He received his M.Sc. in computer science from the University of Warsaw.
+            
+                                                    
+                          <div id="author-link">
+                <a href="https://developer.nvidia.com/blog/author/mblaz/" rel="author follow" data-wpel-link="internal" target="_self">
+                                            View all posts by Mikolaj Blaz
+                                    </a>
+              </div>
+                      </div>
+        </div>
+            </div>
+  </div>
+
+    <div class="entry-content-comments" id="entry-content-comments">
+    <div class="container" id="pf-disqus-thread">
+      <div class="row" id="respond">
+        <div class="col-md-12 related-posts-comments mb-0">
+          <h2 class="h--smaller txt-clr--blck mb-0">Comments</h2>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                                  <div class="wpdc-comments-loading" id="wpdc-comments" data-post-id="84953"></div>
+                  </div>
+      </div>
+    </div>
+  </div>
+    <div id="main-content-end"></div>
+</main>
+
+<aside id="sidebar" class="sidebar col-lg-3 col-md-3 mt-0">
+  <div class="sticky-top-pre"></div>
+  <div class="sidebar-item not-sticky-top">
+    <div id="sidebar-content" class="sidebar__inner">
+      
+
+  <div class="block--related-posts prspr-related" data-source="nv">
+      <h2 class="h--smaller txt-clr--blck">Related posts</h2>
+      <div class="carousel-row__slide js-post-card related-post--row" data-post-id="113474" data-post-title="Implementing Falcon-H1 Hybrid Architecture in NVIDIA Megatron Core">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20370%22%3E%3C/svg%3E' width="660" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-660x370.jpg" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="" decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-660x370.jpg 660w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-300x169.jpg 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-179x101.jpg 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-768x432.jpg 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-645x363.jpg 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-500x281.jpg 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-160x90.jpg 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-362x204.jpg 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-196x110.jpg 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-1024x576.jpg 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1-960x540.jpg 960w, https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/stacked-geometric-shapes-1.jpg 1209w" data-sizes="(max-width: 660px) 100vw, 660px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          Implementing Falcon-H1 Hybrid Architecture in NVIDIA Megatron Core
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/implementing-falcon-h1-hybrid-architecture-in-nvidia-megatron-core/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">Implementing Falcon-H1 Hybrid Architecture in NVIDIA Megatron Core</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="74615" data-post-title="New NVIDIA NeMo Framework Features and NVIDIA H200 Supercharge LLM Training Performance and Versatility">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20658%20370%22%3E%3C/svg%3E' width="658" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-960x540.png" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="Illustration representing NeMo Framework." decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-960x540.png 960w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-300x169.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-625x352.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-179x101.png 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-768x432.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-1536x864.png 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-645x363.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-500x281.png 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-160x90.png 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-362x204.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-195x110.png 195w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features-1024x576.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/NeMo-framework-features.png 1999w" data-sizes="(max-width: 658px) 100vw, 658px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          New NVIDIA NeMo Framework Features and NVIDIA H200 Supercharge LLM Training Performance and Versatility
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/new-nvidia-nemo-framework-features-and-nvidia-h200-supercharge-llm-training-performance-and-versatility/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">New NVIDIA NeMo Framework Features and NVIDIA H200 Supercharge LLM Training Performance and Versatility</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="56807" data-post-title="Deploying a 1.3B GPT-3 Model with NVIDIA NeMo Framework">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20624%20351%22%3E%3C/svg%3E' width="624" height="351" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured.jpg" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="" decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured.jpg 624w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured-300x169.jpg 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured-179x101.jpg 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured-500x281.jpg 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured-160x90.jpg 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured-362x204.jpg 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/11/nemo-deploy-public-llms-featured-196x110.jpg 196w" data-sizes="(max-width: 624px) 100vw, 624px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          Deploying a 1.3B GPT-3 Model with NVIDIA NeMo Framework
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/deploying-a-1-3b-gpt-3-model-with-nvidia-nemo-megatron/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">Deploying a 1.3B GPT-3 Model with NVIDIA NeMo Framework</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="56711" data-post-title="New on NGC: SDKs for Large Language Models, Digital Twins, Digital Biology, and More">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20658%20370%22%3E%3C/svg%3E' width="658" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services.png" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="" decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services.png 1208w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-300x169.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-625x351.png 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-179x101.png 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-768x432.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-500x281.png 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-160x90.png 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-362x203.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-196x110.png 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/10/nvidia-large-language-model-services-1024x576.png 1024w" data-sizes="(max-width: 658px) 100vw, 658px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          New on NGC: SDKs for Large Language Models, Digital Twins, Digital Biology, and More
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/new-on-ngc-sdks-for-llms-digital-twins-biology-and-more/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">New on NGC: SDKs for Large Language Models, Digital Twins, Digital Biology, and More</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="51198" data-post-title="NVIDIA AI Platform Delivers Big Gains for Large Language Models">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20658%20370%22%3E%3C/svg%3E' width="658" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1.jpg" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="" decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1.jpg 1920w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-300x169.jpg 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-625x352.jpg 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-179x101.jpg 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-768x432.jpg 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-1536x864.jpg 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-500x281.jpg 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-160x90.jpg 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-362x204.jpg 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-196x110.jpg 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2022/07/convai-nemo-megatron-mini-beat-promo-dev-blog-1920x1080-1-1024x576.jpg 1024w" data-sizes="(max-width: 658px) 100vw, 658px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          NVIDIA AI Platform Delivers Big Gains for Large Language Models
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/nvidia-ai-platform-delivers-big-gains-for-large-language-models/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">NVIDIA AI Platform Delivers Big Gains for Large Language Models</span>
+    </a>
+  </div>
+</div>
+    </div>
+        <div class="block--related-posts hide" data-source="wp">
+      <h2 class="h--smaller txt-clr--blck">Related posts</h2>
+      <div class="carousel-row__slide js-post-card related-post--row" data-post-id="121550" data-post-title="GPU-Accelerated Clustering for Financial Instruments at Scale">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20370%22%3E%3C/svg%3E' width="660" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-660x370.jpeg" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="" decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-660x370.jpeg 660w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-179x101.jpeg 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-300x169.jpeg 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-768x432.jpeg 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-1536x864.jpeg 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-645x363.jpeg 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-500x281.jpeg 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-160x90.jpeg 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-362x204.jpeg 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-196x110.jpeg 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-1024x576.jpeg 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080-960x540.jpeg 960w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/image10_1920x1080.webp 1920w" data-sizes="(max-width: 660px) 100vw, 660px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          GPU-Accelerated Clustering for Financial Instruments at Scale
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">GPU-Accelerated Clustering for Financial Instruments at Scale</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="120973" data-post-title="Run Massive-Scale UMAP in Minutes Using Multiple GPUs—Without Losing Accuracy">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20370%22%3E%3C/svg%3E' width="660" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-660x370.png" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="" decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-660x370.png 660w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-179x101.png 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-300x169.png 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-768x432.png 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-1536x864.png 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-645x363.png 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-500x281.png 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-160x90.png 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-362x204.png 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-196x110.png 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-1024x576.png 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing-960x540.png 960w, https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/agentic-ai-visual-data-processing.webp 1920w" data-sizes="(max-width: 660px) 100vw, 660px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          Run Massive-Scale UMAP in Minutes Using Multiple GPUs—Without Losing Accuracy
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/run-massive-scale-umap-in-minutes-using-multiple-gpus-without-losing-accuracy/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">Run Massive-Scale UMAP in Minutes Using Multiple GPUs—Without Losing Accuracy</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="120682" data-post-title="Beyond VLAs: How World Action Models Reshape Robot Manipulation">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20338%22%3E%3C/svg%3E' width="600" height="338" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/07/Cosmos-World-Models-Robot.gif" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="A GIF of a robot following directions” with a description of the actual robot, task, objects, and motion shown." decoding="async" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          Beyond VLAs: How World Action Models Reshape Robot Manipulation
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/beyond-vlas-how-world-action-models-reshape-robot-manipulation/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">Beyond VLAs: How World Action Models Reshape Robot Manipulation</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="120281" data-post-title="Generate Trajectories, Reasoning Traces, and Auto-Labels with NVIDIA Alpamayo 2 Super">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20338%22%3E%3C/svg%3E' width="600" height="338" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/Alpamayo-2-Super-Traffic.gif" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="A GIF showing autonomous driving." decoding="async" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          Generate Trajectories, Reasoning Traces, and Auto-Labels with NVIDIA Alpamayo 2 Super
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/generate-trajectories-reasoning-traces-and-auto-labels-with-nvidia-alpamayo-2-super/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">Generate Trajectories, Reasoning Traces, and Auto-Labels with NVIDIA Alpamayo 2 Super</span>
+    </a>
+  </div>
+</div>
+<div class="carousel-row__slide js-post-card related-post--row" data-post-id="120635" data-post-title="Run High-Performance Core Math at Scale with NVIDIA nvmath-python">
+  <div class="carousel-row-slide__inner">
+    <div class="carousel-row-slide__thumbnail">
+      <img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20370%22%3E%3C/svg%3E' width="660" height="370" data-src="https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-660x370-jpg.webp" class="lazyload attachment-post-card-thumbnail size-post-card-thumbnail wp-post-image" alt="Decorative math image." decoding="async" data-srcset="https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-660x370-jpg.webp 660w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-300x169-jpg.webp 300w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-625x351-jpg.webp 625w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-179x101-jpg.webp 179w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-768x432-jpg.webp 768w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-1536x864-jpg.webp 1536w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-2048x1152-jpg.webp 2048w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-645x363-jpg.webp 645w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-500x281-jpg.webp 500w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-160x90-jpg.webp 160w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-362x204-jpg.webp 362w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-196x110-jpg.webp 196w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-1024x576-jpg.webp 1024w, https://developer-blogs.nvidia.com/wp-content/uploads/2025/11/Solving-Math-960x540-jpg.webp 960w" data-sizes="(max-width: 660px) 100vw, 660px" />
+    </div>
+    <div class="carousel-row-slide__content">
+      <div class="carousel-row-slide__title">
+        <h3 class="h--smallest carousel-row-slide__heading">
+          Run High-Performance Core Math at Scale with NVIDIA nvmath-python
+        </h3>
+      </div>
+    </div>
+    <a href="https://developer.nvidia.com/blog/run-high-performance-core-math-at-scale-with-nvidia-nvmath-python/" class="carousel-row-slide__link" data-wpel-link="internal" target="_self" rel="follow">
+      <span class="visually-hidden">Run High-Performance Core Math at Scale with NVIDIA nvmath-python</span>
+    </a>
+  </div>
+</div>
+    </div>
+      
+
+
+
+    </div>
+  </div>
+</aside>
+              </div>
+        </div>
+          </section>
+        
+
+  <div>
+    <footer id="nv-footer"></footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="theme-switch-wrapper">
+            <fieldset class="theme-switch">
+            <legend class="visually-hidden">Theme</legend>
+
+            <label title="Light theme">
+              <input type="radio" name="theme" value="light">
+              
+              <span class="visually-hidden">Light</span>
+            </label>
+
+            <label title="System theme" class="active">
+              <input type="radio" name="theme" value="system" checked>
+              
+              <span class="visually-hidden">System</span>
+            </label>
+
+            <label title="Dark theme">
+              <input type="radio" name="theme" value="dark">
+              
+              <span class="visually-hidden">Dark</span>
+            </label>
+          </fieldset>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  
+  <!-- OneTrust gpc signal detection script start -->
+  <!-- OneTrust Cookies Consent Notice end -->
+  
+  <!-- OneTrust gpc signal detection script end -->
+    
+
+	<div style="display:none">
+			<div class="grofile-hash-map-f9e03cf3ed6f21b508cfe8b1e8712cbc">
+		</div>
+		<div class="grofile-hash-map-647f8c383015b3a1e2770db70fe451ba">
+		</div>
+		<div class="grofile-hash-map-cf5ad9f1f45915f3696f2599d63fae1d">
+		</div>
+		<div class="grofile-hash-map-54b2cea0e374e049b33bafcb79c7c83e">
+		</div>
+		<div class="grofile-hash-map-19d9ac49975a8115014f6d0f66657717">
+		</div>
+		<div class="grofile-hash-map-a9c9f1e355d033f243631dd8edc49b10">
+		</div>
+		</div>
+		
+
+<link rel="modulepreload" href="https://developer.nvidia.com/blog/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
+
+		<div
+			class="wp-lightbox-overlay zoom"
+			aria-label="Enlarged images"
+			data-wp-interactive="core/image"
+			data-wp-router-region='{ "id": "core/image-overlay", "attachTo": "body" }'
+			data-wp-key="wp-lightbox-overlay"
+			data-wp-context='{}'
+			data-wp-bind--role="state.roleAttribute"
+			data-wp-bind--aria-label="state.ariaLabel"
+			data-wp-bind--aria-modal="state.ariaModal"
+			data-wp-class--active="state.overlayEnabled"
+			data-wp-class--show-closing-animation="state.overlayOpened"
+			data-wp-watch---focus="callbacks.setOverlayFocus"
+			data-wp-watch---inert="callbacks.setInertElements"
+			data-wp-on--keydown="actions.handleKeydown"
+			data-wp-on--touchstart="actions.handleTouchStart"
+			data-wp-on--touchmove="actions.handleTouchMove"
+			data-wp-on--touchend="actions.handleTouchEnd"
+			data-wp-on--click="actions.hideLightbox"
+			data-wp-on-window--resize="callbacks.setOverlayStyles"
+			data-wp-on-window--scroll="actions.handleScroll"
+			data-wp-bind--style="state.overlayStyles"
+			tabindex="-1"
+			>
+				<button type="button" style="fill:#000" class="wp-lightbox-close-button" data-wp-bind--aria-label="state.closeButtonAriaLabel">
+					<span class="wp-lightbox-close-icon" data-wp-bind--hidden="!state.hasNavigationIcon"></span>
+					<span class="wp-lightbox-close-text" data-wp-bind--hidden="!state.hasNavigationText">Close</span>
+				</button>
+				<button type="button" style="fill:#000" class="wp-lightbox-navigation-button wp-lightbox-navigation-button-prev" data-wp-bind--hidden="!state.hasNavigation" data-wp-on--click="actions.showPreviousImage" data-wp-bind--aria-label="state.prevButtonAriaLabel">
+					<span class="wp-lightbox-navigation-icon" data-wp-bind--hidden="!state.hasNavigationIcon"></span>
+					<span class="wp-lightbox-navigation-text" data-wp-bind--hidden="!state.hasNavigationText">Previous</span>
+				</button>
+				<div class="lightbox-image-container">
+					<figure data-wp-bind--class="state.selectedImage.figureClassNames" data-wp-bind--style="state.figureStyles">
+						<img src='data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20210%20140%22%3E%3C/svg%3E' data-wp-bind--alt="state.selectedImage.alt" data-wp-bind--class="state.selectedImage.imgClassNames" data-wp-bind--style="state.imgStyles" data-wp-bind--src="state.selectedImage.currentSrc">
+					</figure>
+				</div>
+				<div class="lightbox-image-container">
+					<figure data-wp-bind--class="state.selectedImage.figureClassNames" data-wp-bind--style="state.figureStyles">
+						<img
+							data-wp-bind--alt="state.selectedImage.alt"
+							data-wp-bind--class="state.selectedImage.imgClassNames"
+							data-wp-bind--style="state.imgStyles"
+							data-wp-bind--src="state.enlargedSrc"
+							data-wp-bind--srcset="state.enlargedSrcset"
+							sizes="100vw"
+						>
+					</figure>
+				</div>
+				<button type="button" style="fill:#000" class="wp-lightbox-navigation-button wp-lightbox-navigation-button-next" data-wp-bind--hidden="!state.hasNavigation" data-wp-on--click="actions.showNextImage" data-wp-bind--aria-label="state.nextButtonAriaLabel">
+					<span class="wp-lightbox-navigation-text" data-wp-bind--hidden="!state.hasNavigationText">Next</span>
+					<span class="wp-lightbox-navigation-icon" data-wp-bind--hidden="!state.hasNavigationIcon"></span>
+				</button>
+				<div data-wp-text="state.ariaLabel" aria-live="polite" aria-atomic="true" class="screen-reader-text"></div>
+				<div class="scrim" style="background-color: #fff" aria-hidden="true"></div>
+		</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="sticky-share-buttons">
+        <ul class="entry-meta-social-links-list">
+                     <li><a data-wpel-link="external" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-linkedin" target="_blank" rel="follow">L</a></li>
+			         <li><a data-wpel-link="external" href="https://twitter.com/intent/tweet?text=Train+Generative+AI+Models+More+Efficiently+with+New+NVIDIA+Megatron-Core+Functionalities+%7C+NVIDIA+Technical+Blog+https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-twitter" target="_blank" rel="follow">T</a></li>
+			         <li><a data-wpel-link="external" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-facebook" target="_blank" rel="follow">F</a></li>
+                     <li><a data-wpel-link="external" href="https://www.reddit.com/submit?url=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F&amp;title=Train+Generative+AI+Models+More+Efficiently+with+New+NVIDIA+Megatron-Core+Functionalities+%7C+NVIDIA+Technical+Blog" class="for-reddit" target="_blank" rel="follow">R</a></li>
+			         <li><a href="mailto:?subject=I'd like to share a link with you&body=https%3A%2F%2Fdeveloper.nvidia.com%2Fblog%2Ftrain-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities%2F" class="for-mail">E</a></li>
+			       </ul>      </div>
+      </body>
+</html>

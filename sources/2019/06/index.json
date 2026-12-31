@@ -45,6 +45,14 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "15c93582b3fc97ab8d5cfd44bffdb9dd220d793165718f98d7e7aabcbcab59f8"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Towards Reproducible Research with PyTorch Hub - PyTorch",
+      "url": "https://pytorch.org/blog/towards-reproducible-research-with-pytorch-hub/",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e952b42eb32f2f86e2783a2c514e7e64fc435924bc903cff530eaf58ff210a4b"
     }
   ],
   "updated_at": "2026-12-31"

@@ -25,6 +25,22 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "2fb762a1fd69dcf7d00b7d1a3f0de126844e50d54288175b49f9becfe249c410"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Introducing TensorFlow.js: Machine Learning in Javascript — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2018/03/introducing-tensorflowjs-machine-learning-javascript.html",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4a50541df85205b09c00ea913ca3d04921585e85335288d6d2c6da2a5359b851"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Introducing TensorFlow Hub: A Library for Reusable Machine Learning Modules in TensorFlow — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2018/03/introducing-tensorflow-hub-library.html",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d4e67be1bac1bf6b63df10b9abad824bae0a8252e45bc90352cc3dae935c7c27"
     }
   ]
 }

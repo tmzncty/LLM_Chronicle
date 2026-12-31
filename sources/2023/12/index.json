@@ -163,6 +163,46 @@
       "snapshot": "hw-20.html",
       "archived_at": "2026-12-31",
       "sha256": "8c43c6690bc9524457e2f34e61b5d7a23f61bd76e0488ced789b738ae5faee38"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Release TensorRT-LLM 0.6.1 Release · NVIDIA/TensorRT-LLM · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v0.6.1",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b83dc30bf1454d26e381585e6473637a32ba4b192e099baad8241cf0bac9c159"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Release v1.0.0 release · NVIDIA/cudnn-frontend · GitHub",
+      "url": "https://github.com/NVIDIA/cudnn-frontend/releases/tag/v1.0.0",
+      "snapshot": "sw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "48e05076d7a8718f10027bbc3464973eb8b3715b3dcebe16021eb8618ebd1332"
+    },
+    {
+      "ref": "[^23]",
+      "title": "[2312.07104] SGLang: Efficient Execution of Structured Language Model Programs（2023-12-12，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2312.07104",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "78bf53ccb731ba17f9021fd9a0bfde5ebaeb6fbc0af94955f5ae2a4f9d47b7b8"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Release ROCm 6.0.0 Release · ROCm/legacy-rocm-build · GitHub",
+      "url": "https://github.com/ROCm/legacy-rocm-build/releases/tag/rocm-6.0.0",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cc31d4c24e5d2044940d5cb3cc3bc698674dd32948f014cc68e0b7fb03577626"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Release LMDeploy Release V0.1.0 · InternLM/lmdeploy · GitHub",
+      "url": "https://github.com/InternLM/lmdeploy/releases/tag/v0.1.0",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0f9169e1d7d437df4f77cf9bbd5c28f612cd6bbc6b5101f840cb2a6bbda490ce"
     }
   ],
   "updated_at": "2026-12-31",

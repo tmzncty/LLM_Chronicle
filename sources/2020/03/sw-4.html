@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Exploring helpful uses for BERT in your browser with Tensorflow.js — The TensorFlow Blog</title></head><body>
+<p>Exploring helpful uses for BERT in your browser with Tensorflow.js — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2020/03/exploring-helpful-uses-for-bert-in-your-browser-tensorflow-js.html</p>
+<p>TensorFlow.js</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkDeGyxXiizIn1XZFIJvmCClozZ-_OtIOF2Re0emAmvrosaFIIVa1wbraBdxu-h3tbiUjdJyrfAgbbmSjESTWNuneM7HxE4noDo4wtbRFKknCiioOuVXQ4Pw9sP2mteSvwM7fQv9PQEgo/s1600/googledemo.gif</p>
+<p>March 13, 2020 —</p>
+<p>Posted by</p>
+<p>Philip Bayer</p>
+<p>, Creative Technologist;</p>
+<p>Ping Yu</p>
+<p>, Software Engineer; and</p>
+<p>Jason Mayes</p>
+<p>, Developer Advocate</p>
+<p>There’s a lot of exciting research happening now exploring helpful uses of BERT for language. We wondered: what if we made BERT even more accessible, right in your web browser? What possible uses might this enable?</p>
+<p>It’s easy to ask Google a question like “How tall is the statue of liber…</p>
+<p>TensorFlow.js</p>
+<p>·</p>
+<p>Exploring helpful uses for BERT in your browser with Tensorflow.js</p>
+<p>March 13, 2020</p>
+<p>Posted by</p>
+<p>Philip Bayer</p>
+<p>, Creative Technologist;</p>
+<p>Ping Yu</p>
+<p>, Software Engineer; and</p>
+<p>Jason Mayes</p>
+<p>, Developer Advocate</p>
+<p>There’s a lot of exciting research happening now exploring helpful uses of BERT for language. We wondered: what if we made BERT even more accessible, right in your web browser? What possible uses might this enable?</p>
+<p>It’s easy to ask Google a question like “How tall is the statue of liberty?” and get the answer (305 feet) from the web. However, there&#x27;s no easy way to ask natural language questions of specific content - like a news article, research paper, or blog post. You can try using the find-in-page search feature of your browser (CTRL + F) but that relies on direct word matching. Wouldn’t it be easier to type a question, instead of a word to find, and have the page highlight the answer for you?</p>
+<p>To explore this idea, we’ve prototyped a Chrome Extension using the</p>
+<p>MobileBERT Q&amp;A model</p>
+<p>that allows us to ask a question of any webpage. Using TensorFlow.js, the extension returns an answer based on the contents of the page. The model runs entirely on-device in the browser session, so nothing is ever sent to a server, maintaining privacy.</p>
+<p>It’s an early stage experiment, and we’re sharing our findings here in this post to illustrate how such applications can be built from the open-source</p>
+<p>TensorFlow.js BERT model</p>
+<p>. It was helpful to explore examples where we got the answer we wanted, and examples where we didn’t get exactly what we expected. It gave us a peek at both its potential and its current limitations. We hope seeing these examples will help everyone be part of the conversation, and enable anyone to think about ideas for how machine learning can be helpful for language.</p>
+<p>Using the chrome extension, ask a question about the article and receive an answer.</p>
+<p>Our findings</p>
+<p>Here are some results we found where we got helpful answers:</p>
+<p>This article about crabs</p>
+<p>— Question: “How do they move?” Answer: “Crabs typically walk sideways”</p>
+<p>This product page for a headlamp</p>
+<p>— Question: “Can it get wet?” Answer: “submersion in up to 1m of water for 30min”</p>
+<p>This car review</p>
+<p>— Question: “Gas mileage” Answer: “19 miles per gallon in the city”</p>
+<p>This article about a wooden skyscraper</p>
+<p>: — Question: “How tall is it” Answer: “280 feet in height”</p>
+<p>This lasagna recipe</p>
+<p>— Question: “How long in the oven” Answer: “25 minutes”</p>
+<p>It’s just as interesting to explore examples where the model didn’t return exactly the answer we expected. Here are a couple examples we found:</p>
+<p>This product page</p>
+<p>— Asking “What is the pitcher made of?” Returned “Ice mode pulses at staggered intervals to uniformly crush a pitcher of ice in seconds” instead of the answer “BPA-free polycarbonate pitcher”</p>
+<p>This article</p>
+<p>— Asking “Were the sharks real?” returned a text “sharks! sharks,” but asking a related question “How did the sharks work?” gave us the more helpful answer of “mechanical sharks often malfunctioned”</p>
+<p>How does the machine learning model work?</p>
+<p>The</p>
+<p>MobileBERT Q&amp;A model</p>
+<p>can be used to build a system that can answer users’ questions in natural language. It was created using a pre-trained</p>
+<p>BERT model</p>
+<p>fine-tuned on</p>
+<p>SQuAD 1.1</p>
+<p>(Stanford Question Answering Dataset). This is a new method of pre-training language representations which obtain state-of-the-art results on a wide array of Natural Language Processing (NLP) tasks. We are pleased to announce that this model is</p>
+<p>now available in TensorFlow.js</p>
+<p>for your own use. The MobileBERT model is a compact BERT variant which can be deployed to resource-limited devices.</p>
+<p>The model takes a passage and a question as input, then returns a segment of the passage that most likely answers the question. Everything happens client side in the web browser, because we are using</p>
+<p>TensorFlow.js</p>
+<p>. This means privacy is protected and no text from the website you are analyzing is ever sent to any server for classification.</p>
+<p>TensorFlow.js BERT API</p>
+<p>Using the model is super easy. Take a look at the following code snippet:</p>
+<p>&lt;!-- Load TensorFlow.js. This is required to use the qna model. --&gt; &lt;script src=&quot;https://cdn.jsdelivr.net/npm/@tensorflow/tfjs&quot;&gt; &lt;/script&gt; &lt;!-- Load the qna model. --&gt; &lt;script src=&quot;https://cdn.jsdelivr.net/npm/@tensorflow-models/qna&quot;&gt; &lt;/script&gt; &lt;!-- Place your code in the script tag below. You can also use an external .js file --&gt; &lt;script&gt; // Notice there is no &#x27;import&#x27; statement. &#x27;qna&#x27; and &#x27;tf&#x27; is // available on the index-page because of the script tag above. // Load the model. qna.load().then(model =&gt; { model.findAnswers(question, passage).then(answers =&gt; { console.log(&#x27;Answers: &#x27;, answers); }); }); &lt;/script&gt;</p>
+<p>As you can see, the first two lines load the TensorFlow.js library and the Q&amp;A (question and answer) model from our hosted scripts, so we can perform Q&amp;A search. This only needs to be called once - the model will stay loaded whilst it is kept in memory. We can then repeatedly call findAnswers() to which we pass two strings. The first is the question the user wishes to ask, and the second is the text within which we want to search (for example the text on the page). We will then get back a</p>
+<p>results</p>
+<p>object of the following structure:</p>
+<p>[ { text: string, score: number, startIndex: number, endIndex: number } ]</p>
+<p>You get back an array of objects representing parts of the passage that best answer the question, along with a score representing its confidence of it being correct. We also get the indexes of the answer text for easy locating where the answer text is in the context string. That’s all there is to it! With this data you can now highlight the found text, return some richer results, or whatever creative idea you may choose to implement.</p>
+<p>If you would like to try the MobileBERT Q&amp;A model yourself we are happy to share that it is now open sourced and can be found on our Github repository</p>
+<p>here</p>
+<p>. If you make something you are proud of, share it with the TensorFlow.js team on social using</p>
+<p>#MadeWithTFJS</p>
+<p>- we would love to see what you create.</p>
+<p>TensorFlow.js</p>
+<p>Next post</p>
+<p>TensorFlow.js</p>
+<p>·</p>
+<p>Exploring helpful uses for BERT in your browser with Tensorflow.js</p>
+<p>March 13, 2020</p>
+<p>—</p>
+<p>Posted by</p>
+<p>Philip Bayer</p>
+<p>, Creative Technologist;</p>
+<p>Ping Yu</p>
+<p>, Software Engineer; and</p>
+<p>Jason Mayes</p>
+<p>, Developer Advocate</p>
+<p>There’s a lot of exciting research happening now exploring helpful uses of BERT for language. We wondered: what if we made BERT even more accessible, right in your web browser? What possible uses might this enable?</p>
+<p>It’s easy to ask Google a question like “How tall is the statue of liber…</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

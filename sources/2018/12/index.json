@@ -9,6 +9,38 @@
       "snapshot": "hist-1.html",
       "archived_at": "2026-12-31",
       "sha256": "fad9c8deda266ee3376b89553193a04d30f2dd74e0c05547e8cd96ef6c07a935"
+    },
+    {
+      "ref": "[^2]",
+      "title": "NVIDIA Apex: Tools for Easy Mixed-Precision Training in PyTorch | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/apex-pytorch-easy-mixed-precision-training/",
+      "snapshot": "sw-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4f2fe960189da8ce844acc61167bf0335b5c89cb1d5b86cc8b3a06a55515f79c"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Standardizing on Keras: Guidance on High-level APIs in TensorFlow 2.0 — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2018/12/standardizing-on-keras-guidance.html",
+      "snapshot": "sw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed8bbdee983301bb2682cb5dc1835b25c7c9d66c5a9d13fcf707d139a5e1ec3f"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Release JIT Compiler, Faster Distributed, C++ Frontend · pytorch/pytorch · GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v1.0.0",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "85d58833404358918dc7de97a6f2616095c920e8ea8f9e9a9130b26240579fba"
+    },
+    {
+      "ref": "[^5]",
+      "title": "jax · PyPI",
+      "url": "https://pypi.org/project/jax/0.1/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d3f5241af6f2153d0ab8d4525aee56a0836312f19ddad43e9445477155426202"
     }
   ]
 }

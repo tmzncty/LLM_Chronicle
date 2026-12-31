@@ -118,6 +118,78 @@
       "snapshot": "hw-13.html",
       "archived_at": "2026-12-31",
       "sha256": "617022a52188051fc69c7a5b68c3248a96755a906fc73117cb81aa4de5c7a802"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Release NCCL v2.28.3-1 Release · NVIDIA/nccl · GitHub",
+      "url": "https://github.com/NVIDIA/nccl/releases/tag/v2.28.3-1",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f9d89498d730821a572919d94048a75f3fdbb3757d6802d01d38b3d51b113e70"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Release 2.9 Release Notes · pytorch/pytorch · GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.9.0",
+      "snapshot": "sw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d79bc4153736813e4650ea4de2e6c6322d0063bf2696c89a5eefb2bb03054ef0"
+    },
+    {
+      "ref": "[^16]",
+      "title": "PyTorch 2.9 Release Blog - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-2-9/",
+      "snapshot": "sw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de5d184e773bc660c2b0d87bb19b7a0fc7983354f62a9ad80b013673217cbf3a"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Change log — JAX documentation",
+      "url": "https://docs.jax.dev/en/latest/changelog.html#jax-0-8-0-october-15-2025",
+      "snapshot": "sw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3cd4e3af192ffb3d39e80735fbd88bbfdbf1f34e93091bb3f77dc419c51bd918"
+    },
+    {
+      "ref": "[^18]",
+      "title": "vLLM TPU: A New Unified Backend Supporting PyTorch and JAX on TPU（2025-10-16）",
+      "url": "https://vllm.ai/blog/2025-10-16-vllm-tpu",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e60b641b1e1fb20d2e586b6411fd98d32e37bb7bf349463497505751555a6825"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Introducing ExecuTorch 1.0: Powering the next generation of edge AI - PyTorch",
+      "url": "https://pytorch.org/blog/introducing-executorch-1-0/",
+      "snapshot": "sw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9881b8e1767fcf778b0cd5f53c4311431f866de29562fc0bb70fa628c4b71e87"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Zero-Reload Model Switching with vLLM Sleep Mode（2025-10-26）",
+      "url": "https://vllm.ai/blog/2025-10-26-sleep-mode",
+      "snapshot": "sw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b68af0de3eaafa02f94e17c03aadcd3b2f84db81e32f5b86ac8e45e330209e0b"
+    },
+    {
+      "ref": "[^21]",
+      "title": "huggingface_hub v1.0: Five Years of Building the Foundation of Open Machine Learning（2025-10-27）",
+      "url": "https://huggingface.co/blog/huggingface-hub-v1",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a229d241812f96b36c22179765e271daa09d9f8f6eb69d64eff598bd04359c8c"
+    },
+    {
+      "ref": "[^22]",
+      "title": "SGLang-Jax: An Open-Source Solution for Native TPU Inference - LMSYS Org（2025-10-29）",
+      "url": "https://lmsys.org/blog/2025-10-29-sglang-jax/",
+      "snapshot": "sw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "841b1990430d0d99dfdbd02288cf0f60bc5f9fa889f88e0076a2cf60c31efba4"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,176 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>An Introduction to Keras Preprocessing Layers — The TensorFlow Blog</title></head><body>
+<p>An Introduction to Keras Preprocessing Layers — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2021/11/an-introduction-to-keras-preprocessing.html</p>
+<p>Keras</p>
+<p>·</p>
+<p>TensorFlow Core</p>
+<p>https://blogger.googleusercontent.com/img/a/AVvXsEjmnnyx1Otv5UXKzl07IKRgmoqCouX5GwJop_2wpijzId9XqUMRKM9GxDlztu8pFDqs9YVzT7bh_DbVT-4SV27vAGgAU-LB88LNFmvg_yCDszdFWpWsl_ENaZJq0y1UqeKwAZIMxX2uQyNoPd2Qo821PeoGH8Ga5BEo13M5BrsGgmxc5Jcj8L0cGW6a</p>
+<p>November 24, 2021 —</p>
+<p>Posted by</p>
+<p>Matthew Watson</p>
+<p>, Keras Developer</p>
+<p>Determining the right feature representation for your data can be one of the trickiest parts of building a model. Imagine you are working with categorical input features such as names of colors. You could one-hot encode the feature so each color gets a 1 in a specific index (&#x27;red&#x27; = [0, 0, 1, 0, 0]), or you could embed the feature so each color ma…</p>
+<p>Keras</p>
+<p>·</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>An Introduction to Keras Preprocessing Layers</p>
+<p>November 24, 2021</p>
+<p>Posted by</p>
+<p>Matthew Watson</p>
+<p>, Keras Developer</p>
+<p>Determining the right feature representation for your data can be one of the trickiest parts of building a model. Imagine you are working with categorical input features such as names of colors. You could one-hot encode the feature so each color gets a 1 in a specific index (</p>
+<p>&#x27;red&#x27; = [0, 0, 1, 0, 0]</p>
+<p>), or you could embed the feature so each color maps to a unique trainable vector (</p>
+<p>&#x27;red&#x27; = [0.1, 0.2, 0.5, -0.2]</p>
+<p>). Larger category spaces might do better with an embedding, and smaller spaces as a one-hot encoding, but the answer is not clear cut. It will require experimentation on your specific dataset.</p>
+<p>Ideally, we would like updates to our feature representation and updates to our model architecture to happen in a tight iterative loop, applying new transformations to our data while changing our model architecture. In practice,</p>
+<p>feature preprocessing</p>
+<p>and</p>
+<p>model building</p>
+<p>are usually handled by entirely different libraries, frameworks, or languages. This can slow the process of experimentation.</p>
+<p>On the Keras team, we recently released</p>
+<p>Keras Preprocessing Layers</p>
+<p>, a set of</p>
+<p>Keras layers</p>
+<p>aimed at making preprocessing data fit more naturally into model development workflows. In this post we are going to use the layers to build a simple sentiment classification model with the</p>
+<p>imdb movie review dataset</p>
+<p>. The goal will be to show how preprocessing can be flexibly developed and applied. To start, we can import tensorflow and download the training data.</p>
+<p>import tensorflow as tf import tensorflow_datasets as tfds train_ds = tfds.load(&#x27;imdb_reviews&#x27;, split=&#x27;train&#x27;, as_supervised=True).batch(32)</p>
+<p>Keras preprocessing layers can handle a wide range of input, including structured data, images, and text. In this case, we will be working with raw text, so we will use the</p>
+<p>TextVectorization</p>
+<p>layer.</p>
+<p>By default, the</p>
+<p>TextVectorization</p>
+<p>layer will process text in three phases:</p>
+<p>First, remove punctuation and lower cases the input.</p>
+<p>Next, split text into lists of individual string words.</p>
+<p>Finally, map strings to numeric outputs using a vocabulary of known words.</p>
+<p>A simple approach we can try here is a multi-hot encoding, where we only consider the presence or absence of terms in the review. For example, say a layer vocabulary is</p>
+<p>[&#x27;movie&#x27;, &#x27;good&#x27;, &#x27;bad&#x27;]</p>
+<p>, and a review read</p>
+<p>&#x27;This movie was bad.&#x27;</p>
+<p>. We would encode this as</p>
+<p>[1, 0, 1]</p>
+<p>, where movie (the first vocab term) and bad (the last vocab term) are present.</p>
+<p>text_vectorizer = tf.keras.layers.TextVectorization( output_mode=&#x27;multi_hot&#x27;, max_tokens=2500) features = train_ds.map(lambda x, y: x) text_vectorizer.adapt(features)</p>
+<p>Above, we create a</p>
+<p>TextVectorization</p>
+<p>layer with multi-hot output, and do two things to set the layer’s state. First, we map over our training dataset and discard the integer label indicating a positive or negative review. This gives us a dataset containing only the review text. Next, we</p>
+<p>adapt()</p>
+<p>the layer over this dataset, which causes the layer to learn a vocabulary of the most frequent terms in all documents, capped at a max of 2500.</p>
+<p>Adapt is a utility function on all stateful preprocessing layers, which allows layers to set their internal state from input data. Calling</p>
+<p>adapt</p>
+<p>is always optional. For</p>
+<p>TextVectorization</p>
+<p>, we could instead supply a precomputed vocabulary on layer construction, and skip the</p>
+<p>adapt</p>
+<p>step.</p>
+<p>We can now train a simple linear model on top of this multi-hot encoding. We will define two functions:</p>
+<p>preprocess</p>
+<p>, which converts raw input data to the representation we want for our model, and</p>
+<p>forward_pass</p>
+<p>, which applies the trainable layers.</p>
+<p>def preprocess(x): return text_vectorizer(x) def forward_pass(x): return tf.keras.layers.Dense(1)(x) # Linear model inputs = tf.keras.Input(shape=(1,), dtype=&#x27;string&#x27;) outputs = forward_pass(preprocess(inputs)) model = tf.keras.Model(inputs, outputs) model.compile(loss=tf.keras.losses.BinaryCrossentropy(from_logits=True)) model.fit(train_ds, epochs=5)</p>
+<p>That’s it for an end-to-end training example, and already enough for 85% accuracy. You can find complete code for this example at the bottom of this post.</p>
+<p>Let’s experiment with a new feature. Our multi-hot encoding does not contain any notion of review length, so we can try adding a feature for normalized string length. Preprocessing layers can be mixed with TensorFlow ops and custom layers as desired. Here we can combine the</p>
+<p>tf.strings.length</p>
+<p>function with the</p>
+<p>Normalization</p>
+<p>layer, which will scale the input to have 0 mean and 1 variance. We have only updated code up to the</p>
+<p>preprocess</p>
+<p>function below, but we will show the rest of training for clarity.</p>
+<p># This layer will scale our review length feature to mean 0 variance 1. normalizer = tf.keras.layers.Normalization(axis=None) normalizer.adapt(features.map(lambda x: tf.strings.length(x))) def preprocess(x): multi_hot_terms = text_vectorizer(x) normalized_length = normalizer(tf.strings.length(x)) # Combine the multi-hot encoding with review length. return tf.keras.layers.concatenate((multi_hot_terms, normalized_length)) def forward_pass(x): return tf.keras.layers.Dense(1)(x) # Linear model. inputs = tf.keras.Input(shape=(1,), dtype=&#x27;string&#x27;) outputs = forward_pass(preprocess(inputs)) model = tf.keras.Model(inputs, outputs) model.compile(loss=tf.keras.losses.BinaryCrossentropy(from_logits=True)) model.fit(train_ds, epochs=5)</p>
+<p>Above, we create the normalization layer and adapt it to our input. Within the</p>
+<p>preprocess</p>
+<p>function, we simply concatenate our multi-hot encoding and length features together. We learn a linear model over the union of the two feature representations.</p>
+<p>The last change we can make is to speed up training. We have one major opportunity to improve our training throughput. Right now, every training step, we spend some time on the CPU performing string operations (which cannot run on an accelerator), followed by calculating a loss function and gradients on a GPU.</p>
+<p>With all computation in a single model, we will first preprocess each batch on the CPU and then update parameter weights on the GPU. This leaves gaps in our GPU usage.</p>
+<p>This gap in accelerator usage is totally unnecessary! Preprocessing is distinct from the actual forward pass of our model. The preprocessing doesn&#x27;t use any of the parameters being trained. It’s a static transformation that we could precompute.</p>
+<p>To speed things up, we would like to prefetch our preprocessed batches, so that each time we are training on one batch we are preprocessing the next. This is easy to do with the</p>
+<p>tf.data</p>
+<p>library, which was built for uses like this. The only major change we need to make is to split our monolithic</p>
+<p>keras.Model</p>
+<p>into two: one for preprocessing and one for training. This is easy with Keras’</p>
+<p>functional API</p>
+<p>.</p>
+<p>inputs = tf.keras.Input(shape=(1,), dtype=&quot;string&quot;) preprocessed_inputs = preprocess(inputs) outputs = forward_pass(preprocessed_inputs) # The first model will only apply preprocessing. preprocessing_model = tf.keras.Model(inputs, preprocessed_inputs) # The second model will only apply the forward pass. training_model = tf.keras.Model(preprocessed_inputs, outputs) training_model.compile( loss=tf.keras.losses.BinaryCrossentropy(from_logits=True)) # Apply preprocessing asynchronously with tf.data. # It is important to call prefetch and remember the AUTOTUNE options. preprocessed_ds = train_ds.map( lambda x, y: (preprocessing_model(x), y), num_parallel_calls=tf.data.AUTOTUNE).prefetch(tf.data.AUTOTUNE) # Now the GPU can focus on the training part of the model. training_model.fit(preprocessed_ds, epochs=5)</p>
+<p>In the above example, we pass a single</p>
+<p>keras.Input</p>
+<p>through our</p>
+<p>preprocess</p>
+<p>and</p>
+<p>forward_pass</p>
+<p>functions, but define two separate models over the transformed inputs. This slices our single graph of operations into two. Another valid option would be to only make a training model, and call the</p>
+<p>preprocess</p>
+<p>function directly when we map over our dataset. In this case, the</p>
+<p>keras.Input</p>
+<p>would need to reflect the type and shape of the preprocessed features rather than the raw strings.</p>
+<p>Using tf.data to prefetch batches cuts our train step time by over 30%! Our compute time now looks more like the following:</p>
+<p>With tf.data, we are now precomputing each preprocessed batch before the GPU needs it. This significantly speeds up training.</p>
+<p>We could even go a step further than this, and use</p>
+<p>tf.data</p>
+<p>to</p>
+<p>cache</p>
+<p>our preprocessed dataset in memory or on disk. We would simply add a</p>
+<p>.cache()</p>
+<p>call directly before the call to</p>
+<p>prefetch</p>
+<p>. In this way, we could entirely skip computing our preprocessing batches after the first epoch of training.</p>
+<p>After training, we can rejoin our split model into a single model during inference. This allows us to save a model that can directly handle raw input data.</p>
+<p>inputs = preprocessing_model.input outputs = training_model(preprocessing_model(inputs)) inference_model = tf.keras.Model(inputs, outputs) inference_model.predict( tf.constant([&quot;Terrible, no good, trash.&quot;, &quot;I loved this movie!&quot;]))</p>
+<p>Keras preprocessing layers aim to provide a flexible and expressive way to build data preprocessing pipelines. Prebuilt layers can be mixed and matched with custom layers and other tensorflow functions. Preprocessing can be split from training and applied efficiently with tf.data, and joined later for inference. We hope they allow for more natural and efficient iterations on feature representation in your models.</p>
+<p>To play around with the code from this post in a Colab, you can follow</p>
+<p>this link</p>
+<p>. To see a wide range of tasks you can do with preprocessing layers, see the</p>
+<p>Quick Recipes</p>
+<p>section of our preprocessing guide. You can also check out our complete tutorials for</p>
+<p>basic text classification</p>
+<p>,</p>
+<p>image data augmentation</p>
+<p>, and</p>
+<p>structured data classification</p>
+<p>.</p>
+<p>Keras</p>
+<p>TensorFlow Core</p>
+<p>Next post</p>
+<p>Keras</p>
+<p>·</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>An Introduction to Keras Preprocessing Layers</p>
+<p>November 24, 2021</p>
+<p>—</p>
+<p>Posted by</p>
+<p>Matthew Watson</p>
+<p>, Keras Developer</p>
+<p>Determining the right feature representation for your data can be one of the trickiest parts of building a model. Imagine you are working with categorical input features such as names of colors. You could one-hot encode the feature so each color gets a 1 in a specific index (&#x27;red&#x27; = [0, 0, 1, 0, 0]), or you could embed the feature so each color ma…</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

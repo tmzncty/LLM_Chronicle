@@ -117,6 +117,22 @@
       "snapshot": "hist-13.html",
       "archived_at": "2026-12-31",
       "sha256": "b83b028b3b4610073d83d9181c1f84157f4e669faf07c4496690279bff92eb57"
+    },
+    {
+      "ref": "[^14]",
+      "title": "CUDA Toolkit 12.0 Released for General Availability | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/cuda-toolkit-12-0-released-for-general-availability/",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1cbc7cd380fd9d9041a09ad08405877e3d11f83dc673af4fb7056dc3f0712183"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Change log — JAX documentation",
+      "url": "https://docs.jax.dev/en/latest/changelog.html#jax-0-4-1-dec-13-2022",
+      "snapshot": "sw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fb28d6ad9b0646a99deb5eb71887b0b29605e27d8f010cabdb188aff2899d03c"
     }
   ],
   "updated_at": "2026-12-31"

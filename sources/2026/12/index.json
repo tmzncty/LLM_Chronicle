@@ -5255,6 +5255,78 @@
       "snapshot": "hw-785.html",
       "archived_at": "2026-12-31",
       "sha256": "413794ad82604135ddf1b80a198d2c8cf6bf1a6fbadc48cd3b5c87d74122d76a"
+    },
+    {
+      "ref": "[^786]",
+      "title": "TorchCodec 1.0: The Media Layer of PyTorch - PyTorch",
+      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+      "snapshot": "sw-786.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2e133963b2013544cdf832969011ea6408e3c7eefb22863bce3efbaff8d5de6e"
+    },
+    {
+      "ref": "[^787]",
+      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB（2026-12-07）",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "snapshot": "sw-787.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9047f02183465a4a22409abcec7103478dbdde2fd46c00c5235bd53de8bc69ac"
+    },
+    {
+      "ref": "[^788]",
+      "title": "Zero-Reload Model Switching with vLLM Sleep Mode（2025-10-26）",
+      "url": "https://vllm.ai/blog/2025-10-26-sleep-mode",
+      "snapshot": "sw-788.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b68af0de3eaafa02f94e17c03aadcd3b2f84db81e32f5b86ac8e45e330209e0b"
+    },
+    {
+      "ref": "[^789]",
+      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x) - Google Developers Blog",
+      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "snapshot": "sw-789.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6c6c1e90240dfe4b40e17f8c4ea58fbae9e324c5bb4452ecfd00ac0dafc55896"
+    },
+    {
+      "ref": "[^790]",
+      "title": "What's new in TensorFlow 2.22 — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2026/12/whats-new-in-tensorflow-222.html",
+      "snapshot": "sw-790.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9b7fd8b65e8515a6620462793b74b9dee44bf3c0d0b9a34b15ef9af0a85e340d"
+    },
+    {
+      "ref": "[^791]",
+      "title": "Release v1.35.0 release · NVIDIA/cudnn-frontend · GitHub",
+      "url": "https://github.com/NVIDIA/cudnn-frontend/releases/tag/v1.35.0",
+      "snapshot": "sw-791.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d8b670d44ad98b8ce29f53d947ca34745f1133c86f7234e007118c6a87672bf9"
+    },
+    {
+      "ref": "[^792]",
+      "title": "PyTorch 2.16 Release Blog - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "snapshot": "sw-792.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b30ab6cc5973972a1e394b845defd2d30757d1b6b9f9470479546ee8f06ad351"
+    },
+    {
+      "ref": "[^793]",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google Developers Blog",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "snapshot": "sw-793.html",
+      "archived_at": "2026-12-31",
+      "sha256": "05d2fef7272b78b5aaa3d4f24270a6fe8e63a13489d12c8de51328f6c6377a0b"
+    },
+    {
+      "ref": "[^794]",
+      "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation（2026-12-30）",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "snapshot": "sw-794.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3d95eecf40c6df1953de75caab5415a92eff2fcbbd6a29d6b2a7d4e664a1d348"
     }
   ],
   "updated_at": "2026-12-31",

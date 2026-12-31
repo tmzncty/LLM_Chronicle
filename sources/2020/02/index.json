@@ -32,6 +32,14 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Turing-NLG: A 17-billion-parameter language model by Microsoft - Microsoft Research（2020-02-13）",
+      "url": "https://www.microsoft.com/en-us/research/blog/turing-nlg-a-17-billion-parameter-language-model-by-microsoft/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "013d18c07748d70d2fdb1e45e42f1baff454bf7a0b93c14fc347915bba9f129d"
     }
   ],
   "updated_at": "2026-12-31"

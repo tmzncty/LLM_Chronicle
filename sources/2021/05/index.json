@@ -53,6 +53,14 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "5116d3314db2037c2dfccf736a8ca2c6cd716102af03bbaa77ae745b3a34ec70"
+    },
+    {
+      "ref": "[^8]",
+      "title": "DeepSpeed: Accelerating large-scale model inference and training via system optimizations and compression - Microsoft Research（2021-05-24）",
+      "url": "https://www.microsoft.com/en-us/research/blog/deepspeed-accelerating-large-scale-model-inference-and-training-via-system-optimizations-and-compression/",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "badb5d2ca625d817b9bb747d45392fb7871a454274bbe73008cf5a002941932a"
     }
   ]
 }

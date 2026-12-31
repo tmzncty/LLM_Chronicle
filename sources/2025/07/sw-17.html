@@ -1,0 +1,240 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Stanford’s Marin foundation model: The first fully open model developed using JAX - Google Developers Blog</title></head><body>
+<p>Stanford’s Marin foundation model: The first fully open model developed using JAX - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Cloud</p>
+<p>Stanford’s Marin foundation model: The first fully open model developed using JAX</p>
+<p>JULY 16, 2025</p>
+<p>Srikanth Kilaru</p>
+<p>Senior Product Manager</p>
+<p>Google ML Frameworks</p>
+<p>David Hall</p>
+<p>Research Engineering Lead</p>
+<p>Stanford HAI</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>An exciting element of the current AI era is how powerful foundation models are being shared in the open and helping to accelerate innovation for everyone. This progress inspires us to ask, &#x27;What&#x27;s next for openness?&#x27; The</p>
+<p>Marin project</p>
+<p>sees an opportunity to expand the definition of &#x27;open&#x27; to encompass the entire scientific process behind a model.</p>
+<p>Stanford</p>
+<p>CRFM</p>
+<p>’s (Center for Research on Foundation Models)</p>
+<p>Marin</p>
+<p>project is designed as an &#x27;</p>
+<p>open lab</p>
+<p>,&#x27; where the goal is not only to share the model but to make the complete journey accessible — including the code, data set, data methodologies, experiments, hyperparameters and training logs. This level of transparency complements the existing ecosystem by providing a unique, fully reproducible resource that empowers researchers to scrutinize, build upon, and trust the models being developed. Stanford’s Marin project seeks to foster a more transparent and accessible future for foundation model research.</p>
+<p>The spectrum of AI model openness</p>
+<p>The first releases from this open lab are the</p>
+<p>Marin-8B-Base and Marin-8B-Instruct models</p>
+<p>. In keeping with the project&#x27;s principles, the models, data, code, and tokenizer are all released under the permissive Apache 2.0 license. This commitment to complete reproducibility is a formidable engineering problem, requiring control over every source of variance in a</p>
+<p>massively distributed system</p>
+<p>. The project&#x27;s success hinges on a technology stack that can deliver this guarantee of reproducibility at scale, and maximize efficiency to train a foundation model with leading price / performance.</p>
+<p>Core challenges of building open foundation models</p>
+<p>For the Marin project to succeed in creating truly open, scalable, and reproducible foundation models, the CRFM team had to solve several engineering challenges. The team chose</p>
+<p>JAX</p>
+<p>as the foundation because its design principles provided direct solutions to these problems, and built a new framework,</p>
+<p>Levanter</p>
+<p>(see below), to harness JAX&#x27;s power. Here are a few examples of challenges and their solutions</p>
+<p>Achieving maximum speed on a single accelerator</p>
+<p>Problem:</p>
+<p>The core training loop is executed billions of times, so the overhead from an interpreted language like Python creates a massive performance bottleneck. If operations are dispatched step by step, the loop can also incur excessive memory traffic and overhead—especially on hardware like TPUs, where throughput depends on executing fused operations efficiently.</p>
+<p>Our solution:</p>
+<p>To eliminate interpreter overhead, Levanter encapsulates the entire multi-stage training step (forward pass, loss, backpropagation, and update) into a single function and uses the</p>
+<p>@jax.jit</p>
+<p>decorator. JAX&#x27;s XLA compiler transforms this entire process into a single, highly-optimized machine code kernel, fusing operations to maximize hardware utilization at scale.</p>
+<p>To avoid redundant computation, we use</p>
+<p>jax.value_and_grad</p>
+<p>to compute both the loss and its gradients in a single pass. JAX also makes it easy to use advanced techniques like</p>
+<p>gradient checkpointing</p>
+<p>, saving memory and enabling us to use larger batch sizes with almost no overhead.</p>
+<p>Levanter also uses JAX’s powerful</p>
+<p>Pallas</p>
+<p>-based Splash Attention kernel, a highly optimized implementation of Dot Product Attention, one of the most critical operations at the heart of nearly all large language models.</p>
+<p>Managing the complexity of large-scale parallelism</p>
+<p>Problem:</p>
+<p>Training state-of-the-art models requires scaling out to thousands of accelerator chips. Manually managing how the model and data are partitioned and how the devices communicate is immensely complex, and the code quickly becomes difficult to read, debug, and adapt.</p>
+<p>Our solution:</p>
+<p>JAX’s</p>
+<p>@jax.jit</p>
+<p>decorator also seamlessly supports Single-Program, Multiple-Data (SPMD) parallelization that automates the underlying data sharding and communication. The XLA compiler automatically schedules communication between accelerators to minimize time spent waiting on the network and maximizing time spent on computation.</p>
+<p>To make</p>
+<p>jit</p>
+<p>’s power even easier and safer to use, Levanter developed</p>
+<p>Haliax</p>
+<p>, a library for named tensors. By referring to tensor axes with human-readable names (like &quot;embed&quot; or &quot;batch&quot;) instead of positional indices, the code becomes self-documenting and robust.</p>
+<p>This abstraction allows us to define and modify sophisticated sharding strategies like Fully Sharded Data Parallelism (FSDP) and Tensor Parallelism simply by changing a few lines in a configuration file, without ever touching the model code.</p>
+<p>Building and managing resilient, cost-effective compute clusters</p>
+<p>Problem:</p>
+<p>Large-scale training requires flexible access to massive compute clusters. We rely heavily on preemptible TPU instances to manage costs, which means we need a way to easily combine many smaller, disparate TPU slices into one logical cluster and be resilient to frequent interruptions.</p>
+<p>Our solution:</p>
+<p>We leverage</p>
+<p>Google Cloud TPU Multislice</p>
+<p>, a technology that allows a training job to use multiple TPU slices as if they were one large system. This makes it easy to stitch many small, preemptible TPU slices together into a single, powerful compute cluster for training.</p>
+<p>Levanter uses</p>
+<p>Ray</p>
+<p>to orchestrate this process, seamlessly scaling the number of TPU slices up or down during a training job and, crucially, ensuring the job remains resilient if any single slice is preempted.</p>
+<p>Thanks to JAX and XLA, Levanter and Marin were able to get similar high performance results on GPUs as well.</p>
+<p>Fostering scientific trust with perfect reproducibility</p>
+<p>Problem:</p>
+<p>A core goal of the Marin project is to enable verifiable science. This requires achieving reproducible results, even when training is paused, restarted, or moved between different machine configurations—a significant technical hurdle.</p>
+<p>Our solution:</p>
+<p>This was a fundamental requirement that drove Levanter&#x27;s design. We chose JAX specifically for its strong reproducibility guarantees, such as its default use of deterministic</p>
+<p>pseudo-random number generators (PRNGs)</p>
+<p>.</p>
+<p>This choice was validated during the training of Marin-8B, which involved migrating between different TPU slices and hardware types while successfully maintaining bit-for-bit reproducibility across preemptions.</p>
+<p>Levanter also includes a robust data loading system built on Google’s</p>
+<p>Tensorstore</p>
+<p>library. Levanter’s data store offers deterministic, random access to any batch of training data, regardless of job restarts or data source changes—critical for supporting advanced training strategies like</p>
+<p>mid-training</p>
+<p>. JAX’s determinism and Levanter’s data store also make it easy for interpretability researchers to understand how specific data impacts the model during training.</p>
+<p>Creating a cohesive framework</p>
+<p>Problem:</p>
+<p>While JAX provides a powerful engine, no existing high-level framework met our stringent, combined requirements for legibility, massive scalability,</p>
+<p>and</p>
+<p>bitwise determinism. We needed a complete, opinionated system to orchestrate the entire training process.</p>
+<p>Our solution:</p>
+<p>We built Levanter, a JAX-native framework, from the ground up to be the system we needed: bitwise deterministic, scalable with advanced distribution strategies, and resilient.</p>
+<p>We could do this because JAX is more than just a library; it&#x27;s a &quot;meta-framework&quot; for building new tools. We built upon its mature, high-performance support for TPUs and its seamless integration of high-level abstractions (</p>
+<p>jit</p>
+<p>) with low-level control (</p>
+<p>Pallas</p>
+<p>).</p>
+<p>This approach is common in the JAX community, which has produced a vibrant ecosystem of libraries like</p>
+<p>Flax</p>
+<p>,</p>
+<p>Equinox</p>
+<p>,</p>
+<p>Orbax</p>
+<p>and</p>
+<p>Optax</p>
+<p>that work together, allowing teams like ours to build powerful solutions.</p>
+<p>A look under the hood: The voyage of Marin-8B</p>
+<p>The principles, tools and libraries discussed above were implemented and put to work during the Marin-8B training run. The model architecture is a Llama-style transformer.</p>
+<p>Marin-8B-Base: Model architecture at a glance</p>
+<p>Rather than a static, monolithic run, the training of Marin-8B was an adaptive journey, internally dubbed the</p>
+<p>&quot;Tootsie&quot; process</p>
+<p>. This honest portrayal of a real-world research workflow is detailed in the public. The process spanned over 12 trillion tokens and involved multiple phases that adapted to new data, techniques, and even different hardware configurations — migrating between large-scale, multi-slice TPU configurations (</p>
+<p>2x v5e-256</p>
+<p>to</p>
+<p>1x v4-2048</p>
+<p>pods) mid-stream. The team continuously refined the data mixture, incorporating higher-quality sources, and adjusted hyperparameters like learning rate and batch size to optimize performance. This &quot;messy&quot; reality is a powerful educational tool, and the ability of the JAX and Levanter stack to handle these significant shifts while maintaining bit-for-bit reproducibility is a powerful demonstration of its robustness.</p>
+<p>Join the Marin community</p>
+<p>The Marin project is an open invitation to participate in the future of foundation model development and contribute to the JAX ecosystem. The journey of Marin represents the answer to our question, &quot;What&#x27;s next for openness?&quot; This effort to create an</p>
+<p>&#x27;open lab&#x27;</p>
+<p>is made possible by the technical capabilities of the JAX ecosystem. Its performance, portability, and foundational design for reproducibility are the key ingredients that allow us to make the &#x27;complete journey&#x27; of research accessible.</p>
+<p>By sharing everything from data methodologies to training logs, we aim to provide a fully reproducible resource—one that empowers researchers to deeply scrutinize, build upon, and trust the work. We believe this is a collaborative step toward a more transparent future for AI. We invite you to join us in this &#x27;open lab&#x27;—to use Marin, to contribute to the research, and to help build the next wave of innovative and trustworthy foundation models.</p>
+<p>The central resource for the project is the official website,</p>
+<p>marin.community</p>
+<p>. From there, you can find the released models on</p>
+<p>Hugging Face</p>
+<p>, explore the</p>
+<p>&quot;open lab&quot; on GitHub</p>
+<p>, read</p>
+<p>Marin documentation</p>
+<p>, and dive into the</p>
+<p>Levanter training framework</p>
+<p>. You can also test drive</p>
+<p>Marin in a colab</p>
+<p>with a simple inference example.</p>
+<p>And active discussions are taking place in the</p>
+<p>Discord channel</p>
+<p>where you can interact directly with other developers. For those new to the ecosystem, the official</p>
+<p>JAX documentation</p>
+<p>provides excellent resources, including a</p>
+<p>Quickstart guide</p>
+<p>.</p>
+<p>posted in:</p>
+<p>Cloud</p>
+<p>AI</p>
+<p>Industry Trends</p>
+<p>Solutions</p>
+<p>JAX</p>
+<p>Learn</p>
+<p>open models</p>
+<p>Machine Learning</p>
+<p>AI research</p>
+<p>Levanter</p>
+<p>open AI</p>
+<p>developer community</p>
+<p>Hugging Face</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>Cloud</p>
+<p>Web</p>
+<p>AI</p>
+<p>Events</p>
+<p>All the news from the Google I/O 2026 Developer keynote</p>
+<p>MAY 19, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>Cloud</p>
+<p>Cloud</p>
+<p>Announcements</p>
+<p>Explore</p>
+<p>Speeding Up AI: Bringing Google Colossus to PyTorch via GCSFS and Rapid Bucket</p>
+<p>APRIL 29, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>How-To Guides</p>
+<p>Industry Trends</p>
+<p>Cost per task: Using cheap classifiers to route across Gemini models and thinking levels</p>
+<p>NOV. 3, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Announcements</p>
+<p>Best Practices</p>
+<p>Evaluating sandbox agents with Harbor on Gemini platform</p>
+<p>DEC. 16, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Change log — JAX documentation</title></head><body>
+<p>Change log — JAX documentation</p>
+<p>JAX 0.8.0 (October 15, 2025)</p>
+<p>#</p>
+<p>Breaking changes:</p>
+<p>JAX is changing the default</p>
+<p>jax.pmap</p>
+<p>implementation to one implemented in terms of</p>
+<p>jax.jit</p>
+<p>and</p>
+<p>jax.shard_map</p>
+<p>.</p>
+<p>jax.pmap</p>
+<p>is in maintenance mode and we encourage all new code to use</p>
+<p>jax.shard_map</p>
+<p>directly. See the</p>
+<p>migration guide</p>
+<p>for more information.</p>
+<p>The</p>
+<p>auto=</p>
+<p>parameter of</p>
+<p>jax.experimental.shard_map.shard_map</p>
+<p>has been removed. This means that</p>
+<p>jax.experimental.shard_map.shard_map</p>
+<p>no longer supports nesting. If you want to nest shard_map calls, please use</p>
+<p>jax.shard_map</p>
+<p>.</p>
+<p>JAX no longer allows passing objects that support</p>
+<p>__jax_array__</p>
+<p>directly to, e.g.</p>
+<p>jit</p>
+<p>-ed functions. Call</p>
+<p>jax.numpy.asarray</p>
+<p>on them first.</p>
+<p>jax.numpy.cov()</p>
+<p>is now returns NaN for empty arrays (</p>
+<p>#32305</p>
+<p>), and matches NumPy 2.2 behavior for single-row design matrices (</p>
+<p>#32308</p>
+<p>).</p>
+<p>JAX no longer accepts</p>
+<p>Array</p>
+<p>values where a</p>
+<p>dtype</p>
+<p>value is expected. Call</p>
+<p>.dtype</p>
+<p>on these values first.</p>
+<p>The deprecated function</p>
+<p>jax.interpreters.mlir.custom_call()</p>
+<p>was removed.</p>
+<p>The</p>
+<p>jax.util</p>
+<p>,</p>
+<p>jax.extend.ffi</p>
+<p>, and</p>
+<p>jax.experimental.host_callback</p>
+<p>modules have been removed. All public APIs within these modules were deprecated and removed in v0.7.0 or earlier.</p>
+<p>The deprecated symbol</p>
+<p>jax.custom_derivatives.custom_jvp_call_jaxpr_p</p>
+<p>was removed.</p>
+<p>jax.experimental.multihost_utils.process_allgather</p>
+<p>raises an error when the input is a jax.Array and not fully-addressable and</p>
+<p>tiled=False</p>
+<p>. To fix this, pass</p>
+<p>tiled=True</p>
+<p>to your</p>
+<p>process_allgather</p>
+<p>invocation.</p>
+<p>from</p>
+<p>jax.experimental.compilation_cache</p>
+<p>, the deprecated symbols</p>
+<p>is_initialized</p>
+<p>and</p>
+<p>initialize_cache</p>
+<p>were removed.</p>
+<p>The deprecated function</p>
+<p>jax.interpreters.xla.canonicalize_dtype()</p>
+<p>was removed.</p>
+<p>jaxlib.hlo_helpers</p>
+<p>has been removed. Use</p>
+<p>jax.ffi</p>
+<p>instead.</p>
+<p>The option</p>
+<p>jax_cpu_enable_gloo_collectives</p>
+<p>has been removed. Use</p>
+<p>jax_cpu_collectives_implementation</p>
+<p>instead.</p>
+<p>The previously-deprecated</p>
+<p>interpolation</p>
+<p>argument to</p>
+<p>jax.numpy.percentile()</p>
+<p>and</p>
+<p>jax.numpy.quantile()</p>
+<p>has been removed; use</p>
+<p>method</p>
+<p>instead.</p>
+<p>The JAX-internal</p>
+<p>for_loop</p>
+<p>primitive was removed. Its functionality, reading from and writing to refs in the loop body, is now directly supported by</p>
+<p>jax.lax.fori_loop()</p>
+<p>. If you need help updating your code, please file a bug.</p>
+<p>jax.numpy.trimzeros()</p>
+<p>now errors for non-1D input.</p>
+<p>The</p>
+<p>where</p>
+<p>argument to</p>
+<p>jax.numpy.sum()</p>
+<p>and other reductions is now required to be boolean. Non-boolean values have resulted in a</p>
+<p>DeprecationWarning</p>
+<p>since JAX v0.5.0.</p>
+<p>The deprecated functions in {mod}</p>
+<p>jax.dlpack</p>
+<p>, {mod}</p>
+<p>jax.errors</p>
+<p>, {mod}</p>
+<p>jax.lib.xla_bridge</p>
+<p>, {mod}</p>
+<p>jax.lib.xla_client</p>
+<p>, and {mod}</p>
+<p>jax.lib.xla_extension</p>
+<p>were removed.</p>
+<p>jax.interpreters.mlir.dense_bool_array</p>
+<p>was removed. Use MLIR APIs to construct attributes instead.</p>
+<p>Changes</p>
+<p>jax.numpy.linalg.eig()</p>
+<p>now returns a namedtuple (with attributes</p>
+<p>eigenvalues</p>
+<p>and</p>
+<p>eigenvectors</p>
+<p>) instead of a plain tuple.</p>
+<p>jax.grad()</p>
+<p>and</p>
+<p>jax.vjp()</p>
+<p>will now round always primals to</p>
+<p>float32</p>
+<p>if</p>
+<p>float64</p>
+<p>mode is not enabled.</p>
+<p>jax.dlpack.from_dlpack()</p>
+<p>now accepts arrays with non-default layouts, for example, transposed.</p>
+<p>The default nonsymmetric eigendecomposition on NVIDIA GPUs now uses cusolver. The magma and LAPACK implementations are still available via the new</p>
+<p>implementation</p>
+<p>argument to</p>
+<p>jax.lax.linalg.eig()</p>
+<p>(</p>
+<p>#27265</p>
+<p>). The</p>
+<p>use_magma</p>
+<p>argument is now deprecated in favor of</p>
+<p>implementation</p>
+<p>.</p>
+<p>jax.numpy.trim_zeros()</p>
+<p>now follows NumPy 2.2 in supporting multi-dimensional inputs.</p>
+<p>Deprecations</p>
+<p>jax.experimental.enable_x64()</p>
+<p>and</p>
+<p>jax.experimental.disable_x64()</p>
+<p>are deprecated in favor of the new non-experimental context manager</p>
+<p>jax.enable_x64()</p>
+<p>.</p>
+<p>jax.experimental.shard_map.shard_map()</p>
+<p>is deprecated; going forward use</p>
+<p>jax.shard_map()</p>
+<p>.</p>
+<p>jax.experimental.pjit.pjit()</p>
+<p>is deprecated; going forward use</p>
+<p>jax.jit()</p>
+<p>.</p>
+</body></html>

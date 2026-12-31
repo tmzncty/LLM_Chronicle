@@ -145,6 +145,14 @@
       "snapshot": "hw-17.html",
       "archived_at": "2026-12-31",
       "sha256": "911ddc02f730e5e7b8370a460bd76b51532a1d40f8dc5a33f23d81ae36d858c5"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Release PaddlePaddle 3.0.0 Release Note · PaddlePaddle/Paddle · GitHub（2025-03-31）",
+      "url": "https://github.com/PaddlePaddle/Paddle/releases/tag/v3.0.0",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "75f5b2804df5abdd61b87d5486c7f4f84e919e23b38b7b7aa785fd9033671177"
     }
   ]
 }

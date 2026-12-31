@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing Gemma models in Keras - Google Developers Blog</title></head><body>
+<p>Introducing Gemma models in Keras - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Introducing Gemma models in Keras</p>
+<p>FEB. 21, 2024</p>
+<p>Martin Görner</p>
+<p>Product Manager</p>
+<p>Keras</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>The Keras team is happy to announce that</p>
+<p>Gemma</p>
+<p>, a family of lightweight, state-of-the art open models built from the same research and technology that we used to create the Gemini models, is now available in the</p>
+<p>KerasNLP</p>
+<p>collection. Thanks to</p>
+<p>Keras 3</p>
+<p>, Gemma runs on JAX, PyTorch and TensorFlow. With this release, Keras is also introducing several new features specifically designed for large language models: a new LoRA API (Low Rank Adaptation) and large scale</p>
+<p>model-parallel training</p>
+<p>capabilities.</p>
+<p>If you want to dive directly into code samples, head here:</p>
+<p>Get started with Gemma models</p>
+<p>Fine-tune Gemma models with LoRA</p>
+<p>Fine-tune Gemma models on multiple GPUs/TPUs</p>
+<p>Get started</p>
+<p>Gemma models come in portable 2B and 7B parameter sizes, and deliver</p>
+<p>significant advances</p>
+<p>against similar open models, and even some larger ones. For example:</p>
+<p>Gemma 7B scores a new best-in class 64.3% of correct answers in the MMLU language understanding benchmark (vs. 62.5% for Mistral-7B and 54.8% for Llama2-13B)</p>
+<p>Gemma adds +11 percentage points to the GSM8K benchmark score for grade-school math problems (46.4% for Gemma 7B vs. Mistral-7B 35.4%, Llama2-13B 28.7%)</p>
+<p>and +6.1 percentage points of correct answers in HumanEval, a coding challenge (32.3% for Gemma 7B, vs. Mistral 7B 26.2%, Llama2 13B 18.3%).</p>
+<p>Gemma models are offered with a familiar KerasNLP API and a super-readable Keras implementation. You can instantiate the model with a single line of code:</p>
+<p>gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset(&quot;gemma_2b_en&quot;)</p>
+<p>And run it directly on a text prompt – yes, tokenization is built-in, although you can easily split it out if needed - read the</p>
+<p>Keras NLP guide</p>
+<p>to see how.</p>
+<p>gemma_lm.generate(&quot;Keras is a&quot;, max_length=32)</p>
+<p>&gt; &quot;Keras is a popular deep learning framework for neural networks...&quot;</p>
+<p>Try it out here:</p>
+<p>Get started with Gemma models</p>
+<p>Thanks to Keras 3, you can choose the backend on which you run the model. Here is how to switch:</p>
+<p>os.environ[&quot;KERAS_BACKEND&quot;] = &quot;jax&quot; # Or &quot;tensorflow&quot; or &quot;torch&quot;.</p>
+<p>import keras # import keras after having selected the backend</p>
+<p>Keras 3 comes with several new features specifically for large language models. Chief among them is a new LoRA API (Low Rank Adaptation) for parameter-efficient fine-tuning. Here is how to activate it:</p>
+<p>gemma_lm.backbone.enable_lora(rank=4)</p>
+<p># Note: rank=4 replaces the weights matrix of relevant layers with the</p>
+<p># product AxB of two matrices of rank 4, which reduces the number of</p>
+<p># trainable parameters.</p>
+<p>This single line drops the number of trainable parameters from 2.5 billion to 1.3 million!</p>
+<p>Try it out here:</p>
+<p>Fine-tune Gemma models with LoRA.</p>
+<p>Fine-tuning Gemma models on multiple GPU/TPUs</p>
+<p>Keras 3 also supports large-scale model training and Gemma is the perfect model to try it out. The new</p>
+<p>Keras distribution API</p>
+<p>offers data-parallel and model-parallel distributed training options. The new API is meant to be multi-backend but for the time being, it is implemented for the JAX backend only, because of its proven scalability (Gemma models were trained with JAX).</p>
+<p>To fine-tune the larger Gemma 7B, a distributed setup is useful, for example a TPUv3 with 8 TPU cores that you can get for free on Kaggle, or an 8-GPU machine from Google Cloud. Here is how to configure the model for distributed training, using model parallelism:</p>
+<p>device_mesh = keras.distribution.DeviceMesh( (1, 8), # Mesh topology [&quot;batch&quot;, &quot;model&quot;], # named mesh axes devices=keras.distribution.list_devices() # actual accelerators ) # Model config layout_map = keras.distribution.LayoutMap(device_mesh) layout_map[&quot;token_embedding/embeddings&quot;] = (None, &quot;model&quot;) layout_map[&quot;decoder_block.*attention.*(query|key|value).*kernel&quot;] = ( None, &quot;model&quot;, None) layout_map[&quot;decoder_block.*attention_output.*kernel&quot;] = ( None, None, &quot;model&quot;) layout_map[&quot;decoder_block.*ffw_gating.*kernel&quot;] = (&quot;model&quot;, None) layout_map[&quot;decoder_block.*ffw_linear.*kernel&quot;] = (None, &quot;model&quot;) # Set the model config and load the model model_parallel = keras.distribution.ModelParallel( device_mesh, layout_map, batch_dim_name=&quot;batch&quot;) keras.distribution.set_distribution(model_parallel) gemma_lm = keras_nlp.models.GemmaCausalLM.from_preset(&quot;gemma_7b_en&quot;) # Ready: you can now train with model.fit() or generate text with generate()</p>
+<p>JavaScript</p>
+<p>Copied</p>
+<p>What this code snippet does is set up the 8 accelerators into a 1 x 8 matrix where the two dimensions are called “batch” and “model”. Model weights are sharded on the “model” dimension, here split between the 8 accelerators, while data batches are not partitioned since the “batch” dimension is 1.</p>
+<p>Try it out here:</p>
+<p>Fine-tune Gemma models on multiple GPUs/TPUs.</p>
+<p>What’s Next</p>
+<p>We will soon be publishing a guide showing you how to correctly partition a Transformer model and write the 6 lines of partitioning setup above. It is not very long but it would not fit in this post.</p>
+<p>You will have noticed that layer partitionings are defined through regexes on layer names. You can check layer names with this code snippet. We ran this to construct the LayoutMap above.</p>
+<p># This is for the first Transformer block only, # but they all have the same structure tlayer = gemma_lm.backbone.get_layer(&#x27;decoder_block_0&#x27;) for variable in tlayer.weights: print(f&#x27;{variable.path:&lt;58} {str(variable.shape):&lt;16}&#x27;)</p>
+<p>JavaScript</p>
+<p>Copied</p>
+<p>Full</p>
+<p>GSPMD</p>
+<p>model parallelism works here with just a few partitioning hints because Keras passes these settings to the powerful</p>
+<p>XLA compiler</p>
+<p>which figures out all the other details of the distributed computation.</p>
+<p>We hope you will enjoy playing with Gemma models. Here is also an</p>
+<p>instruction-tuning tutorial</p>
+<p>that you might find useful. And by the way, if you want to share your fine-tuned weights with the community, the Kaggle Model Hub now supports user-tuned weights uploads. Head to the</p>
+<p>model page for Gemma</p>
+<p>models on Kaggle and see what others have already created!</p>
+<p>posted in:</p>
+<p>AI</p>
+<p>How-To Guides</p>
+<p>How-To Guides</p>
+<p>Gemma</p>
+<p>Keras</p>
+<p>Learn</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>How-To Guides</p>
+<p>Learn</p>
+<p>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</p>
+<p>DEC. 18, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Tutorials</p>
+<p>How-To Guides</p>
+<p>Using decision models with A2UI</p>
+<p>DEC. 21, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

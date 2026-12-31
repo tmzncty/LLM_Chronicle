@@ -102,6 +102,22 @@
       "snapshot": "hw-12.html",
       "archived_at": "2026-12-31",
       "sha256": "87eac5c02a51f57aaa30267808f64e05cb751519be13256aa90cb8ff5af09968"
+    },
+    {
+      "ref": "[^13]",
+      "title": "What’s New and Important in CUDA Toolkit 13.0 | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/whats-new-and-important-in-cuda-toolkit-13-0/",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "080f209528978401c9d910df1ee645f00ccf651d471dac8b4ecdd78b8d517ac8"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Introduction to torch.compile and How It Works with vLLM（2025-08-20）",
+      "url": "https://vllm.ai/blog/2025-08-20-torch-compile",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "049592fb85b4a425509a110563de5c4156d4b4714951aab908798414f4add7fe"
     }
   ],
   "updated_at": "2026-12-31"

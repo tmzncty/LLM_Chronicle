@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TensorFlow 2.0 is now available! — The TensorFlow Blog</title></head><body>
+<p>TensorFlow 2.0 is now available! — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2019/09/tensorflow-20-is-now-available.html</p>
+<p>TensorFlow Core</p>
+<p>https://i.ytimg.com/vi/EqWsPO8DVXk/hqdefault.jpg</p>
+<p>September 30, 2019 —</p>
+<p>Posted by the TensorFlow Team</p>
+<p>Earlier this year, we announced TensorFlow 2.0 in alpha at the</p>
+<p>TensorFlow Dev Summit</p>
+<p>. Today, we’re delighted to announce that the final release of TensorFlow 2.0 is now available! Learn how to install it</p>
+<p>here</p>
+<p>.</p>
+<p>TensorFlow 2.0 is driven by the community telling us they want an easy-to-use platform that is both flexible and powerful, and which supports deployment to any …</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>TensorFlow 2.0 is now available!</p>
+<p>September 30, 2019</p>
+<p>Posted by the TensorFlow Team</p>
+<p>Earlier this year, we announced TensorFlow 2.0 in alpha at the</p>
+<p>TensorFlow Dev Summit</p>
+<p>. Today, we’re delighted to announce that the final release of TensorFlow 2.0 is now available! Learn how to install it</p>
+<p>here</p>
+<p>.</p>
+<p>TensorFlow 2.0 is driven by the community telling us they want an easy-to-use platform that is both flexible and powerful, and which supports deployment to any platform. TensorFlow 2.0 provides a comprehensive ecosystem of tools for developers, enterprises, and researchers who want to push the state-of-the-art in machine learning and build scalable ML-powered applications.</p>
+<p>Coding with TensorFlow 2.0</p>
+<p>TensorFlow 2.0 makes development of ML applications much easier. With tight integration of Keras into TensorFlow, eager execution by default, and Pythonic function execution, TensorFlow 2.0 makes the experience of developing applications as familiar as possible for Python developers. For researchers pushing the boundaries of ML, we have invested heavily in TensorFlow’s low-level API: We now export all ops that are used internally, and we provide inheritable interfaces for crucial concepts such as variables and checkpoints. This allows you to build onto the internals of TensorFlow without having to rebuild TensorFlow.</p>
+<p>To be able to run models on a variety of runtimes, including the cloud, web, browser, Node.js, mobile and embedded systems, we have standardized on the</p>
+<p>SavedModel</p>
+<p>file format. This allows you to run your models with TensorFlow, deploy them with</p>
+<p>TensorFlow Serving</p>
+<p>, use them on mobile and embedded systems with</p>
+<p>TensorFlow Lite</p>
+<p>, and train and run in the browser or Node.js with</p>
+<p>TensorFlow.js</p>
+<p>.</p>
+<p>For high-performance training scenarios, you can use the</p>
+<p>Distribution Strategy API</p>
+<p>to distribute training with minimal code changes and attain great out-of-the-box performance. It supports distributed training with Keras’ Model.fit and also supports custom training loops.</p>
+<p>Multi-GPU support</p>
+<p>is now available, and you can learn more about using GPUs on Google Cloud</p>
+<p>here</p>
+<p>. Cloud TPU support is coming in a future release. Check out the distributed training</p>
+<p>guide</p>
+<p>for more details.</p>
+<p>TensorFlow 2.0 offers many performance improvements on GPUs. TensorFlow 2.0 delivers up to 3x faster training performance using mixed precision on Volta and Turing GPUs with a few lines of code, used for example in</p>
+<p>ResNet-50</p>
+<p>and</p>
+<p>BERT</p>
+<p>. TensorFlow 2.0 is tightly integrated with TensorRT and uses</p>
+<p>an improved API</p>
+<p>to deliver better usability and high performance during inference on</p>
+<p>NVIDIA T4 Cloud GPUs</p>
+<p>on Google Cloud.</p>
+<p>“Machine learning on NVIDIA GPUs and systems allows developers to solve problems that seemed impossible just a few years ago,” said Kari Briski, Senior Director of Accelerated Computing Software Product Management at NVIDIA. “TensorFlow 2.0 is packed with many great GPU acceleration features, and we can’t wait to see the amazing AI applications the community will create with these updated tools.”</p>
+<p>Effective access for training and validation data is paramount to being effective when building models in TensorFlow. We introduced</p>
+<p>TensorFlow Datasets</p>
+<p>, giving a standard interface to a plethora of datasets containing a variety of data types such as images, text, video, and more.</p>
+<p>While the traditional Session-based programming model is still maintained, we recommend using regular Python development with eager execution. The</p>
+<p>tf.function</p>
+<p>decorator can be used to convert your code into graphs which can be executed remotely, serialized, and optimized for performance. This is complemented by</p>
+<p>Autograph</p>
+<p>, which can convert regular Python control flow directly into TensorFlow control flow.</p>
+<p>And of course, if you have used TensorFlow 1.x and are looking for a migration guide to 2.0, we have published one</p>
+<p>here</p>
+<p>. The TensorFlow 2.0 release also includes an automatic conversion script to help get you started.</p>
+<p>We have worked with many users inside Google and from the TensorFlow community to test TensorFlow 2.0 features and have been thrilled with the feedback. As an example, the Google News team launched a BERT-based language understanding model in TensorFlow 2.0 that</p>
+<p>significantly improved story coverage</p>
+<p>. TensorFlow 2.0 provides easy-to-use APIs with the flexibility to implement new ideas quickly. Model training and serving was seamlessly integrated into the existing infrastructure.</p>
+<p>Also, ML isn’t just for Python developers — using</p>
+<p>TensorFlow.js,</p>
+<p>training and inference is available to JavaScript developers, and we continue to invest in Swift as a language for building models with the</p>
+<p>Swift for TensorFlow</p>
+<p>library.</p>
+<p>There’s a lot to unpack here, so to assist, we’ve created a handy guide on how to be</p>
+<p>effective with all that’s new in TensorFlow 2.0</p>
+<p>. To make it even easier to get started with TensorFlow 2.0, we are releasing reference implementations of several commonly used ML models using the 2.0 API</p>
+<p>here</p>
+<p>.</p>
+<p>Additionally, to learn how to build applications using TensorFlow 2.0, check out the online courses we have created together with</p>
+<p>deeplearning.ai</p>
+<p>and</p>
+<p>Udacity</p>
+<p>.</p>
+<p>To get started quickly try</p>
+<p>Google Cloud’s Deep Learning VM Images</p>
+<p>— no setup required, pre-configured virtual machines to help you build your TensorFlow 2.0 deep learning projects.</p>
+<p>Learn More</p>
+<p>Head over to</p>
+<p>tensorflow.org</p>
+<p>for more about TensorFlow 2.0, including how to download and get started with coding ML applications. Finally, for more exciting announcements, talks, and hands-on training and presentations about TensorFlow 2.0 and its ecosystem, please join us in person at</p>
+<p>TensorFlow World</p>
+<p>on Oct 28–31 in Santa Clara, CA. We hope to see you there!</p>
+<p>TensorFlow Core</p>
+<p>Next post</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>TensorFlow 2.0 is now available!</p>
+<p>September 30, 2019</p>
+<p>—</p>
+<p>Posted by the TensorFlow Team</p>
+<p>Earlier this year, we announced TensorFlow 2.0 in alpha at the</p>
+<p>TensorFlow Dev Summit</p>
+<p>. Today, we’re delighted to announce that the final release of TensorFlow 2.0 is now available! Learn how to install it</p>
+<p>here</p>
+<p>.</p>
+<p>TensorFlow 2.0 is driven by the community telling us they want an easy-to-use platform that is both flexible and powerful, and which supports deployment to any …</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

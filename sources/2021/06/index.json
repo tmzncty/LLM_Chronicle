@@ -56,6 +56,30 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Release NVIDIA Neural Modules 1.0.0 · NVIDIA-NeMo/Speech · GitHub",
+      "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v1.0.0",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6bd790c6ad8ea007a469ecaeaae54f437aec45f39763dfbd0f235ff15ad8e39c"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Release v0.4.0 · Oneflow-Inc/oneflow · GitHub",
+      "url": "https://github.com/Oneflow-Inc/oneflow/releases/tag/v0.4.0",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "48cb8e0065ad0356d54ff7b303d71377343850db0d5521ab4c499b00690224e1"
+    },
+    {
+      "ref": "[^10]",
+      "title": "PyTorch 1.9 Release, including torch.linalg and Mobile Interpreter - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-9-released/",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cf53119002ef7aae950edbefb6d59aa8291281e489341acaf90258f73aed820f"
     }
   ],
   "updated_at": "2026-12-31"

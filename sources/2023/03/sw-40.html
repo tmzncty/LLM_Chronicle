@@ -1,0 +1,942 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>OpenXLA is available now to accelerate and simplify machine learning | Google Open Source Blog</title></head><body>
+<p>OpenXLA is available now to accelerate and simplify machine learning | Google Open Source Blog</p>
+<p>opensource.google.com</p>
+<p>Menu</p>
+<p>Events</p>
+<p>Projects</p>
+<p>Programs and services</p>
+<p>Documentation</p>
+<p>About</p>
+<p>Blog</p>
+<p>Google Open Source Blog</p>
+<p>The latest news from Google on open source releases, major projects, events, and outreach programs for early career developers.</p>
+<p>OpenXLA is available now to accelerate and simplify machine learning</p>
+<p>Wednesday, March 8, 2023</p>
+<p>ML development and deployment today suffer from fragmented and siloed infrastructure that can differ by framework, hardware, and use case. Such fragmentation restrains developer velocity and imposes barriers to model portability, efficiency, and productionization.</p>
+<p>Today, we’re taking a significant step towards eliminating these barriers by making the</p>
+<p>OpenXLA Project</p>
+<p>, including the</p>
+<p>XLA</p>
+<p>,</p>
+<p>StableHLO</p>
+<p>, and</p>
+<p>IREE</p>
+<p>repositories, available for use and contribution.</p>
+<p>OpenXLA is an open source ML compiler ecosystem co-developed by</p>
+<p>AI/ML industry leaders</p>
+<p>including</p>
+<p>Alibaba, Amazon Web Services, AMD, Anyscale, Apple, Arm, Cerebras, Google, Graphcore, Hugging Face, Intel, Meta, NVIDIA</p>
+<p>and</p>
+<p>SiFive</p>
+<p>. It enables developers to compile and optimize models from all leading ML frameworks for efficient training and serving on</p>
+<p>a wide variety of hardware</p>
+<p>. Developers using OpenXLA will see significant improvements in training time, throughput, serving latency, and, ultimately, time-to-market and compute costs.</p>
+<p>Start accelerating your workloads with OpenXLA on</p>
+<p>GitHub</p>
+<p>.</p>
+<p>The Challenges with ML Infrastructure Today</p>
+<p>Development teams across numerous industries are using ML to tackle complex real-world challenges, such as</p>
+<p>prediction and prevention of disease</p>
+<p>,</p>
+<p>personalized learning experiences</p>
+<p>, and</p>
+<p>black hole physics</p>
+<p>.</p>
+<p>As model parameter counts grow exponentially and compute for deep learning models</p>
+<p>doubles every six months</p>
+<p>, developers seek maximum performance and utilization of their infrastructure. Teams are leveraging a wider array of hardware from power-efficient ML ASICs in the datacenter to edge processors that can deliver more responsive AI experiences. These hardware devices have bespoke software libraries with unique algorithms and primitives.</p>
+<p>However, without a common compiler to bridge these diverse hardware devices to the multiple frameworks in use today (e.g. TensorFlow, PyTorch), significant effort is required to run ML efficiently; developers must manually optimize model operations for each hardware target. This means using bespoke software libraries or writing device-specific code, which requires domain expertise. The result is isolated, non-generalizable paths across frameworks and hardware that are costly to maintain, promote vendor lock-in, and slow progress for ML developers.</p>
+<p>Our Solution and Goals</p>
+<p>The OpenXLA Project provides a state-of-the-art ML compiler that can scale amidst the complexity of ML infrastructure. Its core pillars are performance, scalability, portability, flexibility, and extensibility for users. With OpenXLA, we aspire to realize the real-world potential of AI by accelerating its development and delivery.</p>
+<p>Our goals are to:</p>
+<p>Make it easy for developers to compile and optimize any model in their preferred framework, for a wide range of hardware through</p>
+<p>(1)</p>
+<p>a unified compiler API that any framework can target</p>
+<p>(2)</p>
+<p>pluggable device-specific back-ends and optimizations.</p>
+<p>Deliver industry-leading performance for current and emerging models that</p>
+<p>(1)</p>
+<p>scales across multiple hosts and accelerators</p>
+<p>(2)</p>
+<p>satisfies the constraints of edge deployments</p>
+<p>(3)</p>
+<p>generalizes to novel model architectures of the future.</p>
+<p>Build a layered and extensible ML compiler platform that provides developers with</p>
+<p>(1)</p>
+<p>MLIR-based components that are reconfigurable for their unique use cases</p>
+<p>(2)</p>
+<p>plug-in points for hardware-specific customization of the compilation flow.</p>
+<p>A Community of AI/ML Leaders</p>
+<p>The challenges we face in ML infrastructure today are immense and no single organization can effectively resolve them alone. The OpenXLA community brings together developers and industry leaders operating at different levels of the AI stack, from frameworks to compilers, runtimes, and silicon, and is thus well suited to address the fragmentation we see across the ML landscape.</p>
+<p>As an open source project, we’re guided by the following</p>
+<p>set of principles</p>
+<p>:</p>
+<p>Equal footing:</p>
+<p>Individuals contribute on equal footing regardless of their affiliation. Technical leaders are those who contribute the most time and energy.</p>
+<p>Culture of respect:</p>
+<p>All members are expected to uphold project values and code of conduct, regardless of their position in the community.</p>
+<p>Scalable, efficient governance:</p>
+<p>Small groups make consensus-based decisions, with clear but rarely-used paths for escalation.</p>
+<p>Transparency:</p>
+<p>All decisions and rationale should be legible to the public community.</p>
+<p>Performance, Scale, and Portability: Leveraging the OpenXLA Ecosystem</p>
+<p>OpenXLA eliminates barriers for ML developers via a modular toolchain that is supported by all leading frameworks through a common compiler interface, leverages standardized model representations that are portable, and provides a domain-specific compiler with powerful target-independent and hardware-specific optimizations. This toolchain includes XLA, StableHLO, and IREE, all of which leverage</p>
+<p>MLIR</p>
+<p>: a compiler infrastructure that enables machine learning models to be consistently represented, optimized and executed on hardware.</p>
+<p>High-level OpenXLA compilation flow and architecture. Depicted optimizations, frameworks and hardware targets represent a select portion of what is available to developers through OpenXLA.</p>
+<p>Here are some of the key benefits that OpenXLA provides:</p>
+<p>Spectrum of ML Use Cases</p>
+<p>Usage of OpenXLA today spans the gamut of ML use cases. This includes full-scale training of models like DeepMind’s AlphaFold, GPT2 and Swin Transformer on Alibaba Cloud, and multi-modal LLMs for Amazon.com. Users like Waymo leverage OpenXLA for on-vehicle, real-time inference. In addition, OpenXLA is being used to optimize serving of Stable Diffusion on</p>
+<p>AMD RDNA™ 3-equipped local machines</p>
+<p>.</p>
+<p>Optimal Performance, Out of the Box</p>
+<p>OpenXLA makes it easy for developers to speed up model performance without needing to write device-specific code. It features whole-model optimizations including simplification of algebraic expressions, optimization of in-memory data layout, and improved scheduling for reduced peak memory use and communication overhead. Advanced operator fusion and kernel generation help improve device utilization and reduce memory bandwidth requirements.</p>
+<p>Scale Workloads With Minimal Effort</p>
+<p>Developing efficient parallelization algorithms is time-consuming and requires expertise. With features like</p>
+<p>GSPMD</p>
+<p>, developers only need to annotate a subset of critical tensors that the compiler can then use to automatically generate a parallelized computation. This removes much of the work required to partition and efficiently parallelize models across multiple hardware hosts and accelerators.</p>
+<p>Portability and Optionality</p>
+<p>OpenXLA provides out-of-the-box support for a multitude of hardware devices including AMD and NVIDIA GPUs, x86 CPU and Arm architectures, as well as ML accelerators like Google TPUs, AWS Trainium and Inferentia, Graphcore IPUs, Cerebras Wafer-Scale Engine, and many more. OpenXLA additionally supports TensorFlow, PyTorch, and JAX via StableHLO, a portability layer that serves as OpenXLA&#x27;s input format.</p>
+<p>Flexibility</p>
+<p>OpenXLA gives users the flexibility to manually tune hotspots in their models. Extension mechanisms such as</p>
+<p>Custom-call</p>
+<p>enable users to write deep learning primitives with CUDA, HIP, SYCL, Triton and other kernel languages so they can take full advantage of hardware features.</p>
+<p>StableHLO</p>
+<p>StableHLO, a portability layer between ML frameworks and ML compilers, is an operation set for high-level operations (HLO) that supports dynamism, quantization, and sparsity. Furthermore, it can be serialized into MLIR bytecode to provide compatibility guarantees. All major ML frameworks (JAX, PyTorch, TensorFlow) can produce StableHLO. Through 2023, we plan to collaborate closely with the PyTorch team to enable an integration to the recent PyTorch 2.0 release.</p>
+<p>We’re excited for developers to get their hands on these features and many more that will significantly accelerate and simplify their ML workflows.</p>
+<p>Moving Forward Together</p>
+<p>The OpenXLA Project is being built by a collaborative community, and we&#x27;re excited to help developers extend and use it to address the gaps and opportunities we see in the ML industry today. Get started with OpenXLA today on</p>
+<p>GitHub</p>
+<p>and sign up for our mailing list</p>
+<p>here</p>
+<p>for product and community announcements. You can follow us on Twitter:</p>
+<p>@OpenXLA</p>
+<p>Member Quotes</p>
+<p>Here’s what our collaborators are saying about OpenXLA:</p>
+<p>Alibaba</p>
+<p>“At Alibaba, OpenXLA is leveraged by Elastic GPU Service customers for training and serving of large PyTorch models. We’ve seen significant performance improvements for customers using OpenXLA, notably speed-ups of 72% for GPT2 and 88% for Swin Transformer on NVIDIA GPUs. We&#x27;re proud to be a founding member of the OpenXLA Project and work with the open-source community to develop an advanced ML compiler that delivers superior performance and user experience for Alibaba Cloud customers.” –</p>
+<p>Yangqing Jia, VP, AI and Data Analytics, Alibaba</p>
+<p>AWS</p>
+<p>“We&#x27;re excited to be a founding member of the OpenXLA Project, which will democratize access to performant, scalable, and extensible AI infrastructure as well as further collaboration within the open source community to drive innovation. At AWS, our customers scale their generative AI applications on AWS Trainium and Inferentia and our Neuron SDK relies on XLA to optimize ML models for high performance and best in class performance per watt. With a robust OpenXLA ecosystem, developers can continue innovating and delivering great performance with a sustainable ML infrastructure, and know that their code is portable to use on their choice of hardware.” –</p>
+<p>Nafea Bshara, Vice President and Distinguished Engineer, AWS</p>
+<p>AMD</p>
+<p>“We are excited about the future direction of OpenXLA on the broad family of AMD devices (CPUs, GPUs, AIE) and are proud to be part of this community. We value projects with open governance, flexible and broad applicability, cutting edge features and top-notch performance and are looking forward to the continued collaboration to expand open source ecosystem for ML developers.” –</p>
+<p>Alan Lee, Corporate Vice President, Software Development, AMD</p>
+<p>Anyscale</p>
+<p>&quot;Anyscale develops open and scalable technologies like Ray to help AI practitioners develop their applications faster and make them available to more users. Recently we partnered with the ALPA project to use OpenXLA to show high-performance model training for Large Language models at scale. We are glad to participate in OpenXLA and excited how this open source effort enables running AI workloads on a wider variety of hardware platforms efficiently, thereby lowering the barrier of entry, reducing costs and advancing the field of AI faster.&quot; –</p>
+<p>Philipp Moritz, CTO, Anyscale</p>
+<p>Arm</p>
+<p>“The OpenXLA Project marks an important milestone on the path to simplifying ML software development. We are fully supportive of the OpenXLA mission and look forward to leveraging the OpenXLA stability and standardization across the Arm® Neoverse™ hardware and software roadmaps.” –</p>
+<p>Peter Greenhalgh, vice president of technology and fellow, Arm.</p>
+<p>Cerebras</p>
+<p>“At Cerebras, we build AI accelerators that are designed to make training even the largest AI models quick and easy. Our systems and software meet users where they are -- enabling rapid development, scaling, and iteration using standard ML frameworks without change. OpenXLA helps extend our user reach and accelerated time to solution by providing the Cerebras Wafer-Scale Engine with a common interface to higher level ML frameworks. We are tremendously excited to see the OpenXLA ecosystem available for even broader community engagement, contribution, and use on GitHub.” –</p>
+<p>Andy Hock, VP and Head of Product, Cerebras Systems</p>
+<p>Google</p>
+<p>“Open-source software gives everyone the opportunity to help create breakthroughs in AI. At Google, we’re collaborating on the OpenXLA Project to further our commitment to open source and foster adoption of AI tooling that raises the standard for ML performance, addresses incompatibilities between frameworks and hardware, and is reconfigurable to address developers’ tailored use cases. We’re excited to develop these tools with the OpenXLA community so that developers can drive advancements across many different layers of the AI stack.” –</p>
+<p>Jeff Dean, Chief Scientist, Google DeepMind and Google Research</p>
+<p>Graphcore</p>
+<p>“Our IPU compiler pipeline has used XLA since it was made public. Thanks to XLA&#x27;s platform independence and stability, it provides an ideal frontend for bringing up novel silicon. XLA’s flexibility has allowed us to expose our IPU’s novel hardware features and achieve state of the art performance with multiple frameworks. Millions of queries a day are served by systems running code compiled by XLA. We are excited by the direction of OpenXLA and hope to continue contributing to the open source project. We believe that it will form a core component in the future of AI/ML.” –</p>
+<p>David Norman, Director of Software Design, Graphcore</p>
+<p>Hugging Face</p>
+<p>“Making it easy to run any model efficiently on any hardware is a deep technical challenge, and an important goal for our mission to democratize good machine learning. At Hugging Face, we enabled XLA for TensorFlow text generation models and achieved speed-ups of ~100x. Moreover, we collaborate closely with engineering teams at Intel, AWS, Habana, Graphcore, AMD, Qualcomm and Google, building open source bridges between frameworks and each silicon, to offer out of the box efficiency to end users through our Optimum library. OpenXLA promises standardized building blocks upon which we can build much needed interoperability, and we can&#x27;t wait to follow and contribute!” –</p>
+<p>Morgan Funtowicz, Head of Machine Learning Optimization, Hugging Face</p>
+<p>Intel</p>
+<p>“At Intel, we believe in open, democratized access to AI. Intel CPUs, GPUs, Habana Gaudi accelerators, and oneAPI-powered AI software including OpenVINO, drive ML workloads everywhere from exascale supercomputers to major cloud deployments. Together with other OpenXLA members, we seek to support standards-based, componentized ML compiler tools that drive innovation across multiple frameworks and hardware environments to accelerate world-changing science and research.” –</p>
+<p>Greg Lavender, Intel SVP, CTO &amp; GM of Software &amp; Advanced Technology Group</p>
+<p>Meta</p>
+<p>“In research, at Meta AI, we have been using XLA, a core technology of the OpenXLA project, to enable PyTorch models for Cloud TPUs and were able to achieve significant performance improvements on important projects. We believe that open source accelerates the pace of innovation in the world, and are excited to be a part of the OpenXLA Project.” –</p>
+<p>Soumith Chintala, Lead Maintainer, PyTorch</p>
+<p>NVIDIA</p>
+<p>“As a founding member of the OpenXLA Project, NVIDIA is looking forward to collaborating on AI/ML advancements with the OpenXLA community and are positive that with wider engagement and adoption of OpenXLA, ML developers will be empowered with state-of-the-art AI infrastructure.” –</p>
+<p>Roger Bringmann, VP, Compiler Software, NVIDIA.</p>
+<p>Acknowledgements</p>
+<p>Abhishek Ratna, Allen Hutchison, Aman Verma, Amber Huffman, Andrew Leaver, Ashok Bhat, Chalana Bezawada, Chandan Damannagari, Chris Leary, Christian Sigg, Cormac Brick, David Dunleavy, David Huntsperger, David Majnemer, Elisa Garcia Anzano, Elizabeth Howard, Gadi Hutt, Geeta Chauhan, Geoffrey Martin-Noble, George Karpenkov, Ian Chan, Jacinda Mein, Jacques Pienaar, Jake Hall, Jake Harmon, Jason Furmanek, Julian Walker, Kulin Seth, Kanglan Tang, Kuy Mainwaring, Mahesh Balasubramanian, Michael Hudgins, Milad Mohammadi, Paul Baumstarck, Peter Hawkins, Puneith Kaul, Rich Heaton, Robert Hundt, Roman Dzhabarov, Rostam Dinyari, Scott Kulchycki, Scott Main, Scott Todd, Shantu Roy, Shauheen Zahirazami, Stella Laurenzo, Stephan Herhut, Tomás Longeri, Tres Popp, Vartika Singh, Vinod Grover, Will Constable, and Zac Mustin.</p>
+<p>Founding Team</p>
+<p>Eugene Burmako, James Rubin, Magnus Hyttsten, Mehdi Amini, Navid Khajouei, and Thea Lamkin</p>
+<p>By James Rubin, Product Manager, Machine Learning</p>
+<p>Labels:</p>
+<p>open source ML</p>
+<p></p>
+<p></p>
+<p></p>
+<p>Search This Blog</p>
+<p>Follow &amp; Subscribe</p>
+<p>Bluesky</p>
+<p>X</p>
+<p>RSS</p>
+<p>Subscribe on the Atmosphere</p>
+<p>Follow this blog in any</p>
+<p>standard.site</p>
+<p>-compatible AT Protocol reader by pasting the blog URL or publication URI:</p>
+<p>Blog URL</p>
+<p>Copy</p>
+<p>Publication AT-URI</p>
+<p>Copy</p>
+<p>Handle:</p>
+<p>@opensource.google</p>
+<p>Popular Posts</p>
+<p>Collaborate, code, build: GSoC 2027 is here!</p>
+<p>Introducing the Elephant-Goldfish Model plugin: scaling design-driven AI software development</p>
+<p>The Journey Begins: Meet the 2026 GSoC Contributors!</p>
+<p>One open format for AI agent trajectories: why we&#x27;re building ATIF v2.0 with Harbor</p>
+<p>This Week in Open Source for December 4, 2026</p>
+<p>Archive</p>
+<p>►</p>
+<p>2026</p>
+<p>(75)</p>
+<p>►</p>
+<p>December</p>
+<p>(7)</p>
+<p>►</p>
+<p>November</p>
+<p>(12)</p>
+<p>►</p>
+<p>October</p>
+<p>(9)</p>
+<p>►</p>
+<p>September</p>
+<p>(5)</p>
+<p>►</p>
+<p>August</p>
+<p>(3)</p>
+<p>►</p>
+<p>July</p>
+<p>(2)</p>
+<p>►</p>
+<p>June</p>
+<p>(10)</p>
+<p>►</p>
+<p>May</p>
+<p>(3)</p>
+<p>►</p>
+<p>April</p>
+<p>(9)</p>
+<p>►</p>
+<p>March</p>
+<p>(5)</p>
+<p>►</p>
+<p>February</p>
+<p>(5)</p>
+<p>►</p>
+<p>January</p>
+<p>(5)</p>
+<p>►</p>
+<p>2025</p>
+<p>(47)</p>
+<p>►</p>
+<p>December</p>
+<p>(6)</p>
+<p>►</p>
+<p>November</p>
+<p>(5)</p>
+<p>►</p>
+<p>October</p>
+<p>(3)</p>
+<p>►</p>
+<p>September</p>
+<p>(5)</p>
+<p>►</p>
+<p>August</p>
+<p>(5)</p>
+<p>►</p>
+<p>July</p>
+<p>(5)</p>
+<p>►</p>
+<p>June</p>
+<p>(3)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(1)</p>
+<p>►</p>
+<p>March</p>
+<p>(1)</p>
+<p>►</p>
+<p>February</p>
+<p>(3)</p>
+<p>►</p>
+<p>January</p>
+<p>(5)</p>
+<p>►</p>
+<p>2024</p>
+<p>(39)</p>
+<p>►</p>
+<p>December</p>
+<p>(4)</p>
+<p>►</p>
+<p>November</p>
+<p>(1)</p>
+<p>►</p>
+<p>October</p>
+<p>(1)</p>
+<p>►</p>
+<p>September</p>
+<p>(3)</p>
+<p>►</p>
+<p>August</p>
+<p>(4)</p>
+<p>►</p>
+<p>July</p>
+<p>(4)</p>
+<p>►</p>
+<p>June</p>
+<p>(4)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(4)</p>
+<p>►</p>
+<p>March</p>
+<p>(2)</p>
+<p>►</p>
+<p>February</p>
+<p>(6)</p>
+<p>►</p>
+<p>January</p>
+<p>(1)</p>
+<p>▼</p>
+<p>2023</p>
+<p>(44)</p>
+<p>►</p>
+<p>December</p>
+<p>(5)</p>
+<p>►</p>
+<p>November</p>
+<p>(6)</p>
+<p>►</p>
+<p>October</p>
+<p>(2)</p>
+<p>►</p>
+<p>September</p>
+<p>(3)</p>
+<p>►</p>
+<p>August</p>
+<p>(1)</p>
+<p>►</p>
+<p>July</p>
+<p>(2)</p>
+<p>►</p>
+<p>June</p>
+<p>(5)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(2)</p>
+<p>▼</p>
+<p>March</p>
+<p>(6)</p>
+<p>Google Season of Docs announces participating orga...</p>
+<p>Flutter Cocoon Achieves SLSA Level 3</p>
+<p>Google Summer of Code 2023 contributor application...</p>
+<p>Getting To SLSA Level 2 with Tekton and Tekton Chains</p>
+<p>OpenXLA is available now to accelerate and simplif...</p>
+<p>Introducing Service Weaver: A Framework for Writin...</p>
+<p>►</p>
+<p>February</p>
+<p>(3)</p>
+<p>►</p>
+<p>January</p>
+<p>(4)</p>
+<p>►</p>
+<p>2022</p>
+<p>(44)</p>
+<p>►</p>
+<p>December</p>
+<p>(4)</p>
+<p>►</p>
+<p>November</p>
+<p>(2)</p>
+<p>►</p>
+<p>October</p>
+<p>(7)</p>
+<p>►</p>
+<p>September</p>
+<p>(6)</p>
+<p>►</p>
+<p>August</p>
+<p>(2)</p>
+<p>►</p>
+<p>July</p>
+<p>(3)</p>
+<p>►</p>
+<p>June</p>
+<p>(5)</p>
+<p>►</p>
+<p>May</p>
+<p>(1)</p>
+<p>►</p>
+<p>April</p>
+<p>(2)</p>
+<p>►</p>
+<p>March</p>
+<p>(4)</p>
+<p>►</p>
+<p>February</p>
+<p>(5)</p>
+<p>►</p>
+<p>January</p>
+<p>(3)</p>
+<p>►</p>
+<p>2021</p>
+<p>(55)</p>
+<p>►</p>
+<p>December</p>
+<p>(3)</p>
+<p>►</p>
+<p>November</p>
+<p>(7)</p>
+<p>►</p>
+<p>October</p>
+<p>(4)</p>
+<p>►</p>
+<p>September</p>
+<p>(7)</p>
+<p>►</p>
+<p>August</p>
+<p>(5)</p>
+<p>►</p>
+<p>June</p>
+<p>(2)</p>
+<p>►</p>
+<p>May</p>
+<p>(2)</p>
+<p>►</p>
+<p>April</p>
+<p>(6)</p>
+<p>►</p>
+<p>March</p>
+<p>(6)</p>
+<p>►</p>
+<p>February</p>
+<p>(8)</p>
+<p>►</p>
+<p>January</p>
+<p>(5)</p>
+<p>►</p>
+<p>2020</p>
+<p>(83)</p>
+<p>►</p>
+<p>December</p>
+<p>(7)</p>
+<p>►</p>
+<p>November</p>
+<p>(6)</p>
+<p>►</p>
+<p>October</p>
+<p>(7)</p>
+<p>►</p>
+<p>September</p>
+<p>(5)</p>
+<p>►</p>
+<p>August</p>
+<p>(13)</p>
+<p>►</p>
+<p>July</p>
+<p>(1)</p>
+<p>►</p>
+<p>June</p>
+<p>(7)</p>
+<p>►</p>
+<p>May</p>
+<p>(9)</p>
+<p>►</p>
+<p>April</p>
+<p>(5)</p>
+<p>►</p>
+<p>March</p>
+<p>(13)</p>
+<p>►</p>
+<p>February</p>
+<p>(5)</p>
+<p>►</p>
+<p>January</p>
+<p>(5)</p>
+<p>►</p>
+<p>2019</p>
+<p>(65)</p>
+<p>►</p>
+<p>December</p>
+<p>(6)</p>
+<p>►</p>
+<p>November</p>
+<p>(9)</p>
+<p>►</p>
+<p>October</p>
+<p>(8)</p>
+<p>►</p>
+<p>September</p>
+<p>(5)</p>
+<p>►</p>
+<p>August</p>
+<p>(3)</p>
+<p>►</p>
+<p>July</p>
+<p>(5)</p>
+<p>►</p>
+<p>June</p>
+<p>(4)</p>
+<p>►</p>
+<p>May</p>
+<p>(8)</p>
+<p>►</p>
+<p>April</p>
+<p>(3)</p>
+<p>►</p>
+<p>March</p>
+<p>(7)</p>
+<p>►</p>
+<p>February</p>
+<p>(4)</p>
+<p>►</p>
+<p>January</p>
+<p>(3)</p>
+<p>►</p>
+<p>2018</p>
+<p>(59)</p>
+<p>►</p>
+<p>December</p>
+<p>(4)</p>
+<p>►</p>
+<p>November</p>
+<p>(2)</p>
+<p>►</p>
+<p>October</p>
+<p>(3)</p>
+<p>►</p>
+<p>September</p>
+<p>(2)</p>
+<p>►</p>
+<p>August</p>
+<p>(10)</p>
+<p>►</p>
+<p>July</p>
+<p>(2)</p>
+<p>►</p>
+<p>June</p>
+<p>(3)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(1)</p>
+<p>►</p>
+<p>March</p>
+<p>(16)</p>
+<p>►</p>
+<p>February</p>
+<p>(3)</p>
+<p>►</p>
+<p>January</p>
+<p>(8)</p>
+<p>►</p>
+<p>2017</p>
+<p>(73)</p>
+<p>►</p>
+<p>December</p>
+<p>(4)</p>
+<p>►</p>
+<p>November</p>
+<p>(5)</p>
+<p>►</p>
+<p>October</p>
+<p>(6)</p>
+<p>►</p>
+<p>September</p>
+<p>(7)</p>
+<p>►</p>
+<p>August</p>
+<p>(3)</p>
+<p>►</p>
+<p>July</p>
+<p>(3)</p>
+<p>►</p>
+<p>June</p>
+<p>(3)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(4)</p>
+<p>►</p>
+<p>March</p>
+<p>(13)</p>
+<p>►</p>
+<p>February</p>
+<p>(7)</p>
+<p>►</p>
+<p>January</p>
+<p>(13)</p>
+<p>►</p>
+<p>2016</p>
+<p>(85)</p>
+<p>►</p>
+<p>December</p>
+<p>(9)</p>
+<p>►</p>
+<p>November</p>
+<p>(13)</p>
+<p>►</p>
+<p>October</p>
+<p>(13)</p>
+<p>►</p>
+<p>September</p>
+<p>(8)</p>
+<p>►</p>
+<p>August</p>
+<p>(9)</p>
+<p>►</p>
+<p>July</p>
+<p>(5)</p>
+<p>►</p>
+<p>June</p>
+<p>(2)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(3)</p>
+<p>►</p>
+<p>March</p>
+<p>(7)</p>
+<p>►</p>
+<p>February</p>
+<p>(7)</p>
+<p>►</p>
+<p>January</p>
+<p>(4)</p>
+<p>►</p>
+<p>2015</p>
+<p>(80)</p>
+<p>►</p>
+<p>December</p>
+<p>(5)</p>
+<p>►</p>
+<p>November</p>
+<p>(7)</p>
+<p>►</p>
+<p>October</p>
+<p>(6)</p>
+<p>►</p>
+<p>September</p>
+<p>(6)</p>
+<p>►</p>
+<p>August</p>
+<p>(4)</p>
+<p>►</p>
+<p>July</p>
+<p>(1)</p>
+<p>►</p>
+<p>June</p>
+<p>(6)</p>
+<p>►</p>
+<p>May</p>
+<p>(6)</p>
+<p>►</p>
+<p>April</p>
+<p>(10)</p>
+<p>►</p>
+<p>March</p>
+<p>(10)</p>
+<p>►</p>
+<p>February</p>
+<p>(11)</p>
+<p>►</p>
+<p>January</p>
+<p>(8)</p>
+<p>►</p>
+<p>2014</p>
+<p>(104)</p>
+<p>►</p>
+<p>December</p>
+<p>(6)</p>
+<p>►</p>
+<p>November</p>
+<p>(12)</p>
+<p>►</p>
+<p>October</p>
+<p>(7)</p>
+<p>►</p>
+<p>September</p>
+<p>(8)</p>
+<p>►</p>
+<p>August</p>
+<p>(9)</p>
+<p>►</p>
+<p>July</p>
+<p>(7)</p>
+<p>►</p>
+<p>June</p>
+<p>(10)</p>
+<p>►</p>
+<p>May</p>
+<p>(8)</p>
+<p>►</p>
+<p>April</p>
+<p>(8)</p>
+<p>►</p>
+<p>March</p>
+<p>(11)</p>
+<p>►</p>
+<p>February</p>
+<p>(8)</p>
+<p>►</p>
+<p>January</p>
+<p>(10)</p>
+<p>►</p>
+<p>2013</p>
+<p>(100)</p>
+<p>►</p>
+<p>December</p>
+<p>(7)</p>
+<p>►</p>
+<p>November</p>
+<p>(10)</p>
+<p>►</p>
+<p>October</p>
+<p>(8)</p>
+<p>►</p>
+<p>September</p>
+<p>(9)</p>
+<p>►</p>
+<p>August</p>
+<p>(10)</p>
+<p>►</p>
+<p>July</p>
+<p>(7)</p>
+<p>►</p>
+<p>June</p>
+<p>(7)</p>
+<p>►</p>
+<p>May</p>
+<p>(8)</p>
+<p>►</p>
+<p>April</p>
+<p>(10)</p>
+<p>►</p>
+<p>March</p>
+<p>(9)</p>
+<p>►</p>
+<p>February</p>
+<p>(7)</p>
+<p>►</p>
+<p>January</p>
+<p>(8)</p>
+<p>►</p>
+<p>2012</p>
+<p>(93)</p>
+<p>►</p>
+<p>December</p>
+<p>(4)</p>
+<p>►</p>
+<p>November</p>
+<p>(6)</p>
+<p>►</p>
+<p>October</p>
+<p>(9)</p>
+<p>►</p>
+<p>September</p>
+<p>(8)</p>
+<p>►</p>
+<p>August</p>
+<p>(8)</p>
+<p>►</p>
+<p>July</p>
+<p>(5)</p>
+<p>►</p>
+<p>June</p>
+<p>(7)</p>
+<p>►</p>
+<p>May</p>
+<p>(10)</p>
+<p>►</p>
+<p>April</p>
+<p>(5)</p>
+<p>►</p>
+<p>March</p>
+<p>(15)</p>
+<p>►</p>
+<p>February</p>
+<p>(9)</p>
+<p>►</p>
+<p>January</p>
+<p>(7)</p>
+<p>►</p>
+<p>2011</p>
+<p>(117)</p>
+<p>►</p>
+<p>December</p>
+<p>(7)</p>
+<p>►</p>
+<p>November</p>
+<p>(14)</p>
+<p>►</p>
+<p>October</p>
+<p>(13)</p>
+<p>►</p>
+<p>September</p>
+<p>(10)</p>
+<p>►</p>
+<p>August</p>
+<p>(6)</p>
+<p>►</p>
+<p>July</p>
+<p>(13)</p>
+<p>►</p>
+<p>June</p>
+<p>(11)</p>
+<p>►</p>
+<p>May</p>
+<p>(5)</p>
+<p>►</p>
+<p>April</p>
+<p>(11)</p>
+<p>►</p>
+<p>March</p>
+<p>(10)</p>
+<p>►</p>
+<p>February</p>
+<p>(10)</p>
+<p>►</p>
+<p>January</p>
+<p>(7)</p>
+<p>►</p>
+<p>2010</p>
+<p>(123)</p>
+<p>►</p>
+<p>December</p>
+<p>(9)</p>
+<p>►</p>
+<p>November</p>
+<p>(12)</p>
+<p>►</p>
+<p>October</p>
+<p>(10)</p>
+<p>►</p>
+<p>September</p>
+<p>(14)</p>
+<p>►</p>
+<p>August</p>
+<p>(10)</p>
+<p>►</p>
+<p>July</p>
+<p>(7)</p>
+<p>►</p>
+<p>June</p>
+<p>(10)</p>
+<p>►</p>
+<p>May</p>
+<p>(11)</p>
+<p>►</p>
+<p>April</p>
+<p>(14)</p>
+<p>►</p>
+<p>March</p>
+<p>(13)</p>
+<p>►</p>
+<p>February</p>
+<p>(8)</p>
+<p>►</p>
+<p>January</p>
+<p>(5)</p>
+<p>►</p>
+<p>2009</p>
+<p>(124)</p>
+<p>►</p>
+<p>December</p>
+<p>(6)</p>
+<p>►</p>
+<p>November</p>
+<p>(5)</p>
+<p>►</p>
+<p>October</p>
+<p>(11)</p>
+<p>►</p>
+<p>September</p>
+<p>(11)</p>
+<p>►</p>
+<p>August</p>
+<p>(8)</p>
+<p>►</p>
+<p>July</p>
+<p>(13)</p>
+<p>►</p>
+<p>June</p>
+<p>(6)</p>
+<p>►</p>
+<p>May</p>
+<p>(11)</p>
+<p>►</p>
+<p>April</p>
+<p>(16)</p>
+<p>►</p>
+<p>March</p>
+<p>(17)</p>
+<p>►</p>
+<p>February</p>
+<p>(10)</p>
+<p>►</p>
+<p>January</p>
+<p>(10)</p>
+<p>►</p>
+<p>2008</p>
+<p>(167)</p>
+<p>►</p>
+<p>December</p>
+<p>(10)</p>
+<p>►</p>
+<p>November</p>
+<p>(11)</p>
+<p>►</p>
+<p>October</p>
+<p>(13)</p>
+<p>►</p>
+<p>September</p>
+<p>(16)</p>
+<p>►</p>
+<p>August</p>
+<p>(12)</p>
+<p>►</p>
+<p>July</p>
+<p>(20)</p>
+<p>►</p>
+<p>June</p>
+<p>(14)</p>
+<p>►</p>
+<p>May</p>
+<p>(21)</p>
+<p>►</p>
+<p>April</p>
+<p>(16)</p>
+<p>►</p>
+<p>March</p>
+<p>(17)</p>
+<p>►</p>
+<p>February</p>
+<p>(17)</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Bluesky</p>
+<p>X</p>
+<p>RSS</p>
+<p>Atmosphere</p>
+<p>Subscribe in any</p>
+<p>standard.site</p>
+<p>-compatible AT Protocol reader:</p>
+<p>Blog URL</p>
+<p>Copy</p>
+<p>Publication AT-URI</p>
+<p>Copy</p>
+<p>Handle:</p>
+<p>@opensource.google</p>
+<p>.</p>
+</body></html>

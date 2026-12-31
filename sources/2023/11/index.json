@@ -236,6 +236,30 @@
       "snapshot": "hw-29.html",
       "archived_at": "2026-12-31",
       "sha256": "4e23ba4468b2eb5ef6ac3762d75c4f68e86eed2a411e679207b4d9f8d94cd84d"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Release DeepSpeed v0.12.0 · deepspeedai/DeepSpeed · GitHub（2023-11-03）",
+      "url": "https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.12.0",
+      "snapshot": "sw-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ab0c5e808fe571d2f43b4a7c456fe9bfcd372dacc961ffdc4baffd5b86a90c7a"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Notes on vLLM v.s. DeepSpeed-FastGen（2023-11-14）",
+      "url": "https://vllm.ai/blog/2023-11-14-notes-vllm-vs-deepspeed",
+      "snapshot": "sw-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de4eb44ea267dbbe80c1297331ed1769717c0f5b4c1fe22be086d22d5fe6a684"
+    },
+    {
+      "ref": "[^32]",
+      "title": "Release Keras 3.0.0 · keras-team/keras · GitHub",
+      "url": "https://github.com/keras-team/keras/releases/tag/v3.0.0",
+      "snapshot": "sw-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "37d45ea51cc902f1ecf26dc7c63ec4962928a2717df28d97e3e7ad9286caa40f"
     }
   ],
   "updated_at": "2026-12-31"

@@ -198,6 +198,22 @@
       "snapshot": "hw-22.html",
       "archived_at": "2026-12-31",
       "sha256": "50f87c2427b47d7a2c724f743cb69a69ae827d06dbd11c06166fdd9a8c41999a"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Elastic Expert Parallelism in vLLM（2026-05-14）",
+      "url": "https://vllm.ai/blog/2026-05-14-elastic-expert-parallelism",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bf98ea718ae87f3d64646047e0b6d73a05518f35c9daa68d0e28393a5e5421db"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Native RL APIs in vLLM（2026-05-28）",
+      "url": "https://vllm.ai/blog/2026-05-28-native-rl-apis",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2841adeedfa56c39c3668c29c1017ed76f9bad39214b214adddafdb295df76c1"
     }
   ]
 }

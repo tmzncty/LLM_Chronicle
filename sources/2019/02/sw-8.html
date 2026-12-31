@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing TensorFlow Datasets — The TensorFlow Blog</title></head><body>
+<p>Introducing TensorFlow Datasets — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2019/02/introducing-tensorflow-datasets.html</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimyH2GPOauu4vB7jF_qrYwVQk6ZAPo3HAq7OBGmDzN2BQnIS3JIO70i56XUs1epJueA6q6HcqJxleRGXbL-bxPJBWIUdCANloZrPSqwwDnHmhhU28WVIzmS7gfaJa3e48fj87aV372Otk/s1600/data.png</p>
+<p>February 26, 2019 —</p>
+<p>Posted by the TensorFlow team</p>
+<p>Public datasets fuel the machine learning research rocket (</p>
+<p>h/t Andrew Ng</p>
+<p>), but it’s still too difficult to simply get those datasets into your machine learning pipeline. Every researcher goes through the pain of writing one-off scripts to download and prepare every dataset they work with, which all have different source formats and complexities. Not anymore.</p>
+<p>Today, w…</p>
+<p>Introducing TensorFlow Datasets</p>
+<p>February 26, 2019</p>
+<p>Posted by the TensorFlow team</p>
+<p>Public datasets fuel the machine learning research rocket (</p>
+<p>h/t Andrew Ng</p>
+<p>), but it’s still too difficult to simply get those datasets into your machine learning pipeline. Every researcher goes through the pain of writing one-off scripts to download and prepare every dataset they work with, which all have different source formats and complexities. Not anymore.</p>
+<p>Today, we’re pleased to introduce TensorFlow Datasets (</p>
+<p>GitHub</p>
+<p>) which exposes public research datasets as</p>
+<p>tf.data.Datasets</p>
+<p>and as NumPy arrays. It does all the grungy work of fetching the source data and preparing it into a common format on disk, and it uses the</p>
+<p>tf.data API</p>
+<p>to build high-performance input pipelines, which are TensorFlow 2.0-ready and can be used with</p>
+<p>tf.keras</p>
+<p>models. We’re launching with</p>
+<p>29 popular research datasets</p>
+<p>such as MNIST, Street View House Numbers, the 1 Billion Word Language Model Benchmark, and the Large Movie Reviews Dataset, and will add more in the months to come; we hope that you join in and</p>
+<p>add a dataset yourself</p>
+<p>.</p>
+<p>tl;dr</p>
+<p># Install: pip install tensorflow-datasets import tensorflow_datasets as tfds mnist_data = tfds.load(&quot;mnist&quot;) mnist_train, mnist_test = mnist_data[&quot;train&quot;], mnist_data[&quot;test&quot;] assert isinstance(mnist_train, tf.data.Dataset)</p>
+<p>Try</p>
+<p>tfds</p>
+<p>out in a</p>
+<p>Colab notebook</p>
+<p>.</p>
+<p>tfds.load</p>
+<p>and</p>
+<p>DatasetBuilder</p>
+<p>Every dataset is exposed as a DatasetBuilder, which knows:</p>
+<p>Where to download the data from and how to extract it and write it to a standard format (</p>
+<p>DatasetBuilder.download_and_prepare</p>
+<p>).</p>
+<p>How to load it from disk (</p>
+<p>DatasetBuilder.as_dataset</p>
+<p>).</p>
+<p>And all the information about the dataset, like the names, types, and shapes of all the features, the number of records in each split, the source URLs, citation for the dataset or associated paper, etc. (</p>
+<p>DatasetBuilder.info</p>
+<p>).</p>
+<p>You can directly instantiate any of the DatasetBuilders or fetch them by string with</p>
+<p>tfds.builder</p>
+<p>:</p>
+<p>import tensorflow_datasets as tfds # Fetch the dataset directly mnist = tfds.image.MNIST() # or by string name mnist = tfds.builder(&#x27;mnist&#x27;) # Describe the dataset with DatasetInfo assert mnist.info.features[&#x27;image&#x27;].shape == (28, 28, 1) assert mnist.info.features[&#x27;label&#x27;].num_classes == 10 assert mnist.info.splits[&#x27;train&#x27;].num_examples == 60000 # Download the data, prepare it, and write it to disk mnist.download_and_prepare() # Load data from disk as tf.data.Datasets datasets = mnist.as_dataset() train_dataset, test_dataset = datasets[&#x27;train&#x27;], datasets[&#x27;test&#x27;] assert isinstance(train_dataset, tf.data.Dataset) # And convert the Dataset to NumPy arrays if you&#x27;d like for example in tfds.as_numpy(train_dataset): image, label = example[&#x27;image&#x27;], example[&#x27;label&#x27;] assert isinstance(image, np.array)</p>
+<p>as_dataset()</p>
+<p>accepts a</p>
+<p>batch_size</p>
+<p>argument which will give you batches of examples instead of one example at a time. For small datasets that fit in memory, you can pass</p>
+<p>batch_size=-1</p>
+<p>to get the entire dataset at once as a</p>
+<p>tf.Tensor</p>
+<p>. All</p>
+<p>tf.data.Datasets</p>
+<p>can easily be converted to iterables of NumPy arrays using</p>
+<p>tfds.as_numpy()</p>
+<p>. As a convenience, you can do all the above with</p>
+<p>tfds.load</p>
+<p>, which fetches the DatasetBuilder by name, calls</p>
+<p>download_and_prepare()</p>
+<p>, and calls</p>
+<p>as_dataset()</p>
+<p>.</p>
+<p>import tensorflow_datasets as tfds datasets = tfds.load(&quot;mnist&quot;) train_dataset, test_dataset = datasets[&quot;train&quot;], datasets[&quot;test&quot;] assert isinstance(train_dataset, tf.data.Dataset)</p>
+<p>You can also easily get the</p>
+<p>DatasetInfo</p>
+<p>object from</p>
+<p>tfds.load</p>
+<p>by passing</p>
+<p>with_info=True</p>
+<p>. See the</p>
+<p>API documentation</p>
+<p>for all the options.</p>
+<p>Dataset Versioning</p>
+<p>Every dataset is versioned (</p>
+<p>builder.info.version</p>
+<p>) so that you can rest assured that the data doesn’t change underneath you and that results are reproducible. For now, we guarantee that if the data changes, the version will be incremented. Note that while we do guarantee the data values and splits are identical given the same version, we do not currently guarantee the ordering of records for the same version.</p>
+<p>Dataset Configuration</p>
+<p>Datasets with different variants are configured with named BuilderConfigs. For example, the Large Movie Review Dataset (</p>
+<p>tfds.text.IMDBReviews</p>
+<p>) could have different encodings for the input text (for example, plain text, or a character encoding, or a subword encoding). The built-in configurations are listed with the dataset documentation and can be addressed by string, or you can pass in your own configuration.</p>
+<p># See the built-in configs configs = tfds.text.IMDBReviews.builder_configs assert &quot;bytes&quot; in configs # Address a built-in config with tfds.builder imdb = tfds.builder(&quot;imdb_reviews/bytes&quot;) # or when constructing the builder directly imdb = tfds.text.IMDBReviews(config=&quot;bytes&quot;) # or use your own custom configuration my_encoder = tfds.features.text.ByteTextEncoder(additional_tokens=[&#x27;hello&#x27;]) my_config = tfds.text.IMDBReviewsConfig( name=&quot;my_config&quot;, version=&quot;1.0.0&quot;, text_encoder_config=tfds.features.text.TextEncoderConfig(encoder=my_encoder), ) imdb = tfds.text.IMDBReviews(config=my_config)</p>
+<p>See the</p>
+<p>section on dataset configuration</p>
+<p>in our documentation on adding a dataset.</p>
+<p>Text Datasets and Vocabularies</p>
+<p>Text datasets can be often be painful to work with because of different encodings and vocabulary files.</p>
+<p>tensorflow-datasets</p>
+<p>makes it much easier. It’s shipping with many text tasks and includes three kinds of TextEncoders, all of which support Unicode:</p>
+<p>ByteTextEncoder</p>
+<p>for byte/character-level encodings</p>
+<p>TokenTextEncoder</p>
+<p>for word-level encodings based on a vocabulary file</p>
+<p>SubwordTextEncoder</p>
+<p>for subword-level encodings (and the ability to construct the subword vocabulary tuned to a particular text corpus) with a byte-level fallback so that it’s fully invertible. For example, “hello world” could get split into [“he”, “llo”, “ “, “wor”, “ld”] and then integer-encoded. Subwords are a happy medium between word-level and byte-level encodings and are popular in some natural language research projects.</p>
+<p>The encoders, along with their vocabulary sizes, can be accessed through</p>
+<p>DatasetInfo</p>
+<p>:</p>
+<p>imdb = tfds.builder(&quot;imdb_reviews/subwords8k&quot;) # Get the TextEncoder from DatasetInfo encoder = imdb.info.features[&quot;text&quot;].encoder assert isinstance(encoder, tfds.features.text.SubwordTextEncoder) # Encode, decode ids = encoder.encode(&quot;Hello world&quot;) assert encoder.decode(ids) == &quot;Hello world&quot; # Get the vocabulary size vocab_size = encoder.vocab_size</p>
+<p>Both TensorFlow and TensorFlow Datasets will be working to improve text support even further in the future.</p>
+<p>Getting started</p>
+<p>Our</p>
+<p>documentation site</p>
+<p>is the best place to start using</p>
+<p>tensorflow-datasets</p>
+<p>.</p>
+<p>Here are some additional pointers for getting started:</p>
+<p>Datasets page</p>
+<p>API docs</p>
+<p>Colab tutorial</p>
+<p>How to add a dataset</p>
+<p>GitHub</p>
+<p>We expect to be adding datasets in the coming months, and we hope that the community will join in. Open a</p>
+<p>GitHub Issue</p>
+<p>to request a dataset, vote on which datasets should be added next, discuss implementation, or ask for help. And Pull Requests very welcome! Add a popular dataset to contribute to the community, or if you have your own data, contribute it to TFDS to make your data famous! Now that data is easy, happy modeling!</p>
+<p>Acknowledgements</p>
+<p>TensorFlow Datasets was a team effort. Our core developers are Etienne Pot, Afroz Mohiuddin, Pierre Ruyssen, Marcin Michalski, and Ryan Sepassi. We’d also like to thank Jiri Simsa for his help with tf.data, and Martin Wicke for his support of the project. Thanks all!</p>
+<p>We’d like to thank Stefan Webb of Oxford for allowing us to use the</p>
+<p>tensorflow-datasets</p>
+<p>PyPI name. Thanks Stefan!</p>
+<p>We’d also like to thank Lukasz Kaiser and the</p>
+<p>Tensor2Tensor</p>
+<p>project for inspiring and guiding tensorflow/datasets. Thanks Lukasz! T2T will be migrating to tensorflow/datasets soon.</p>
+<p>Next post</p>
+<p>Introducing TensorFlow Datasets</p>
+<p>February 26, 2019</p>
+<p>—</p>
+<p>Posted by the TensorFlow team</p>
+<p>Public datasets fuel the machine learning research rocket (</p>
+<p>h/t Andrew Ng</p>
+<p>), but it’s still too difficult to simply get those datasets into your machine learning pipeline. Every researcher goes through the pain of writing one-off scripts to download and prepare every dataset they work with, which all have different source formats and complexities. Not anymore.</p>
+<p>Today, w…</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

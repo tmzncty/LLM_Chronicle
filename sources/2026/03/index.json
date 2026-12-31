@@ -277,6 +277,22 @@
       "snapshot": "hw-35.html",
       "archived_at": "2026-12-31",
       "sha256": "ce74bc615ea5f41aaba08dc7313ba83b6c2766950ea41b7248e45d0de0bb8a4f"
+    },
+    {
+      "ref": "[^36]",
+      "title": "What's new in TensorFlow 2.21 — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html",
+      "snapshot": "sw-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0b05bb5e89eaeaae744c0ff6b0165a1bb226c173226197f7d3d4c95043a38b87"
+    },
+    {
+      "ref": "[^37]",
+      "title": "Ollama is now powered by MLX on Apple Silicon in preview · Ollama Blog（2026-03-30）",
+      "url": "https://ollama.com/blog/mlx",
+      "snapshot": "sw-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a5e739d86069716a67f370bc9bd40e9c00c9009c4823c8d53185737e9cb3ae49"
     }
   ],
   "unreferenced_sources": [

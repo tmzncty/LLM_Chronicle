@@ -226,6 +226,30 @@
       "snapshot": "hw-29.html",
       "archived_at": "2026-12-31",
       "sha256": "aaf933eccc65f75443eeb3161b045d7b6d13474706274e2dd5f014d07237c576"
+    },
+    {
+      "ref": "[^30]",
+      "title": "SGLang v0.4: Zero-Overhead Batch Scheduler, Cache-Aware Load Balancer, Faster Structured Outputs - LMSYS Org（2024-12-04）",
+      "url": "https://lmsys.org/blog/2024-12-04-sglang-v0-4/",
+      "snapshot": "sw-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "623c32073174e19dea229aee1dd0d264c8886a3c0d1f5bd4609b3de7d0785a0b"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Structured outputs · Ollama Blog（2024-12-06）",
+      "url": "https://ollama.com/blog/structured-outputs",
+      "snapshot": "sw-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b2ac81f447a41852456a7db8f7c094d0acc03332780dde66f53e0c6dd9bcf519"
+    },
+    {
+      "ref": "[^32]",
+      "title": "Release v3.0.0 · huggingface/text-generation-inference · GitHub（2024-12-09）",
+      "url": "https://github.com/huggingface/text-generation-inference/releases/tag/v3.0.0",
+      "snapshot": "sw-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1760e91f1f3b714e81651ba2124cf80f1263c12cc5d11dee91958624b5bb74b0"
     }
   ],
   "updated_at": "2026-12-31",

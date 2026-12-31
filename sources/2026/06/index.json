@@ -167,6 +167,14 @@
       "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
       "snapshot": null,
       "status": "indexed_from_annals_review_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Release NCCL EP v0.1.0 Release · NVIDIA/nccl · GitHub",
+      "url": "https://github.com/NVIDIA/nccl/releases/tag/nccl-ep-v0.1.0",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "59cc42de80305ee85f87dd5a1b5ef9e8ff598c805a3ff0a31fef439c775991bb"
     }
   ],
   "updated_at": "2026-12-31"

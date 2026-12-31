@@ -1,0 +1,236 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing Keras Hub: Your one-stop shop for pretrained models - Google Developers Blog</title></head><body>
+<p>Introducing Keras Hub: Your one-stop shop for pretrained models - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Gemma</p>
+<p>/</p>
+<p>Keras</p>
+<p>Introducing Keras Hub: Your one-stop shop for pretrained models</p>
+<p>OCT. 22, 2024</p>
+<p>Divyashree Sreepathihalli</p>
+<p>Software Engineer</p>
+<p>Luciano Martins</p>
+<p>Tech Lead Manager &amp; AI Engineer</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>The world of deep learning is rapidly evolving, with pretrained models becoming increasingly crucial for a wide range of tasks. Keras, known for its user-friendly API and focus on accessibility, has been at the forefront of this movement with specialized libraries like KerasNLP for text-based models and KerasCV for computer vision models.</p>
+<p>However, as models increasingly blur the lines between modalities – think of powerful chat LLMs with image inputs or vision tasks leveraging text encoders – maintaining these separate domains is less practical. The division between NLP and CV can hinder the development and deployment of truly multimodal models, leading to redundant efforts and a fragmented user experience.</p>
+<p>To address this, we&#x27;re excited to announce a major evolution in the Keras ecosystem:</p>
+<p>KerasHub</p>
+<p>, a unified, comprehensive library for pretrained models, streamlining access to both cutting-edge NLP and CV architectures. KerasHub is a central repository where you can seamlessly explore and utilize state-of-the-art models like BERT for text analysis alongside EfficientNet for image classification, all within a consistent and familiar Keras framework.</p>
+<p>A unified developer experience</p>
+<p>This unification not only simplifies model discovery and usage but also fosters a more cohesive ecosystem. With KerasHub, you can leverage advanced features like effortless model publishing and sharing, LoRA fine-tuning for resource-efficient adaptation, quantization for optimized performance, and robust multi-host training for tackling large-scale datasets, all applicable across diverse modalities. This marks a significant step towards democratizing access to powerful AI tools and accelerating the development of innovative multimodal applications.</p>
+<p>First steps with KerasHub</p>
+<p>Let&#x27;s get started by installing KerasHub on your system. From there, you can explore the extensive collection of</p>
+<p>readily available models</p>
+<p>and different implementations of popular architectures. You&#x27;ll then be ready to easily load and incorporate these pre-trained models into your own projects and fine-tune them for optimal performance according to your specific requirements.</p>
+<p>Installing KerasHub</p>
+<p>To install the latest KerasHub release with Keras 3, simply run:</p>
+<p>$ pip install --upgrade keras-hub</p>
+<p>Shell</p>
+<p>Copied</p>
+<p>Now you can start exploring the available models. The standard environment setup to start working with Keras 3 doesn&#x27;t change at all to start using KerasHub:</p>
+<p>import os # Define the Keras 3 backend you want to use - &quot;jax&quot;, &quot;tensorflow&quot; or &quot;torch&quot; os.environ[&quot;KERAS_BACKEND&quot;] = &quot;jax&quot; # Import Keras 3 and KerasHub modules import keras import keras_hub</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Using computer vision and natural language models with KerasHub</p>
+<p>Now you are ready to start with KerasHub to access and use the models available at Keras 3 ecosystem. Some examples below:</p>
+<p>Gemma</p>
+<p>Gemma</p>
+<p>is a collection of cutting-edge, yet accessible, open models developed by Google. Leveraging the same research and technology behind the Gemini models, Gemma&#x27;s base models excel at various text generation tasks. These include answering questions, summarizing information, and engaging in logical reasoning. Furthermore, they can be customized to address specific needs.</p>
+<p>In this example you use Keras and KerasHub to load and start generating contents using Gemma2 2B parameters. For more details about Gemma variants, take a look at the</p>
+<p>Gemma model card</p>
+<p>at Kaggle.</p>
+<p># Load Gemma 2 2B preset from Kaggle models gemma_lm = keras_hub.models.GemmaCausalLM.from_preset(&quot;gemma_2b_en&quot;) # Start generating contents with Gemma 2 2B gemma_lm.generate(&quot;Keras is a&quot;, max_length=32)</p>
+<p>Python</p>
+<p>Copied</p>
+<p>PaliGemma</p>
+<p>PaliGemma</p>
+<p>is a compact, open model that understands both images and text. Drawing inspiration from</p>
+<p>PaLI-3</p>
+<p>and built on open-source components like the</p>
+<p>SigLIP vision model</p>
+<p>and the</p>
+<p>Gemma language model</p>
+<p>, PaliGemma can provide detailed and insightful answers to questions about images. This allows for a deeper understanding of visual content, enabling capabilities such as generating captions for images and short videos, identifying objects, and even reading text within images.</p>
+<p>import os # Define the Keras 3 backend you want to use - &quot;jax&quot;, &quot;tensorflow&quot; or &quot;torch&quot; os.environ[&quot;KERAS_BACKEND&quot;] = &quot;jax&quot; # Import Keras 3 and KerasHub modules import keras import keras_hub from keras.utils import get_file, load_img, img_to_array # Import PaliGemma 3B fine tuned with 224x224 images pali_gemma_lm = keras_hub.models.PaliGemmaCausalLM.from_preset( &quot;pali_gemma_3b_mix_224&quot; ) # Download a test image and prepare it for usage with KerasHub url = &#x27;https://storage.googleapis.com/keras-cv/models/paligemma/cow_beach_1.png&#x27; img_path = get_file(origin=url) img = img_to_array(load_img(image_path)) # Create the prompt with the question about the image prompt = &#x27;answer where is the cow standing?&#x27; # Generate the contents with PaliGemma output = pali_gemma_lm.generate( inputs={ &quot;images&quot;: img, &quot;prompts&quot;: prompt, } )</p>
+<p>Python</p>
+<p>Copied</p>
+<p>For more details about the available pre-trained models on Keras 3, check out the</p>
+<p>list of models in Keras</p>
+<p>on Kaggle.</p>
+<p>Stability.ai Stable Diffusion 3</p>
+<p>You have the computer vision models available for usage too. As an example you can use stability.ai</p>
+<p>Stable Diffusion 3</p>
+<p>with KerasHub:</p>
+<p>from PIL import Image from keras.utils import array_to_img from keras_hub.models import StableDiffusion3TextToImage text_to_image = StableDiffusion3TextToImage.from_preset( &quot;stable_diffusion_3_medium&quot;, height=1024, width=1024, dtype=&quot;float16&quot;, ) # Generate images with SD3 image = text_to_image.generate( &quot;photograph of an astronaut riding a horse, detailed, 8k&quot;, ) # Display the generated image img = array_to_img(image) img</p>
+<p>Python</p>
+<p>Copied</p>
+<p>For more details about the available pre-trained computer vision models on Keras 3, check the</p>
+<p>list of models in Keras</p>
+<p>.</p>
+<p>What changes for KerasNLP developers?</p>
+<p>The transition from KerasNLP to KerasHub is a straightforward process. It solely requires updating the import statements from</p>
+<p>keras_nlp</p>
+<p>to</p>
+<p>keras_hub</p>
+<p>.</p>
+<p>Example: Previously if you were importing keras_nlp to use a BERT model like below</p>
+<p>import keras_nlp # Load a BERT model classifier = keras_nlp.models.BertClassifier.from_preset( &quot;bert_base_en_uncased&quot;, num_classes=2, )</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Adjust the import, and you are ready to go with KerasHub:</p>
+<p>import keras_hub # Load a BERT model classifier = keras_hub.models.BertClassifier.from_preset( &quot;bert_base_en_uncased&quot;, num_classes=2, )</p>
+<p>Python</p>
+<p>Copied</p>
+<p>What changes for KerasCV developers?</p>
+<p>If you are a current KerasCV user, updating to KerasHub gives you these benefits:</p>
+<p>Simplified Model Loading:</p>
+<p>KerasHub offers a consistent API for loading models, which can simplify your code if you&#x27;re working with both KerasCV and KerasNLP.</p>
+<p>Framework Flexibility:</p>
+<p>If you&#x27;re interested in exploring different frameworks like JAX or PyTorch, KerasHub makes it easier to use KerasCV and KerasNLP models with them.</p>
+<p>Centralized Repository:</p>
+<p>Finding and accessing models is easier with KerasHub&#x27;s unified model repository and is where new architectures will be added in the future.</p>
+<p>How to adapt my code to KerasHub?</p>
+<p>Models</p>
+<p>KerasCV models are currently being ported to KerasHub. While most are already available, a few are still a work in progress. Please note that the</p>
+<p>Centerpillar</p>
+<p>model will not be ported. You should be able to use any vision model in KerasHub with:</p>
+<p>import keras_hub # Load a model using preset Model = keras_hub.models.&lt;model_name&gt;.from_preset(&#x27;preset_name`) # or load a custom model by specifying the backbone and preprocessor Model = keras_hub.models.&lt;model_name&gt;(backbone=backbone, preprocessor=preprocessor)</p>
+<p>Python</p>
+<p>Copied</p>
+<p>KerasHub introduces exciting new features for KerasCV developers, offering greater flexibility and expanded capabilities. It includes:</p>
+<p>Built in preprocessing</p>
+<p>Each model is accompanied by a bespoke preprocessor that addresses routine tasks including resizing, rescaling, and more, streamlining your workflow.</p>
+<p>Prior to this, the input preprocessing was performed manually prior to providing the inputs to the model.</p>
+<p># Preprocess inputs for example def preprocess_inputs(image, label): # Resize rescale or do more preprocessing on inputs return preprocessed_inputs backbone = keras_cv.models.ResNet50V2Backbone.from_preset( &quot;resnet50_v2_imagenet&quot;, ) model = keras_cv.models.ImageClassifier( backbone=backbone, num_classes=4, ) output = model(preprocessed_input)</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Currently, the task models&#x27; preprocessing is integrated within the established presets. The inputs undergo preprocessing, where sample images undergo resizing and rescaling within the preprocessor. The preprocessor is an intrinsic component of the task model. Notwithstanding, one has the option to utilize a personalized preprocessor.</p>
+<p>classifier = keras_hub.models.ImageClassifier.from_preset(&#x27;resnet_18_imagenet&#x27;) classifier.predict(inputs)</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Loss functions</p>
+<p>Similar to augmentation layers, loss functions previously in KerasCV are now available in Keras through</p>
+<p>keras.losses.&lt;loss_function&gt;</p>
+<p>. For example, if you are currently using</p>
+<p>FocalLoss function</p>
+<p>:</p>
+<p>import keras import keras_cv keras_cv.losses.FocalLoss( alpha=0.25, gamma=2, from_logits=False, label_smoothing=0, **kwargs )</p>
+<p>Python</p>
+<p>Copied</p>
+<p>You just need to adjust your loss function definition code to use</p>
+<p>keras.losses</p>
+<p>instead of</p>
+<p>keras_cv.losses</p>
+<p>:</p>
+<p>import keras keras.losses.FocalLoss( alpha=0.25, gamma=2, from_logits=False, label_smoothing=0, **kwargs )</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Get started with KerasHub</p>
+<p>Dive into the world of KerasHub today:</p>
+<p>Get started with the documentation:</p>
+<p>https://keras.io/keras_hub/</p>
+<p>Check the getting started guides for KerasHub:</p>
+<p>https://keras.io/guides/keras_hub/</p>
+<p>Experiment with the pretrained models:</p>
+<p>https://keras.io/api/keras_hub/models/</p>
+<p>Explore the source code and contribute:</p>
+<p>https://github.com/keras-team/keras-hub/</p>
+<p>Drive into Keras on Kaggle:</p>
+<p>https://www.kaggle.com/organizations/keras</p>
+<p>Join the Keras community and unlock the power of unified, accessible, and efficient deep learning models. The future of AI is multimodal, and KerasHub is your gateway to it!</p>
+<p>posted in:</p>
+<p>Gemma</p>
+<p>Keras</p>
+<p>AI</p>
+<p>Announcements</p>
+<p>Best Practices</p>
+<p>Learn</p>
+<p>multimodal</p>
+<p>PaliGemma</p>
+<p>quantization</p>
+<p>Stable Diffusion</p>
+<p>multi-host training</p>
+<p>deep learning</p>
+<p>fine-tuning</p>
+<p>LoRA</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>Gemma</p>
+<p>Mobile</p>
+<p>AI</p>
+<p>Announcements</p>
+<p>Introducing EmbeddingGemma: The Best-in-Class Open Model for On-Device Embeddings</p>
+<p>SEPT. 4, 2025</p>
+<p>AI</p>
+<p>Tutorials</p>
+<p>Case Studies</p>
+<p>Go agentic across robotics domains with Gemini Helium and Google Antigravity</p>
+<p>DEC. 18, 2026</p>
+<p>Gemma</p>
+<p>AI</p>
+<p>Announcements</p>
+<p>Introducing Gemma 3 270M: The compact model for hyper-efficient AI</p>
+<p>AUG. 14, 2025</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Tutorials</p>
+<p>How-To Guides</p>
+<p>Using decision models with A2UI</p>
+<p>DEC. 21, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

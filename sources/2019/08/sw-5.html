@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en-US" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>New Releases: PyTorch 1.2, torchtext 0.4, torchaudio 0.3, and torchvision 0.4 - PyTorch</title>
+	<link rel="canonical" href="https://pytorch.org/blog/pytorch-1-2-and-domain-api-release/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="New Releases: PyTorch 1.2, torchtext 0.4, torchaudio 0.3, and torchvision 0.4 - PyTorch" />
+	<meta property="og:description" content="Since the release of PyTorch 1.0, we’ve seen the community expand to add new tools, contribute to a growing set of models available in the PyTorch Hub, and continually increase..." />
+	<meta property="og:url" content="https://pytorch.org/blog/pytorch-1-2-and-domain-api-release/" />
+	<meta property="og:site_name" content="PyTorch" />
+	<meta property="article:publisher" content="https://www.facebook.com/pytorch" />
+	<meta property="article:published_time" content="2019-08-08T03:28:00+00:00" />
+	<meta property="article:modified_time" content="2024-11-16T03:29:34+00:00" />
+	<meta property="og:image" content="https://pytorch.org/wp-content/uploads/2024/11/transformer.png" />
+	<meta name="author" content="Chris Abraham" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@pytorch" />
+	<meta name="twitter:site" content="@pytorch" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Chris Abraham" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="11 minutes" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel="alternate" type="application/rss+xml" title="PyTorch &raquo; Feed" href="https://pytorch.org/feed/" />
+<link rel="alternate" type="application/rss+xml" title="PyTorch &raquo; Comments Feed" href="https://pytorch.org/comments/feed/" />
+<link rel="alternate" type="text/calendar" title="PyTorch &raquo; iCal Feed" href="https://pytorch.org/event-calendar/?ical=1" />
+
+
+
+
+<link rel='stylesheet' id='tribe-events-pro-mini-calendar-block-styles-css' href='https://pytorch.org/wp-content/plugins/events-calendar-pro/build/css/tribe-events-pro-mini-calendar-block.css?ver=7.8.3' media='all' />
+
+
+
+
+
+
+
+
+
+<link rel='stylesheet' id='people-grid-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/people.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='salient-child-featherlight-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/featherlight.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='search-filter-plugin-styles-css' href='https://pytorch.org/wp-content/plugins/search-filter-pro/public/assets/css/search-filter.min.css?ver=2.5.22' media='all' />
+<link rel='stylesheet' id='youtube-playlist-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/youtube-playlist.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='salient-child-style-css' href='https://pytorch.org/wp-content/themes/salient-child/style.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='vc-addons-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/vc-addons.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='templates-style-css' href='https://pytorch.org/wp-content/themes/salient-child/templates/css/templates.css?ver=1798237472' media='all' />
+<link rel='stylesheet' id='widgets-style-css' href='https://pytorch.org/wp-content/themes/salient-child/widgets/css/widgets.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='results-style-css' href='https://pytorch.org/wp-content/themes/salient-child/search-filter/css/results.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='fonts-style-css' href='https://pytorch.org/wp-content/themes/salient-child/fonts/fonts.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='events-calendar-style-css' href='https://pytorch.org/wp-content/themes/salient-child/css/events-calendar.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='linux-foundation-components-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/linux-foundation-components.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='latest-posts-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/latest-posts.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='projects-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/projects.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='members-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/members.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='insights-style-css' href='https://pytorch.org/wp-content/themes/salient-child/templates/css/insights.css?ver=1798237472' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://use.fontawesome.com/releases/v6.0.0/css/all.css?ver=6.0.0' media='all' />
+<link rel='stylesheet' id='font-awesome-shim-css' href='https://use.fontawesome.com/releases/v6.0.0/css/v4-shims.css?ver=6.0.0' media='all' />
+<link rel='stylesheet' id='salient-grid-system-css' href='https://pytorch.org/wp-content/themes/salient/css/build/grid-system.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='main-styles-css' href='https://pytorch.org/wp-content/themes/salient/css/build/style.css?ver=18.5.0' media='all' />
+
+<link rel='stylesheet' id='nectar-header-secondary-nav-css' href='https://pytorch.org/wp-content/themes/salient/css/build/header/header-secondary-nav.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-single-styles-css' href='https://pytorch.org/wp-content/themes/salient/css/build/single.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-element-page-submenu-css' href='https://pytorch.org/wp-content/themes/salient/css/build/elements/element-page-submenu.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-basic-events-calendar-css' href='https://pytorch.org/wp-content/themes/salient/css/build/third-party/events-calendar.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-brands-css' href='https://pytorch.org/wp-content/themes/salient/css/nectar-brands.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='responsive-css' href='https://pytorch.org/wp-content/themes/salient/css/build/responsive.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='skin-original-css' href='https://pytorch.org/wp-content/themes/salient/css/build/skin-original.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='salient-wp-menu-dynamic-css' href='https://pytorch.org/wp-content/uploads/salient/menu-dynamic.css?ver=47919' media='all' />
+<link rel='stylesheet' id='dynamic-css-css' href='https://pytorch.org/wp-content/uploads/salient/salient-dynamic-styles.css?ver=11288' media='all' />
+
+<link rel='stylesheet' id='pytorch-style-css' href='https://pytorch.org/wp-content/themes/salient-child/sites/pytorch/pytorch.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='prism-styles-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/prism.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='wp-block-paragraph-css' href='https://pytorch.org/wp-includes/blocks/paragraph/style.min.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='wp-block-heading-css' href='https://pytorch.org/wp-includes/blocks/heading/style.min.css?ver=7.2' media='all' />
+
+
+
+
+
+
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://pytorch.org/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel='shortlink' href='https://pytorch.org/?p=1886' />
+<meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://pytorch.org"><link rel="alternate" href="https://pytorch.org/wp-json/tribe/events/v1/" /><!-- Google Tag Manager -->
+
+<!-- End Google Tag Manager -->
+<meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<link rel="icon" href="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-32x32.webp" sizes="32x32" />
+<link rel="icon" href="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-180x180.webp" />
+<meta name="msapplication-TileImage" content="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-270x270.webp" />
+
+<link rel='stylesheet' id='js_composer_front-css' href='https://pytorch.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.5.0' media='all' />
+
+</head><body class="wp-singular post-template-default single single-post postid-1886 single-format-standard wp-theme-salient wp-child-theme-salient-child tribe-no-js original wpb-v9 language-py wpb-js-composer js-comp-ver-9.0.1.1 vc_responsive tribe-theme-salient" data-footer-reveal="false" data-footer-reveal-shadow="none" data-header-format="default" data-body-border="off" data-boxed-style="" data-header-breakpoint="1000" data-dropdown-style="minimal" data-cae="easeOutCubic" data-cad="750" data-megamenu-width="contained" data-aie="none" data-ls="fancybox" data-apte="standard" data-hhun="0" data-fancy-form-rcs="default" data-form-style="default" data-form-submit="regular" data-is="minimal" data-button-style="slightly_rounded" data-user-account-button="false" data-flex-cols="true" data-col-gap="default" data-header-inherit-rc="false" data-header-search="true" data-animated-anchors="true" data-ajax-transitions="false" data-full-width-header="false" data-slide-out-widget-area="true" data-slide-out-widget-area-style="slide-out-from-right-hover" data-user-set-ocm="off" data-loading-animation="none" data-bg-header="false" data-responsive="1" data-ext-responsive="true" data-ext-padding="90" data-header-resize="1" data-header-color="custom" data-cart="false" data-remove-m-parallax="" data-remove-m-video-bgs="" data-m-animate="0" data-force-header-trans-color="light" data-smooth-scrolling="0" data-permanent-transparent="false" >
+    
+    <!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) --><nav aria-label="Skip links" class="nectar-skip-to-content-wrap" data-nosnippet><a href="#ajax-content-wrap" class="nectar-skip-to-content">Skip to main content</a></nav>	
+	<div id="header-space" data-secondary-header-display="full" data-header-mobile-fixed='1'></div> 
+	
+	    <div id="header-outer" data-has-menu="true" data-has-buttons="yes" data-header-button_style="default" data-using-pr-menu="false" data-mobile-fixed="1" data-ptnm="false" data-lhe="animated_underline" data-user-set-bg="#222222" data-format="default" data-permanent-transparent="false" data-megamenu-rt="0" data-remove-fixed="0" data-header-resize="1" data-cart="false" data-transparency-option="" data-box-shadow="large" data-shrink-num="6" data-using-secondary="1" data-using-logo="1" data-logo-height="40" data-m-logo-height="30" data-padding="20" data-full-width="false" data-condense="false" >
+        
+	<div id="header-secondary-outer" class="default" data-mobile="display_full" data-remove-fixed="0" data-lhe="animated_underline" data-secondary-text="true" data-full-width="false" data-mobile-fixed="1" data-permanent-transparent="false" >
+		<div class="container">
+			<nav aria-label="Secondary Navigation">
+				<div class="nectar-center-text"><a href="https://events.linuxfoundation.org/pytorch-conference-europe/program/cfp/">Submit CFP for PyTorch Conference EU 2027 · Amsterdam · 8-9 Apr 2027  · Due Jan 10</a></div>
+			</nav>
+		</div>
+	</div>
+
+
+<div id="search-outer" class="nectar" data-nosnippet>
+	<div id="search">
+		<div class="container">
+			 <div id="search-box">
+				 <div class="inner-wrap">
+					 <div class="col span_12">
+						  <form role="search" action="https://pytorch.org/" method="GET">
+															<input type="text" name="s"  value="Start Typing..." aria-label="Search" data-placeholder="Start Typing..." />
+							
+						
+						<button aria-label="Search" class="search-box__button" type="submit">Search</button>						</form>
+					</div><!--/span_12-->
+				</div><!--/inner-wrap-->
+			 </div><!--/search-box-->
+			 <div id="close"><a href="#" role="button"><span class="screen-reader-text">Close Search</span>
+				<span class="icon-salient-x" aria-hidden="true"></span>				 </a></div>
+		 </div><!--/container-->
+	</div><!--/search-->
+</div><!--/search-outer-->
+
+<header id="top" role="banner" aria-label="Main Menu">
+		<div class="container">
+		<div class="row">
+			<div class="col span_3">
+								<a id="logo" href="https://pytorch.org" data-supplied-ml-starting-dark="false" data-supplied-ml-starting="false" data-supplied-ml="false" >
+					<img class="stnd skip-lazy" width="" height="" alt="PyTorch" src="https://pytorch.org/wp-content/uploads/2026/12/PyTorchLogoF_Horiz_fullColorWhite.svg"  />				</a>
+							</div><!--/span_3-->
+
+			<div class="col span_9 col_last">
+									<div class="nectar-mobile-only mobile-header"><div class="inner"></div></div>
+									<a class="mobile-search" href="#searchbox"><span class="nectar-icon icon-salient-search" aria-hidden="true"></span><span class="screen-reader-text">search</span></a>
+														<div class="slide-out-widget-area-toggle mobile-icon slide-out-from-right-hover" data-custom-color="false" data-icon-animation="simple-transform">
+						<div> <a href="#slide-out-widget-area" role="button" aria-label="Navigation Menu" aria-expanded="false" class="closed">
+							<span class="screen-reader-text">Menu</span><span aria-hidden="true"> <i class="lines-button x2"> <i class="lines"></i> </i> </span>						</a></div>
+					</div>
+				
+									<nav aria-label="Main Menu">
+													<ul class="sf-menu">
+								<li id="menu-item-89" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-89"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Learn</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2296" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2296"><a href="https://pytorch.org/get-started/locally/"><span class="menu-title-text">Get Started</span></a></li>
+	<li id="menu-item-90" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-90"><a href="https://pytorch.org/tutorials/"><span class="menu-title-text">Tutorials</span></a></li>
+	<li id="menu-item-91" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-91"><a href="https://pytorch.org/tutorials/beginner/basics/intro.html"><span class="menu-title-text">Learn the Basics</span></a></li>
+	<li id="menu-item-92" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-92"><a href="https://docs.pytorch.org/tutorials/recipes_index.html"><span class="menu-title-text">PyTorch Recipes</span></a></li>
+	<li id="menu-item-93" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-93"><a href="https://pytorch.org/tutorials/beginner/introyt.html"><span class="menu-title-text">Intro to PyTorch &#8211; YouTube Series</span></a></li>
+	<li id="menu-item-220899" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-220899"><a href="https://pytorch.org/videos/"><span class="menu-title-text">Videos</span></a></li>
+	<li id="menu-item-113097" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-113097"><a href="https://pytorch.org/pytorch-certification/"><span class="menu-title-text">PyTorch Certification</span></a></li>
+</ul>
+</li>
+<li id="menu-item-94" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-94"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Community</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2299" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-2299"><a href="https://landscape.pytorch.org/"><span class="menu-title-text">Landscape</span></a></li>
+	<li id="menu-item-3291" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-3291"><a href="/join-ecosystem"><span class="menu-title-text">Join the Ecosystem</span></a></li>
+	<li id="menu-item-3724" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3724"><a href="https://pytorch.org/community-hub/"><span class="menu-title-text">Community Hub</span></a></li>
+	<li id="menu-item-95" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-95"><a href="https://discuss.pytorch.org/"><span class="menu-title-text">Forums</span></a></li>
+	<li id="menu-item-2304" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2304"><a href="https://pytorch.org/resources/"><span class="menu-title-text">Developer Resources</span></a></li>
+	<li id="menu-item-2209" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2209"><a href="https://pytorch.org/events/"><span class="menu-title-text">Events</span></a></li>
+	<li id="menu-item-107198" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-107198"><a href="https://pytorch.org/working-groups/"><span class="menu-title-text">Working Groups</span></a></li>
+	<li id="menu-item-6971" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-6971"><a href="https://pytorch.org/meeting-calendar/"><span class="menu-title-text">Meeting Calendar</span></a></li>
+	<li id="menu-item-189814" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-189814"><a href="https://pytorch.org/contributor-awards/"><span class="menu-title-text">Contributor Award</span></a></li>
+	<li id="menu-item-3991" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3991"><a href="https://pytorch.org/programs/ambassadors/"><span class="menu-title-text">Ambassadors</span></a></li>
+</ul>
+</li>
+<li id="menu-item-105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-105"><a href="https://pytorch.org/projects/" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Projects</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-3560" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children nectar-regular-menu-item menu-item-3560"><a href="https://pytorch.org/projects/pytorch/" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">PyTorch</span><span class="sf-sub-indicator"><i class="fa fa-angle-right icon-in-menu" aria-hidden="true"></i></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-81810" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-81810"><a href="https://pytorch.org/projects/executorch/"><span class="menu-title-text">Executorch</span></a></li>
+	</ul>
+</li>
+	<li id="menu-item-3981" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3981"><a href="https://pytorch.org/projects/vllm/"><span class="menu-title-text">vLLM</span></a></li>
+	<li id="menu-item-3980" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3980"><a href="https://pytorch.org/projects/deepspeed/"><span class="menu-title-text">DeepSpeed</span></a></li>
+	<li id="menu-item-5731" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-5731"><a href="https://pytorch.org/projects/ray/"><span class="menu-title-text">Ray</span></a></li>
+	<li id="menu-item-62467" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-62467"><a href="https://pytorch.org/projects/helion/"><span class="menu-title-text">Helion</span></a></li>
+	<li id="menu-item-62729" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-62729"><a href="https://pytorch.org/projects/safetensors/"><span class="menu-title-text">Safetensors</span></a></li>
+	<li id="menu-item-3573" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3573"><a href="https://pytorch.org/projects/host-your-project/"><span class="menu-title-text">Host Your Project</span></a></li>
+</ul>
+</li>
+<li id="menu-item-96" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-96"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Docs</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-97" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-97"><a href="https://pytorch.org/docs/stable/index.html"><span class="menu-title-text">PyTorch</span></a></li>
+	<li id="menu-item-2319" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2319"><a href="https://pytorch.org/domains/"><span class="menu-title-text">Domains</span></a></li>
+</ul>
+</li>
+<li id="menu-item-348" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-348"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Blog &#038; News</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-349" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent nectar-regular-menu-item menu-item-349"><a href="https://pytorch.org/blog/"><span class="menu-title-text">Blog</span></a></li>
+	<li id="menu-item-3420" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-3420"><a href="/announcements"><span class="menu-title-text">Announcements</span></a></li>
+	<li id="menu-item-2113" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2113"><a href="https://pytorch.org/case-studies/"><span class="menu-title-text">Case Studies</span></a></li>
+	<li id="menu-item-2904" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2904"><a href="https://pytorch.org/newsletter/"><span class="menu-title-text">Newsletter</span></a></li>
+</ul>
+</li>
+<li id="menu-item-87" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-87"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">About</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-290" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-290"><a href="https://pytorch.org/foundation/"><span class="menu-title-text">PyTorch Foundation</span></a></li>
+	<li id="menu-item-3418" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-3418"><a href="/members"><span class="menu-title-text">Members</span></a></li>
+	<li id="menu-item-245" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-245"><a href="https://pytorch.org/governing-board/"><span class="menu-title-text">Governing Board</span></a></li>
+	<li id="menu-item-259" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-259"><a href="https://pytorch.org/tac/"><span class="menu-title-text">Technical Advisory Council</span></a></li>
+	<li id="menu-item-215" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-215"><a href="https://pytorch.org/credits/"><span class="menu-title-text">Cloud Credit Program</span></a></li>
+	<li id="menu-item-277" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-277"><a href="https://pytorch.org/staff/"><span class="menu-title-text">Staff</span></a></li>
+	<li id="menu-item-88" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-88"><a href="https://pytorch.org/contact/"><span class="menu-title-text">Contact</span></a></li>
+	<li id="menu-item-117084" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-117084"><a href="https://pytorch.org/brand-guidelines/"><span class="menu-title-text">Brand Guidelines</span></a></li>
+</ul>
+</li>
+<li id="menu-item-135" class="menu-item menu-item-type-post_type menu-item-object-page button_solid_color menu-item-135"><a href="https://pytorch.org/join/"><span class="menu-title-text">JOIN</span></a></li>
+							</ul>
+													<ul class="buttons sf-menu" data-user-set-ocm="off"><li id="search-btn"><div><a href="#search-box"><span class="icon-salient-search" aria-hidden="true"></span><span class="screen-reader-text">search</span></a></div> </li></ul>
+						
+					</nav>
+
+					
+				</div><!--/span_9-->
+
+				
+			</div><!--/row-->
+					</div><!--/container-->
+	</header>
+
+    </div>
+    
+        <div id="ajax-content-wrap">
+
+<div class="container-wrap no-sidebar"
+     data-midnight="dark"
+     data-remove-post-date="0"
+     data-remove-post-author="0"
+     data-remove-post-comment-number="1">
+
+	<div class="container main-content" role="main">
+
+		
+	  <div class="row heading-title hentry" data-header-style="default_minimal">
+		<div class="col span_12 section-title blog-title">
+										  <span class="meta-category">
+
+					<a class="blog" href="https://pytorch.org/blog/category/blog/">Blog</a>			  </span>
+
+		  		  <h1 class="entry-title">New Releases: PyTorch 1.2, torchtext 0.4, torchaudio 0.3, and torchvision 0.4</h1>
+
+						<div id="single-below-header" data-hide-on-mobile="false">
+				<span class="meta-author vcard author"><span class="fn"><span class="author-leading">By</span> <a href="#" rel="author">PyTorch Foundation</a></span></span><span class="meta-date date published">August 8, 2019</span><span class="meta-date date updated rich-snippet-hidden">November 16th, 2024</span><span class="meta-comment-count"><a href="https://pytorch.org/blog/pytorch-1-2-and-domain-api-release/#respond">No Comments</a></span>			</div><!--/single-below-header-->
+				</div><!--/section-title-->
+	  </div><!--/row-->
+
+	
+		<div class="row">
+
+			
+			<div class="post-area col span_12 col_last" role="main">
+
+				
+<article id="post-1886" class="post-1886 post type-post status-publish format-standard category-blog">
+  
+  <div class="inner-wrap">
+
+		<div class="post-content" data-hide-featured-media="1">
+      
+        <div class="content-inner">
+<p class="wp-block-paragraph">Since the release of PyTorch 1.0, we’ve seen the community expand to add new tools, contribute to a growing set of models available in the PyTorch Hub, and continually increase usage in both research and production.</p>
+
+
+
+<p class="wp-block-paragraph">From a core perspective, PyTorch has continued to add features to support both research and production usage, including the ability to bridge these two worlds via&nbsp;<a href="https://pytorch.org/docs/stable/jit.html">TorchScript</a>. Today, we are excited to announce that we have four new releases including PyTorch 1.2, torchvision 0.4, torchaudio 0.3, and torchtext 0.4. You can get started now with any of these releases at&nbsp;<a href="https://pytorch.org/get-started/locally/">pytorch.org</a>.</p>
+
+
+
+<h1 class="wp-block-heading" id="pytorch-12">PyTorch 1.2</h1>
+
+
+
+<p class="wp-block-paragraph">With PyTorch 1.2, the open source ML framework takes a major step forward for production usage with the addition of an improved and more polished TorchScript environment. These improvements make it even easier to ship production models, expand support for exporting ONNX formatted models, and enhance module level support for Transformers. In addition to these new features,&nbsp;<a href="https://pytorch.org/docs/stable/tensorboard.html">TensorBoard</a>&nbsp;is now no longer experimental &#8211; you can simply type&nbsp;<code>from torch.utils.tensorboard import SummaryWriter</code>&nbsp;to get started.</p>
+
+
+
+<h2 class="wp-block-heading" id="torchscript-improvements">TorchScript Improvements<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#torchscript-improvements"></a></h2>
+
+
+
+<p class="wp-block-paragraph">Since its release in PyTorch 1.0, TorchScript has provided a path to production for eager PyTorch models. The TorchScript compiler converts PyTorch models to a statically typed graph representation, opening up opportunities for optimization and execution in constrained environments where Python is not available. You can incrementally convert your model to TorchScript, mixing compiled code seamlessly with Python.</p>
+
+
+
+<p class="wp-block-paragraph">PyTorch 1.2 significantly expands TorchScript’s support for the subset of Python used in PyTorch models and delivers a new, easier-to-use API for compiling your models to TorchScript. See the&nbsp;<a href="https://pytorch.org/docs/master/jit.html#migrating-to-pytorch-1-2-recursive-scripting-api">migration guide</a>&nbsp;for details. Below is an example usage of the new API:</p>
+
+
+
+<pre class="wp-block-code"><code><strong>import</strong> torch
+
+<strong>class</strong> <strong>MyModule</strong>(torch.nn.Module):
+    <strong>def</strong> <strong>__init__</strong>(self, N, M):
+        super(MyModule, self).__init__()
+        self.weight <strong>=</strong> torch.nn.Parameter(torch.rand(N, M))
+
+    <strong>def</strong> <strong>forward</strong>(self, input):
+        <strong>if</strong> input.sum() <strong>&gt;</strong> 0:
+          output <strong>=</strong> self.weight.mv(input)
+        <strong>else</strong>:
+          output <strong>=</strong> self.weight <strong>+</strong> input
+        <strong>return</strong> output
+
+<em># Compile the model code to a static representation
+</em>my_script_module <strong>=</strong> torch.jit.script(MyModule(3, 4))
+
+<em># Save the compiled code and model data so it can be loaded elsewhere
+</em>my_script_module.save("my_script_module.pt")
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">To learn more, see our&nbsp;<a href="https://pytorch.org/tutorials/beginner/Intro_to_TorchScript.html">Introduction to TorchScript</a>&nbsp;and&nbsp;<a href="https://pytorch.org/tutorials/advanced/cpp_export.html">Loading a PyTorch Model in C++</a>&nbsp;tutorials.</p>
+
+
+
+<h2 class="wp-block-heading" id="expanded-onnx-export">Expanded ONNX Export<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#expanded-onnx-export"></a></h2>
+
+
+
+<p class="wp-block-paragraph">The&nbsp;<a href="http://onnx.ai/" target="_blank" rel="noreferrer noopener">ONNX</a>&nbsp;community continues to grow with an open&nbsp;<a href="https://github.com/onnx/onnx/wiki/Expanded-ONNX-Steering-Committee-Announced!" target="_blank" rel="noreferrer noopener">governance structure</a>&nbsp;and additional steering committee members, special interest groups (SIGs), and working groups (WGs). In collaboration with Microsoft, we’ve added full support to export ONNX Opset versions 7(v1.2), 8(v1.3), 9(v1.4) and 10 (v1.5). We’ve have also enhanced the constant folding pass to support Opset 10, the latest available version of ONNX. ScriptModule has also been improved including support for multiple outputs, tensor factories, and tuples as inputs and outputs. Additionally, users are now able to register their own symbolic to export custom ops, and specify the dynamic dimensions of inputs during export. Here is a summary of the all of the major improvements:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Support for multiple Opsets including the ability to export dropout, slice, flip, and interpolate in Opset 10.</li>
+
+
+
+<li>Improvements to ScriptModule including support for multiple outputs, tensor factories, and tuples as inputs and outputs.</li>
+
+
+
+<li>More than a dozen additional PyTorch operators supported including the ability to export a custom operator.</li>
+
+
+
+<li>Many big fixes and test infra improvements.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">You can try out the latest tutorial&nbsp;<a href="https://pytorch.org/tutorials/advanced/super_resolution_with_onnxruntime.html">here</a>, contributed by @lara-hdr at Microsoft. A big thank you to the entire Microsoft team for all of their hard work to make this release happen!</p>
+
+
+
+<h2 class="wp-block-heading" id="nntransformer">nn.Transformer<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#nntransformer"></a></h2>
+
+
+
+<p class="wp-block-paragraph">In PyTorch 1.2, we now include a standard&nbsp;<a href="https://pytorch.org/docs/stable/nn.html?highlight=transformer#torch.nn.Transformer">nn.Transformer</a>&nbsp;module, based on the paper “<a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noreferrer noopener">Attention is All You Need</a>”. The&nbsp;<code>nn.Transformer</code>&nbsp;module relies entirely on an&nbsp;<a href="https://pytorch.org/docs/stable/nn.html?highlight=nn%20multiheadattention#torch.nn.MultiheadAttention">attention mechanism</a>&nbsp;to draw global dependencies between input and output. The individual components of the&nbsp;<code>nn.Transformer</code>&nbsp;module are designed so they can be adopted independently. For example, the&nbsp;<a href="https://pytorch.org/docs/stable/nn.html?highlight=nn%20transformerencoder#torch.nn.TransformerEncoder">nn.TransformerEncoder</a>&nbsp;can be used by itself, without the larger&nbsp;<code>nn.Transformer</code>. The new APIs include:</p>
+
+
+
+<ul class="wp-block-list">
+<li><code>nn.Transformer</code></li>
+
+
+
+<li><code>nn.TransformerEncoder</code> and <code>nn.TransformerEncoderLayer</code></li>
+
+
+
+<li><code>nn.TransformerDecoder</code> and <code>nn.TransformerDecoderLayer</code></li>
+</ul>
+
+
+
+<figure class="wp-block-image aligncenter"><img fetchpriority="high" decoding="async" width="672" height="916" src="https://pytorch.org/wp-content/uploads/2024/11/transformer.png" alt="" class="wp-image-1887" srcset="https://pytorch.org/wp-content/uploads/2024/11/transformer.png 672w, https://pytorch.org/wp-content/uploads/2024/11/transformer-220x300.png 220w" sizes="(max-width: 672px) 100vw, 672px" /></figure>
+
+
+
+<p class="wp-block-paragraph">See the&nbsp;<a href="https://pytorch.org/docs/stable/nn.html#transformer-layers">Transformer Layers</a>&nbsp;documentation for more information. See&nbsp;<a href="https://github.com/pytorch/pytorch/releases" target="_blank" rel="noreferrer noopener">here</a>&nbsp;for the full PyTorch 1.2 release notes.</p>
+
+
+
+<h1 class="wp-block-heading" id="domain-api-library-updates">Domain API Library Updates</h1>
+
+
+
+<p class="wp-block-paragraph">PyTorch domain libraries like torchvision, torchtext, and torchaudio provide convenient access to common datasets, models, and transforms that can be used to quickly create a state-of-the-art baseline. Moreover, they also provide common abstractions to reduce boilerplate code that users might have to otherwise repeatedly write. Since research domains have distinct requirements, an ecosystem of specialized libraries called domain APIs (DAPI) has emerged around PyTorch to simplify the development of new and existing algorithms in a number of fields. We’re excited to release three updated DAPI libraries for text, audio, and vision that compliment the PyTorch 1.2 core release.</p>
+
+
+
+<h2 class="wp-block-heading" id="torchaudio-03-with-kaldi-compatibility-new-transforms">Torchaudio 0.3 with Kaldi Compatibility, New Transforms<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#torchaudio-03-with-kaldi-compatibility-new-transforms"></a></h2>
+
+
+
+<figure class="wp-block-image"><img decoding="async" width="2600" height="1580" src="https://pytorch.org/wp-content/uploads/2024/11/spectrograms.png" alt="" class="wp-image-1888" srcset="https://pytorch.org/wp-content/uploads/2024/11/spectrograms.png 2600w, https://pytorch.org/wp-content/uploads/2024/11/spectrograms-300x182.png 300w, https://pytorch.org/wp-content/uploads/2024/11/spectrograms-1024x622.png 1024w" sizes="(max-width: 2600px) 100vw, 2600px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Torchaudio specializes in machine understanding of audio waveforms. It is an ML library that provides relevant signal processing functionality (but is not a general signal processing library). It leverages PyTorch’s GPU support to provide many tools and transformations for waveforms to make data loading and standardization easier and more readable. For example, it offers data loaders for waveforms using sox, and transformations such as spectrograms, resampling, and mu-law encoding and decoding.</p>
+
+
+
+<p class="wp-block-paragraph">We are happy to announce the availability of torchaudio 0.3.0, with a focus on standardization and complex numbers, a transformation (resample) and two new functionals (phase_vocoder, ISTFT), Kaldi compatibility, and a new tutorial. Torchaudio was redesigned to be an extension of PyTorch and a part of the domain APIs (DAPI) ecosystem.</p>
+
+
+
+<h3 class="wp-block-heading" id="standardization">Standardization<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#standardization"></a></h3>
+
+
+
+<p class="wp-block-paragraph">Significant effort in solving machine learning problems goes into data preparation. In this new release, we’ve updated torchaudio’s interfaces for its transformations to standardize around the following vocabulary and conventions.</p>
+
+
+
+<p class="wp-block-paragraph">Tensors are assumed to have channel as the first dimension and time as the last dimension (when applicable). This makes it consistent with PyTorch’s dimensions. For size names, the prefix&nbsp;<code>n_</code>&nbsp;is used (e.g. “a tensor of size (<code>n_freq</code>,&nbsp;<code>n_mel</code>)”) whereas dimension names do not have this prefix (e.g. “a tensor of dimension (channel, time)”). The input of all transforms and functions now assumes channel first. This is done to be consistent with PyTorch, which has channel followed by the number of samples. The channel parameter of all transforms and functions is now deprecated.</p>
+
+
+
+<p class="wp-block-paragraph">The output of&nbsp;<code>STFT</code>&nbsp;is (channel, frequency, time, 2), meaning for each channel, the columns are the Fourier transform of a certain window, so as we travel horizontally we can see each column (the Fourier transformed waveform) change over time. This matches the output of librosa so we no longer need to transpose in our test comparisons with&nbsp;<code>Spectrogram</code>,&nbsp;<code>MelScale</code>,&nbsp;<code>MelSpectrogram</code>, and&nbsp;<code>MFCC</code>. Moreover, because of these new conventions, we deprecated&nbsp;<code>LC2CL</code>&nbsp;and&nbsp;<code>BLC2CBL</code>&nbsp;which were used to transfer from one shape of signal to another.</p>
+
+
+
+<p class="wp-block-paragraph">As part of this release, we’re also introducing support for complex numbers via tensors of dimension (…, 2), and providing&nbsp;<code>magphase</code>&nbsp;to convert such a tensor into its magnitude and phase, and similarly&nbsp;<code>complex_norm</code>&nbsp;and&nbsp;<code>angle</code>.</p>
+
+
+
+<p class="wp-block-paragraph">The details of the standardization are provided in the&nbsp;<a href="https://github.com/pytorch/audio/blob/v0.3.0/README.md#Conventions" target="_blank" rel="noreferrer noopener">README</a>.</p>
+
+
+
+<h3 class="wp-block-heading" id="functionals-transformations-and-kaldi-compatibility">Functionals, Transformations, and Kaldi Compatibility<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#functionals-transformations-and-kaldi-compatibility"></a></h3>
+
+
+
+<p class="wp-block-paragraph">Prior to the standardization, we separated state and computation into&nbsp;<code>torchaudio.transforms</code>&nbsp;and&nbsp;<code>torchaudio.functional</code>.</p>
+
+
+
+<p class="wp-block-paragraph">As part of the transforms, we’re adding a new transformation in 0.3.0:&nbsp;<code>Resample</code>.&nbsp;<code>Resample</code>&nbsp;can upsample or downsample a waveform to a different frequency.</p>
+
+
+
+<p class="wp-block-paragraph">As part of the functionals, we’re introducing:&nbsp;<code>phase_vocoder</code>, a phase vocoder to change the speed of a waveform without changing its pitch, and&nbsp;<code>ISTFT</code>, the inverse&nbsp;<code>STFT</code>&nbsp;implemented to be compatible with STFT provided by PyTorch. This separation allows us to make functionals weak scriptable and to utilize JIT in 0.3.0. We thus have JIT and CUDA support for the following transformations:&nbsp;<code>Spectrogram</code>,&nbsp;<code>AmplitudeToDB</code>&nbsp;(previously named&nbsp;<code>SpectrogramToDB</code>),&nbsp;<code>MelScale</code>,&nbsp;<code>MelSpectrogram</code>,&nbsp;<code>MFCC</code>,&nbsp;<code>MuLawEncoding</code>,&nbsp;<code>MuLawDecoding</code>&nbsp;(previously named&nbsp;<code>MuLawExpanding</code>).</p>
+
+
+
+<p class="wp-block-paragraph">We now also provide a compatibility interface with Kaldi to ease onboarding and reduce a user’s code dependency on Kaldi. We now have an interface for&nbsp;<code>spectrogram</code>,&nbsp;<code>fbank</code>, and&nbsp;<code>resample_waveform</code>.</p>
+
+
+
+<h3 class="wp-block-heading" id="new-tutorial">New Tutorial<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#new-tutorial"></a></h3>
+
+
+
+<p class="wp-block-paragraph">To showcase the new conventions and transformations, we have a&nbsp;<a href="https://pytorch.org/tutorials/beginner/audio_preprocessing_tutorial.html">new tutorial</a>&nbsp;demonstrating how to preprocess waveforms using torchaudio. This tutorial walks through an example of loading a waveform and applying some of the available transformations to it.</p>
+
+
+
+<p class="wp-block-paragraph">We are excited to see an active community around torchaudio and eager to further grow and support it. We encourage you to go ahead and experiment for yourself with this tutorial and the two datasets that are available: VCTK and YESNO! They have an interface to download the datasets and preprocess them in a convenient format. You can find the details in the release notes&nbsp;<a href="https://github.com/pytorch/audio/releases" target="_blank" rel="noreferrer noopener">here</a>.</p>
+
+
+
+<h2 class="wp-block-heading" id="torchtext-04-with-supervised-learning-datasets">Torchtext 0.4 with supervised learning datasets<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#torchtext-04-with-supervised-learning-datasets"></a></h2>
+
+
+
+<p class="wp-block-paragraph">A key focus area of torchtext is to provide the fundamental elements to help accelerate NLP research. This includes easy access to commonly used datasets and basic preprocessing pipelines for working on raw text based data. The torchtext 0.4.0 release includes several popular supervised learning baselines with “one-command” data loading. A&nbsp;<a href="https://pytorch.org/tutorials/beginner/text_sentiment_ngrams_tutorial.html">tutorial</a>&nbsp;is included to show how to use the new datasets for text classification analysis. We also added and improved on a few functions such as get_tokenizer and build_vocab_from_iterator to make it easier to implement future datasets. Additional examples can be found&nbsp;<a href="https://github.com/pytorch/text/tree/master/examples/text_classification" target="_blank" rel="noreferrer noopener">here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Text classification is an important task in Natural Language Processing with many applications, such as sentiment analysis. The new release includes several popular text classification datasets for supervised learning including:</p>
+
+
+
+<ul class="wp-block-list">
+<li>AG_NEWS</li>
+
+
+
+<li>SogouNews</li>
+
+
+
+<li>DBpedia</li>
+
+
+
+<li>YelpReviewPolarity</li>
+
+
+
+<li>YelpReviewFull</li>
+
+
+
+<li>YahooAnswers</li>
+
+
+
+<li>AmazonReviewPolarity</li>
+
+
+
+<li>AmazonReviewFull</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Each dataset comes with two parts (train vs. test), and can be easily loaded with a single command. The datasets also support an ngrams feature to capture the partial information about the local word order. Take a look at the tutorial&nbsp;<a href="https://pytorch.org/tutorials/beginner/text_sentiment_ngrams_tutorial.html">here</a>&nbsp;to learn more about how to use the new datasets for supervised problems such as text classification analysis.</p>
+
+
+
+<pre class="wp-block-code"><code><strong>from</strong> torchtext.datasets.text_classification <strong>import</strong> DATASETS
+train_dataset, test_dataset <strong>=</strong> DATASETS&#91;'AG_NEWS'](ngrams<strong>=</strong>2)
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">In addition to the domain library, PyTorch provides many tools to make data loading easy. Users now can load and preprocess the text classification datasets with some well supported tools, like&nbsp;<a href="https://pytorch.org/docs/stable/_modules/torch/utils/data/dataloader.html">torch.utils.data.DataLoader</a>&nbsp;and&nbsp;<a href="https://pytorch.org/docs/master/data.html#torch.utils.data.IterableDataset">torch.utils.data.IterableDataset</a>. Here are a few lines to wrap the data with DataLoader. More examples can be found&nbsp;<a href="https://github.com/pytorch/text/tree/master/examples/text_classification" target="_blank" rel="noreferrer noopener">here</a>.</p>
+
+
+
+<pre class="wp-block-code"><code><strong>from</strong> torch.utils.data <strong>import</strong> DataLoader
+data <strong>=</strong> DataLoader(train_dataset, collate_fn<strong>=</strong>generate_batch)
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">Check out the release notes&nbsp;<a href="https://github.com/pytorch/text/releases" target="_blank" rel="noreferrer noopener">here</a>&nbsp;to learn more and try out the&nbsp;<a href="http://pytorch.org/tutorials/beginner/text_sentiment_ngrams_tutorial.html">tutorial here</a>.</p>
+
+
+
+<h2 class="wp-block-heading" id="torchvision-04-with-support-for-video">Torchvision 0.4 with Support for Video<a href="https://pytorch.org/blog/pytorch-1.2-and-domain-api-release/#torchvision-04-with-support-for-video"></a></h2>
+
+
+
+<p class="wp-block-paragraph">Video is now a first-class citizen in torchvision, with support for data loading, datasets, pre-trained models, and transforms. The 0.4 release of torchvision includes:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Efficient IO primitives for reading/writing video files (including audio), with support for arbitrary encodings and formats.</li>
+
+
+
+<li>Standard video datasets, compatible with <code>torch.utils.data.Dataset</code> and <code>torch.utils.data.DataLoader</code>.</li>
+
+
+
+<li>Pre-trained models built on the Kinetics-400 dataset for action classification on videos (including the training scripts).</li>
+
+
+
+<li>Reference training scripts for training your own video models.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We wanted working with video data in PyTorch to be as straightforward as possible, without compromising too much on performance. As such, we avoid the steps that would require re-encoding the videos beforehand, as it would involve:</p>
+
+
+
+<ul class="wp-block-list">
+<li>A preprocessing step which duplicates the dataset in order to re-encode it.</li>
+
+
+
+<li>An overhead in time and space because this re-encoding is time-consuming.</li>
+
+
+
+<li>Generally, an external script should be used to perform the re-encoding.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Additionally, we provide APIs such as the utility class,&nbsp;<code>VideoClips</code>, that simplifies the task of enumerating all possible clips of fixed size in a list of video files by creating an index of all clips in a set of videos. It also allows you to specify a fixed frame-rate for the videos. An example of the API is provided below:</p>
+
+
+
+<pre class="wp-block-code"><code><strong>from</strong> torchvision.datasets.video_utils <strong>import</strong> VideoClips
+
+<strong>class</strong> <strong>MyVideoDataset</strong>(object):
+    <strong>def</strong> <strong>__init__</strong>(self, video_paths):
+        self.video_clips <strong>=</strong> VideoClips(video_paths,
+                                      clip_length_in_frames<strong>=</strong>16,
+                                      frames_between_clips<strong>=</strong>1,
+                                      frame_rate<strong>=</strong>15)
+
+    <strong>def</strong> <strong>__getitem__</strong>(self, idx):
+        video, audio, info, video_idx <strong>=</strong> self.video_clips.get_clip(idx)
+        <strong>return</strong> video, audio
+
+    <strong>def</strong> <strong>__len__</strong>(self):
+        <strong>return</strong> self.video_clips.num_clips()
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">Most of the user-facing API is in Python, similar to PyTorch, which makes it easily extensible. Plus, the underlying implementation is fast — torchvision decodes as little as possible from the video on-the-fly in order to return a clip from the video.</p>
+
+
+
+<p class="wp-block-paragraph">Check out the torchvision 0.4&nbsp;<a href="https://github.com/pytorch/vision/releases" target="_blank" rel="noreferrer noopener">release notes here</a>&nbsp;for more details.</p>
+
+
+
+<p class="wp-block-paragraph">We look forward to continuing our collaboration with the community and hearing your feedback as we further improve and expand the PyTorch deep learning platform.</p>
+
+
+
+<p class="wp-block-paragraph"><em>We’d like to thank the entire PyTorch team and the community for all of the contributions to this work!</em></p>
+</div>        
+      </div><!--/post-content-->
+      
+    </div><!--/inner-wrap-->
+    
+</article>
+			</div><!--/post-area-->
+
+			
+		</div><!--/row-->
+
+		<div class="row">
+
+			
+			<div class="comments-section"
+			     data-author-bio="false">
+				
+<div class="comment-wrap " data-midnight="dark" data-comments-open="false">
+
+
+			<!-- If comments are closed. -->
+		<!--<p class="nocomments">Comments are closed.</p>-->
+
+	
+
+
+</div>			</div>
+
+		</div><!--/row-->
+
+	</div><!--/container main-content-->
+
+	<div class="nectar-global-section before-footer" role="contentinfo"><div class="container normal-container row">
+		<div id="fws_6b3660c788e0e"  data-column-margin="default" data-midnight="light" data-top-percent="3%" data-bottom-percent="3%"  class="wpb_row vc_row-fluid vc_row full-width-section has-row-bg-color  top_padding_phone_7pct bottom_padding_phone_7pct"  style="padding-top: calc(100vw * 0.03); padding-bottom: calc(100vw * 0.03); --row-bg-color: #333333;"><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop using-bg-color"  style="background-color: #333333; "></div></div></div><div class="row_col_wrap_12 col span_12 light left">
+	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h3>Docs</h3>
+<p>Access comprehensive developer documentation for PyTorch</p>
+<p><span style="color: #ee4c2c;"><a style="color: #ee4c2c;" href="/docs">View Docs ›</a></span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+
+	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h3>Tutorials</h3>
+<p>Get in-depth tutorials for beginners and advanced developers</p>
+<p><span style="color: #ee4c2c;"><a style="color: #ee4c2c;" href="/tutorials">View Tutorials ›</a></span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+
+	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h3>Resources</h3>
+<p>Find development resources and get your questions answered</p>
+<p><span style="color: #ee4c2c;"><a style="color: #ee4c2c;" href="/resources">View Resources ›</a></span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+</div></div>
+		<div id="fws_6b3660c7898ae"  data-column-margin="default" data-midnight="light"  class="wpb_row vc_row-fluid vc_row full-width-section has-row-bg-color"  style="padding-top: 60px; padding-bottom: 60px; --row-bg-color: #000000;"><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop using-bg-color"  style="background-color: #000000; "></div></div></div><div class="row_col_wrap_12 col span_12 light left">
+	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h2><strong>Stay in touch</strong> for updates, event info, and the latest news</h2>
+</div>
+
+
+
+
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			        
+        
+		</div>
+	</div>
+
+<div class="wpb_text_column wpb_content_element " >
+	<p><span style="color: #777777; font-size: .8em;">By submitting this form, I consent to receive marketing emails from the LF and its projects regarding their events, training, research, developments, and related announcements. I understand that I can unsubscribe at any time using the links in the footers of the emails I receive. <a style="color: #777777;" href="https://www.linuxfoundation.org/privacy/">Privacy Policy</a>.</span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+</div></div>
+</div></div>
+</div><!--/container-wrap-->
+
+
+<div id="footer-outer" data-midnight="light" data-cols="1" data-custom-color="true" data-disable-copyright="false" data-matching-section-color="true" data-copyright-line="false" data-using-bg-img="false" data-bg-img-overlay="0.8" data-full-width="false" data-using-widget-area="true" data-link-hover="default"role="contentinfo">
+	
+		
+	<div id="footer-widgets" data-has-widgets="false" data-cols="1">
+		
+		<div class="container">
+			
+						
+			<div class="row">
+				
+								
+				<div class="col span_12">
+												<div class="widget">			
+							</div>
+											</div>
+					
+											
+						
+													
+															
+							</div>
+													</div><!--/container-->
+					</div><!--/footer-widgets-->
+					
+					
+  <div class="row" id="copyright" data-layout="default">
+
+	<div class="container">
+
+		
+	  <div class="col span_7 col_last">
+      <ul class="social">
+        <li><a target="_blank" rel="noopener" href="https://twitter.com/pytorch"><span class="screen-reader-text">x-twitter</span><i class="icon-salient-x-twitter" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://www.facebook.com/pytorch"><span class="screen-reader-text">facebook</span><i class="fa fa-facebook" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/company/pytorch"><span class="screen-reader-text">linkedin</span><i class="fa fa-linkedin" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://www.youtube.com/pytorch"><span class="screen-reader-text">youtube</span><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://github.com/pytorch/pytorch"><span class="screen-reader-text">github</span><i class="fa fa-github-alt" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://join.slack.com/t/pytorch/shared_invite/zt-2j2la612p-miUinTTaxXczKOJw48poHA"><span class="screen-reader-text">slack</span><i class="fa fa-slack" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://discord.com/invite/eNSRmh92XT"><span class="screen-reader-text">discord</span><i class="icon-salient-discord" aria-hidden="true"></i></a></li>      </ul>
+	  </div><!--/span_7-->
+
+	  		<div class="col span_5">
+						<div class="widget"></div>
+		<p>&copy; 2026 PyTorch. Copyright © The Linux Foundation®. All rights reserved. The Linux Foundation has registered trademarks and uses trademarks. For more information, including terms of use, privacy policy, and trademark usage, please see our <a href="https://www.linuxfoundation.org/legal/policies">Policies</a> page. <a href="https://www.linuxfoundation.org/trademark-usage">Trademark Usage</a>. <a href="http://www.linuxfoundation.org/privacy">Privacy Policy</a> | <a href="">Cookie Settings</a></p>		</div><!--/span_5-->
+		
+	</div><!--/container-->
+  </div><!--/row-->
+		
+</div><!--/footer-outer-->
+
+
+	<div id="slide-out-widget-area-bg" class="slide-out-from-right-hover dark">
+				</div>
+
+		<div id="slide-out-widget-area" role="dialog" aria-modal="true" aria-label="Off Canvas Menu" class="slide-out-from-right-hover" data-dropdown-func="separate-dropdown-parent-link" data-back-txt="Back">
+
+			<div class="inner-wrap">
+			<div class="inner" data-prepend-menu-mobile="false">
+
+				<a class="slide_out_area_close" href="#"><span class="screen-reader-text">Close Menu</span>
+					<span class="icon-salient-x icon-default-style"></span>				</a>
+
+
+									<div class="off-canvas-menu-container mobile-only" role="navigation">
+
+						
+						<ul class="menu">
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-89"><a href="#" aria-haspopup="true" aria-expanded="false">Learn</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2296"><a href="https://pytorch.org/get-started/locally/">Get Started</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-90"><a href="https://pytorch.org/tutorials/">Tutorials</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-91"><a href="https://pytorch.org/tutorials/beginner/basics/intro.html">Learn the Basics</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-92"><a href="https://docs.pytorch.org/tutorials/recipes_index.html">PyTorch Recipes</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-93"><a href="https://pytorch.org/tutorials/beginner/introyt.html">Intro to PyTorch &#8211; YouTube Series</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-220899"><a href="https://pytorch.org/videos/">Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-113097"><a href="https://pytorch.org/pytorch-certification/">PyTorch Certification</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-94"><a href="#" aria-haspopup="true" aria-expanded="false">Community</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2299"><a href="https://landscape.pytorch.org/">Landscape</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3291"><a href="/join-ecosystem">Join the Ecosystem</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3724"><a href="https://pytorch.org/community-hub/">Community Hub</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-95"><a href="https://discuss.pytorch.org/">Forums</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2304"><a href="https://pytorch.org/resources/">Developer Resources</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2209"><a href="https://pytorch.org/events/">Events</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-107198"><a href="https://pytorch.org/working-groups/">Working Groups</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6971"><a href="https://pytorch.org/meeting-calendar/">Meeting Calendar</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-189814"><a href="https://pytorch.org/contributor-awards/">Contributor Award</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3991"><a href="https://pytorch.org/programs/ambassadors/">Ambassadors</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-105"><a href="https://pytorch.org/projects/" aria-haspopup="true" aria-expanded="false">Projects</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3560"><a href="https://pytorch.org/projects/pytorch/" aria-haspopup="true" aria-expanded="false">PyTorch</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-81810"><a href="https://pytorch.org/projects/executorch/">Executorch</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3981"><a href="https://pytorch.org/projects/vllm/">vLLM</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3980"><a href="https://pytorch.org/projects/deepspeed/">DeepSpeed</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5731"><a href="https://pytorch.org/projects/ray/">Ray</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-62467"><a href="https://pytorch.org/projects/helion/">Helion</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-62729"><a href="https://pytorch.org/projects/safetensors/">Safetensors</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3573"><a href="https://pytorch.org/projects/host-your-project/">Host Your Project</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-96"><a href="#" aria-haspopup="true" aria-expanded="false">Docs</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-97"><a href="https://pytorch.org/docs/stable/index.html">PyTorch</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2319"><a href="https://pytorch.org/domains/">Domains</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-348"><a href="#" aria-haspopup="true" aria-expanded="false">Blog &#038; News</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-349"><a href="https://pytorch.org/blog/">Blog</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3420"><a href="/announcements">Announcements</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2113"><a href="https://pytorch.org/case-studies/">Case Studies</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2904"><a href="https://pytorch.org/newsletter/">Newsletter</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-87"><a href="#" aria-haspopup="true" aria-expanded="false">About</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-290"><a href="https://pytorch.org/foundation/">PyTorch Foundation</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3418"><a href="/members">Members</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-245"><a href="https://pytorch.org/governing-board/">Governing Board</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-259"><a href="https://pytorch.org/tac/">Technical Advisory Council</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-215"><a href="https://pytorch.org/credits/">Cloud Credit Program</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-277"><a href="https://pytorch.org/staff/">Staff</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-88"><a href="https://pytorch.org/contact/">Contact</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-117084"><a href="https://pytorch.org/brand-guidelines/">Brand Guidelines</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-135"><a href="https://pytorch.org/join/">JOIN</a></li>
+
+						</ul>
+
+						<ul class="menu secondary-header-items">
+													</ul>
+					</div>
+					
+				</div>
+
+				<div class="bottom-meta-wrap"></div><!--/bottom-meta-wrap--></div> <!--/inner-wrap-->
+				</div>
+		
+</div> <!--/ajax-content-wrap-->
+
+	<a id="to-top" aria-label="Back to top" role="button" href="#" class="mobile-disabled"><i role="presentation" class="fa fa-angle-up"></i></a>
+	
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='main-styles-non-critical-css' href='https://pytorch.org/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.5.0' media='all' />
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='fancyBox-css' href='https://pytorch.org/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1' media='all' />
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='nectar-ocm-core-css' href='https://pytorch.org/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.5.0' media='all' />
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='nectar-ocm-slide-out-right-hover-css' href='https://pytorch.org/wp-content/themes/salient/css/build/off-canvas/slide-out-right-hover.css?ver=18.5.0' media='all' />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+<!-- plugin=object-cache-pro client=phpredis metric#hits=22692 metric#misses=64 metric#hit-ratio=99.7 metric#bytes=2501371 metric#prefetches=327 metric#store-reads=39 metric#store-writes=22 metric#store-hits=340 metric#store-misses=46 metric#sql-queries=31 metric#ms-total=638.01 metric#ms-cache=34.33 metric#ms-cache-avg=0.5722 metric#ms-cache-ratio=5.4 -->

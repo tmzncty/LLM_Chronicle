@@ -25,6 +25,22 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "0daaeb8f6aea18ac9a9ab67fb1495889521f6662588dae656700d4b73549965c"
+    },
+    {
+      "ref": "[^4]",
+      "title": "The road to 1.0: production ready PyTorch - PyTorch",
+      "url": "https://pytorch.org/blog/the-road-to-1_0/",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "16ca8e364df0c85786cc4b50ef7812f2d4b9d6182c8321c24e81181a11427d4e"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[1805.08166] Learning to Optimize Tensor Programs（2018-05-21，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/1805.08166",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fbcfd9392dbcea0a631f501cbaa6aaeb3f39fee00efe0568e866e3225d1dece5"
     }
   ]
 }

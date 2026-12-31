@@ -41,6 +41,22 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "ccf678b7f8e6b500d095245e397e26cfa126d7e9354ee21b31bbdd634468d63c"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Change log — JAX documentation",
+      "url": "https://docs.jax.dev/en/latest/changelog.html#jax-0-2-25-nov-10-2021",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dc4be555776e72366c15dbd457c40f3c2af3cee60de2b0d87b5ff38551f38eb7"
+    },
+    {
+      "ref": "[^7]",
+      "title": "An Introduction to Keras Preprocessing Layers — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2021/11/an-introduction-to-keras-preprocessing.html",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9d36e0b902c06696bb2763a27fae4d5e888a00b2b3a63779846a0f29a0c096bd"
     }
   ]
 }

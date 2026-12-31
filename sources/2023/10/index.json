@@ -151,6 +151,38 @@
       "snapshot": "hist-19.html",
       "archived_at": "2026-12-31",
       "sha256": "b8f535329d2b8b5d7f3069fa009699ba57ac579d42e8649c5796b0471fdfe70a"
+    },
+    {
+      "ref": "[^20]",
+      "title": "PyTorch 2.1: automatic dynamic shape compilation, distributed checkpointing - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-2-1/",
+      "snapshot": "sw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "214aed66fa8acf30a7ac25b0ffa6d8e6d2dad575e570a0e557ef8aee81a56abd"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Ollama is now available as an official Docker image · Ollama Blog（2023-10-05）",
+      "url": "https://ollama.com/blog/ollama-is-now-available-as-an-official-docker-image",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4e1035e374335963a518438df91f585bdc77893fc2178e7e995a0c538645d26e"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Release The first release of TensorRT-LLM · NVIDIA/TensorRT-LLM · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v0.5.0",
+      "snapshot": "sw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3c16b6ef866861f3ebf8e0daf72e888994223b45200c78f30c575206aa66a532"
+    },
+    {
+      "ref": "[^23]",
+      "title": "NVIDIA TensorRT-LLM Supercharges Large Language Model Inference on NVIDIA H100 GPUs | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-supercharges-large-language-model-inference-on-nvidia-h100-gpus/",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "201c6d2d51655fb7edf5be6148e45150b693d6797b9a4fe99a15e938a2ed53b3"
     }
   ],
   "updated_at": "2026-12-31"

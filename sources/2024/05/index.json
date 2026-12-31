@@ -307,6 +307,30 @@
       "snapshot": "hw-36.html",
       "archived_at": "2026-12-31",
       "sha256": "5e768610554f926f7c54fb629c760f8ef222e4beb96baa07f90a5ed992310960"
+    },
+    {
+      "ref": "[^37]",
+      "title": "[2405.11143] OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework（2024-05-20，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2405.11143",
+      "snapshot": "sw-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5c5ab03ccf7c6a4a17586c198cf18cbd130ad44da53c986439985ff3054f8d77"
+    },
+    {
+      "ref": "[^38]",
+      "title": "Benchmarking Text Generation Inference（2024-05-29）",
+      "url": "https://huggingface.co/blog/tgi-benchmarking",
+      "snapshot": "sw-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1c258cf8c96cf6e022c95c143a8b19c92f1be335802c34e9d5f1821b663c64f2"
+    },
+    {
+      "ref": "[^39]",
+      "title": "[2405.19888] Parrot: Efficient Serving of LLM-based Applications with Semantic Variable（2024-05-30，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2405.19888",
+      "snapshot": "sw-39.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ef55a647ca8e079a3ec949425b62589a0b0a1b9aa65f9a5dc4f21faf175fe14c"
     }
   ],
   "updated_at": "2026-12-31"

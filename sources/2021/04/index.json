@@ -48,6 +48,14 @@
       "snapshot": "hw-6.html",
       "archived_at": "2026-12-31",
       "sha256": "7337272ae668e3b4d894f0d2d5d54c67dc03ee0b2f0d460200af19336b651c8d"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Introducing 🤗 Accelerate（2021-04-16）",
+      "url": "https://huggingface.co/blog/accelerate-library",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7761a96c56f0ad8f088ce7c1bf6ed340d2b8f0e686c812afcb8bc4fb29174e01"
     }
   ],
   "updated_at": "2026-12-31"

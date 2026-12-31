@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>LiteRT.js, Google&#x27;s high performance Web AI Inference - Google Developers Blog</title></head><body>
+<p>LiteRT.js, Google&#x27;s high performance Web AI Inference - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>LiteRT.js, Google&#x27;s high performance Web AI Inference</p>
+<p>JULY 9, 2026</p>
+<p>Ping Yu</p>
+<p>Staff Software Engineer</p>
+<p>Marko Ristić</p>
+<p>Software Engineer</p>
+<p>Matthew Soulanille</p>
+<p>Software Engineer</p>
+<p>Chintan Parikh</p>
+<p>Sr. Product Manager</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>We are excited to announce</p>
+<p>LiteRT.js</p>
+<p>, a JavaScript binding of LiteRT for running AI directly inside the web browser. By bringing the trusted on-device inference library</p>
+<p>LiteRT</p>
+<p>to the web, web developers can now run ML and AI models with maximum performance entirely locally. This means enhanced user privacy, zero server costs, and ultra-low latency for real-time experiences. For developers with existing .tflite models, LiteRT.js makes deployment to mobile and desktop web browsers smoother than ever, serving as a powerful evolution from TensorFlow.js for executing .tflite models.</p>
+<p>While prior web AI solutions like TensorFlow.js relied on less performant JavaScript-based kernels, we are now making our native, cross-platform runtime with all its optimizations directly available to web developers through WebAssembly. LiteRT.js unlocks impressive performance by running your .tflite models directly in the browser leveraging the state-of-the-art hardware acceleration of LiteRT, including</p>
+<p>XNNPACK</p>
+<p>for CPU,</p>
+<p>ML Drift</p>
+<p>for GPU, and the upcoming WebNN for NPUs.</p>
+<p>Our initial release provides all the tools needed to get started, including the new</p>
+<p>LiteRT.js npm package</p>
+<p>and a</p>
+<p>collection of demos</p>
+<p>showcasing real-world implementation.</p>
+<p>Sorry, your browser doesn&#x27;t support playback for this video</p>
+<p>Vector search right in the browser, powered by LiteRT.js and EmbeddingGemma. Try it here.</p>
+<p>How LiteRT.js benefits web developers</p>
+<p>With LiteRT.js, web developers can integrate models into their apps written in JavaScript or TypeScript to handle complex tasks like text generation, object detection, and audio processing entirely client-side. As LiteRT.js shares a unified cross-platform stack with LiteRT, your web applications automatically benefit from the latest performance upgrades, quantization improvements, and hardware optimizations developed for Android, iOS, and desktop.</p>
+<p>By leveraging LiteRT&#x27;s lowering flow and runtime, you get simple conversion of models from a variety of Python ML frameworks and native hardware acceleration across all major accelerators (CPU / GPU / NPU). To help you unlock these AI capabilities easily, here are the main highlights of LiteRT.js:</p>
+<p>1.PyTorch conversion &amp; tailored quantization</p>
+<p>With</p>
+<p>LiteRT Torch</p>
+<p>, PyTorch models can be converted in a single step, making them instantly ready to leverage advanced browser-based hardware acceleration. Get started today by following the</p>
+<p>LiteRT Torch guide</p>
+<p>.</p>
+<p>For further optimization,</p>
+<p>AI Edge Quantizer</p>
+<p>allows you to configure tailored quantization schemes across different model layers. This achieves substantial size reductions and performance gains while preserving overall model quality. Explore the</p>
+<p>quantization colab</p>
+<p>to see this in action.</p>
+<p>2.Native hardware acceleration across CPU, GPU, and NPU</p>
+<p>LiteRT.js enables high-performance AI inference for a diverse variety of hardware backends.</p>
+<p>CPU</p>
+<p>: utilizes</p>
+<p>XNNPACK</p>
+<p>, Google&#x27;s highly optimized library for on-device CPU acceleration, providing robust multi-thread support and a relaxed SIMD build for enhanced performance.</p>
+<p>GPU</p>
+<p>: powered by</p>
+<p>ML Drift</p>
+<p>, Google&#x27;s leading solution for on-device GPU acceleration. LiteRT.js leverages WebGPU to enable state-of-the-art GPU acceleration on the web.</p>
+<p>NPU</p>
+<p>: harnesses the emerging</p>
+<p>WebNN API</p>
+<p>(currently experimental in Chrome and Edge) to target dedicated NPUs for power-efficient, ultra low-latency inference.</p>
+<p>Ready to accelerate your web applications? Dive into the</p>
+<p>LiteRT.js documentation</p>
+<p>to get started.</p>
+<p>LiteRT.js Architecture Overview</p>
+<p>Performance and real-world impact</p>
+<p>To demonstrate the real-world impact of the unified runtime and hardware-accelerated backends, we evaluated LiteRT.js against existing web solutions. Across classical computer vision and audio processing models, LiteRT.js delivers significant speedups—outperforming other web runtimes by up to 3x across both CPU and GPU inference.</p>
+<p>Note: Performance benchmarks conducted on a 2024 Apple MacBook Pro with M4 Apple Silicon in a controlled browser environment. Individual user performance may vary based on local GPU capabilities, thermal throttling, and browser driver optimization.</p>
+<p>To ground these claims in real-world efficiency, we benchmarked popular AI models using LiteRT.js across three distinct web execution backends:</p>
+<p>CPU (via XNNPACK)</p>
+<p>,</p>
+<p>WebGPU</p>
+<p>, and</p>
+<p>WebNN (via Apple CoreML).</p>
+<p>For demanding real-time applications like object tracking, audio transcription, or image manipulation, leveraging the GPU or NPU via WebGPU or WebNN delivers 5-60x speedup compared to standard CPU execution, ensuring lower latency without compromising performance.</p>
+<p>Note: Performance benchmarks conducted on a 2024 Apple MacBook Pro with M4 Apple Silicon in a controlled browser environment. Individual user performance may vary based on local GPU capabilities, thermal throttling, and browser driver optimization.</p>
+<p>See it in action</p>
+<p>To see LiteRT.js in action, explore our live implementations. LiteRT.js demo source code is available on the</p>
+<p>LiteRT GitHub repository</p>
+<p>and via</p>
+<p>Ultralytics</p>
+<p>.</p>
+<p>LiteRT Ultralytics YOLO integration</p>
+<p>Ultralytics is an artificial intelligence company that specializes in building computer vision tools and models. It is best known as the creator of the YOLO (You Only Look Once) framework, family of real-time object detection and image segmentation models.</p>
+<p>We are excited to share</p>
+<p>official LiteRT export</p>
+<p>support built directly into the Ultralytics Python package. Easily deploy</p>
+<p>Ultralytics YOLO</p>
+<p>models across mobile, edge, and browsers—and go from compilation to runtime in just a few lines of code.</p>
+<p>Sorry, your browser doesn&#x27;t support playback for this video</p>
+<p>Demo: YOLO26, family of real-time vision models</p>
+<p>Depth Estimation</p>
+<p>Depth Anything - monocular depth estimation</p>
+<p>showcases how to transform a standard webcam feed into an interactive 3D point cloud in real-time. Powered by LiteRT.js via WebGPU, it uses the Depth-Anything-V2 model to instantly calculate depth data and map video pixels into a responsive 3D space.</p>
+<p>Sorry, your browser doesn&#x27;t support playback for this video</p>
+<p>Demo: Monocular depth estimation using DepthAnything and WebGPU.</p>
+<p>Image Upscaling</p>
+<p>Upscale images by 4x in the browser using the</p>
+<p>Real-ESRGAN</p>
+<p>model with LiteRT.js, which works by upscaling 128x128 pixel patches to 512x512 which are then reassembled into the final image.</p>
+<p>Sorry, your browser doesn&#x27;t support playback for this video</p>
+<p>Demo: An image of a dog is placed in an image upscaler webpage, where it is upscaled to 4x its size. Image credit</p>
+<p>Get started with LiteRT.js</p>
+<p>Integrating LiteRT.js into your development workflow is straightforward, whether you’re launching a fresh implementation or migrating an existing application to our high-performance runtime. LiteRT.js abstracts the complexities of hardware-level optimization, enabling you to deliver responsive, privacy-focused experiences without the overhead of manual platform tuning.</p>
+<p>The following snippet highlights the streamlined process for initializing, compiling, and running a</p>
+<p>.tflite</p>
+<p>model with GPU acceleration. Using clean, modern JavaScript, you can load your model, feed input tensors, and capture high-speed inference results in real-time. For more detailed instructions, demos, and guidance, please refer to our documentation</p>
+<p>here</p>
+<p>.</p>
+<p>import { loadLiteRt, loadAndCompile, Tensor } from &#x27;@litertjs/core&#x27;; await loadLiteRt(&#x27;path/to/wasm/directory/&#x27;); const model = await loadAndCompile(&#x27;path/to/your/model.tflite&#x27;,{ accelerator: webgpu }); const inputTypedArray = new Float32Array(1 * 3 * 244 * 244); const inputTensor = new Tensor(inputTypedArray, [1, 3, 244, 244]); const results = await model.run(inputTensor); // results is a Tensor stored on GPU. To move it to CPU &amp; convert to a typedArray we use const resultArray = (await results[0].moveTo(&#x27;wasm&#x27;)).toTypedArray();</p>
+<p>JavaScript</p>
+<p>Copied</p>
+<p>What’s next</p>
+<p>We are committed to continually expanding LiteRT.js performance, model coverage, and developer tooling. Looking ahead, our development roadmap centers on advancing WebNN integration for native NPU performance and delivering highly optimized support for on-device generative AI.</p>
+<p>Models:</p>
+<p>Find pretrained .tflite models on</p>
+<p>Kaggle</p>
+<p>or</p>
+<p>LiteRT Hugging Face Community</p>
+<p>.</p>
+<p>Start building:</p>
+<p>Explore the</p>
+<p>LiteRT.js Documentation</p>
+<p>.</p>
+<p>Get the package:</p>
+<p>Download</p>
+<p>@litertjs/core on npm</p>
+<p>.</p>
+<p>Contribute:</p>
+<p>Share your feedback, report bugs, or contribute on our</p>
+<p>GitHub issues page</p>
+<p>.</p>
+<p>LLM support:</p>
+<p>LiteRT-LM.js,</p>
+<p>adds browser support for LLMs via our</p>
+<p>JavaScript API</p>
+<p>.</p>
+<p>TensorFlow.js users</p>
+<p>: See</p>
+<p>here</p>
+<p>for how to leverage LiteRT.js for model inference in existing TensorFlow.js pipelines.</p>
+<p>Acknowledgements</p>
+<p>Ultralytics, for providing YOLO26 media and performance data. Jason Mayes for LiteRT.js demos.</p>
+<p>posted in:</p>
+<p>Web</p>
+<p>AI</p>
+<p>Announcements</p>
+<p>Learn</p>
+<p>Influence</p>
+<p>WebAI</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Tutorials</p>
+<p>Case Studies</p>
+<p>Go agentic across robotics domains with Gemini Helium and Google Antigravity</p>
+<p>DEC. 18, 2026</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Tutorials</p>
+<p>How-To Guides</p>
+<p>Using decision models with A2UI</p>
+<p>DEC. 21, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

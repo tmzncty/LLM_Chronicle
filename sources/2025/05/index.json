@@ -98,6 +98,38 @@
       "snapshot": "hw-12.html",
       "archived_at": "2026-12-31",
       "sha256": "f82b338c325cdaee75d9034cf4e18ea40d1f154c2ca23238b125382d4e1e1c52"
+    },
+    {
+      "ref": "[^13]",
+      "title": "PyTorch Foundation Welcomes vLLM as a Hosted Project - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-foundation-welcomes-vllm/",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f8e4aa3117bd6b4dac189953da2a88e7d9410972736f03892b4b9b9f3cf95f34"
+    },
+    {
+      "ref": "[^14]",
+      "title": "PyTorch Foundation Welcomes DeepSpeed as a Hosted Project - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-foundation-welcomes-deepspeed-as-a-hosted-project/",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dc66e19d9eb7d9e359c6c51e6e4052d9fdfd1cd213bd43fca54068199e7267e8"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Introducing vLLM Hardware Plugin, Best Practice from Ascend NPU（2025-05-12）",
+      "url": "https://vllm.ai/blog/2025-05-12-hardware-plugin",
+      "snapshot": "sw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b90cfea53ffc484c63a340bb1a1c03b642de154dbbb5667bd1b795a4abf213be"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Streaming responses with tool calling · Ollama Blog（2025-05-28）",
+      "url": "https://ollama.com/blog/streaming-tool",
+      "snapshot": "sw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bad71576865c18067951d179c78dbd3e168cd2450c5c2c076c4cb22a34f0a6c7"
     }
   ]
 }

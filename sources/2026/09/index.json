@@ -455,6 +455,30 @@
       "snapshot": "audit-other9-61.html",
       "archived_at": "2026-12-31",
       "sha256": "661b0e82960dd923dc30584222da0487915ece00a0fcae94b0be3d46bc7fb9a8"
+    },
+    {
+      "ref": "[^62]",
+      "title": "Unified Radix Cache in SGLang: one tree for hybrid model prefix caching（2026-09-23）",
+      "url": "https://www.sglang.io/blog/unified-radix-cache",
+      "snapshot": "sw-62.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b653cc54994ab645529b9717c499930b4d09ed11b882a2c4a1f50946c2a341f1"
+    },
+    {
+      "ref": "[^63]",
+      "title": "Release v0.18.0 · InternLM/lmdeploy · GitHub",
+      "url": "https://github.com/InternLM/lmdeploy/releases/tag/v0.18.0",
+      "snapshot": "sw-63.html",
+      "archived_at": "2026-12-31",
+      "sha256": "afdbd3414824e57bad2d1df433099b4309961d4d7d3c58a692a41b01645619c2"
+    },
+    {
+      "ref": "[^64]",
+      "title": "[ascend] support glm52 by wanfengcxz · Pull Request #4928 · InternLM/lmdeploy · GitHub",
+      "url": "https://github.com/InternLM/lmdeploy/pull/4928",
+      "snapshot": "sw-64.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d6ea9fa311678e8a3e6580476c3e838e8bc92691d4d3916d307099284cc4a0a7"
     }
   ],
   "updated_at": "2026-12-31"

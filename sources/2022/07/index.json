@@ -66,6 +66,22 @@
       "snapshot": "hist-9.html",
       "archived_at": "2026-12-31",
       "sha256": "64915b5badb04d47c588d95cd224cd1af971f0ca3b9b73f5651f718cbdc076e4"
+    },
+    {
+      "ref": "[^10]",
+      "title": "The Technology Behind BLOOM Training（2022-07-14）",
+      "url": "https://huggingface.co/blog/bloom-megatron-deepspeed",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2fd75757be4218c4a34c118a2127d119ba924b2f5489b23669c47407e5c43b44"
+    },
+    {
+      "ref": "[^11]",
+      "title": "DeepSpeed Compression: A composable library for extreme compression and zero-cost quantization - Microsoft Research（2022-07-20）",
+      "url": "https://www.microsoft.com/en-us/research/blog/deepspeed-compression-a-composable-library-for-extreme-compression-and-zero-cost-quantization/",
+      "snapshot": "sw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed8fb59a2c7eea4a2b038cd1f2db6aac13cb902cc5377b8a0a3689e4117f96d5"
     }
   ]
 }

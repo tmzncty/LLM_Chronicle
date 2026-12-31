@@ -1,0 +1,382 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>How Hugging Face improved Text Generation performance with XLA — The TensorFlow Blog</title></head><body>
+<p>How Hugging Face improved Text Generation performance with XLA — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2022/11/how-hugging-face-improved-text-generation-performance-with-xla.html</p>
+<p>Community</p>
+<p>·</p>
+<p>XLA</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgN_U3n575Nyh7Nh-tFIa415mgpe7-I5wsDKDhXprOnIYD6AQ0PJU2sTTPIbEDk5xydxOozKrRndn3UKh-Nfqq7zHrULg3dCWBpjkNNbG0oEXnqzPem1sTk3xdV6VXOsEUAeJ0G9RmvxDW8f_ojsHLNKI_RzgUJ8iht8WR1oejqhQdFv3MaIM40gkCm/s1600/Hugging%20Face%20Social.png</p>
+<p>November 28, 2022 —</p>
+<p>Posted by The Hugging Face Team 🤗</p>
+<p>Language models have bloomed in the past few years thanks to the advent of the</p>
+<p>Transformer architecture</p>
+<p>. Although Transformers can be used in many NLP applications, one is particularly alluring: text generation. It caters to the practical goals of automating verbal tasks and to our dreams of future interactions with chatbots. Text generation can significantly …</p>
+<p>Community</p>
+<p>·</p>
+<p>XLA</p>
+<p>·</p>
+<p>How Hugging Face improved Text Generation performance with XLA</p>
+<p>November 28, 2022</p>
+<p>Posted by The Hugging Face Team 🤗</p>
+<p>Language models have bloomed in the past few years thanks to the advent of the</p>
+<p>Transformer architecture</p>
+<p>. Although Transformers can be used in many NLP applications, one is particularly alluring: text generation. It caters to the practical goals of automating verbal tasks and to our dreams of future interactions with chatbots.</p>
+<p>Text generation can significantly impact user experiences. So, optimizing the generation process for throughput and latency is crucial. On that end,</p>
+<p>XLA</p>
+<p>is a great choice for accelerating TensorFlow models. The caveat is that some tasks, like text generation, are not natively XLA-friendly.</p>
+<p>The Hugging Face team</p>
+<p>recently added support</p>
+<p>for XLA-powered text generation in 🤗</p>
+<p>transformers</p>
+<p>for the TensorFlow models. This post dives deeper into the design choices that had to be made in order to make the text generation models TensorFlow XLA-compatible. Through these changes to incorporate XLA compatibility, we were able to significantly improve the speed of the text generation models ~ 100x faster than before.</p>
+<p>A Deeper Dive into Text Generation</p>
+<p>To understand why XLA is non-trivial to implement for text generation, we need to understand text generation in more detail and identify the areas that would benefit the most from XLA.</p>
+<p>Popular models based on the Transformer architecture (such as</p>
+<p>GPT2</p>
+<p>) rely on autoregressive text generation to produce their outputs. Autoregressive text generation (also known as language modeling) is when a model is iteratively called to predict the next token, given the tokens generated so far, until some stopping criterion is reached. Below is a schematic of a typical text generation loop:</p>
+<p>Any autoregressive text generation pipeline usually contains two main stages in addition to the model forward pass:</p>
+<p>logits processing</p>
+<p>and</p>
+<p>next token selection</p>
+<p>.</p>
+<p>Next token selection</p>
+<p>Next token selection is, as the name suggests, the process of selecting the token for the current iteration of text generation. There are a couple of strategies to perform next token selection:</p>
+<p>Greedy decoding</p>
+<p>. The simplest strategy, known as greedy decoding, simply picks the token with the highest probability as predicted by the underlying text generation model.</p>
+<p>Beam search</p>
+<p>. The quality of greedy decoding can be improved with beam search, where a predetermined number of best partial solutions are kept as candidates at the cost of additional resources. Beam search is particularly promising to obtain factual information from the language model, but it struggles with creative outputs.</p>
+<p>Sampling</p>
+<p>. For tasks that require creativity, a third strategy known as sampling is the most effective, where each subsequent input token is sampled from the probability distribution of the predicted tokens.</p>
+<p>You can read more about these strategies in</p>
+<p>this blog post</p>
+<p>.</p>
+<p>Logit preprocessing</p>
+<p>Perhaps the least discussed step of text generation is what happens between the model forward pass and the next token selection. When performing a forward pass with a text generation model, you will obtain the unnormalized log probabilities for each token (also known as logits). At this stage, you can freely manipulate the logits to impart the desired behavior to text generation. Here are some examples:</p>
+<p>You can prevent certain tokens from being generated if you set their logits to a very large negative value;</p>
+<p>Token repetition can be reduced if you add a penalty to all tokens that have been previously generated;</p>
+<p>You can nudge sampling towards the most likely tokens if you multiply all logits by a constant smaller than one, also known as</p>
+<p>temperature scaling</p>
+<p>.</p>
+<p>Before you move on to the XLA section of this blog post, there is one more technical aspect of autoregressive text generation that you should know about. The input to a language model is the sequence of tokens generated so far. So, if the input has N tokens, the current forward pass will repeat some attention-related computations from the previous N-1 tokens. The actual details behind these repeated computations deserve (and have) a blog post of their own, the</p>
+<p>illustrated GPT-2</p>
+<p>. In summary, you can (and should) cache the keys and the values from the masked self-attention layers where the size of the cache equals the number of input tokens obtained in the previous generation iteration.</p>
+<p>Here we identified three keys areas that could benefit from XLA:</p>
+<p>Control flow</p>
+<p>Data structures</p>
+<p>Utilities accepting dynamically shaped inputs</p>
+<p>Adjusting Text Generation for XLA</p>
+<p>As a TensorFlow user, the first thing you must do if you want to compile your function with XLA is to ensure that it can be wrapped with a</p>
+<p>tf.function</p>
+<p>and handled with</p>
+<p>AutoGraph</p>
+<p>. There are many different paths you can follow to get it done for autoregressive text generation – this section will cover the design decisions made at Hugging Face 🤗, and is by no means prescriptive.</p>
+<p>Switching between eager execution and XLA-enabled graph mode should come with as few surprises as possible. This design decision is paramount to the</p>
+<p>transformers</p>
+<p>library team. Eager execution provides an easy interface to the TensorFlow users for better interaction, greatly improving the user experience. To maintain a similar level of user experience, it is important for us to reduce the friction of XLA conversion.</p>
+<p>Control flow</p>
+<p>As mentioned earlier, text generation is an iterative process. You condition the inputs based on what has been generated, where the first generation is usually “seeded” with a start token. But, this continuity is not infinite – the generation process terminates with a stopping criterion.</p>
+<p>For dealing with such a continuous process, we resort to</p>
+<p>while</p>
+<p>statements.</p>
+<p>AutoGraph can automatically handle</p>
+<p>most</p>
+<p>while</p>
+<p>statements with no changes, but if the</p>
+<p>while</p>
+<p>condition is a tensor, then it will be converted to a</p>
+<p>tf.while_loop</p>
+<p>in the function created by</p>
+<p>tf.function</p>
+<p>. With</p>
+<p>tf.while_loop</p>
+<p>, you can specify which variables will be used across iterations and if they are shape-invariant or not (which you can’t do with regular Python while statements, more on this later).</p>
+<p># This will have an implicit conversion to a `tf.while_loop` in a `tf.function`</p>
+<p>x = tf.constant([</p>
+<p>10.0</p>
+<p>,</p>
+<p>20.0</p>
+<p>])</p>
+<p>while</p>
+<p>tf.reduce_sum(x) &gt;</p>
+<p>1.0</p>
+<p>:</p>
+<p>x = x /</p>
+<p>2</p>
+<p># This will give you no surprises and a finer control over the loop.</p>
+<p>x = tf.constant([</p>
+<p>10.0</p>
+<p>,</p>
+<p>20.0</p>
+<p>])</p>
+<p>x = tf.while_loop(</p>
+<p>cond=</p>
+<p>lambda</p>
+<p>x: tf.reduce_sum(x) &gt;</p>
+<p>1.0</p>
+<p>,</p>
+<p>body=</p>
+<p>lambda</p>
+<p>x: [x /</p>
+<p>2</p>
+<p>],</p>
+<p>loop_vars=[x]</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>An advantage of using</p>
+<p>tf.while_loop</p>
+<p>for the text generation autoregressive loop is that the stopping conditions become clearly identifiable – they are the termination condition of the loop, corresponding to its</p>
+<p>cond</p>
+<p>argument. Here are two examples we resorted to</p>
+<p>tf.while_loop</p>
+<p>with explicit conditioning:</p>
+<p>Greedy search</p>
+<p>Beam search</p>
+<p>Sometimes a</p>
+<p>for</p>
+<p>loop repeats the same operation for an array of inputs, such as in the processing of candidates for beam search.</p>
+<p>AutoGraph’s strategy</p>
+<p>will greatly depend on the type of the condition variable, but there are further alternatives that do not rely on AutoGraph. For instance, vectorization can be a powerful strategy – instead of applying a set of operations for each data point/slice, you apply the same operations across a dimension of your data. However, it has some drawbacks. Skipping operations is not desirable with vectorized operations, so it is a trade-off you should consider.</p>
+<p># Certain `for` loops might skip some unneeded computations ...</p>
+<p>x = tf.range(</p>
+<p>10</p>
+<p>) -</p>
+<p>2</p>
+<p>x_2 = []</p>
+<p>for</p>
+<p>value</p>
+<p>in</p>
+<p>x:</p>
+<p>if</p>
+<p>value &gt;</p>
+<p>0</p>
+<p>:</p>
+<p>value = value /</p>
+<p>2</p>
+<p>x_2.append(tf.cast(value, tf.float64))</p>
+<p>y = tf.maximum(tf.stack(x_2),</p>
+<p>0</p>
+<p>)</p>
+<p># ... but the benefit might be small for loss in readability compared to a</p>
+<p># vectorized operation, especially if the performance gains from a simpler</p>
+<p># control flow are factored in.</p>
+<p>x = tf.range(</p>
+<p>10</p>
+<p>) -</p>
+<p>2</p>
+<p>x_2 = x /</p>
+<p>2</p>
+<p>y = tf.maximum(x_2,</p>
+<p>0</p>
+<p>)</p>
+<p>In the beam search candidate loop, some of the iterations can be skipped because you can tell in advance that the result will not be used. The ratio of skipped iterations was low and the readability benefits of vectorization were considerable, so we adopted a vectorization strategy to execute the candidate processing in beam search.</p>
+<p>Here</p>
+<p>is one example of logit processing, benefitting from this type of vectorization.</p>
+<p>The last type of control flow that must be addressed for text generation is the</p>
+<p>if/else</p>
+<p>branches. Similarly to</p>
+<p>while</p>
+<p>statements,</p>
+<p>AutoGraph will convert</p>
+<p>if</p>
+<p>statements into</p>
+<p>tf.cond</p>
+<p>if the condition is a tensor.</p>
+<p># If statements can look trivial like this one.</p>
+<p>x = tf.constant(</p>
+<p>1.0</p>
+<p>)</p>
+<p>if</p>
+<p>x &gt;</p>
+<p>0.0</p>
+<p>:</p>
+<p>x = x -</p>
+<p>1.0</p>
+<p># However, they should be treated with care inside a `tf.function`</p>
+<p>x = tf.constant(</p>
+<p>1.0</p>
+<p>)</p>
+<p>x = tf.cond(</p>
+<p>tf.greater(x,</p>
+<p>0.0</p>
+<p>),</p>
+<p>lambda</p>
+<p>: x -</p>
+<p>1.0</p>
+<p>,</p>
+<p>lambda</p>
+<p>: x</p>
+<p>)</p>
+<p>This conversion places some constraints on your design: the branches of your</p>
+<p>if</p>
+<p>statement must now be converted to function calls, and both branches must return the same number and type of outputs. This change impacts complex logit processors, such as the one that prevents specific tokens from being generated.</p>
+<p>Here</p>
+<p>is one example that shows our XLA port to filter undesirable tokens as a part of logit processing.</p>
+<p>Data structures</p>
+<p>In text generation, many data structures don’t have a static dimension that depends on how many tokens were generated up to that point. This includes:</p>
+<p>generated tokens themselves,</p>
+<p>attention masks for the tokens,</p>
+<p>and cached attention data as mentioned in the previous section,</p>
+<p>among others. Although</p>
+<p>tf.while_loop</p>
+<p>allows you</p>
+<p>to use variables with varying shapes across iterations, this process will trigger re-tracing, which should be avoided whenever possible since it’s computationally expensive. You can refer to</p>
+<p>the official commentary on tracing</p>
+<p>in case you want to delve deeper.</p>
+<p>The summary here is that if you constantly call your</p>
+<p>tf.function</p>
+<p>wrapped function with the same input tensor shape and type (even if they have different data), and do not use new non-tensor inputs, you will not incur tracing-related penalties.</p>
+<p>At this point, you might have anticipated why loops with dynamic shapes are not desirable for text generation. In particular, the model forward pass would have to be retraced as more and more generated tokens are used as part of its input, which would be undesirable. As an alternative, our implementation of autoregressive text generation</p>
+<p>uses static shapes</p>
+<p>obtained from the maximum possible generation length. Those structures can be padded and easily ignored thanks to the attention masking mechanisms in the Transformer architecture. Similarly, tracing is also a problem when your function itself has different possible input shapes. For text generation, this problem is handled the same way: you can (and should) pad your input prompt to reduce the possible input lengths.</p>
+<p># You have to run each section separately, commenting out the other.</p>
+<p>import</p>
+<p>time</p>
+<p>import</p>
+<p>tensorflow</p>
+<p>as</p>
+<p>tf</p>
+<p># Same function being called with different input shapes. Notice how the</p>
+<p># compilation times change -- most of the weight lifting is done on the</p>
+<p># first call.</p>
+<p>@tf.function(jit_compile=True)</p>
+<p>def</p>
+<p>reduce_fn_1</p>
+<p>(vector):</p>
+<p>return</p>
+<p>tf.reduce_sum(vector)</p>
+<p>for</p>
+<p>i</p>
+<p>in</p>
+<p>range(</p>
+<p>10</p>
+<p>,</p>
+<p>13</p>
+<p>):</p>
+<p>start = time.time_ns()</p>
+<p>reduce_fn_1(tf.range(i))</p>
+<p>end = time.time_ns()</p>
+<p>print(</p>
+<p>f&quot;Execution time --</p>
+<p>{(end - start) /</p>
+<p>1e6</p>
+<p>:</p>
+<p>.1</p>
+<p>f}</p>
+<p>ms&quot;</p>
+<p>)</p>
+<p># &gt; Execution time -- 520.4 ms</p>
+<p># &gt; Execution time -- 26.1 ms</p>
+<p># &gt; Execution time -- 25.9 ms</p>
+<p># Now with a padded structure. Despite padding being much larger than the</p>
+<p># actual data, the execution time is much lower because there is no retracing.</p>
+<p>@tf.function(jit_compile=True)</p>
+<p>def</p>
+<p>reduce_fn_2</p>
+<p>(vector):</p>
+<p>return</p>
+<p>tf.reduce_sum(vector)</p>
+<p>padded_length =</p>
+<p>512</p>
+<p>for</p>
+<p>i</p>
+<p>in</p>
+<p>range(</p>
+<p>10</p>
+<p>,</p>
+<p>13</p>
+<p>):</p>
+<p>start = time.time_ns()</p>
+<p>reduce_fn_2(tf.pad(tf.range(i), [[</p>
+<p>0</p>
+<p>, padded_length - i]]))</p>
+<p>end = time.time_ns()</p>
+<p>print(</p>
+<p>f&quot;Execution time --</p>
+<p>{(end - start) /</p>
+<p>1e6</p>
+<p>:</p>
+<p>.1</p>
+<p>f}</p>
+<p>ms&quot;</p>
+<p>)</p>
+<p># &gt; Execution time -- 511.8 ms</p>
+<p># &gt; Execution time -- 0.7 ms</p>
+<p># &gt; Execution time -- 0.4 ms</p>
+<p>Positional embeddings</p>
+<p>Transformer-based language models rely on</p>
+<p>positional embeddings</p>
+<p>for the input tokens since the Transformer architecture is permutation invariant. These positional embeddings are often derived from the size of the structures. With padded structures, that is no longer possible, as the length of the input sequences no longer matches the number of generated tokens. In fact, because different models have different ways of retrieving these positional embeddings given the position index, the most straightforward solution was to use explicit positional indexes for the tokens while generating and to perform some ad-hoc model surgery to handle them.</p>
+<p>Here are a couple of example model surgeries that we made to make the underlying models XLA-compatible:</p>
+<p>T5 (</p>
+<p>pull request</p>
+<p>)</p>
+<p>GPT-J (</p>
+<p>pull request</p>
+<p>)</p>
+<p>Finally, to make our users aware of the potential failure cases and limitations of XLA, we ensured adding informative in-code exceptions (</p>
+<p>an example</p>
+<p>).</p>
+<p>To summarize, our journey from a naive TensorFlow text generation implementation to an XLA-powered one consisted of:</p>
+<p>Replacing for/while Python loops conditional on tensors with</p>
+<p>tf.while_loop</p>
+<p>or vectorization;</p>
+<p>Replacing if/else operations conditioned on tensors with</p>
+<p>tf.cond</p>
+<p>;</p>
+<p>Creating fixed-size tensors for all tensors that had dynamic size;</p>
+<p>Stopping relying on tensor shapes to obtain the positional embedding;</p>
+<p>Documenting proper use of the XLA-enabled text generation.</p>
+<p>What’s next?</p>
+<p>The journey to XLA-accelerated TensorFlow text generation by Hugging Face 🤗 was full of learning opportunities. But more importantly, the results speak for themselves: with these changes,</p>
+<p>TensorFlow text generation can execute 100x faster than before</p>
+<p>! You can try it yourself in</p>
+<p>this Colab</p>
+<p>and</p>
+<p>can check out some benchmarks here</p>
+<p>.</p>
+<p>Bringing XLA into your mission-critical application can greatly impact driving down costs and latency. The key to accessing these benefits lies in understanding how AutoGraph and tracing work to bring the most out of them. Have a look at the resources shared in this blog post and give it a go!</p>
+<p>Acknowledgements</p>
+<p>Thanks to the TensorFlow team for bringing support for XLA. Thanks to Joao Gante (Hugging Face) for spearheading the development of XLA-enabled text generation models for TensorFlow in 🤗 Transformers.</p>
+<p>Community</p>
+<p>XLA</p>
+<p>Next post</p>
+<p>Community</p>
+<p>·</p>
+<p>XLA</p>
+<p>·</p>
+<p>How Hugging Face improved Text Generation performance with XLA</p>
+<p>November 28, 2022</p>
+<p>—</p>
+<p>Posted by The Hugging Face Team 🤗</p>
+<p>Language models have bloomed in the past few years thanks to the advent of the</p>
+<p>Transformer architecture</p>
+<p>. Although Transformers can be used in many NLP applications, one is particularly alluring: text generation. It caters to the practical goals of automating verbal tasks and to our dreams of future interactions with chatbots. Text generation can significantly …</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

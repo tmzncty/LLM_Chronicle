@@ -186,6 +186,38 @@
       "snapshot": "hist-22.html",
       "archived_at": "2026-12-31",
       "sha256": "830fec7aca0257f16ef547ec18f4c4d40685102e8ae8ee7bfc17bf1621ba33f4"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Release v0.1.0 · ml-explore/mlx · GitHub（2024-02-01）",
+      "url": "https://github.com/ml-explore/mlx/releases/tag/v0.1.0",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "948fd3f77fde49463254e9854705d36558421d5407fa52783f569a74ddf4ca3f"
+    },
+    {
+      "ref": "[^24]",
+      "title": "OpenAI compatibility · Ollama Blog（2024-02-08）",
+      "url": "https://ollama.com/blog/openai-compatibility",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fbb103199e9bf46a4b917f7578659926995cfb2ce12f4068e206b354d722bb3b"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Windows preview · Ollama Blog（2024-02-15）",
+      "url": "https://ollama.com/blog/windows-preview",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "087477947cdb35b38c10478db2953107e24145557801af0ed8cd8b90f8fa1786"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Introducing Gemma models in Keras - Google Developers Blog",
+      "url": "https://developers.googleblog.com/introducing-gemma-models-in-keras/",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c23ff26f1ebbf1a9a73f0834c2f335ade230b6d5294cda089c22d04bda231e31"
     }
   ],
   "updated_at": "2026-12-31"

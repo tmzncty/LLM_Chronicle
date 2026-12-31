@@ -132,6 +132,54 @@
       "snapshot": "hw-15.html",
       "archived_at": "2026-12-31",
       "sha256": "3bb509298a1e6e733b6bf4a0f3c97ef620aca83f114ef087c8d74880f2d9cffe"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2401.08671] DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference（2024-01-09，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2401.08671",
+      "snapshot": "sw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "742e12f76ade74f94e7193e9447e00e97d652dd7839eb2c0270b4111cc2f5a5b"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Release DeepSpeed v0.12.0 · deepspeedai/DeepSpeed · GitHub（2023-11-03）",
+      "url": "https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.12.0",
+      "snapshot": "sw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ab0c5e808fe571d2f43b4a7c456fe9bfcd372dacc961ffdc4baffd5b86a90c7a"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Make LLM Fine-tuning 2x faster with Unsloth and 🤗 TRL",
+      "url": "https://huggingface.co/blog/unsloth-trl",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de1857c895bd751097ea74e61c2d79e1ae16b56e52f76e047093c8f4c8b38f80"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Fast and Expressive LLM Inference with RadixAttention and SGLang - LMSYS Org（2024-01-17）",
+      "url": "https://lmsys.org/blog/2024-01-17-sglang/",
+      "snapshot": "sw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "38a11a45e06ea6bfdc33ab710d9a12abb45078910078c452880e4af1bad63203"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Python & JavaScript Libraries · Ollama Blog（2024-01-23）",
+      "url": "https://ollama.com/blog/python-javascript-libraries",
+      "snapshot": "sw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "474d77d10b09648d09c2a5fb08c5a90936cfe47503ae8f10af48a4b92a492ade"
+    },
+    {
+      "ref": "[^21]",
+      "title": "PyTorch 2.2: FlashAttention-v2 integration, AOTInductor - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch2-2/",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "58bd04472fe8c9de82d83956e92f4f1b3b43517cf23beb254dcfcd15fc592501"
     }
   ]
 }

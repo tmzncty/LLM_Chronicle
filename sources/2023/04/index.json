@@ -206,6 +206,14 @@
       "snapshot": "hw-25.html",
       "archived_at": "2026-12-31",
       "sha256": "9bf2e6c7fd94ca8b6d2425f81cf03599db800575a3279699df2917de0392d824"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Release DeepSpeed v0.9.0 · deepspeedai/DeepSpeed · GitHub（2023-04-13）",
+      "url": "https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.9.0",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "48b8bc7d61bd089fc10f0ea46a55c69bf9a3c57d0fd559ca19c6cc8e52d654a5"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing TensorFlow.js: Machine Learning in Javascript — The TensorFlow Blog</title></head><body>
+<p>Introducing TensorFlow.js: Machine Learning in Javascript — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2018/03/introducing-tensorflowjs-machine-learning-javascript.html</p>
+<p>TensorFlow.js</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_-zQTIa9Kq5Ock3cXxKEZxBX7TPTp3fH0hlCSHekNvOdyt7eBfdKxFPO8eIDvmCjes6LzY9G8PUVEmIOEcUbbDnEePQUwnWGLhkmrPZyMM5Joq-9lOcTBxoVs4uBgSiNIQJ_4liZz_oQ/s1600/pacman+webcam.png</p>
+<p>March 30, 2018 —</p>
+<p>Posted by</p>
+<p>Josh Gordon</p>
+<p>and</p>
+<p>Sara Robinson</p>
+<p>, Developer Advocates</p>
+<p>We’re excited to introduce</p>
+<p>TensorFlow.js</p>
+<p>, an open-source library you can use to define, train, and run machine learning models entirely in the browser, using Javascript and a high-level layers API. If you’re a Javascript developer who’s new to ML, TensorFlow.js is a great way to begin learning. Or, if you’re a ML developer who’s new to …</p>
+<p>TensorFlow.js</p>
+<p>·</p>
+<p>Introducing TensorFlow.js: Machine Learning in Javascript</p>
+<p>March 30, 2018</p>
+<p>Posted by</p>
+<p>Josh Gordon</p>
+<p>and</p>
+<p>Sara Robinson</p>
+<p>, Developer Advocates</p>
+<p>We’re excited to introduce</p>
+<p>TensorFlow.js</p>
+<p>, an open-source library you can use to define, train, and run machine learning models entirely in the browser, using Javascript and a high-level layers API. If you’re a Javascript developer who’s new to ML, TensorFlow.js is a great way to begin learning. Or, if you’re a ML developer who’s new to Javascript, read on to learn more about new opportunities for in-browser ML. In this post, we’ll give you a quick overview of TensorFlow.js, and getting started resources you can use to try it out.</p>
+<p>In-Browser ML</p>
+<p>Running machine learning programs entirely client-side in the browser unlocks new opportunities, like interactive ML! If you’re watching the</p>
+<p>livestream</p>
+<p>for the</p>
+<p>TensorFlow Developer Summit</p>
+<p>, during the TensorFlow.js talk you’ll find a demo where</p>
+<p>@dsmilkov</p>
+<p>and</p>
+<p>@nsthorat</p>
+<p>train a model to control a PAC-MAN game using computer vision and a webcam, entirely in the browser. You can try it out yourself, too, with the link below — and find the source in the</p>
+<p>examples</p>
+<p>folder.</p>
+<p>Turn your webcam into a controller for PAC-MAN</p>
+<p>using a Neural Network</p>
+<p>.</p>
+<p>If you’d like to try another game, give the</p>
+<p>Emoji Scavenger Hunt</p>
+<p>a whirl — this time, from a browser on your mobile phone.</p>
+<p>The Emoji Scavenger Hunt</p>
+<p>is another fun example of an application built using TensorFlow.js. Try it using your phone, and find the source</p>
+<p>here</p>
+<p>.</p>
+<p>ML running in the browser means that from a user’s perspective, there’s no need to install any libraries or drivers. Just open a webpage, and your program is ready to run. In addition, it’s ready to run with GPU acceleration. TensorFlow.js automatically supports WebGL, and will accelerate your code behind the scenes when a GPU is available. Users may also open your webpage from a mobile device, in which case your model can take advantage of sensor data, say from a gyroscope or accelerometer. Finally, all data stays on the client, making TensorFlow.js useful for low-latency inference, as well as for privacy preserving applications.</p>
+<p>What can you do with TensorFlow.js?</p>
+<p>If you’re developing with TensorFlow.js, here are three workflows you can consider.</p>
+<p>You can import an existing, pre-trained model for inference.</p>
+<p>If you have an existing TensorFlow or</p>
+<p>Keras</p>
+<p>model you’ve previously trained offline, you can convert into TensorFlow.js format, and load it into the browser for inference.</p>
+<p>You can re-train an imported model.</p>
+<p>As in the Pac-Man demo above, you can use transfer learning to augment an existing model trained offline using a small amount of data collected in the browser using a technique called Image Retraining. This is one way to train an accurate model quickly, using only a small amount of data.</p>
+<p>Author models directly in browser.</p>
+<p>You can also use TensorFlow.js to define, train, and run models entirely in the browser using Javascript and a high-level layers API. If you’re familiar with</p>
+<p>Keras</p>
+<p>, the high-level layers API should feel familiar.</p>
+<p>Let’s see some code</p>
+<p>If you like, you can head directly to the</p>
+<p>samples</p>
+<p>or</p>
+<p>tutorials</p>
+<p>to get started. These show how-to export a model defined in Python for inference in the browser, as well as how to define and train models entirely in Javascript. As a quick preview, here’s a snippet of code that defines a neural network to classify flowers, much like on the getting started</p>
+<p>guide</p>
+<p>on TensorFlow.org. Here, we’ll define a model using a stack of layers.</p>
+<p>import * as tf from ‘@tensorflow/tfjs’; const model = tf.sequential(); model.add(tf.layers.dense({inputShape: [4], units: 100})); model.add(tf.layers.dense({units: 4})); model.compile({loss: ‘categoricalCrossentropy’, optimizer: ‘sgd’});</p>
+<p>The layers API we’re using here supports all of the Keras layers found in the examples</p>
+<p>directory</p>
+<p>(including Dense, CNN, LSTM, and so on). We can then train our model using the same Keras-compatible API with a method call:</p>
+<p>await model.fit( xData, yData, { batchSize: batchSize, epochs: epochs });</p>
+<p>The model is now ready to use to make predictions:</p>
+<p>// Get measurements for a new flower to generate a prediction // The first argument is the data, and the second is the shape. const inputData = tf.tensor2d([[4.8, 3.0, 1.4, 0.1]], [1, 4]); // Get the highest confidence prediction from our model const result = model.predict(inputData); const winner = irisClasses[result.argMax().dataSync()[0]]; // Display the winner console.log(winner);</p>
+<p>TensorFlow.js also includes a low-level API (previously</p>
+<p>deeplearn.js</p>
+<p>) and support for</p>
+<p>Eager execution</p>
+<p>. You can learn more about these by watching the talk at the TensorFlow Developer Summit.</p>
+<p>An overview of TensorFlow.js APIs. TensorFlow.js is powered by WebGL and provides a high-level layers API for defining models, and a low-level API for linear algebra and automatic differentiation. TensorFlow.js supports importing TensorFlow SavedModels and Keras models.</p>
+<p>How does TensorFlow.js relate to deeplearn.js?</p>
+<p>Good question! TensorFlow.js, an ecosystem of JavaScript tools for machine learning, is the successor to deeplearn.js which is now called TensorFlow.js Core. TensorFlow.js also includes a Layers API, which is a higher level library for building machine learning models that uses Core, as well as tools for automatically porting TensorFlow SavedModels and Keras hdf5 models. For answers to more questions like this, check out the</p>
+<p>FAQ</p>
+<p>.</p>
+<p>Where’s the best place to learn more?</p>
+<p>To learn more about TensorFlow.js, visit the project</p>
+<p>homepage</p>
+<p>, check out the</p>
+<p>tutorials</p>
+<p>, and try the</p>
+<p>examples</p>
+<p>. You can also watch the talk from the 2018 TensorFlow Developer Summit, and follow TensorFlow on</p>
+<p>Twitter</p>
+<p>. To learn more about TensorFlow.js, visit the project</p>
+<p>homepage</p>
+<p>, check out the</p>
+<p>tutorials</p>
+<p>, and try the</p>
+<p>examples</p>
+<p>. You can also watch the talk from the 2018 TensorFlow Developer Summit, and follow TensorFlow on</p>
+<p>Twitter</p>
+<p>.</p>
+<p>Live from Mountain View, CA! Join the TensorFlow team as they host the second annual TensorFlow Dev Summit. All the sessions will be recorded and uploaded to the channel today./td&gt;</p>
+<p>Thanks for reading, and we’re excited to see what you’ll create with TensorFlow.js! If you like, you can follow</p>
+<p>@dsmilkov</p>
+<p>,</p>
+<p>@nsthorat</p>
+<p>, and</p>
+<p>@sqcai</p>
+<p>from the TensorFlow.js team on Twitter for updates.</p>
+<p>TensorFlow.js</p>
+<p>Next post</p>
+<p>TensorFlow.js</p>
+<p>·</p>
+<p>Introducing TensorFlow.js: Machine Learning in Javascript</p>
+<p>March 30, 2018</p>
+<p>—</p>
+<p>Posted by</p>
+<p>Josh Gordon</p>
+<p>and</p>
+<p>Sara Robinson</p>
+<p>, Developer Advocates</p>
+<p>We’re excited to introduce</p>
+<p>TensorFlow.js</p>
+<p>, an open-source library you can use to define, train, and run machine learning models entirely in the browser, using Javascript and a high-level layers API. If you’re a Javascript developer who’s new to ML, TensorFlow.js is a great way to begin learning. Or, if you’re a ML developer who’s new to …</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

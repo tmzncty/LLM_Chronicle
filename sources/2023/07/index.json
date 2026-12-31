@@ -180,6 +180,22 @@
       "snapshot": "hist-22.html",
       "archived_at": "2026-12-31",
       "sha256": "21470209d8d8190cc49fc90cad9c5aeb2465af3999e2b8006958fa10c96da3e3"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Release v1.0.0 · huggingface/text-generation-inference · GitHub（2023-07-28）",
+      "url": "https://github.com/huggingface/text-generation-inference/releases/tag/v1.0.0",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "186960161a18f7a0b231a5b1127f6a5448970c433da75054889ee09f663fca61"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Performant Distributed checkpointing in Production with IBM - PyTorch",
+      "url": "https://pytorch.org/blog/performant-distributed-checkpointing/",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "902c895926a24471d068f957333912de5d3ecb4a48b125baa8f8e56f2a0a5484"
     }
   ],
   "updated_at": "2026-12-31"

@@ -33,6 +33,22 @@
       "snapshot": "hw-4.html",
       "archived_at": "2026-12-31",
       "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2008.09213] Heterogeneity-Aware Cluster Scheduling Policies for Deep Learning Workloads",
+      "url": "https://arxiv.org/abs/2008.09213",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "66605ca1c7dcf5850b03ff8530678aafc27485b14fed7f668d98b21ce429f839"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2008.12260] Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning",
+      "url": "https://arxiv.org/abs/2008.12260",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "011a1ebd0c54985d1c74b78a37233e03760c2565bd572b17b4baaf9e105e6788"
     }
   ]
 }

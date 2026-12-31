@@ -198,6 +198,22 @@
       "snapshot": "hw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "e12c8c8338ab42f86c5d6f757becdfcab55f53f581d63683edc42070e748c973"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Reducing Model Checkpointing Times by Over 10x with PyTorch Distributed Asynchronous Checkpointing - PyTorch",
+      "url": "https://pytorch.org/blog/reducing-checkpointing-times/",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ca39d9196a611b34cac61bed98e45ac236a940c38a7028d5d2209b407ece99c2"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2407.00079] Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving（2024-06-24，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2407.00079",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2295cc9b7a1477b4bda0958825ffdd5472b6f102c415d7d0066f83d01ed6dba3"
     }
   ],
   "updated_at": "2026-12-31"

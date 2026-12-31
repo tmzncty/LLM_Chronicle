@@ -45,6 +45,38 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "d4e13b01f5fee551fb4cdd8439ae1270147651c0c26b702ddcbdf75398276b73"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1910.03771] HuggingFace's Transformers: State-of-the-art Natural Language Processing（2019-10-09，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/1910.03771",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8a4060350e4e9f56c651647eefbc95ae9b756f8042039d752dfff97dcc759b3b"
+    },
+    {
+      "ref": "[^7]",
+      "title": "PyTorch 1.3 adds mobile, privacy, quantization, and named tensors - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-dot-3-adds-mobile-privacy-quantization-and-named-tensors/",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a278d876ec941a6e7492077c4196ae1120eefa69be1a01e40fdbc3d65e8831bd"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Release ONNX Runtime v1.0.0 · microsoft/onnxruntime · GitHub（2019-10-30）",
+      "url": "https://github.com/microsoft/onnxruntime/releases/tag/v1.0.0",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ea72da9f9332edbbfc512a648621fed06c2b9f4a8c6cf97b48ade6fe68e3a7a0"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Release v1.0 · onnx/onnx · GitHub（2017-12-06）",
+      "url": "https://github.com/onnx/onnx/releases/tag/v1.0",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2aa4cddcb43e85594b195feae611276f400df3285600feda7129ea9f678fdbb4"
     }
   ],
   "updated_at": "2026-12-31"

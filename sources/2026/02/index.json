@@ -176,6 +176,14 @@
       "snapshot": "hw-20.html",
       "archived_at": "2026-12-31",
       "sha256": "df88b2025df4773e99525bb1db1533344ead8f6d1b01302cdef6e9a6cf65ab4c"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Transformers.js v4: Now Available on NPM!（2026-02-09）",
+      "url": "https://huggingface.co/blog/transformersjs-v4",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "67603f1d8ce716d0051eb3ace02ed87ed7359a9bcd0f60c7ecd4fdeba7b7d21f"
     }
   ]
 }

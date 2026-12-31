@@ -48,6 +48,14 @@
       "snapshot": "hist-6.html",
       "archived_at": "2026-12-31",
       "sha256": "8e4edcc89a47822ce71e30aae2b4897e9d6b30aded37f4c80b3181c53762eb6b"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2207.00032] DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale（2022-06-30，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2207.00032",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "31c3192ec75b67499d98c4fb5ee7d9ffac017fee2590a3e64096217cb1ba1976"
     }
   ],
   "updated_at": "2026-12-31"

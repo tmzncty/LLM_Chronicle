@@ -61,6 +61,30 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "5b21d49a222d16dfe4741f1c08a035df95483e0c136c731b6a9a2a9b07238635"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Release TensorRT OSS v8.0.1 · NVIDIA/TensorRT · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT/releases/tag/8.0.1",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "33c91b4e3f62031fec362c515571453ba7a248c326b448d8326484fbcdad3312"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Using the NVIDIA CUDA Stream-Ordered Memory Allocator, Part 1 | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/using-cuda-stream-ordered-memory-allocator-part-1/",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0932a216373642a4ab2e25d06bf64aadbaed82f7cb0a17c5e5b6fff2cf88cd1d"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Introducing Triton: Open-source GPU programming for neural networks（2021-07-28）",
+      "url": "https://openai.com/index/triton/",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8db391ab6104dfafd02242c8b197d078f4c86c5233237edfc4f258e6dde644e9"
     }
   ],
   "updated_at": "2026-12-31"

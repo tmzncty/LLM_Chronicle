@@ -183,6 +183,30 @@
       "snapshot": "hw-21.html",
       "archived_at": "2026-12-31",
       "sha256": "e4493d81d7bcb57ddc4914f6398e974e4b9c50fa78992b3494451e70bfee8947"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Inside vLLM’s New KV Offloading Connector: Smarter Memory Transfer for Maximizing Inference Throughput（2026-01-08）",
+      "url": "https://vllm.ai/blog/2026-01-08-kv-offloading-connector",
+      "snapshot": "sw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d83324441fde6b2d2275d730b35f87d1d78cd8134a092631d720796b74071aa5"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Release Transformers v5 · huggingface/transformers · GitHub（2026-01-26）",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.0.0",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5494fe72ca83f455543b211a9a28ca5bfbc084d4072262dc91c83b9e03394fab"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Transformers v5: Simple model definitions powering the AI ecosystem（2025-12-01）",
+      "url": "https://huggingface.co/blog/transformers-v5",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1e16a13342164c8181a62282788b86ed2c32cb65f486ca34948e76e45f082e91"
     }
   ]
 }

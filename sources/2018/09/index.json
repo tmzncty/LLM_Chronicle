@@ -17,6 +17,14 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "335698e9e01ff533fa7bdb551f6922110064a61b18f4504ea5a2966e8fc48905"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Scaling Deep Learning Training with NCCL | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/scaling-deep-learning-training-nccl/",
+      "snapshot": "sw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a2504a073ae33cd0978d45adb4334466c45b0e4f696b25ce1837774c9d2dad45"
     }
   ]
 }

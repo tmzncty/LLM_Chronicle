@@ -82,6 +82,22 @@
       "snapshot": "hw-9.html",
       "archived_at": "2026-12-31",
       "sha256": "67777657dd2b467ebe96e4a6fc141af4ce102607ada7dc07a9e710c69b0c08a9"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[2201.05596] DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale（2022-01-14，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2201.05596",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "74470b848a29cf150d759613776241f6d1b17597ae80d48c7343d94d2101df12"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2201.12023] Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning（2022-01-28，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2201.12023",
+      "snapshot": "sw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "82defb7ea007a7ffd902b442c209116b9c53c7ad90f9497a7624af7b809dfd3c"
     }
   ],
   "updated_at": "2026-12-31"

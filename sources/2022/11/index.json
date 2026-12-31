@@ -64,6 +64,30 @@
       "snapshot": "hist-7.html",
       "archived_at": "2026-12-31",
       "sha256": "4d6c76ac500c4f9c190b70d3a70101fe5818fc1edcc0285f5a823573e59da79b"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2211.05102] Efficiently Scaling Transformer Inference（2022-11-09，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2211.05102",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f71b62b2e329d4068623a76308255400263bee6c07c9dc6e6a87f31e64cbb26c"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2211.10438] SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models（2022-11-18，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2211.10438",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "79414ced6c9ae680437356115599e440b2180117ec6cd187cd2d101abe65a9e9"
+    },
+    {
+      "ref": "[^10]",
+      "title": "How Hugging Face improved Text Generation performance with XLA — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2022/11/how-hugging-face-improved-text-generation-performance-with-xla.html",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9d25ac282ca40f638ea9bcfbf581c67e518dfc6c3f5b884511c20d151de9dfcb"
     }
   ],
   "updated_at": "2026-12-31",

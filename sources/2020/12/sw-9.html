@@ -1,0 +1,212 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Making BERT Easier with Preprocessing Models From TensorFlow Hub — The TensorFlow Blog</title></head><body>
+<p>Making BERT Easier with Preprocessing Models From TensorFlow Hub — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2020/12/making-bert-easier-with-preprocessing-models-from-tensorflow-hub.html</p>
+<p>BERT</p>
+<p>·</p>
+<p>TensorFlow Core</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOa1sZoVNOMOTlwYrzRREXT07YW5c0_AMSBVrXNhJhBwjpH5wIl3vg4wuB_0p-uv0NaJ37QCDTMrx7QP2M6SlwlyLP2UochsRmRNmi-iNFL9ksXPIQrAYtI0lN6z8M9unvzTde1fVoeow/s0/tensorflow-editorial-BERT_social_02.png</p>
+<p>December 09, 2020 —</p>
+<p>Posted by Arno Eigenwillig, Software Engineer and</p>
+<p>Luiz GUStavo Martins</p>
+<p>, Developer Advocate</p>
+<p>BERT</p>
+<p>and other</p>
+<p>Transformer</p>
+<p>encoder architectures have been very successful in natural language processing (NLP) for computing vector-space representations of text, both in advancing the state of the art in academic benchmarks as well as in large-scale applications like</p>
+<p>Google Search</p>
+<p>. BERT has been available …</p>
+<p>BERT</p>
+<p>·</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>Making BERT Easier with Preprocessing Models From TensorFlow Hub</p>
+<p>December 09, 2020</p>
+<p>Posted by Arno Eigenwillig, Software Engineer and</p>
+<p>Luiz GUStavo Martins</p>
+<p>, Developer Advocate</p>
+<p>BERT</p>
+<p>and other</p>
+<p>Transformer</p>
+<p>encoder architectures have been very successful in natural language processing (NLP) for computing vector-space representations of text, both in advancing the state of the art in academic benchmarks as well as in large-scale applications like</p>
+<p>Google Search</p>
+<p>. BERT has been available for TensorFlow since it was created, but originally relied on non-TensorFlow Python code to transform raw text into model inputs.</p>
+<p>Today, we are excited to announce a more streamlined approach to using BERT built entirely in TensorFlow. This solution makes both</p>
+<p>pre-trained encoders</p>
+<p>and the matching</p>
+<p>text preprocessing</p>
+<p>models available on</p>
+<p>TensorFlow Hub</p>
+<p>. BERT in TensorFlow can now be run on text inputs with just a few lines of code:</p>
+<p>An animation of the preprocessing model that makes it easy for you to input text into BERT (described below).</p>
+<p># Load BERT and the preprocessing model from TF Hub. preprocess = hub.load(&#x27;https://tfhub.dev/tensorflow/bert_en_uncased_preprocess/1&#x27;) encoder = hub.load(&#x27;https://tfhub.dev/tensorflow/bert_en_uncased_L-12_H-768_A-12/3&#x27;) # Use BERT on a batch of raw text inputs. input = preprocess([&#x27;Batch of inputs&#x27;, &#x27;TF Hub makes BERT easy!&#x27;, &#x27;More text.&#x27;]) pooled_output = encoder(input)[&quot;pooled_output&quot;] print(pooled_output) tf.Tensor( [[-0.8384154 -0.26902363 -0.3839138 ... -0.3949695 -0.58442086 0.8058556 ] [-0.8223734 -0.2883956 -0.09359277 ... -0.13833837 -0.6251748 0.88950026] [-0.9045408 -0.37877116 -0.7714909 ... -0.5112085 -0.70791864 0.92950743]], shape=(3, 768), dtype=float32)</p>
+<p>These encoder and preprocessing models have been built with</p>
+<p>TensorFlow Model Garden</p>
+<p>’s NLP library and exported to TensorFlow Hub in the</p>
+<p>SavedModel format</p>
+<p>. Under the hood, preprocessing uses TensorFlow ops from the</p>
+<p>TF.text</p>
+<p>library to do the tokenization of input text – allowing you to build your own TensorFlow model that goes from raw text inputs to prediction outputs without Python in the loop. This accelerates the computation, removes boilerplate code, is less error prone, and enables the serialization of the full text-to-outputs model, making BERT easier to serve in production.</p>
+<p>To show in more detail how these models can help you, we’ve published two new tutorials:</p>
+<p>The</p>
+<p>beginner</p>
+<p>tutorial solves a</p>
+<p>sentiment analysis</p>
+<p>task and doesn&#x27;t need any special customization to achieve great model quality. It&#x27;s the easiest way of using BERT and a preprocessing model.</p>
+<p>The</p>
+<p>advanced</p>
+<p>tutorial solves NLP classification tasks from the</p>
+<p>GLUE benchmark</p>
+<p>, running on TPU. It also shows how to use the preprocessing model in situations where you need multi-segment input.</p>
+<p>Choosing a BERT model</p>
+<p>BERT models are</p>
+<p>pre-trained</p>
+<p>on a large corpus of text (for example, an archive of Wikipedia articles) using</p>
+<p>self-supervised</p>
+<p>tasks like predicting words in a sentence from the surrounding context. This type of training allows the model to learn a powerful representation of the semantics of the text without needing labeled data. However, it also takes a significant amount of computation to train – 4 days on 16 TPUs (as reported in the 2018</p>
+<p>BERT paper</p>
+<p>). Fortunately, after this expensive pre-training has been done once, we can efficiently reuse this rich representation for many different tasks.</p>
+<p>TensorFlow Hub offers a variety of BERT and BERT-like models:</p>
+<p>Eight</p>
+<p>BERT models</p>
+<p>come with the trained weights released by the original BERT authors.</p>
+<p>24</p>
+<p>Small BERTs</p>
+<p>have the same general architecture but fewer and/or smaller Transformer blocks, which lets you explore tradeoffs between speed, size and quality.</p>
+<p>ALBERT</p>
+<p>: these are four different sizes of &quot;A Lite BERT&quot; that reduces model size (but not computation time) by sharing parameters between layers.</p>
+<p>The 8</p>
+<p>BERT Experts</p>
+<p>all have the same BERT architecture and size but offer a choice of different pre-training domains and intermediate fine-tuning tasks, to align more closely with the target task.</p>
+<p>Electra</p>
+<p>has the same architecture as BERT (in three different sizes), but gets pre-trained as a discriminator in a set-up that resembles a Generative Adversarial Network (GAN).</p>
+<p>BERT with Talking-Heads Attention and Gated GELU [</p>
+<p>base</p>
+<p>,</p>
+<p>large</p>
+<p>] has two improvements to the core of the Transformer architecture.</p>
+<p>Lambert</p>
+<p>has been trained with the LAMB optimizer and several techniques from RoBERTa.</p>
+<p>MuRIL</p>
+<p>is Multilingual Representations for Indian Languages, pre-trained on 17 Indian languages (including English), and their transliterated counterparts.</p>
+<p>MobileBERT (</p>
+<p>english</p>
+<p>,</p>
+<p>multilingual</p>
+<p>), is a thin version of BERT, trained through distillation from a teacher BERT model on the Wikipedia, BooksCorpus.</p>
+<p>... and more to come.</p>
+<p>These models are BERT encoders. The links above take you to their documentation on TF Hub, which refers to the right preprocessing model for use with each of them.</p>
+<p>We encourage developers to visit these model pages to learn more about the different applications targeted by each model. Thanks to their common interface, it&#x27;s easy to experiment and compare the performance of different encoders on your specific task by changing the URLs of the encoder model and its preprocessing.</p>
+<p>The Preprocessing model</p>
+<p>For each BERT encoder, there is a matching preprocessing model. It transforms raw text to the numeric input tensors expected by the encoder, using TensorFlow ops provided by the TF.text library. Unlike preprocessing with pure Python, these ops can become part of a TensorFlow model for serving directly from text inputs. Each preprocessing model from TF Hub is already configured with a vocabulary and its associated text normalization logic and needs no further set-up.</p>
+<p>We’ve already seen the simplest way of using the preprocessing model above. Let’s look again more closely:</p>
+<p>preprocess = hub.load(&#x27;https://tfhub.dev/tensorflow/bert_en_uncased_preprocess/1&#x27;) input = preprocess([&quot;This is an amazing movie!&quot;]) {&#x27;input_word_ids&#x27;: &lt;tf.Tensor: shape=(1, 128), dtype=int32, numpy= array([[ 101, 2023, 2003, 2019, 6429, 3185, 999, 102, 0, ...]])&gt;, &#x27;input_mask&#x27;: &lt;tf.Tensor: shape=(1, 128), dtype=int32, numpy= array([[ 1, 1, 1, 1, 1, 1, 1, 1, 0, ...,]])&gt;, &#x27;input_type_ids&#x27;: &lt;tf.Tensor: shape=(1, 128), dtype=int32, numpy= array([[ 0, 0, 0, 0, 0, 0, 0, 0, 0, ...,]])&gt;}</p>
+<p>Calling</p>
+<p>preprocess()</p>
+<p>like this transforms raw text inputs into a fixed-length input sequence for the BERT encoder. You can see that it consists of a tensor</p>
+<p>input_word_ids</p>
+<p>with numerical ids for each tokenized input, including start, end and padding tokens, plus two auxiliary tensors: an</p>
+<p>input_mask</p>
+<p>(that tells non-padding from padding tokens) and</p>
+<p>input_type_ids</p>
+<p>for each token (that can distinguish multiple text segments per input, which we will discuss below).</p>
+<p>The same preprocessing SavedModel also offers a second, more fine-grained API, which supports putting one or two distinct text segments into one input sequence for the encoder. Let’s look at a sentence entailment task, in which BERT is used to predict if a premise entails a hypothesis or not:</p>
+<p>text_premises = [&quot;The fox jumped over the lazy dog.&quot;, &quot;Good day.&quot;] tokenized_premises = preprocess.tokenize(text_premises) &lt;tf.RaggedTensor [[[1996], [4419], [5598], [2058], [1996], [13971], [3899], [1012]], [[2204], [2154], [1012]]]&gt; text_hypotheses = [&quot;The dog was lazy.&quot;, # Entailed. &quot;Axe handle!&quot;] # Not entailed. tokenized_hypotheses = preprocess.tokenize(text_hypotheses) &lt;tf.RaggedTensor [[[1996], [3899], [2001], [13971], [1012]], [[12946], [5047], [999]]]&gt;</p>
+<p>The result of each tokenization is a</p>
+<p>RaggedTensor</p>
+<p>of numeric token ids, representing each of the text inputs in full. If some pairs of premise and hypothesis are too long to fit within the</p>
+<p>seq_length</p>
+<p>for BERT inputs in the next step, you can do additional preprocessing here, such as trimming the text segment or splitting it into multiple encoder inputs.</p>
+<p>The tokenized input then gets packed into a fixed-length input sequence for the BERT encoder:</p>
+<p>encoder_inputs = preprocess.bert_pack_inputs( [tokenized_premises, tokenized_hypotheses], seq_length=18) # Optional argument, defaults to 128. {&#x27;input_word_ids&#x27;: &lt;tf.Tensor: shape=(2, 18), dtype=int32, numpy= array([[ 101, 1996, 4419, 5598, 2058, 1996, 13971, 3899, 1012, 102, 1996, 3899, 2001, 13971, 1012, 102, 0, 0], [ 101, 2204, 2154, 1012, 102, 12946, 5047, 999, 102, 0, 0, 0, 0, 0, 0, 0, 0, 0]])&gt;, &#x27;input_mask&#x27;: &lt;tf.Tensor: shape=(2, 18), dtype=int32, numpy= array([[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]])&gt;, &#x27;input_type_ids&#x27;: &lt;tf.Tensor: shape=(2, 18), dtype=int32, numpy= array([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0], [0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]])&gt;}</p>
+<p>The result of packing is the already-familiar dict of</p>
+<p>input_word_ids</p>
+<p>,</p>
+<p>input_mask</p>
+<p>and</p>
+<p>input_type_ids</p>
+<p>(which are 0 and 1 for the first and second input, respectively). All outputs have a common</p>
+<p>seq_length</p>
+<p>(128 by default). Inputs that would exceed</p>
+<p>seq_length</p>
+<p>are truncated to approximately equal sizes during packing.</p>
+<p>Accelerating model training</p>
+<p>TensorFlow Hub provides BERT encoder and preprocessing models as separate pieces to enable accelerated training, especially on TPUs.</p>
+<p>Tensor Processing Units (TPUs) are Google’s custom-developed accelerator hardware that excel at large scale machine learning computations such as those required to fine-tune BERT. TPUs operate on dense Tensors and expect that variable-length data like strings has already been transformed into fixed-size Tensors by the host CPU.</p>
+<p>The split between the BERT encoder model and its associated preprocessing model enables distributing the encoder fine-tuning computation to TPUs as part of model training, while the preprocessing model executes on the host CPU. The preprocessing computation can be run asynchronously on a dataset using</p>
+<p>tf.data.Dataset.map()</p>
+<p>with dense outputs ready to be consumed by the encoder model on the TPU. Asynchronous preprocessing like this can improve performance with other accelerators as well.</p>
+<p>Our</p>
+<p>advanced</p>
+<p>BERT tutorial can be run in a Colab runtime that uses a TPU worker and demonstrates this end-to-end.</p>
+<p>Summary</p>
+<p>Using BERT and similar models in TensorFlow has just gotten simpler. TensorFlow Hub makes available a large</p>
+<p>collection</p>
+<p>of</p>
+<p>pre-trained BERT encoders</p>
+<p>and</p>
+<p>text preprocessing models</p>
+<p>that are easy to use in just a few lines of code.</p>
+<p>Take a look at our interactive</p>
+<p>beginner</p>
+<p>and</p>
+<p>advanced</p>
+<p>tutorials to learn more about how to use the models for sentence and sentence-pair classification. Let us know what you build with these new BERT models and tag your posts with #TFHub.</p>
+<p>Acknowledgements:</p>
+<p>We’d like to thank a number of colleagues for their contribution to this work.</p>
+<p>The new preprocessing models have been created in collaboration with Chen Chen, Terry Huang, Mark Omernick and Rajagopal Ananthanarayanan.</p>
+<p>Additional BERT models have been published to TF Hub on this occasion by Sebastian Ebert (Small BERTs), Le Hou and Hongkun Yu (Lambert, Talking Heads).</p>
+<p>Mark Daoust</p>
+<p>,</p>
+<p>Josh Gordon</p>
+<p>and</p>
+<p>Elizabeth Kemp</p>
+<p>have greatly improved the presentation of the material in this post and the associated tutorials. Tom Small for the beautiful BERT animation.</p>
+<p>BERT</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow Hub</p>
+<p>Next post</p>
+<p>BERT</p>
+<p>·</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>Making BERT Easier with Preprocessing Models From TensorFlow Hub</p>
+<p>December 09, 2020</p>
+<p>—</p>
+<p>Posted by Arno Eigenwillig, Software Engineer and</p>
+<p>Luiz GUStavo Martins</p>
+<p>, Developer Advocate</p>
+<p>BERT</p>
+<p>and other</p>
+<p>Transformer</p>
+<p>encoder architectures have been very successful in natural language processing (NLP) for computing vector-space representations of text, both in advancing the state of the art in academic benchmarks as well as in large-scale applications like</p>
+<p>Google Search</p>
+<p>. BERT has been available …</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

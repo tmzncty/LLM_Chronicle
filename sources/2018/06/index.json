@@ -42,6 +42,14 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "96f93c25e93b7f144d6bd5939695ae5166c84773ba80eaacafcb5a16197dcbda"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1806.03377] PipeDream: Fast and Efficient Pipeline Parallel DNN Training（2018-06-08，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/1806.03377",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ff40ba8b5c0ce1ad0409bc11cdaa4e0ed186b4175034a540a43910bab08c842a"
     }
   ],
   "updated_at": "2026-12-31"

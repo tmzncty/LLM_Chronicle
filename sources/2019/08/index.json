@@ -33,6 +33,14 @@
       "snapshot": "hw-4.html",
       "archived_at": "2026-12-31",
       "sha256": "b843871aa1c63a370b5afd0bd09968d9ffa6b8cd6c0647e93667556652b04bfe"
+    },
+    {
+      "ref": "[^5]",
+      "title": "New Releases: PyTorch 1.2, torchtext 0.4, torchaudio 0.3, and torchvision 0.4 - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-2-and-domain-api-release/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4afabffae438d7becaf7702ca2141429880e210a4cf8d0552453b351bb918fb3"
     }
   ]
 }

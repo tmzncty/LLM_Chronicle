@@ -45,6 +45,22 @@
       "snapshot": "hist-5.html",
       "archived_at": "2026-12-31",
       "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1907.01484] Themis: Fair and Efficient GPU Cluster Scheduling",
+      "url": "https://arxiv.org/abs/1907.01484",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a1adc3003688de1b0fad898cbc63cf9434c9cd7c02b7105285b9dd39deb72fb"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Release TensorRT v5.1.5 · NVIDIA/TensorRT · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT/releases/tag/v5.1.5",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bee4c97c8cff08a3983ef8b6785af0e84d877653d53bec2a224789be1664714d"
     }
   ],
   "updated_at": "2026-12-31"

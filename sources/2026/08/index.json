@@ -347,6 +347,14 @@
       "snapshot": "hw-45.html",
       "archived_at": "2026-12-31",
       "sha256": "cfa7d82b1a3ecb6632293fb3fb0b00f2d3965f6fd803bd7bc4a861cd0006bba2"
+    },
+    {
+      "ref": "[^46]",
+      "title": "Breakable CUDA Graph in SGLang: 5× faster graph builds（2026-08-27）",
+      "url": "https://www.sglang.io/blog/breakable-cuda-graph",
+      "snapshot": "sw-46.html",
+      "archived_at": "2026-12-31",
+      "sha256": "447686122a7ac9606dd43bbe691acb6a26a2bbc0c0921a9f7653400dbe7affd4"
     }
   ],
   "month": "2026-08"
