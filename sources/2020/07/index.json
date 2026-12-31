@@ -31,6 +31,14 @@
       "snapshot": "hw-4.html",
       "archived_at": "2026-12-31",
       "sha256": "9cae632692c5d146acfb7eb9490b14cd53dbcf50e934c48ce6b27a873304eeb8"
+    },
+    {
+      "ref": "[^5]",
+      "title": "PyTorch 1.6 released w/ Native AMP Support, Microsoft joins as maintainers for Windows - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-6-released/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "32f164c961cd0b0e4a1a44c1659fa7fb13d301e6967dccf439e0d461ea77d8f8"
     }
   ],
   "updated_at": "2026-12-31"

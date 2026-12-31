@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en-US" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>PyTorch 2.16 Release Blog - PyTorch</title>
+	<link rel="canonical" href="https://pytorch.org/blog/pytorch-2-16-release-blog/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="PyTorch 2.16 Release Blog - PyTorch" />
+	<meta property="og:description" content="We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect..." />
+	<meta property="og:url" content="https://pytorch.org/blog/pytorch-2-16-release-blog/" />
+	<meta property="og:site_name" content="PyTorch" />
+	<meta property="article:publisher" content="https://www.facebook.com/pytorch" />
+	<meta property="article:published_time" content="2026-12-17T17:45:48+00:00" />
+	<meta property="article:modified_time" content="2026-12-17T17:55:49+00:00" />
+	<meta property="og:image" content="https://pytorch.org/wp-content/uploads/2026/12/PyTorch-2.16-Release-Graphic-2.png" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="628" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="author" content="bsterling" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@pytorch" />
+	<meta name="twitter:site" content="@pytorch" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="bsterling" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="18 minutes" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel="alternate" type="application/rss+xml" title="PyTorch &raquo; Feed" href="https://pytorch.org/feed/" />
+<link rel="alternate" type="application/rss+xml" title="PyTorch &raquo; Comments Feed" href="https://pytorch.org/comments/feed/" />
+<link rel="alternate" type="text/calendar" title="PyTorch &raquo; iCal Feed" href="https://pytorch.org/event-calendar/?ical=1" />
+
+
+
+
+<link rel='stylesheet' id='tribe-events-pro-mini-calendar-block-styles-css' href='https://pytorch.org/wp-content/plugins/events-calendar-pro/build/css/tribe-events-pro-mini-calendar-block.css?ver=7.8.3' media='all' />
+
+
+
+
+
+<link rel='stylesheet' id='people-grid-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/people.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='salient-child-featherlight-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/featherlight.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='search-filter-plugin-styles-css' href='https://pytorch.org/wp-content/plugins/search-filter-pro/public/assets/css/search-filter.min.css?ver=2.5.22' media='all' />
+<link rel='stylesheet' id='youtube-playlist-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/youtube-playlist.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='salient-child-style-css' href='https://pytorch.org/wp-content/themes/salient-child/style.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='vc-addons-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/vc-addons.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='templates-style-css' href='https://pytorch.org/wp-content/themes/salient-child/templates/css/templates.css?ver=1798631054' media='all' />
+<link rel='stylesheet' id='widgets-style-css' href='https://pytorch.org/wp-content/themes/salient-child/widgets/css/widgets.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='results-style-css' href='https://pytorch.org/wp-content/themes/salient-child/search-filter/css/results.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='fonts-style-css' href='https://pytorch.org/wp-content/themes/salient-child/fonts/fonts.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='events-calendar-style-css' href='https://pytorch.org/wp-content/themes/salient-child/css/events-calendar.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='linux-foundation-components-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/linux-foundation-components.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='latest-posts-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/latest-posts.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='projects-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/projects.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='members-style-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/members.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='insights-style-css' href='https://pytorch.org/wp-content/themes/salient-child/templates/css/insights.css?ver=1798631054' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://use.fontawesome.com/releases/v6.0.0/css/all.css?ver=6.0.0' media='all' />
+<link rel='stylesheet' id='font-awesome-shim-css' href='https://use.fontawesome.com/releases/v6.0.0/css/v4-shims.css?ver=6.0.0' media='all' />
+<link rel='stylesheet' id='salient-grid-system-css' href='https://pytorch.org/wp-content/themes/salient/css/build/grid-system.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='main-styles-css' href='https://pytorch.org/wp-content/themes/salient/css/build/style.css?ver=18.5.0' media='all' />
+
+<link rel='stylesheet' id='nectar-header-secondary-nav-css' href='https://pytorch.org/wp-content/themes/salient/css/build/header/header-secondary-nav.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-single-styles-css' href='https://pytorch.org/wp-content/themes/salient/css/build/single.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-element-page-submenu-css' href='https://pytorch.org/wp-content/themes/salient/css/build/elements/element-page-submenu.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-basic-events-calendar-css' href='https://pytorch.org/wp-content/themes/salient/css/build/third-party/events-calendar.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='nectar-brands-css' href='https://pytorch.org/wp-content/themes/salient/css/nectar-brands.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='responsive-css' href='https://pytorch.org/wp-content/themes/salient/css/build/responsive.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='skin-original-css' href='https://pytorch.org/wp-content/themes/salient/css/build/skin-original.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='salient-wp-menu-dynamic-css' href='https://pytorch.org/wp-content/uploads/salient/menu-dynamic.css?ver=47919' media='all' />
+<link rel='stylesheet' id='dynamic-css-css' href='https://pytorch.org/wp-content/uploads/salient/salient-dynamic-styles.css?ver=11288' media='all' />
+
+<link rel='stylesheet' id='pytorch-style-css' href='https://pytorch.org/wp-content/themes/salient-child/sites/pytorch/pytorch.css?ver=18.5.0' media='all' />
+<link rel='stylesheet' id='prism-styles-css' href='https://pytorch.org/wp-content/themes/salient-child/vc-addons/css/prism.css?ver=18.5.0' media='all' />
+
+
+
+
+
+
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://pytorch.org/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel='shortlink' href='https://pytorch.org/?p=220327' />
+<meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://pytorch.org"><link rel="alternate" href="https://pytorch.org/wp-json/tribe/events/v1/" /><!-- Google Tag Manager -->
+
+<!-- End Google Tag Manager -->
+<meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<link rel="icon" href="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-32x32.webp" sizes="32x32" />
+<link rel="icon" href="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-180x180.webp" />
+<meta name="msapplication-TileImage" content="https://pytorch.org/wp-content/uploads/2024/10/cropped-favicon-270x270.webp" />
+
+<link rel='stylesheet' id='js_composer_front-css' href='https://pytorch.org/wp-content/themes/salient/css/build/plugins/js_composer.css?ver=18.5.0' media='all' />
+
+</head><body class="wp-singular post-template-default single single-post postid-220327 single-format-standard wp-theme-salient wp-child-theme-salient-child tribe-no-js original wpb-v9 language-py wpb-js-composer js-comp-ver-9.0.1.1 vc_responsive tribe-theme-salient" data-footer-reveal="false" data-footer-reveal-shadow="none" data-header-format="default" data-body-border="off" data-boxed-style="" data-header-breakpoint="1000" data-dropdown-style="minimal" data-cae="easeOutCubic" data-cad="750" data-megamenu-width="contained" data-aie="none" data-ls="fancybox" data-apte="standard" data-hhun="0" data-fancy-form-rcs="default" data-form-style="default" data-form-submit="regular" data-is="minimal" data-button-style="slightly_rounded" data-user-account-button="false" data-flex-cols="true" data-col-gap="default" data-header-inherit-rc="false" data-header-search="true" data-animated-anchors="true" data-ajax-transitions="false" data-full-width-header="false" data-slide-out-widget-area="true" data-slide-out-widget-area-style="slide-out-from-right-hover" data-user-set-ocm="off" data-loading-animation="none" data-bg-header="false" data-responsive="1" data-ext-responsive="true" data-ext-padding="90" data-header-resize="1" data-header-color="custom" data-cart="false" data-remove-m-parallax="" data-remove-m-video-bgs="" data-m-animate="0" data-force-header-trans-color="light" data-smooth-scrolling="0" data-permanent-transparent="false" >
+    
+    <!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) --><nav aria-label="Skip links" class="nectar-skip-to-content-wrap" data-nosnippet><a href="#ajax-content-wrap" class="nectar-skip-to-content">Skip to main content</a></nav>	
+	<div id="header-space" data-secondary-header-display="full" data-header-mobile-fixed='1'></div> 
+	
+	    <div id="header-outer" data-has-menu="true" data-has-buttons="yes" data-header-button_style="default" data-using-pr-menu="false" data-mobile-fixed="1" data-ptnm="false" data-lhe="animated_underline" data-user-set-bg="#222222" data-format="default" data-permanent-transparent="false" data-megamenu-rt="0" data-remove-fixed="0" data-header-resize="1" data-cart="false" data-transparency-option="" data-box-shadow="large" data-shrink-num="6" data-using-secondary="1" data-using-logo="1" data-logo-height="40" data-m-logo-height="30" data-padding="20" data-full-width="false" data-condense="false" >
+        
+	<div id="header-secondary-outer" class="default" data-mobile="display_full" data-remove-fixed="0" data-lhe="animated_underline" data-secondary-text="true" data-full-width="false" data-mobile-fixed="1" data-permanent-transparent="false" >
+		<div class="container">
+			<nav aria-label="Secondary Navigation">
+				<div class="nectar-center-text"><a href="https://events.linuxfoundation.org/pytorch-conference-europe/program/cfp/">Submit CFP for PyTorch Conference EU 2027 · Amsterdam · 8-9 Apr 2027  · Due Jan 10</a></div>
+			</nav>
+		</div>
+	</div>
+
+
+<div id="search-outer" class="nectar" data-nosnippet>
+	<div id="search">
+		<div class="container">
+			 <div id="search-box">
+				 <div class="inner-wrap">
+					 <div class="col span_12">
+						  <form role="search" action="https://pytorch.org/" method="GET">
+															<input type="text" name="s"  value="Start Typing..." aria-label="Search" data-placeholder="Start Typing..." />
+							
+						
+						<button aria-label="Search" class="search-box__button" type="submit">Search</button>						</form>
+					</div><!--/span_12-->
+				</div><!--/inner-wrap-->
+			 </div><!--/search-box-->
+			 <div id="close"><a href="#" role="button"><span class="screen-reader-text">Close Search</span>
+				<span class="icon-salient-x" aria-hidden="true"></span>				 </a></div>
+		 </div><!--/container-->
+	</div><!--/search-->
+</div><!--/search-outer-->
+
+<header id="top" role="banner" aria-label="Main Menu">
+		<div class="container">
+		<div class="row">
+			<div class="col span_3">
+								<a id="logo" href="https://pytorch.org" data-supplied-ml-starting-dark="false" data-supplied-ml-starting="false" data-supplied-ml="false" >
+					<img class="stnd skip-lazy" width="" height="" alt="PyTorch" src="https://pytorch.org/wp-content/uploads/2026/12/PyTorchLogoF_Horiz_fullColorWhite.svg"  />				</a>
+							</div><!--/span_3-->
+
+			<div class="col span_9 col_last">
+									<div class="nectar-mobile-only mobile-header"><div class="inner"></div></div>
+									<a class="mobile-search" href="#searchbox"><span class="nectar-icon icon-salient-search" aria-hidden="true"></span><span class="screen-reader-text">search</span></a>
+														<div class="slide-out-widget-area-toggle mobile-icon slide-out-from-right-hover" data-custom-color="false" data-icon-animation="simple-transform">
+						<div> <a href="#slide-out-widget-area" role="button" aria-label="Navigation Menu" aria-expanded="false" class="closed">
+							<span class="screen-reader-text">Menu</span><span aria-hidden="true"> <i class="lines-button x2"> <i class="lines"></i> </i> </span>						</a></div>
+					</div>
+				
+									<nav aria-label="Main Menu">
+													<ul class="sf-menu">
+								<li id="menu-item-89" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-89"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Learn</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2296" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2296"><a href="https://pytorch.org/get-started/locally/"><span class="menu-title-text">Get Started</span></a></li>
+	<li id="menu-item-90" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-90"><a href="https://pytorch.org/tutorials/"><span class="menu-title-text">Tutorials</span></a></li>
+	<li id="menu-item-91" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-91"><a href="https://pytorch.org/tutorials/beginner/basics/intro.html"><span class="menu-title-text">Learn the Basics</span></a></li>
+	<li id="menu-item-92" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-92"><a href="https://docs.pytorch.org/tutorials/recipes_index.html"><span class="menu-title-text">PyTorch Recipes</span></a></li>
+	<li id="menu-item-93" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-93"><a href="https://pytorch.org/tutorials/beginner/introyt.html"><span class="menu-title-text">Intro to PyTorch &#8211; YouTube Series</span></a></li>
+	<li id="menu-item-220899" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-220899"><a href="https://pytorch.org/videos/"><span class="menu-title-text">Videos</span></a></li>
+	<li id="menu-item-113097" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-113097"><a href="https://pytorch.org/pytorch-certification/"><span class="menu-title-text">PyTorch Certification</span></a></li>
+</ul>
+</li>
+<li id="menu-item-94" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-94"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Community</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-2299" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-2299"><a href="https://landscape.pytorch.org/"><span class="menu-title-text">Landscape</span></a></li>
+	<li id="menu-item-3291" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-3291"><a href="/join-ecosystem"><span class="menu-title-text">Join the Ecosystem</span></a></li>
+	<li id="menu-item-3724" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3724"><a href="https://pytorch.org/community-hub/"><span class="menu-title-text">Community Hub</span></a></li>
+	<li id="menu-item-95" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-95"><a href="https://discuss.pytorch.org/"><span class="menu-title-text">Forums</span></a></li>
+	<li id="menu-item-2304" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2304"><a href="https://pytorch.org/resources/"><span class="menu-title-text">Developer Resources</span></a></li>
+	<li id="menu-item-2209" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2209"><a href="https://pytorch.org/events/"><span class="menu-title-text">Events</span></a></li>
+	<li id="menu-item-107198" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-107198"><a href="https://pytorch.org/working-groups/"><span class="menu-title-text">Working Groups</span></a></li>
+	<li id="menu-item-6971" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-6971"><a href="https://pytorch.org/meeting-calendar/"><span class="menu-title-text">Meeting Calendar</span></a></li>
+	<li id="menu-item-189814" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-189814"><a href="https://pytorch.org/contributor-awards/"><span class="menu-title-text">Contributor Award</span></a></li>
+	<li id="menu-item-3991" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3991"><a href="https://pytorch.org/programs/ambassadors/"><span class="menu-title-text">Ambassadors</span></a></li>
+</ul>
+</li>
+<li id="menu-item-105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-105"><a href="https://pytorch.org/projects/" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Projects</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-3560" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children nectar-regular-menu-item menu-item-3560"><a href="https://pytorch.org/projects/pytorch/" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">PyTorch</span><span class="sf-sub-indicator"><i class="fa fa-angle-right icon-in-menu" aria-hidden="true"></i></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-81810" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-81810"><a href="https://pytorch.org/projects/executorch/"><span class="menu-title-text">Executorch</span></a></li>
+	</ul>
+</li>
+	<li id="menu-item-3981" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3981"><a href="https://pytorch.org/projects/vllm/"><span class="menu-title-text">vLLM</span></a></li>
+	<li id="menu-item-3980" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3980"><a href="https://pytorch.org/projects/deepspeed/"><span class="menu-title-text">DeepSpeed</span></a></li>
+	<li id="menu-item-5731" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-5731"><a href="https://pytorch.org/projects/ray/"><span class="menu-title-text">Ray</span></a></li>
+	<li id="menu-item-62467" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-62467"><a href="https://pytorch.org/projects/helion/"><span class="menu-title-text">Helion</span></a></li>
+	<li id="menu-item-62729" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-62729"><a href="https://pytorch.org/projects/safetensors/"><span class="menu-title-text">Safetensors</span></a></li>
+	<li id="menu-item-3573" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-3573"><a href="https://pytorch.org/projects/host-your-project/"><span class="menu-title-text">Host Your Project</span></a></li>
+</ul>
+</li>
+<li id="menu-item-96" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-96"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Docs</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-97" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-97"><a href="https://pytorch.org/docs/stable/index.html"><span class="menu-title-text">PyTorch</span></a></li>
+	<li id="menu-item-2319" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2319"><a href="https://pytorch.org/domains/"><span class="menu-title-text">Domains</span></a></li>
+</ul>
+</li>
+<li id="menu-item-348" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-348"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">Blog &#038; News</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-349" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent nectar-regular-menu-item menu-item-349"><a href="https://pytorch.org/blog/"><span class="menu-title-text">Blog</span></a></li>
+	<li id="menu-item-3420" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-3420"><a href="/announcements"><span class="menu-title-text">Announcements</span></a></li>
+	<li id="menu-item-2113" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2113"><a href="https://pytorch.org/case-studies/"><span class="menu-title-text">Case Studies</span></a></li>
+	<li id="menu-item-2904" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-2904"><a href="https://pytorch.org/newsletter/"><span class="menu-title-text">Newsletter</span></a></li>
+</ul>
+</li>
+<li id="menu-item-87" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children nectar-regular-menu-item sf-with-ul menu-item-87"><a href="#" aria-haspopup="true" aria-expanded="false"><span class="menu-title-text">About</span><span class="sf-sub-indicator"><i class="fa fa-angle-down icon-in-menu" aria-hidden="true"></i></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-290" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-290"><a href="https://pytorch.org/foundation/"><span class="menu-title-text">PyTorch Foundation</span></a></li>
+	<li id="menu-item-3418" class="menu-item menu-item-type-custom menu-item-object-custom nectar-regular-menu-item menu-item-3418"><a href="/members"><span class="menu-title-text">Members</span></a></li>
+	<li id="menu-item-245" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-245"><a href="https://pytorch.org/governing-board/"><span class="menu-title-text">Governing Board</span></a></li>
+	<li id="menu-item-259" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-259"><a href="https://pytorch.org/tac/"><span class="menu-title-text">Technical Advisory Council</span></a></li>
+	<li id="menu-item-215" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-215"><a href="https://pytorch.org/credits/"><span class="menu-title-text">Cloud Credit Program</span></a></li>
+	<li id="menu-item-277" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-277"><a href="https://pytorch.org/staff/"><span class="menu-title-text">Staff</span></a></li>
+	<li id="menu-item-88" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-88"><a href="https://pytorch.org/contact/"><span class="menu-title-text">Contact</span></a></li>
+	<li id="menu-item-117084" class="menu-item menu-item-type-post_type menu-item-object-page nectar-regular-menu-item menu-item-117084"><a href="https://pytorch.org/brand-guidelines/"><span class="menu-title-text">Brand Guidelines</span></a></li>
+</ul>
+</li>
+<li id="menu-item-135" class="menu-item menu-item-type-post_type menu-item-object-page button_solid_color menu-item-135"><a href="https://pytorch.org/join/"><span class="menu-title-text">JOIN</span></a></li>
+							</ul>
+													<ul class="buttons sf-menu" data-user-set-ocm="off"><li id="search-btn"><div><a href="#search-box"><span class="icon-salient-search" aria-hidden="true"></span><span class="screen-reader-text">search</span></a></div> </li></ul>
+						
+					</nav>
+
+					
+				</div><!--/span_9-->
+
+				
+			</div><!--/row-->
+					</div><!--/container-->
+	</header>
+
+    </div>
+    
+        <div id="ajax-content-wrap">
+
+<div class="container-wrap no-sidebar"
+     data-midnight="dark"
+     data-remove-post-date="0"
+     data-remove-post-author="0"
+     data-remove-post-comment-number="1">
+
+	<div class="container main-content" role="main">
+
+		
+	  <div class="row heading-title hentry" data-header-style="default_minimal">
+		<div class="col span_12 section-title blog-title">
+										  <span class="meta-category">
+
+					<a class="announcements" href="https://pytorch.org/blog/category/announcements/">Announcements</a><a class="blog" href="https://pytorch.org/blog/category/blog/">Blog</a>			  </span>
+
+		  		  <h1 class="entry-title">PyTorch 2.16 Release Blog</h1>
+
+						<div id="single-below-header" data-hide-on-mobile="false">
+				<span class="meta-author vcard author"><span class="fn"><span class="author-leading">By</span> <a href="#" rel="author">PyTorch Foundation</a></span></span><span class="meta-date date updated">December 17, 2026</span><span class="meta-comment-count"><a href="https://pytorch.org/blog/pytorch-2-16-release-blog/#respond">No Comments</a></span>			</div><!--/single-below-header-->
+				</div><!--/section-title-->
+	  </div><!--/row-->
+
+	
+		<div class="row">
+
+			
+			<div class="post-area col span_12 col_last" role="main">
+
+				
+<article id="post-220327" class="post-220327 post type-post status-publish format-standard has-post-thumbnail category-announcements category-blog pt_project-pytorch">
+  
+  <div class="inner-wrap">
+
+		<div class="post-content" data-hide-featured-media="1">
+      
+        <div class="content-inner"><br />
+<section class="pt-post-projects" aria-label="Featured projects">
+<h3 class="pt-post-projects__heading">Featured projects</h3>
+<ul class="pt-post-projects__list">
+<li class="pt-post-projects__item">
+					<a class="pt-post-projects__link" href="https://pytorch.org/projects/pytorch/"
+						target="_self"
+						title="PyTorch"><br />
+						<img decoding="async" width="300" height="84" src="https://pytorch.org/wp-content/uploads/2026/05/PyTorch-Logo-2022_RGB_PyTorchLogo_Horiz_fullColor_RGB2-300x84.png" class="pt-post-projects__logo" alt="PyTorch logo" srcset="https://pytorch.org/wp-content/uploads/2026/05/PyTorch-Logo-2022_RGB_PyTorchLogo_Horiz_fullColor_RGB2-300x84.png 300w, https://pytorch.org/wp-content/uploads/2026/05/PyTorch-Logo-2022_RGB_PyTorchLogo_Horiz_fullColor_RGB2-1024x287.png 1024w" sizes="(max-width: 300px) 100vw, 300px" />					</a>
+				</li>
+</ul>
+</section>
+<p>	<span style="font-weight: 400;">We are excited to announce the release of PyTorch® 2.16 (</span><a href="https://github.com/pytorch/pytorch/releases/tag/v2.16.0"><span style="font-weight: 400;">release notes</span></a><span style="font-weight: 400;">)!</span></p>
+<p><span style="font-weight: 400;">The PyTorch 2.16 release features the following changes:</span></p>
+<ul>
+<li><b>Mooncake support in torch.distributed._transport, </b>the new Mooncake backend can connect one endpoint to many peers.</li>
+<li><b>Opt-in TLS in TCP Store and NCCL TCP, </b> you can now  configured NCCL TCP and TPC store with TLS to encrypt network traffic during rendezvous and distributed training.</li>
+<li style="font-weight: 400;" aria-level="1"><b>Public functional collectives and Python-defined c10d backends,</b><span style="font-weight: 400;"> with per-collective NCCL configuration that flows through torch.compile</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Ahead-of-time compilation for serving,</b><span style="font-weight: 400;"> with a Dynamo-based precompile capture that ships its compiled kernels, and CUDA graph replay for AOTInductor models</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Apple Silicon moves attention, LSTM and FFT to native Metal kernels,</b><span style="font-weight: 400;"> with about 2x faster attention than MPSGraph and MXFP8 and NVFP4 matmuls on MPS</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>FSDP2 for mixture-of-experts training,</b><span style="font-weight: 400;"> with native Shard(1) copies, uneven sharding and lower memory on expert-parallel groups</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Broader platform support</b><span style="font-weight: 400;"> with CUDA 13.5 and ROCm 10.2 wheels, FlyDSL attention and MoE kernels and symmetric memory on AMD GPUs, expanded attention, MoE, and low-precision support on Intel GPUs, and oneDNN in macOS wheels</span></li>
+</ul>
+<p><span style="font-weight: 400;">This release is composed of 3,206 commits from 597 contributors since PyTorch 2.15. We want to sincerely thank our dedicated community for your contributions. As always, we encourage you to try these out and report any issues as we improve 2.16. More information about how to get started with the PyTorch 2-series can be found at our </span><a href="https://pytorch.org/get-started/locally/"><span style="font-weight: 400;">Getting Started</span></a><span style="font-weight: 400;"> page.</span></p>
+<p><span style="font-weight: 400;">Bring any questions you may have about PyTorch 2.16 to our Q&amp;A webinar on Friday, December 18, 2026, at 9 AM PST. Kapil Sharma and Andrey Talman (Meta), Nikita Shulga (Thinking Machines Lab), and Eikan Wang (Intel) will share an overview of the 2.16 release and answer community questions about PyTorch and the new capabilities in this release, moderated by Chris Gottbrath. </span><a href="https://pytorch.org/event/pytorch-2-16-release-live-qa/"><span style="font-weight: 400;">Register here.</span></a></p>
+<p><span style="font-weight: 400;">Throughout the 2.x series, PyTorch has been evolving from a research-first framework into a unified, hardware-agnostic platform for production training and inference at scale. </span><a href="https://pytorch.org/blog/pytorch-2-14-release-blog/"><span style="font-weight: 400;">PyTorch 2.14</span></a><span style="font-weight: 400;"> matured Inductor&#8217;s CuTeDSL path into NVGEMM, previewed the rewritten NCCL backend, and brought native linear algebra to Apple Silicon. </span><a href="https://pytorch.org/blog/pytorch-2-15-release-blog/"><span style="font-weight: 400;">PyTorch 2.15</span></a><span style="font-weight: 400;"> made the rewritten NCCL backend the default, introduced one-sided transports, and brought FP8 to Apple Silicon.</span></p>
+<p><span style="font-weight: 400;">PyTorch 2.16 builds on that work. The legacy NCCL backend leaves open source builds, and torch.distributed gains partial encryption, a second transport backend, public functional collectives and Python backends. Precompile and AOTInductor take on more of the serving path. Apple Silicon moves its heaviest remaining operators onto Metal and adds block-scaled low-precision matmuls. AMD extends FlyDSL to attention and MoE kernels, and Intel GPUs expand support for attention, MoE, and low-precision AI workloads.</span></p>
+<h2><span style="font-weight: 400;">Distributed Training</span></h2>
+<h3><span style="font-weight: 400;">Distributed Transport: Mooncake Backend, Multi-Peer and Notifications</span></h3>
+<p><span style="font-weight: 400;">We introduced torch.distributed._transport in PyTorch 2.15 as a prototype with a minimal API and NIXL as the only backend. Since then, we&#8217;ve added significant polish and are now using it by default in torchtitan and TitanRL. </span></p>
+<p><span style="font-weight: 400;">The new Mooncake backend lets teams that already use </span><a href="https://github.com/kvcache-ai/Mooncake"><span style="font-weight: 400;">Mooncake</span></a><span style="font-weight: 400;"> in their serving or RL stack move weights and tensors between trainers and inference engines with torch.distributed._transport, without changing their transfer layer</span></p>
+<p><span style="font-weight: 400;">Key new features:</span></p>
+<ul>
+<li><span style="font-weight: 400;">mooncake backend: transport now supports the mooncake transfer engine which makes it easier to migrate if you&#8217;re already using mooncake or just want more options</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">multi-peer: we now support multiple peers per transport instance rather than requiring one transport per peer. This is much more efficient for certain backends by using only a single thread and simplifies usage. You can use </span><span style="font-weight: 400;"><code>Transport.connect</code> and <code>Transport.connect_rank</code></span><span style="font-weight: 400;"> multiple times.</span></li>
+<li style="font-weight: 400;" aria-level="1">notifications: the notifications API allows you to do signaling directly via transport rather than having to use a sideband for communication. An endpoint sends a small message with <code>send_notification</code>, attaches one to a read or write with <code>notification=</code>, and receives with <code>poll_notifications</code> or <code>wait_notifications</code>.</li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">slices: you can now slice memory views and remote buffers so you can register a large buffer and decide how you want to use it later. This improves performance when you reduce the number of registrations and allows for flexibility in weight sync and resharding.</span></li>
+</ul>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/202780"><span style="font-weight: 400;">#202780</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203461"><span style="font-weight: 400;">#203461</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204136"><span style="font-weight: 400;">#204136</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/204249"><span style="font-weight: 400;">#204249</span></a><span style="font-weight: 400;"> by Atharva Kshirsagar, Red Hat; </span><a href="https://github.com/pytorch/pytorch/pull/202535"><span style="font-weight: 400;">#202535</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202536"><span style="font-weight: 400;">#202536</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202670"><span style="font-weight: 400;">#202670</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204113"><span style="font-weight: 400;">#204113</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/205197"><span style="font-weight: 400;">#205197</span></a><span style="font-weight: 400;"> by Tristan Rice, Meta)</span></p>
+<h3><span style="font-weight: 400;">Security: TLS for TCPStore and NCCL</span></h3>
+<p><span style="font-weight: 400;">NOTE: We recommend that you always run PyTorch in a secure environment and provide no safety or security guarantees. These features are intended to give you additional security tools but are absolutely not sufficient by themselves to guarantee protection against an attacker.</span></p>
+<p>We&#8217;ve added opt-in flags to enable TLS in key components of distributed. TCPStore, the key-value store that torchrun and <code>init_process_group</code> use for rendezvous, has always sent unauthenticated plaintext. In 2.16 it can encrypt that traffic with TLS, either with mutual certificate authentication or with TLS 1.3 pre-shared keys. TLS is configured through keyword arguments or the <code>TORCH_TCPSTORE_TLS_{CERT,KEY,CA}</code> environment variables.</p>
+<p>NCCL 2.32.3 can encrypt its own TCP sockets with a TLS 1.3 pre-shared key. This is exposed via <code>ProcessGroupNCCL.Options.encryption_psk</code>. NCCL builds without TLS support by default so will require compiling NCCL from source with TLS_BACKEND=OPENSS3 to enable this (more information available <a href="https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/setup.html#building-with-tls-support">here</a>). This does not encrypt RDMA/nvlink traffic.</p>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/204159"><span style="font-weight: 400;">#204159</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204294"><span style="font-weight: 400;">#204294</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204291"><span style="font-weight: 400;">#204291</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204260"><span style="font-weight: 400;">#204260</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/204261"><span style="font-weight: 400;">#204261</span></a><span style="font-weight: 400;"> by Tristan Rice, Meta)</span></p>
+<h3><span style="font-weight: 400;">Public Functional Collectives, Per-Collective Configs, and Python Backends</span></h3>
+<p>PyTorch 2.16 stabilizes and expands the core <code>torch.distributed</code> collective and backend APIs. Functional collectives, which underpin DTensor, FSDP2, TorchTitan, and torch.compile&#8217;s distributed support, <code>torch.distributed.functional_collectives</code> module is now stable, with autograd supported on the base functions (including broadcast). Functional collectives also adds differentiable reduce, gather, and scatter ops, and <code>torch.distributed.nn.functional</code> is now deprecated.</p>
+<p>Collectives also accept a per-call config argument. On NCCL 2.31+ and RCCL 2.31+, the rewritten NCCL backend builds an <code>ncclCollConfig_t</code> for that collective, and configs are preserved through functional ops, autograd, export, and Inductor, where bucketing groups collectives by config.</p>
+<p>For custom communication backends, dist.BackendBase lets users write c10d process group backends in Python instead of C++, with documentation covering <code>torch.distributed.backends</code> entry-point registration, Work subclasses (including <code>get_future_result</code>), capability flags, and backend-specific collectives. The test-only FakeProcessGroup is now a Python backend, so <code>init_process_group("fake")</code> works without importing a testing module. Process group hooks also now fire on <code>split_group</code>, <code>new_window</code>, and <code>reconfigure</code>, and Flight Recorder now records Gloo collectives.</p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/200479"><span style="font-weight: 400;">#200479</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200480"><span style="font-weight: 400;">#200480</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200880"><span style="font-weight: 400;">#200880</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200881"><span style="font-weight: 400;">#200881</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200882"><span style="font-weight: 400;">#200882</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/194826"><span style="font-weight: 400;">#194826</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199224"><span style="font-weight: 400;">#199224</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200689"><span style="font-weight: 400;">#200689</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202141"><span style="font-weight: 400;">#202141</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202176"><span style="font-weight: 400;">#202176</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203539"><span style="font-weight: 400;">#203539</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203541"><span style="font-weight: 400;">#203541</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203328"><span style="font-weight: 400;">#203328</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203543"><span style="font-weight: 400;">#203543</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203544"><span style="font-weight: 400;">#203544</span></a><span style="font-weight: 400;"> by Tristan Rice, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/202250"><span style="font-weight: 400;">#202250</span></a><span style="font-weight: 400;"> by Chinmay Kuchinad, AMD)</span></p>
+<h3><span style="font-weight: 400;">FSDP2: Faster Non-Zero-Dimension Sharding and Lower Memory for Expert Parallelism</span></h3>
+<p>FSDP2 copies shards on non-zero dimensions through intermediate buffers on both sides of its collectives, which made Shard(1) and Shard(2) layouts expensive. New native ops copy directly between a collective buffer and the parameter or gradient layout, opted into through <code>FSDPModule.set_reduce_scatter_input_fn</code> and <code>torch.distributed.fsdp.experimental</code>. FSDP2 also supports uneven sharding on non-zero dimensions.</p>
+<p>Expert-parallel groups on a size-1 shard mesh now skip the reduce-scatter buffer and copy-in entirely. On a 64-GPU MoE recipe with EP64, this removes a 6.17 GiB contiguous allocation that previously ran the first step out of memory. Two new hooks give finer stream control:</p>
+<ul>
+<li><code>set_unshard_in_current_stream</code> issues all-gathers from the current stream to avoid fragmentation across streams.</li>
+<li><code>get_all_gather_copy_in_stream</code> lets activation offloaders order their own host-to-device copies against FSDP&#8217;s.</li>
+</ul>
+<p>On AMD GPUs, <code>set_custom_all_reduce</code> enables a sharded relay all-reduce for HSDP gradient replication.</p>
+<p>API Unstable</p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/197204"><span style="font-weight: 400;">#197204</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/197701"><span style="font-weight: 400;">#197701</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200034"><span style="font-weight: 400;">#200034</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200179"><span style="font-weight: 400;">#200179</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203465"><span style="font-weight: 400;">#203465</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/202343"><span style="font-weight: 400;">#202343</span></a><span style="font-weight: 400;"> by Wei Feng, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/204942"><span style="font-weight: 400;">#204942</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204750"><span style="font-weight: 400;">#204750</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/204752"><span style="font-weight: 400;">#204752</span></a><span style="font-weight: 400;"> by Chien-Chin Huang, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/205180"><span style="font-weight: 400;">#205180</span></a><span style="font-weight: 400;"> by Animesh Jain, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/203312"><span style="font-weight: 400;">#203312</span></a><span style="font-weight: 400;"> by Kaustubh Vartak, Meta)</span></p>
+<h2><span style="font-weight: 400;">Performance Improvements</span></h2>
+<h3><span style="font-weight: 400;">Attention, LSTM, FFT and Normalization Move to Native Metal</span></h3>
+<p><span style="font-weight: 400;">Native Metal implementations of ops can take advantage of the Apple AI acceleration hardware. Building on the migrations in 2.14 and 2.15, more MPS operators move from MPSGraph to native Metal kernels:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><b>Attention:</b><span style="font-weight: 400;"> now runs entirely in Metal. Across 55 bf16 shapes, it is 2.44x faster than MPSGraph on M5 Pro and 2.07x faster on M3 Ultra (geometric mean), and the prefill kernel now handles any head dimension.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>LSTM:</b><span style="font-weight: 400;"> forward is 1.34x faster and backward 1.70x faster (geometric mean over 44 shapes).</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>FFT:</b><span style="font-weight: 400;"> complex-to-complex transforms are 1.64x faster over 143 shapes mined from Hugging Face models, and real-to-complex transforms 2.27x faster over 335 shapes, both on M5 Pro.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Layer norm backward:</b><span style="font-weight: 400;"> 3.45x faster (geometric mean over 126 cases).</span></li>
+</ul>
+<p>Batch norm, pooling, the regression losses, <code>unique</code>, softmax backward, <code>dot</code>, <code>addmv</code> and others also move to Metal. Broadcast binary ops get 1.35x faster for bf16 on M5 Pro. Stride-1 <code>max_pool2d</code> now propagates NaNs, which MPSGraph silently dropped. A new launch layout also fixes upsample forward, which had become about 5.6x slower than in 2.13 on shapes such as the Stable Diffusion UNet up-block.</p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/201745"><span style="font-weight: 400;">#201745</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201765"><span style="font-weight: 400;">#201765</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203032"><span style="font-weight: 400;">#203032</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203033"><span style="font-weight: 400;">#203033</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203457"><span style="font-weight: 400;">#203457</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203458"><span style="font-weight: 400;">#203458</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203459"><span style="font-weight: 400;">#203459</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201361"><span style="font-weight: 400;">#201361</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201411"><span style="font-weight: 400;">#201411</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203392"><span style="font-weight: 400;">#203392</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202744"><span style="font-weight: 400;">#202744</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202742"><span style="font-weight: 400;">#202742</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/202662"><span style="font-weight: 400;">#202662</span></a><span style="font-weight: 400;"> by Irakli Salia, Hugging Face; </span><a href="https://github.com/pytorch/pytorch/pull/201756"><span style="font-weight: 400;">#201756</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201751"><span style="font-weight: 400;">#201751</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201754"><span style="font-weight: 400;">#201754</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/205038"><span style="font-weight: 400;">#205038</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/205477"><span style="font-weight: 400;">#205477</span></a><span style="font-weight: 400;"> by Nikita Shulga, Thinking Machines Lab)</span></p>
+<h3><span style="font-weight: 400;">C++ FakeTensor </span></h3>
+<p><span style="font-weight: 400;">Fake tensors are used to propagate shape dtype and device information during compilation. PyTorch 2.16 improves FakeTensor performance by an average of 22x per PyTorch op, reducing torch.compile time by up to 30%. This feature is available as opt-in through torch._dynamo.config.use_cpp_fake_tensor = True (or by setting the environment variable CPP_FAKETENSOR=1) and doesn’t require any changes to model code. Please file issues (</span><a href="https://github.com/pytorch/pytorch/issues"><span style="font-weight: 400;">https://github.com/pytorch/pytorch/issues</span></a><span style="font-weight: 400;">)</span> <span style="font-weight: 400;">if you run into any unexpected behavior. </span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/203092"><span style="font-weight: 400;">#203092</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203853"><span style="font-weight: 400;">#203853</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204979"><span style="font-weight: 400;">#204979</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/205160"><span style="font-weight: 400;">#205160</span></a><span style="font-weight: 400;"> by Angel Li, Meta)</span></p>
+<h2><span style="font-weight: 400;">Core Features</span></h2>
+<h3><span style="font-weight: 400;">CUDA 13.5 Wheels</span></h3>
+<p><span style="font-weight: 400;">PyTorch 2.16 adds CUDA 13.5 wheels for Linux x86_64, Linux aarch64 and Windows, alongside CUDA 13.2, which stays the default, and CUDA 13.4. The remaining CUDA 12.6 and 13.0 nightly builds are gone. The new Cuspy profiler requires a CUDA 13.5 build (see Profiling and Debugging).</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/204391"><span style="font-weight: 400;">#204391</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203545"><span style="font-weight: 400;">#203545</span></a><span style="font-weight: 400;"> by Ting Lu, NVIDIA; </span><a href="https://github.com/pytorch/pytorch/pull/205032"><span style="font-weight: 400;">#205032</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204828"><span style="font-weight: 400;">#204828</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/205742"><span style="font-weight: 400;">#205742</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203260"><span style="font-weight: 400;">#203260</span></a><span style="font-weight: 400;"> by Andrey Talman, Meta)</span></p>
+<h3><span style="font-weight: 400;">ROCm 10.1 and 10.2 Wheels</span></h3>
+<p><span style="font-weight: 400;">ROCm wheels move to ROCm 10.1 and 10.2, replacing the 7.14 and 10.0 wheels from 2.15.</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/196753"><span style="font-weight: 400;">#196753</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/201967"><span style="font-weight: 400;">#201967</span></a><span style="font-weight: 400;"> by Zhuojin Liu, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/200409"><span style="font-weight: 400;">#200409</span></a><span style="font-weight: 400;"> by Ethan Wee, AMD)</span></p>
+<h3>More Deterministic Kernels</h3>
+<p>Bit-for-bit reproducible training is what makes it possible to debug a loss spike, bisect a regression, or confirm that a change actually helped and isn&#8217;t just run-to-run noise. <code>torch.use_deterministic_algorithms(True)</code> now covers more operators instead of raising or warning:</p>
+<ul>
+<li><strong>CUDA:</strong> bilinear 2D interpolation backward gets a deterministic implementation. CTC loss backward, which raised in deterministic mode, now uses an atomic-free kernel. Sparse-dense matmuls with COO, CSR or CSC operands are now deterministic.</li>
+<li><strong>MPS:</strong> <code>scatter_reduce</code>, <code>index_reduce</code>, <code>grid_sample</code> backward, max and average pooling backward, and interpolate backward gain deterministic paths.</li>
+<li><strong>All modes:</strong> on CUDA and ROCm, <code>median(dim)</code> and <code>nanmedian(dim)</code> now return a consistent index when the median value repeats.</li>
+</ul>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/197714"><span style="font-weight: 400;">#197714</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/201617"><span style="font-weight: 400;">#201617</span></a><span style="font-weight: 400;"> by Shuo Ouyang, Baidu; </span><a href="https://github.com/pytorch/pytorch/pull/202968"><span style="font-weight: 400;">#202968</span></a><span style="font-weight: 400;"> by Chinmay Shrivastava,</span> <span style="font-weight: 400;">Reliance Jio Infocomm Limited; </span><a href="https://github.com/pytorch/pytorch/pull/199947"><span style="font-weight: 400;">#199947</span></a><span style="font-weight: 400;"> by Pablo Garay, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/197506"><span style="font-weight: 400;">#197506</span></a><span style="font-weight: 400;"> by Kurt Mohler, Open Teams)</span></p>
+<h3><span style="font-weight: 400;">Out-of-Tree Accelerators in AOTInductor, CUDA Graph Trees and FlexAttention</span></h3>
+<p><span style="font-weight: 400;">Out-of-tree (PrivateUse1) accelerators (including NPU, Spyre, Cambricon) gain support across the compiler stack:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><b>AOTInductor:</b><span style="font-weight: 400;"> these backends can load AOTInductor packages. The model runtime reuses the ops the backend already registers for eager mode, and each backend can declare which ATen ops have C shims on its device.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>CUDA Graph Trees:</b><span style="font-weight: 400;"> gains backend interfaces so an out-of-tree accelerator can reuse its control flow and supply only the graph- and allocator-specific operations.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Elsewhere:</b><span style="font-weight: 400;"> FlexAttention accepts PrivateUse1 devices, Dynamo picks up an out-of-tree backend&#8217;s </span><span style="font-weight: 400;"><code>current_stream</code></span><span style="font-weight: 400;">, and capturable-optimizer detection recognizes these backends.</span></li>
+</ul>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/204396"><span style="font-weight: 400;">#204396</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204397"><span style="font-weight: 400;">#204397</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/205501"><span style="font-weight: 400;">#205501</span></a><span style="font-weight: 400;"> by Jiahao Chen, Huawei; </span><a href="https://github.com/pytorch/pytorch/pull/194598"><span style="font-weight: 400;">#194598</span></a><span style="font-weight: 400;"> by luochao-dev; </span><a href="https://github.com/pytorch/pytorch/pull/192970"><span style="font-weight: 400;">#192970</span></a><span style="font-weight: 400;"> by AAYESLY; </span><a href="https://github.com/pytorch/pytorch/pull/201098"><span style="font-weight: 400;">#201098</span></a><span style="font-weight: 400;"> by Driss Guessous, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/200484"><span style="font-weight: 400;">#200484</span></a><span style="font-weight: 400;"> by JiaCheng Zhou, Huawei)</span></p>
+<h3>Improved <code>torch.Event</code> Synchronization and Cross-Process Sharing</h3>
+<p><code>torch.Event</code> gains more flexible synchronization and cross-process sharing capabilities:</p>
+<ul>
+<li><strong>Synchronization Behavior:</strong> supports the <code>blocking</code> argument to control host-side synchronization behavior. Supported on CUDA.</li>
+<li><strong>Interprocess Sharing:</strong> supports the <code>interprocess</code> argument, allowing events to be shared across processes via <code>torch.multiprocessing</code>. Supported on both CUDA and Intel GPUs (XPU).</li>
+<li><strong>Expandable memory segments</strong> are now supported on the XPU</li>
+</ul>
+<p><span style="font-weight: 400;">(PRs</span> <a href="https://github.com/pytorch/pytorch/pull/189017"><span style="font-weight: 400;">#189017</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/193165"><span style="font-weight: 400;">#193165</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/193090"><span style="font-weight: 400;">#193090</span></a><span style="font-weight: 400;">, </span><span style="font-weight: 400;"> </span><span style="font-weight: 400;"> </span><a href="https://github.com/pytorch/pytorch/pull/193178"><span style="font-weight: 400;">#193178</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201041"><span style="font-weight: 400;">#201041</span></a><span style="font-weight: 400;">, and </span><span style="font-weight: 400;"> </span><a href="https://github.com/pytorch/pytorch/pull/201169"><span style="font-weight: 400;">#201169</span></a> <span style="font-weight: 400;">by Guangye Yu, Intel)</span></p>
+<h2><span style="font-weight: 400;">Compilation and Export</span></h2>
+<h3><span style="font-weight: 400;">Precompile: Capture Once, Serve Without Compiling</span></h3>
+<p><code>torch.compiler.precompile</code> captures a function ahead of time and reloads it in a fresh process. In 2.15 it took only a single make_fx trace of one positional call. In 2.16, <code>DynamoTracer</code> becomes the default, so a capture can span graph breaks, shape-dependent branches, keyword arguments and multiple calls. <code>capture()</code> accepts torch.compile&#8217;s <code>mode=</code> and <code>options=</code>, and it autotunes Triton kernels at capture time.</p>
+<p>A capture now freezes the Triton and C++ kernels it compiled into its cache, and <code>precompile.load()</code> installs them, so serving ranks run only what the artifact carries. <code>precompile.no_compilation()</code> enforces that by refusing graph and Triton compilation at serve time. Artifacts also import the modules that register their custom ops, so a fresh serving process no longer fails on a missing <code>torch.ops</code> namespace.</p>
+<p>API Unstable</p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/198138"><span style="font-weight: 400;">#198138</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/198217"><span style="font-weight: 400;">#198217</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/198942"><span style="font-weight: 400;">#198942</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/198953"><span style="font-weight: 400;">#198953</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/198954"><span style="font-weight: 400;">#198954</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/198955"><span style="font-weight: 400;">#198955</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199153"><span style="font-weight: 400;">#199153</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199154"><span style="font-weight: 400;">#199154</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201940"><span style="font-weight: 400;">#201940</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202255"><span style="font-weight: 400;">#202255</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202257"><span style="font-weight: 400;">#202257</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/201314"><span style="font-weight: 400;">#201314</span></a><span style="font-weight: 400;"> by Bob Ren, Meta)</span></p>
+<h3><span style="font-weight: 400;">CUDA Graphs for AOTInductor Models</span></h3>
+<p>AOTInductor&#8217;s runtime had no built-in way to run a model through CUDA graphs. This matters most for AOTInductor-compiled models where CPU overhead limits performance. In 2.16, the <code>aot_inductor.cudagraphs</code> option checks at compile time that the model can be captured and replayed correctly. If it cannot, compilation fails with the reason and source location. Each model instance gets its own CUDA graph manager, and <code>run_with_lazy_cuda_graphs</code> on <code>AOTIModelPackageLoader</code> and on the model returned by <code>aoti_load_package</code> runs inference through it. The C API adds <code>AOTInductorModelContainerRunWithLazyCudaGraphs</code>. ROCm is not supported yet.</p>
+<p>API Unstable</p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/202227"><span style="font-weight: 400;">#202227</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202228"><span style="font-weight: 400;">#202228</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202229"><span style="font-weight: 400;">#202229</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202231"><span style="font-weight: 400;">#202231</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203116"><span style="font-weight: 400;">#203116</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203389"><span style="font-weight: 400;">#203389</span></a><span style="font-weight: 400;"> by Bin Bao, Meta)</span></p>
+<h2><span style="font-weight: 400;">Platform Features and Updates</span></h2>
+<h3><span style="font-weight: 400;">CUDA</span></h3>
+<h4><span style="font-weight: 400;">Python-Defined Memory Allocators and Localized Memory</span></h4>
+<p><code>torch.cuda.MemPool.from_py_allocator(alloc_fn, free_fn, ...)</code> lets you write a memory pool&#8217;s segment allocator as Python callables, which receive the allocation device and stream. The caching allocator still splits and caches the segments they return. The UVM memory pool now runs on this mechanism.</p>
+<p>Building on the locality domains added in 2.15, <code>torch.cuda.LocalizedAllocator</code> allocates memory local to a GPU locality domain, and <code>torch.cuda.execute_on_streams</code> runs work fork/join across ordinary streams, green-context streams or a mix. <code>torch.cuda.MemPool</code> also works under the <code>cudaMallocAsync</code> backend, but only its lifecycle. Allocations still come from CUDA&#8217;s default async pool, and a warning says so.</p>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/199638"><span style="font-weight: 400;">#199638</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/200427"><span style="font-weight: 400;">#200427</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199639"><span style="font-weight: 400;">#199639</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/205928"><span style="font-weight: 400;">#205928</span></a><span style="font-weight: 400;"> by Kapil Sharma, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/199127"><span style="font-weight: 400;">#199127</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199128"><span style="font-weight: 400;">#199128</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/199129"><span style="font-weight: 400;">#199129</span></a><span style="font-weight: 400;"> by Matthias Jouanneaux; </span><a href="https://github.com/pytorch/pytorch/pull/192464"><span style="font-weight: 400;">#192464</span></a><span style="font-weight: 400;"> by Frank Lin, NVIDIA)</span></p>
+<h4><span style="font-weight: 400;">MXFP8 Quantization and FP8 Grouped GEMM</span></h4>
+<p><code>torch.nn.functional.quantize_tensor</code> and <code>quantize_tensor_dual</code> are a new public frontend for blockwise quantization. <code>quantize_tensor</code> quantizes along one 2D axis. <code>quantize_tensor_dual</code> quantizes along both an axis and its transpose. They start with MXFP8 recipes backed by CuTeDSL kernels.</p>
+<p><code>scaled_grouped_mm</code> gains a cuBLASLt backend. It covers tensorwise and groupwise FP8 scaling, which the existing backend did not support, and block scaling modes for Hopper and Blackwell.</p>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/198879"><span style="font-weight: 400;">#198879</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/198947"><span style="font-weight: 400;">#198947</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199022"><span style="font-weight: 400;">#199022</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201561"><span style="font-weight: 400;">#201561</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/201778"><span style="font-weight: 400;">#201778</span></a><span style="font-weight: 400;"> by Vasiliy Kuznetsov, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/199525"><span style="font-weight: 400;">#199525</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/199527"><span style="font-weight: 400;">#199527</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/199528"><span style="font-weight: 400;">#199528</span></a><span style="font-weight: 400;"> by Grayson Derossi, NVIDIA)</span></p>
+<h3><span style="font-weight: 400;">ROCm</span></h3>
+<h4><span style="font-weight: 400;">FlyDSL Kernels, Symmetric Memory and Async TP</span></h4>
+<p><span style="font-weight: 400;">On gfx950, Inductor can choose FlyDSL FlexAttention kernels (forward and backward) and lowers MXFP8 F.scaled_grouped_mm and its weight gradient to FlyDSL, up to about 3x over BF16 hipBLASLt grouped GEMM on MI355X for MoE shapes. FlyDSL TopK extends to fp16, bf16, integer types and largest=False (2.44x geometric mean over ATen). FlexAttention configs are chosen by AMD&#8217;s Origami model, and its programs are spread across XCCs on gfx942 and gfx950 (1.11-1.23x on MI350X).</span></p>
+<p><span style="font-weight: 400;">NCCLSymmetricMemory now works on ROCm through RCCL, including fabric-handle exchange over UALink, validated on MI450. The native async TP path of fused_all_gather_matmul runs on MI300X and MI355X using a Composable Kernel persistent GEMM. FlyDSL and Triton kernels can call rocSHMEM device operations, including alltoall, broadcast and reductions.</span></p>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/194309"><span style="font-weight: 400;">#194309</span></a><span style="font-weight: 400;"> by jiacao-amd; </span><a href="https://github.com/pytorch/pytorch/pull/193854"><span style="font-weight: 400;">#193854</span></a><span style="font-weight: 400;"> by lizamd; </span><a href="https://github.com/pytorch/pytorch/pull/198845"><span style="font-weight: 400;">#198845</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/196883"><span style="font-weight: 400;">#196883</span></a><span style="font-weight: 400;"> by Shekhar, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/204288"><span style="font-weight: 400;">#204288 </span></a><span style="font-weight: 400;">and </span><a href="https://github.com/pytorch/pytorch/pull/205550"><span style="font-weight: 400;">#205550</span></a><span style="font-weight: 400;"> by Arash Pakbin, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/200346"><span style="font-weight: 400;">#200346</span></a><span style="font-weight: 400;"> by Dmitry Nikolaev, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/196714"><span style="font-weight: 400;">#196714</span></a><span style="font-weight: 400;"> by Nithin Meganathan, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/203865"><span style="font-weight: 400;">#203865</span></a><span style="font-weight: 400;"> by Umesh Chand, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/204453"><span style="font-weight: 400;">#204453</span></a><span style="font-weight: 400;"> by jayfurmanek; </span><a href="https://github.com/pytorch/pytorch/pull/192524"><span style="font-weight: 400;">#192524</span></a><span style="font-weight: 400;"> by abhilashKaturu; </span><a href="https://github.com/pytorch/pytorch/pull/202830"><span style="font-weight: 400;">#202830</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204073"><span style="font-weight: 400;">#204073</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/177961"><span style="font-weight: 400;">#177961</span></a><span style="font-weight: 400;"> by Chinmay Kuchinad, AMD; </span><a href="https://github.com/pytorch/pytorch/pull/202454"><span style="font-weight: 400;">#202454</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/200202"><span style="font-weight: 400;">#200202</span></a><span style="font-weight: 400;"> by Zhuojin Liu, AMD)</span></p>
+<h3><span style="font-weight: 400;">MPS (Apple Silicon)</span></h3>
+<h4><span style="font-weight: 400;">Block-Scaled FP8 and FP4 Matmuls, linalg.eig and 64-Bit Indexing</span></h4>
+<p>PyTorch 2.15 brought <code>float8_e4m3fn</code> and tensorwise or rowwise <code>_scaled_mm</code> to MPS. In 2.16, <code>_scaled_mm_v2</code> also accepts MXFP8 and NVFP4, so those checkpoints run on Apple Silicon. A decode kernel reads weights at 300-360 GB/s for single-row shapes, which beats bf16 on large layers by close to the storage ratio. On macOS 27, FP8 matmuls use Metal 4.1&#8217;s native FP8 matrix multiply instead of decoding each element to half, a path that had capped them at about 3.6 TFLOPS on M5 Pro.</p>
+<p>MPS also gains <code>linalg.eig</code> and <code>linalg.eigvals</code>, and <code>torch.mps.Stream</code> gains <code>query()</code> and a <code>device</code> argument. Reductions and <code>linalg.cross</code> now support tensors that need 64-bit indexing. Since 2.15, Metal reductions such as <code>norm</code>, <code>std</code> and <code>var</code> had raised above 2^32 elements.</p>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/205758"><span style="font-weight: 400;">#205758</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/205759"><span style="font-weight: 400;">#205759</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202545"><span style="font-weight: 400;">#202545</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/205690"><span style="font-weight: 400;">#205690</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/203591"><span style="font-weight: 400;">#203591</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203938"><span style="font-weight: 400;">#203938</span></a><span style="font-weight: 400;"> by Nikita Shulga, Thinking Machines Lab; </span><a href="https://github.com/pytorch/pytorch/pull/201244"><span style="font-weight: 400;">#201244</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/204528"><span style="font-weight: 400;">#204528</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203622"><span style="font-weight: 400;">#203622</span></a><span style="font-weight: 400;"> by Kurt Mohler, Open Teams)</span></p>
+<h3><span style="font-weight: 400;">XPU (Intel GPUs)</span></h3>
+<h4><span style="font-weight: 400;">Expanded Attention, MoE, and Low-Precision Support on Intel GPUs</span></h4>
+<p>This release expands PyTorch support for transformer, MoE, and quantized AI workloads on Intel GPUs. Building on existing Scaled Dot-Product Attention (SDPA) support, it adds oneDNN-based forward and backward implementations, extending support to more Intel GPUs. It also introduces <code>grouped_mm</code> and <code>scaled_grouped_mm</code> for MoE workloads, with support for FP8, MXFP8, MXFP4, and NVFP4. Additionally, new low-precision capabilities, including FP8 blockwise scaling and INT4 weight-only matrix multiplication, enable more quantized model configurations.</p>
+<p><span style="font-weight: 400;">(PRs</span> <a href="https://github.com/pytorch/pytorch/pull/162454"><span style="font-weight: 400;">#162454</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/181559"><span style="font-weight: 400;">#181559</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/195427"><span style="font-weight: 400;">#195427</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/195428"><span style="font-weight: 400;">#195428</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/195565"><span style="font-weight: 400;">#195565</span></a><span style="font-weight: 400;">, and</span> <a href="https://github.com/pytorch/pytorch/pull/194692"><span style="font-weight: 400;">#194692</span></a> <span style="font-weight: 400;">by Fengqing Lu and Wang Xiao, Intel) </span></p>
+<h4><span style="font-weight: 400;">Reduced Kernel Launch Overhead for XPU</span></h4>
+<p>This release introduces a faster static kernel launch path in TorchInductor for Intel GPUs, which benefits workloads with frequent kernel launches and improves <code>torch.compile</code> performance without requiring changes to model code.</p>
+<p><span style="font-weight: 400;">For example, on a host-bound workload (DenseNet-121, FP32, batch size 16, input resolution 128×128) running on Intel® Arc™ Pro B70 Graphics, the torch.compile speedup over eager mode increases from 1.06x to 1.21x with this optimization. </span></p>
+<p><span style="font-weight: 400;">(PRs</span> <a href="https://github.com/pytorch/pytorch/pull/200916"><span style="font-weight: 400;">#200916</span></a> <span style="font-weight: 400;">and </span><a href="https://github.com/pytorch/pytorch/pull/201004"><span style="font-weight: 400;">#201004</span></a><span style="font-weight: 400;"> by Xinan Lin, Intel)</span></p>
+<h4><span style="font-weight: 400;">Improved XPU Profiling for Multi-GPU and Distributed Workloads</span></h4>
+<p><span style="font-weight: 400;">This release enhances PyTorch Profiler support for Intel GPUs, providing better visibility into multi-GPU and distributed workloads. Developers can now track GPU-to-GPU memory transfers with source and destination device information, identify host-side waits for GPU synchronization, and analyze oneCCL collective operations. Driver-level tracing is also refined to focus on kernel launches and memory operations.</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/198861"><span style="font-weight: 400;">#198861</span></a><span style="font-weight: 400;"> by Adrian Ostrowski; </span><a href="https://github.com/pytorch/pytorch/pull/200960"><span style="font-weight: 400;">#200960</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/204080"><span style="font-weight: 400;">#204080</span></a><span style="font-weight: 400;"> by Tomasz Socha; </span><a href="https://github.com/pytorch/pytorch/pull/206796"><span style="font-weight: 400;">#206796</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/202396"><span style="font-weight: 400;">#202396</span></a><span style="font-weight: 400;"> by Chuanqi Wang, Intel)</span><span style="font-weight: 400;"> </span></p>
+<h3><span style="font-weight: 400;">Arm</span></h3>
+<h4><span style="font-weight: 400;">oneDNN by Default on AArch64, and Faster NEON Kernels</span></h4>
+<p>oneDNN now builds by default on every AArch64 CPU. macOS wheels ship with it, using Accelerate as the BLAS, which matches the configuration CI tests. On AArch64, <code>torch._int_mm</code> uses oneDNN&#8217;s JIT int8 matmul. NEON uint8 <code>F.interpolate</code> kernels for bilinear, bicubic and Lanczos modes run 1.5-2.7x faster on Neoverse-V2 with bit-identical output. The CPU vector library also gains SVE and NEON paths.</p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/203582"><span style="font-weight: 400;">#203582</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/204481"><span style="font-weight: 400;">#204481</span></a><span style="font-weight: 400;"> by Nikita Shulga, Thinking Machines Lab; </span><a href="https://github.com/pytorch/pytorch/pull/205668"><span style="font-weight: 400;">#205668</span></a><span style="font-weight: 400;"> by NicolasHug; </span><a href="https://github.com/pytorch/pytorch/pull/200389"><span style="font-weight: 400;">#200389</span></a><span style="font-weight: 400;"> by Akash Agrawal, Fujitsu; </span><a href="https://github.com/pytorch/pytorch/pull/200724"><span style="font-weight: 400;">#200724</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202420"><span style="font-weight: 400;">#202420</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/202620"><span style="font-weight: 400;">#202620</span></a><span style="font-weight: 400;"> by Nicoshev)</span></p>
+<h3><span style="font-weight: 400;">C++ ABI</span></h3>
+<h4><span style="font-weight: 400;">Expanded LibTorch Stable ABI Python interoperability</span></h4>
+<p><span style="font-weight: 400;">Extensions can now convert more stable C++ values directly to Python objects without going through the PyTorch dispatcher, including layouts, memory formats, booleans, integers, floats, strings, generators, and lists and optionals of supported types. This builds on existing support for tensors, dtypes, and devices.</span></p>
+<p><span style="font-weight: 400;">(PRs #205956, #205955, #205958, #205952, #205953, #205954, #205957 by Jane Xu, Meta)</span></p>
+<h2><span style="font-weight: 400;">Profiling and Debugging</span></h2>
+<h3><span style="font-weight: 400;">Collective Metadata in CUDA Graph Traces, and Cuspy Updates</span></h3>
+<p><span style="font-weight: 400;">NCCL kernels captured in a CUDA graph showed up in traces without saying which collective they ran. In 2.16 they carry collective metadata, including the collective name, group size, message sizes and dtype, into CUDA graph and Cuspy traces, so cross-rank communication tools can categorize them.</span></p>
+<p>Cuspy, introduced in 2.15, keeps the same timing and trace metadata in its <code>.pftrace</code> export as in its Chrome export. That includes overlap from programmatic dependent launch and graph replay, which was previously clipped. Cuspy now requires a CUDA 13.5 build and libcupti 13.5. Separately, Chrome trace exports can be compressed with zstd by using a <code>.zst</code> suffix, which requires the <code>zstandard</code> package.</p>
+<p><span style="font-weight: 400;">API Unstable</span></p>
+<p><span style="font-weight: 400;">(PRs </span><a href="https://github.com/pytorch/pytorch/pull/199221"><span style="font-weight: 400;">#199221</span></a><span style="font-weight: 400;"> by Pian Pawakapan; </span><a href="https://github.com/pytorch/pytorch/pull/202249"><span style="font-weight: 400;">#202249</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203609"><span style="font-weight: 400;">#203609</span></a><span style="font-weight: 400;"> by dolpm; </span><a href="https://github.com/pytorch/pytorch/pull/205783"><span style="font-weight: 400;">#205783</span></a><span style="font-weight: 400;"> by Natalia Gimelshein, Meta; </span><a href="https://github.com/pytorch/pytorch/pull/200614"><span style="font-weight: 400;">#200614</span></a><span style="font-weight: 400;"> by Prasad Ovhal, Red Hat; </span><a href="https://github.com/pytorch/pytorch/pull/202449"><span style="font-weight: 400;">#202449</span></a><span style="font-weight: 400;"> by Elisa Tai)</span></p>
+<h2><span style="font-weight: 400;">Deprecations and Backwards-Incompatible Changes</span></h2>
+<ul>
+<li><strong>The legacy NCCL backend is removed from open-source builds.</strong> The <code>nccl-legacy</code> backend is gone, <code>TORCH_DIST_USE_NCCL2=0</code> has no effect, and <code>dist.ProcessGroupNCCL</code> is the rewritten backend. C++ extensions must include <code>c10d/nccl2/ProcessGroupNCCL.hpp</code>. Legacy-only methods such as <code>_group_start</code>, <code>_group_end</code>, <code>comm_split_count</code>, <code>uid</code> and <code>_set_enable_nan_check</code> are unavailable. The <code>ProcessGroupNCCL(store, rank, size, timeout=...)</code> constructor is removed; use <code>Options._timeout</code> instead. See <a href="https://github.com/pytorch/pytorch/pull/205374">#205374</a>.</li>
+<li><strong><code>torch.distributed.nn.functional</code> is deprecated.</strong> Use <code>torch.distributed.functional_collectives</code> instead. See <a href="https://github.com/pytorch/pytorch/pull/200480">#200480</a>.</li>
+<li style="font-weight: 400;" aria-level="1"><b>ROCm 7.14 and 10.0 wheels are no longer built.</b><span style="font-weight: 400;"> Use the ROCm 10.1 or 10.2 wheels. See </span><a href="https://github.com/pytorch/pytorch/pull/196753"><span style="font-weight: 400;">#196753</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/201967"><span style="font-weight: 400;">#201967</span></a><span style="font-weight: 400;">.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>NNPACK is removed.</b><span style="font-weight: 400;"> Its pinned commit dates from 2020, its FFT convolutions spread a single NaN across an output tile, and it was about 14x slower than the default path on Apple Silicon. See </span><a href="https://github.com/pytorch/pytorch/pull/203326"><span style="font-weight: 400;">#203326</span></a><span style="font-weight: 400;">.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Storage </b><b>repr()</b><b> and </b><b>str()</b><b> print only metadata,</b><span style="font-weight: 400;"> never the data, to avoid device syncs on large storages. See </span><a href="https://github.com/pytorch/pytorch/pull/204532"><span style="font-weight: 400;">#204532</span></a><span style="font-weight: 400;">.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Magma is fully displaced</b><span style="font-weight: 400;"> by cuSOLVER/cuBLAS and custom kernels. See  </span><a href="https://github.com/pytorch/pytorch/pull/195439"><span style="font-weight: 400;">#195439</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201844"><span style="font-weight: 400;">#201844</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/201048"><span style="font-weight: 400;">#201048</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/193404"><span style="font-weight: 400;">#193404</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/204630"><span style="font-weight: 400;">#204630</span></a><span style="font-weight: 400;">. Magma is still included in the build but is deprecated and will be removed in PyTorch 2.17. </span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Profiler sessions decide GPU tracing independently.</b><span style="font-weight: 400;"> The first session in a process no longer fixes whether later sessions trace devices. The deprecated </span><span style="font-weight: 400;"><code>adjust_profiler_step</code></span><span style="font-weight: 400;"> option is removed, and </span><span style="font-weight: 400;"><code>export_chrome_trace</code></span><span style="font-weight: 400;"> now raises when it cannot open its output file. See </span><a href="https://github.com/pytorch/pytorch/pull/202625"><span style="font-weight: 400;">#202625</span></a><span style="font-weight: 400;">, </span><a href="https://github.com/pytorch/pytorch/pull/202132"><span style="font-weight: 400;">#202132</span></a><span style="font-weight: 400;"> and </span><a href="https://github.com/pytorch/pytorch/pull/203080"><span style="font-weight: 400;">#203080</span></a><span style="font-weight: 400;">.</span></li>
+</ul>
+<p><span style="font-weight: 400;">See the </span><a href="https://github.com/pytorch/pytorch/releases/tag/v2.16.0"><span style="font-weight: 400;">release notes</span></a><span style="font-weight: 400;"> for the full list of deprecations and BC breaking changes. </span></p>
+</div>        
+      </div><!--/post-content-->
+      
+    </div><!--/inner-wrap-->
+    
+</article>
+			</div><!--/post-area-->
+
+			
+		</div><!--/row-->
+
+		<div class="row">
+
+			
+			<div class="comments-section"
+			     data-author-bio="false">
+				
+<div class="comment-wrap " data-midnight="dark" data-comments-open="false">
+
+
+			<!-- If comments are closed. -->
+		<!--<p class="nocomments">Comments are closed.</p>-->
+
+	
+
+
+</div>			</div>
+
+		</div><!--/row-->
+
+	</div><!--/container main-content-->
+
+	<div class="nectar-global-section before-footer" role="contentinfo"><div class="container normal-container row">
+		<div id="fws_6b36561ae83cd"  data-column-margin="default" data-midnight="light" data-top-percent="3%" data-bottom-percent="3%"  class="wpb_row vc_row-fluid vc_row full-width-section has-row-bg-color  top_padding_phone_7pct bottom_padding_phone_7pct"  style="padding-top: calc(100vw * 0.03); padding-bottom: calc(100vw * 0.03); --row-bg-color: #333333;"><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop using-bg-color"  style="background-color: #333333; "></div></div></div><div class="row_col_wrap_12 col span_12 light left">
+	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h3>Docs</h3>
+<p>Access comprehensive developer documentation for PyTorch</p>
+<p><span style="color: #ee4c2c;"><a style="color: #ee4c2c;" href="/docs">View Docs ›</a></span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+
+	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h3>Tutorials</h3>
+<p>Get in-depth tutorials for beginners and advanced developers</p>
+<p><span style="color: #ee4c2c;"><a style="color: #ee4c2c;" href="/tutorials">View Tutorials ›</a></span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+
+	<div  class="vc_col-sm-4 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h3>Resources</h3>
+<p>Find development resources and get your questions answered</p>
+<p><span style="color: #ee4c2c;"><a style="color: #ee4c2c;" href="/resources">View Resources ›</a></span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+</div></div>
+		<div id="fws_6b36561ae90bb"  data-column-margin="default" data-midnight="light"  class="wpb_row vc_row-fluid vc_row full-width-section has-row-bg-color"  style="padding-top: 60px; padding-bottom: 60px; --row-bg-color: #000000;"><div class="row-bg-wrap" data-bg-animation="none" data-bg-animation-delay="" data-bg-overlay="false"><div class="inner-wrap row-bg-layer" ><div class="row-bg viewport-desktop using-bg-color"  style="background-color: #000000; "></div></div></div><div class="row_col_wrap_12 col span_12 light left">
+	<div  class="vc_col-sm-12 wpb_column column_container vc_column_container col no-extra-padding inherit_tablet inherit_phone flex_gap_desktop_10px "  data-padding-pos="all" data-has-bg-color="false" data-bg-color="" data-bg-opacity="1" data-animation="" data-delay="0" >
+		<div class="vc_column-inner" >
+			<div class="wpb_wrapper">
+				
+<div class="wpb_text_column wpb_content_element " >
+	<h2><strong>Stay in touch</strong> for updates, event info, and the latest news</h2>
+</div>
+
+
+
+
+	<div class="wpb_raw_code wpb_raw_html wpb_content_element" >
+		<div class="wpb_wrapper">
+			        
+        
+		</div>
+	</div>
+
+<div class="wpb_text_column wpb_content_element " >
+	<p><span style="color: #777777; font-size: .8em;">By submitting this form, I consent to receive marketing emails from the LF and its projects regarding their events, training, research, developments, and related announcements. I understand that I can unsubscribe at any time using the links in the footers of the emails I receive. <a style="color: #777777;" href="https://www.linuxfoundation.org/privacy/">Privacy Policy</a>.</span></p>
+</div>
+
+
+
+
+			</div> 
+		</div>
+	</div> 
+</div></div>
+</div></div>
+</div><!--/container-wrap-->
+
+
+<div id="footer-outer" data-midnight="light" data-cols="1" data-custom-color="true" data-disable-copyright="false" data-matching-section-color="true" data-copyright-line="false" data-using-bg-img="false" data-bg-img-overlay="0.8" data-full-width="false" data-using-widget-area="true" data-link-hover="default"role="contentinfo">
+	
+		
+	<div id="footer-widgets" data-has-widgets="false" data-cols="1">
+		
+		<div class="container">
+			
+						
+			<div class="row">
+				
+								
+				<div class="col span_12">
+												<div class="widget">			
+							</div>
+											</div>
+					
+											
+						
+													
+															
+							</div>
+													</div><!--/container-->
+					</div><!--/footer-widgets-->
+					
+					
+  <div class="row" id="copyright" data-layout="default">
+
+	<div class="container">
+
+		
+	  <div class="col span_7 col_last">
+      <ul class="social">
+        <li><a target="_blank" rel="noopener" href="https://twitter.com/pytorch"><span class="screen-reader-text">x-twitter</span><i class="icon-salient-x-twitter" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://www.facebook.com/pytorch"><span class="screen-reader-text">facebook</span><i class="fa fa-facebook" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://www.linkedin.com/company/pytorch"><span class="screen-reader-text">linkedin</span><i class="fa fa-linkedin" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://www.youtube.com/pytorch"><span class="screen-reader-text">youtube</span><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://github.com/pytorch/pytorch"><span class="screen-reader-text">github</span><i class="fa fa-github-alt" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://join.slack.com/t/pytorch/shared_invite/zt-2j2la612p-miUinTTaxXczKOJw48poHA"><span class="screen-reader-text">slack</span><i class="fa fa-slack" aria-hidden="true"></i></a></li><li><a target="_blank" rel="noopener" href="https://discord.com/invite/eNSRmh92XT"><span class="screen-reader-text">discord</span><i class="icon-salient-discord" aria-hidden="true"></i></a></li>      </ul>
+	  </div><!--/span_7-->
+
+	  		<div class="col span_5">
+						<div class="widget"></div>
+		<p>&copy; 2026 PyTorch. Copyright © The Linux Foundation®. All rights reserved. The Linux Foundation has registered trademarks and uses trademarks. For more information, including terms of use, privacy policy, and trademark usage, please see our <a href="https://www.linuxfoundation.org/legal/policies">Policies</a> page. <a href="https://www.linuxfoundation.org/trademark-usage">Trademark Usage</a>. <a href="http://www.linuxfoundation.org/privacy">Privacy Policy</a> | <a href="">Cookie Settings</a></p>		</div><!--/span_5-->
+		
+	</div><!--/container-->
+  </div><!--/row-->
+		
+</div><!--/footer-outer-->
+
+
+	<div id="slide-out-widget-area-bg" class="slide-out-from-right-hover dark">
+				</div>
+
+		<div id="slide-out-widget-area" role="dialog" aria-modal="true" aria-label="Off Canvas Menu" class="slide-out-from-right-hover" data-dropdown-func="separate-dropdown-parent-link" data-back-txt="Back">
+
+			<div class="inner-wrap">
+			<div class="inner" data-prepend-menu-mobile="false">
+
+				<a class="slide_out_area_close" href="#"><span class="screen-reader-text">Close Menu</span>
+					<span class="icon-salient-x icon-default-style"></span>				</a>
+
+
+									<div class="off-canvas-menu-container mobile-only" role="navigation">
+
+						
+						<ul class="menu">
+							<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-89"><a href="#" aria-haspopup="true" aria-expanded="false">Learn</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2296"><a href="https://pytorch.org/get-started/locally/">Get Started</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-90"><a href="https://pytorch.org/tutorials/">Tutorials</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-91"><a href="https://pytorch.org/tutorials/beginner/basics/intro.html">Learn the Basics</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-92"><a href="https://docs.pytorch.org/tutorials/recipes_index.html">PyTorch Recipes</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-93"><a href="https://pytorch.org/tutorials/beginner/introyt.html">Intro to PyTorch &#8211; YouTube Series</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-220899"><a href="https://pytorch.org/videos/">Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-113097"><a href="https://pytorch.org/pytorch-certification/">PyTorch Certification</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-94"><a href="#" aria-haspopup="true" aria-expanded="false">Community</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2299"><a href="https://landscape.pytorch.org/">Landscape</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3291"><a href="/join-ecosystem">Join the Ecosystem</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3724"><a href="https://pytorch.org/community-hub/">Community Hub</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-95"><a href="https://discuss.pytorch.org/">Forums</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2304"><a href="https://pytorch.org/resources/">Developer Resources</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2209"><a href="https://pytorch.org/events/">Events</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-107198"><a href="https://pytorch.org/working-groups/">Working Groups</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6971"><a href="https://pytorch.org/meeting-calendar/">Meeting Calendar</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-189814"><a href="https://pytorch.org/contributor-awards/">Contributor Award</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3991"><a href="https://pytorch.org/programs/ambassadors/">Ambassadors</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-105"><a href="https://pytorch.org/projects/" aria-haspopup="true" aria-expanded="false">Projects</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3560"><a href="https://pytorch.org/projects/pytorch/" aria-haspopup="true" aria-expanded="false">PyTorch</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-81810"><a href="https://pytorch.org/projects/executorch/">Executorch</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3981"><a href="https://pytorch.org/projects/vllm/">vLLM</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3980"><a href="https://pytorch.org/projects/deepspeed/">DeepSpeed</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5731"><a href="https://pytorch.org/projects/ray/">Ray</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-62467"><a href="https://pytorch.org/projects/helion/">Helion</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-62729"><a href="https://pytorch.org/projects/safetensors/">Safetensors</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3573"><a href="https://pytorch.org/projects/host-your-project/">Host Your Project</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-96"><a href="#" aria-haspopup="true" aria-expanded="false">Docs</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-97"><a href="https://pytorch.org/docs/stable/index.html">PyTorch</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2319"><a href="https://pytorch.org/domains/">Domains</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-348"><a href="#" aria-haspopup="true" aria-expanded="false">Blog &#038; News</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-349"><a href="https://pytorch.org/blog/">Blog</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3420"><a href="/announcements">Announcements</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2113"><a href="https://pytorch.org/case-studies/">Case Studies</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2904"><a href="https://pytorch.org/newsletter/">Newsletter</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-87"><a href="#" aria-haspopup="true" aria-expanded="false">About</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-290"><a href="https://pytorch.org/foundation/">PyTorch Foundation</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3418"><a href="/members">Members</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-245"><a href="https://pytorch.org/governing-board/">Governing Board</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-259"><a href="https://pytorch.org/tac/">Technical Advisory Council</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-215"><a href="https://pytorch.org/credits/">Cloud Credit Program</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-277"><a href="https://pytorch.org/staff/">Staff</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-88"><a href="https://pytorch.org/contact/">Contact</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-117084"><a href="https://pytorch.org/brand-guidelines/">Brand Guidelines</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-135"><a href="https://pytorch.org/join/">JOIN</a></li>
+
+						</ul>
+
+						<ul class="menu secondary-header-items">
+													</ul>
+					</div>
+					
+				</div>
+
+				<div class="bottom-meta-wrap"></div><!--/bottom-meta-wrap--></div> <!--/inner-wrap-->
+				</div>
+		
+</div> <!--/ajax-content-wrap-->
+
+	<a id="to-top" aria-label="Back to top" role="button" href="#" class="mobile-disabled"><i role="presentation" class="fa fa-angle-up"></i></a>
+	
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='main-styles-non-critical-css' href='https://pytorch.org/wp-content/themes/salient/css/build/style-non-critical.css?ver=18.5.0' media='all' />
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='fancyBox-css' href='https://pytorch.org/wp-content/themes/salient/css/build/plugins/jquery.fancybox.css?ver=3.3.1' media='all' />
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='nectar-ocm-core-css' href='https://pytorch.org/wp-content/themes/salient/css/build/off-canvas/core.css?ver=18.5.0' media='all' />
+<link data-pagespeed-no-defer data-nowprocket data-wpacu-skip data-no-optimize data-noptimize rel='stylesheet' id='nectar-ocm-slide-out-right-hover-css' href='https://pytorch.org/wp-content/themes/salient/css/build/off-canvas/slide-out-right-hover.css?ver=18.5.0' media='all' />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+<!-- plugin=object-cache-pro client=phpredis metric#hits=22675 metric#misses=63 metric#hit-ratio=99.7 metric#bytes=2564944 metric#prefetches=367 metric#store-reads=39 metric#store-writes=18 metric#store-hits=380 metric#store-misses=45 metric#sql-queries=27 metric#ms-total=857.88 metric#ms-cache=29.47 metric#ms-cache-avg=0.5262 metric#ms-cache-ratio=3.4 -->

@@ -1,0 +1,688 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Theano/doc/tutorial/gradients.txt at rel-0.9.0 · Theano/Theano · GitHub</title></head><body>
+<p>Theano/doc/tutorial/gradients.txt at rel-0.9.0 · Theano/Theano · GitHub</p>
+<p>Skip to content</p>
+<p>Navigation Menu</p>
+<p>Sign in</p>
+<p>Products</p>
+<p>Platform</p>
+<p>GitHub</p>
+<p>Repository hosting, code review, and collaboration</p>
+<p>Copilot</p>
+<p>AI coding agent for tasks, projects, and automated work</p>
+<p>Build &amp; Ship</p>
+<p>Actions</p>
+<p>CI/CD and automation</p>
+<p>Code Quality</p>
+<p>Quality analysis, fixes, and enforcement</p>
+<p>Codespaces</p>
+<p>Cloud development environments</p>
+<p>Secure</p>
+<p>Code Security</p>
+<p>Vulnerability detection and remediation</p>
+<p>Secret Protection</p>
+<p>Secret scanning and leak prevention</p>
+<p>All Features</p>
+<p>Developers</p>
+<p>Learn</p>
+<p>Documentation</p>
+<p>Training</p>
+<p>Certifications</p>
+<p>Build</p>
+<p>Build with Copilot</p>
+<p>Customize Copilot</p>
+<p>Integrations</p>
+<p>Explore</p>
+<p>Trending repos</p>
+<p>GitHub Sponsors</p>
+<p>Developer articles</p>
+<p>Changelog</p>
+<p>Changelog</p>
+<p>Your source for the latest features, improvements, and fixes across GitHub products, all in one place.</p>
+<p>Businesses</p>
+<p>By Stage</p>
+<p>Enterprises</p>
+<p>Small and medium teams</p>
+<p>Startups</p>
+<p>Nonprofits</p>
+<p>By Industry</p>
+<p>Healthcare</p>
+<p>Financial services</p>
+<p>Manufacturing</p>
+<p>Government</p>
+<p>See all industries</p>
+<p>Evaluate GitHub</p>
+<p>Why GitHub</p>
+<p>Customer Stories</p>
+<p>Business insights</p>
+<p>Trust Center</p>
+<p>Add-ons</p>
+<p>GitHub Advanced Security</p>
+<p>Enterprise-grade code security</p>
+<p>Copilot for business</p>
+<p>Enterprise-grade AI features</p>
+<p>Premium Support</p>
+<p>Enterprise-grade 24/7 support</p>
+<p>Resources</p>
+<p>Learn &amp; Connect</p>
+<p>Documentation</p>
+<p>Resource center</p>
+<p>Blog</p>
+<p>Events &amp; webinars</p>
+<p>Community Forum</p>
+<p>Customer Stories</p>
+<p>Integrations</p>
+<p>Support</p>
+<p>Customer support</p>
+<p>Training</p>
+<p>GitHub Status</p>
+<p>Company</p>
+<p>About</p>
+<p>Partners</p>
+<p>Changelog</p>
+<p>GitHub Universe</p>
+<p>GitHub Universe</p>
+<p>The event for developers, by developers — talks, workshops, and what’s next for GitHub.</p>
+<p>Pricing</p>
+<p>Search</p>
+<p>/</p>
+<p>Sign in</p>
+<p>Sign up</p>
+<p>Appearance settings</p>
+<p>You signed in with another tab or window.</p>
+<p>Reload</p>
+<p>to refresh your session.</p>
+<p>You signed out in another tab or window.</p>
+<p>Reload</p>
+<p>to refresh your session.</p>
+<p>You switched accounts on another tab or window.</p>
+<p>Reload</p>
+<p>to refresh your session.</p>
+<p>Dismiss alert</p>
+<p>Theano</p>
+<p>Theano</p>
+<p>Repository navigation</p>
+<p>Code</p>
+<p>Issues</p>
+<p>596</p>
+<p>(</p>
+<p>596</p>
+<p>)</p>
+<p>Pull requests</p>
+<p>103</p>
+<p>(</p>
+<p>103</p>
+<p>)</p>
+<p>Only collaborators can create PRs</p>
+<p>Actions</p>
+<p>Projects</p>
+<p>Wiki</p>
+<p>Security and quality</p>
+<p>Insights</p>
+<p>More</p>
+<p>items</p>
+<p>Files</p>
+<p>Expand file tree</p>
+<p>rel-0.9.0</p>
+<p>Breadcrumbs</p>
+<p>Theano</p>
+<p>/</p>
+<p>doc</p>
+<p>/</p>
+<p>tutorial</p>
+<p>/</p>
+<p>gradients.txt</p>
+<p>Copy path</p>
+<p>Blame</p>
+<p>More file actions</p>
+<p>Blame</p>
+<p>More file actions</p>
+<p>Latest commit</p>
+<p>History</p>
+<p>History</p>
+<p>History</p>
+<p>290 lines (222 loc) · 10.6 KB</p>
+<p>rel-0.9.0</p>
+<p>Breadcrumbs</p>
+<p>Theano</p>
+<p>/</p>
+<p>doc</p>
+<p>/</p>
+<p>tutorial</p>
+<p>/</p>
+<p>gradients.txt</p>
+<p>Copy path</p>
+<p>Top</p>
+<p>File metadata and controls</p>
+<p>Code</p>
+<p>Blame</p>
+<p>290 lines (222 loc) · 10.6 KB</p>
+<p>Raw</p>
+<p>Copy raw file</p>
+<p>Download raw file</p>
+<p>Open symbols panel</p>
+<p>Edit and raw actions</p>
+<p>1</p>
+<p>2</p>
+<p>3</p>
+<p>4</p>
+<p>5</p>
+<p>6</p>
+<p>7</p>
+<p>8</p>
+<p>9</p>
+<p>10</p>
+<p>11</p>
+<p>12</p>
+<p>13</p>
+<p>14</p>
+<p>15</p>
+<p>16</p>
+<p>17</p>
+<p>18</p>
+<p>19</p>
+<p>20</p>
+<p>21</p>
+<p>22</p>
+<p>23</p>
+<p>24</p>
+<p>25</p>
+<p>26</p>
+<p>27</p>
+<p>28</p>
+<p>29</p>
+<p>30</p>
+<p>31</p>
+<p>32</p>
+<p>33</p>
+<p>34</p>
+<p>35</p>
+<p>36</p>
+<p>37</p>
+<p>38</p>
+<p>39</p>
+<p>40</p>
+<p>41</p>
+<p>42</p>
+<p>43</p>
+<p>44</p>
+<p>45</p>
+<p>46</p>
+<p>47</p>
+<p>48</p>
+<p>49</p>
+<p>50</p>
+<p>51</p>
+<p>52</p>
+<p>53</p>
+<p>54</p>
+<p>55</p>
+<p>56</p>
+<p>57</p>
+<p>58</p>
+<p>59</p>
+<p>60</p>
+<p>61</p>
+<p>62</p>
+<p>63</p>
+<p>64</p>
+<p>65</p>
+<p>66</p>
+<p>67</p>
+<p>68</p>
+<p>69</p>
+<p>70</p>
+<p>71</p>
+<p>72</p>
+<p>73</p>
+<p>74</p>
+<p>75</p>
+<p>76</p>
+<p>77</p>
+<p>78</p>
+<p>79</p>
+<p>80</p>
+<p>81</p>
+<p>82</p>
+<p>83</p>
+<p>84</p>
+<p>85</p>
+<p>86</p>
+<p>87</p>
+<p>88</p>
+<p>89</p>
+<p>90</p>
+<p>91</p>
+<p>92</p>
+<p>93</p>
+<p>94</p>
+<p>95</p>
+<p>96</p>
+<p>97</p>
+<p>98</p>
+<p>99</p>
+<p>100</p>
+<p>101</p>
+<p>102</p>
+<p>103</p>
+<p>104</p>
+<p>105</p>
+<p>106</p>
+<p>107</p>
+<p>108</p>
+<p>109</p>
+<p>110</p>
+<p>111</p>
+<p>112</p>
+<p>113</p>
+<p>114</p>
+<p>115</p>
+<p>116</p>
+<p>117</p>
+<p>118</p>
+<p>119</p>
+<p>120</p>
+<p>121</p>
+<p>122</p>
+<p>123</p>
+<p>124</p>
+<p>125</p>
+<p>126</p>
+<p>127</p>
+<p>128</p>
+<p>129</p>
+<p>130</p>
+<p>131</p>
+<p>132</p>
+<p>133</p>
+<p>134</p>
+<p>135</p>
+<p>136</p>
+<p>137</p>
+<p>138</p>
+<p>139</p>
+<p>140</p>
+<p>141</p>
+<p>142</p>
+<p>143</p>
+<p>144</p>
+<p>145</p>
+<p>146</p>
+<p>147</p>
+<p>148</p>
+<p>149</p>
+<p>150</p>
+<p>151</p>
+<p>152</p>
+<p>153</p>
+<p>154</p>
+<p>155</p>
+<p>156</p>
+<p>157</p>
+<p>158</p>
+<p>159</p>
+<p>160</p>
+<p>161</p>
+<p>162</p>
+<p>163</p>
+<p>164</p>
+<p>165</p>
+<p>166</p>
+<p>167</p>
+<p>168</p>
+<p>169</p>
+<p>170</p>
+<p>171</p>
+<p>172</p>
+<p>173</p>
+<p>174</p>
+<p>175</p>
+<p>176</p>
+<p>177</p>
+<p>178</p>
+<p>179</p>
+<p>180</p>
+<p>181</p>
+<p>182</p>
+<p>183</p>
+<p>184</p>
+<p>185</p>
+<p>186</p>
+<p>187</p>
+<p>188</p>
+<p>189</p>
+<p>190</p>
+<p>191</p>
+<p>192</p>
+<p>193</p>
+<p>194</p>
+<p>195</p>
+<p>196</p>
+<p>197</p>
+<p>198</p>
+<p>199</p>
+<p>200</p>
+<p>201</p>
+<p>202</p>
+<p>203</p>
+<p>204</p>
+<p>205</p>
+<p>206</p>
+<p>207</p>
+<p>208</p>
+<p>209</p>
+<p>210</p>
+<p>211</p>
+<p>212</p>
+<p>213</p>
+<p>214</p>
+<p>215</p>
+<p>216</p>
+<p>217</p>
+<p>218</p>
+<p>219</p>
+<p>220</p>
+<p>221</p>
+<p>222</p>
+<p>223</p>
+<p>224</p>
+<p>225</p>
+<p>226</p>
+<p>227</p>
+<p>228</p>
+<p>229</p>
+<p>230</p>
+<p>231</p>
+<p>232</p>
+<p>233</p>
+<p>234</p>
+<p>235</p>
+<p>236</p>
+<p>237</p>
+<p>238</p>
+<p>239</p>
+<p>240</p>
+<p>241</p>
+<p>242</p>
+<p>243</p>
+<p>244</p>
+<p>245</p>
+<p>246</p>
+<p>247</p>
+<p>248</p>
+<p>249</p>
+<p>250</p>
+<p>251</p>
+<p>252</p>
+<p>253</p>
+<p>254</p>
+<p>255</p>
+<p>256</p>
+<p>257</p>
+<p>258</p>
+<p>259</p>
+<p>260</p>
+<p>261</p>
+<p>262</p>
+<p>263</p>
+<p>264</p>
+<p>265</p>
+<p>266</p>
+<p>267</p>
+<p>268</p>
+<p>269</p>
+<p>270</p>
+<p>271</p>
+<p>272</p>
+<p>273</p>
+<p>274</p>
+<p>275</p>
+<p>276</p>
+<p>277</p>
+<p>278</p>
+<p>279</p>
+<p>280</p>
+<p>281</p>
+<p>282</p>
+<p>283</p>
+<p>284</p>
+<p>285</p>
+<p>286</p>
+<p>287</p>
+<p>288</p>
+<p>289</p>
+<p>.. _tutcomputinggrads:</p>
+<p>=====================</p>
+<p>Derivatives in Theano</p>
+<p>=====================</p>
+<p>Computing Gradients</p>
+<p>===================</p>
+<p>Now let&#x27;s use Theano for a slightly more sophisticated task: create a</p>
+<p>function which computes the derivative of some expression *y* with</p>
+<p>respect to its parameter *x*. To do this we will use the macro ``T.grad``.</p>
+<p>For instance, we can compute the</p>
+<p>gradient of :math:`x^2` with respect to :math:`x`. Note that:</p>
+<p>:math:`d(x^2)/dx = 2 \cdot x`.</p>
+<p>.. TODO: fix the vertical positioning of the expressions in the preceding paragraph</p>
+<p>Here is the code to compute this gradient:</p>
+<p>.. If you modify this code, also change :</p>
+<p>.. theano/tests/test_tutorial.py:T_examples.test_examples_4</p>
+<p>&gt;&gt;&gt; import numpy</p>
+<p>&gt;&gt;&gt; import theano</p>
+<p>&gt;&gt;&gt; import theano.tensor as T</p>
+<p>&gt;&gt;&gt; from theano import pp</p>
+<p>&gt;&gt;&gt; x = T.dscalar(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; y = x ** 2</p>
+<p>&gt;&gt;&gt; gy = T.grad(y, x)</p>
+<p>&gt;&gt;&gt; pp(gy) # print out the gradient prior to optimization</p>
+<p>&#x27;((fill((x ** TensorConstant{2}), TensorConstant{1.0}) * TensorConstant{2}) * (x ** (TensorConstant{2} - TensorConstant{1})))&#x27;</p>
+<p>&gt;&gt;&gt; f = theano.function([x], gy)</p>
+<p>&gt;&gt;&gt; f(4)</p>
+<p>array(8.0)</p>
+<p>&gt;&gt;&gt; numpy.allclose(f(94.2), 188.4)</p>
+<p>True</p>
+<p>In this example, we can see from ``pp(gy)`` that we are computing</p>
+<p>the correct symbolic gradient.</p>
+<p>``fill((x ** 2), 1.0)`` means to make a matrix of the same shape as</p>
+<p>*x* ** *2* and fill it with *1.0*.</p>
+<p>.. note::</p>
+<p>The optimizer simplifies the symbolic gradient expression. You can see</p>
+<p>this by digging inside the internal properties of the compiled function.</p>
+<p>.. testcode::</p>
+<p>pp(f.maker.fgraph.outputs[0])</p>
+<p>&#x27;(2.0 * x)&#x27;</p>
+<p>After optimization there is only one Apply node left in the graph, which</p>
+<p>doubles the input.</p>
+<p>We can also compute the gradient of complex expressions such as the</p>
+<p>logistic function defined above. It turns out that the derivative of the</p>
+<p>logistic is: :math:`ds(x)/dx = s(x) \cdot (1 - s(x))`.</p>
+<p>.. figure:: dlogistic.png</p>
+<p>A plot of the gradient of the logistic function, with *x* on the x-axis</p>
+<p>and :math:`ds(x)/dx` on the y-axis.</p>
+<p>.. If you modify this code, also change :</p>
+<p>.. theano/tests/test_tutorial.py:T_examples.test_examples_5</p>
+<p>&gt;&gt;&gt; x = T.dmatrix(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; s = T.sum(1 / (1 + T.exp(-x)))</p>
+<p>&gt;&gt;&gt; gs = T.grad(s, x)</p>
+<p>&gt;&gt;&gt; dlogistic = theano.function([x], gs)</p>
+<p>&gt;&gt;&gt; dlogistic([[0, 1], [-1, -2]])</p>
+<p>array([[ 0.25 , 0.19661193],</p>
+<p>[ 0.19661193, 0.10499359]])</p>
+<p>In general, for any **scalar** expression *s*, ``T.grad(s, w)`` provides</p>
+<p>the Theano expression for computing :math:`\frac{\partial s}{\partial w}`. In</p>
+<p>this way Theano can be used for doing **efficient** symbolic differentiation</p>
+<p>(as the expression returned by ``T.grad`` will be optimized during compilation), even for</p>
+<p>function with many inputs. (see `automatic differentiation &lt;http://en.wikipedia.org/wiki/Automatic_differentiation&gt;`_ for a description</p>
+<p>of symbolic differentiation).</p>
+<p>.. note::</p>
+<p>The second argument of ``T.grad`` can be a list, in which case the</p>
+<p>output is also a list. The order in both lists is important: element</p>
+<p>*i* of the output list is the gradient of the first argument of</p>
+<p>``T.grad`` with respect to the *i*-th element of the list given as second argument.</p>
+<p>The first argument of ``T.grad`` has to be a scalar (a tensor</p>
+<p>of size 1). For more information on the semantics of the arguments of</p>
+<p>``T.grad`` and details about the implementation, see</p>
+<p>:ref:`this&lt;libdoc_gradient&gt;` section of the library.</p>
+<p>Additional information on the inner workings of differentiation may also be</p>
+<p>found in the more advanced tutorial :ref:`Extending Theano&lt;extending&gt;`.</p>
+<p>Computing the Jacobian</p>
+<p>======================</p>
+<p>In Theano&#x27;s parlance, the term *Jacobian* designates the tensor comprising the</p>
+<p>first partial derivatives of the output of a function with respect to its inputs.</p>
+<p>(This is a generalization of to the so-called Jacobian matrix in Mathematics.)</p>
+<p>Theano implements the :func:`theano.gradient.jacobian` macro that does all</p>
+<p>that is needed to compute the Jacobian. The following text explains how</p>
+<p>to do it manually.</p>
+<p>In order to manually compute the Jacobian of some function *y* with</p>
+<p>respect to some parameter *x* we need to use ``scan``. What we</p>
+<p>do is to loop over the entries in *y* and compute the gradient of</p>
+<p>*y[i]* with respect to *x*.</p>
+<p>.. note::</p>
+<p>``scan`` is a generic op in Theano that allows writing in a symbolic</p>
+<p>manner all kinds of recurrent equations. While creating</p>
+<p>symbolic loops (and optimizing them for performance) is a hard task,</p>
+<p>effort is being done for improving the performance of ``scan``. We</p>
+<p>shall return to :ref:`scan&lt;tutloop&gt;` later in this tutorial.</p>
+<p>&gt;&gt;&gt; import theano</p>
+<p>&gt;&gt;&gt; import theano.tensor as T</p>
+<p>&gt;&gt;&gt; x = T.dvector(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; y = x ** 2</p>
+<p>&gt;&gt;&gt; J, updates = theano.scan(lambda i, y, x : T.grad(y[i], x), sequences=T.arange(y.shape[0]), non_sequences=[y, x])</p>
+<p>&gt;&gt;&gt; f = theano.function([x], J, updates=updates)</p>
+<p>&gt;&gt;&gt; f([4, 4])</p>
+<p>array([[ 8., 0.],</p>
+<p>[ 0., 8.]])</p>
+<p>What we do in this code is to generate a sequence of *ints* from *0* to</p>
+<p>``y.shape[0]`` using ``T.arange``. Then we loop through this sequence, and</p>
+<p>at each step, we compute the gradient of element *y[i]* with respect to</p>
+<p>*x*. ``scan`` automatically concatenates all these rows, generating a</p>
+<p>matrix which corresponds to the Jacobian.</p>
+<p>.. note::</p>
+<p>There are some pitfalls to be aware of regarding ``T.grad``. One of them is that you</p>
+<p>cannot re-write the above expression of the Jacobian as</p>
+<p>``theano.scan(lambda y_i,x: T.grad(y_i,x), sequences=y,</p>
+<p>non_sequences=x)``, even though from the documentation of scan this</p>
+<p>seems possible. The reason is that *y_i* will not be a function of</p>
+<p>*x* anymore, while *y[i]* still is.</p>
+<p>Computing the Hessian</p>
+<p>=====================</p>
+<p>In Theano, the term *Hessian* has the usual mathematical acception: It is the</p>
+<p>matrix comprising the second order partial derivative of a function with scalar</p>
+<p>output and vector input. Theano implements :func:`theano.gradient.hessian` macro that does all</p>
+<p>that is needed to compute the Hessian. The following text explains how</p>
+<p>to do it manually.</p>
+<p>You can compute the Hessian manually similarly to the Jacobian. The only</p>
+<p>difference is that now, instead of computing the Jacobian of some expression</p>
+<p>*y*, we compute the Jacobian of ``T.grad(cost,x)``, where *cost* is some</p>
+<p>scalar.</p>
+<p>&gt;&gt;&gt; x = T.dvector(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; y = x ** 2</p>
+<p>&gt;&gt;&gt; cost = y.sum()</p>
+<p>&gt;&gt;&gt; gy = T.grad(cost, x)</p>
+<p>&gt;&gt;&gt; H, updates = theano.scan(lambda i, gy,x : T.grad(gy[i], x), sequences=T.arange(gy.shape[0]), non_sequences=[gy, x])</p>
+<p>&gt;&gt;&gt; f = theano.function([x], H, updates=updates)</p>
+<p>&gt;&gt;&gt; f([4, 4])</p>
+<p>array([[ 2., 0.],</p>
+<p>[ 0., 2.]])</p>
+<p>Jacobian times a Vector</p>
+<p>=======================</p>
+<p>Sometimes we can express the algorithm in terms of Jacobians times vectors,</p>
+<p>or vectors times Jacobians. Compared to evaluating the Jacobian and then</p>
+<p>doing the product, there are methods that compute the desired results while</p>
+<p>avoiding actual evaluation of the Jacobian. This can bring about significant</p>
+<p>performance gains. A description of one such algorithm can be found here:</p>
+<p>* Barak A. Pearlmutter, &quot;Fast Exact Multiplication by the Hessian&quot;, *Neural</p>
+<p>Computation, 1994*</p>
+<p>While in principle we would want Theano to identify these patterns automatically for us,</p>
+<p>in practice, implementing such optimizations in a generic manner is extremely</p>
+<p>difficult. Therefore, we provide special functions dedicated to these tasks.</p>
+<p>R-operator</p>
+<p>----------</p>
+<p>The *R operator* is built to evaluate the product between a Jacobian and a</p>
+<p>vector, namely :math:`\frac{\partial f(x)}{\partial x} v`. The formulation</p>
+<p>can be extended even for *x* being a matrix, or a tensor in general, case in</p>
+<p>which also the Jacobian becomes a tensor and the product becomes some kind</p>
+<p>of tensor product. Because in practice we end up needing to compute such</p>
+<p>expressions in terms of weight matrices, Theano supports this more generic</p>
+<p>form of the operation. In order to evaluate the *R-operation* of</p>
+<p>expression *y*, with respect to *x*, multiplying the Jacobian with *v*</p>
+<p>you need to do something similar to this:</p>
+<p>&gt;&gt;&gt; W = T.dmatrix(&#x27;W&#x27;)</p>
+<p>&gt;&gt;&gt; V = T.dmatrix(&#x27;V&#x27;)</p>
+<p>&gt;&gt;&gt; x = T.dvector(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; y = T.dot(x, W)</p>
+<p>&gt;&gt;&gt; JV = T.Rop(y, W, V)</p>
+<p>&gt;&gt;&gt; f = theano.function([W, V, x], JV)</p>
+<p>&gt;&gt;&gt; f([[1, 1], [1, 1]], [[2, 2], [2, 2]], [0,1])</p>
+<p>array([ 2., 2.])</p>
+<p>:ref:`List &lt;R_op_list&gt;` of Op that implement Rop.</p>
+<p>L-operator</p>
+<p>----------</p>
+<p>In similitude to the *R-operator*, the *L-operator* would compute a *row* vector times</p>
+<p>the Jacobian. The mathematical formula would be :math:`v \frac{\partial</p>
+<p>f(x)}{\partial x}`. The *L-operator* is also supported for generic tensors</p>
+<p>(not only for vectors). Similarly, it can be implemented as follows:</p>
+<p>&gt;&gt;&gt; W = T.dmatrix(&#x27;W&#x27;)</p>
+<p>&gt;&gt;&gt; v = T.dvector(&#x27;v&#x27;)</p>
+<p>&gt;&gt;&gt; x = T.dvector(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; y = T.dot(x, W)</p>
+<p>&gt;&gt;&gt; VJ = T.Lop(y, W, v)</p>
+<p>&gt;&gt;&gt; f = theano.function([v,x], VJ)</p>
+<p>&gt;&gt;&gt; f([2, 2], [0, 1])</p>
+<p>array([[ 0., 0.],</p>
+<p>[ 2., 2.]])</p>
+<p>.. note::</p>
+<p>`v`, the *point of evaluation*, differs between the *L-operator* and the *R-operator*.</p>
+<p>For the *L-operator*, the point of evaluation needs to have the same shape</p>
+<p>as the output, whereas for the *R-operator* this point should</p>
+<p>have the same shape as the input parameter. Furthermore, the results of these two</p>
+<p>operations differ. The result of the *L-operator* is of the same shape</p>
+<p>as the input parameter, while the result of the *R-operator* has a shape similar</p>
+<p>to that of the output.</p>
+<p>:ref:`List of op with r op support &lt;R_op_list&gt;`.</p>
+<p>Hessian times a Vector</p>
+<p>======================</p>
+<p>If you need to compute the *Hessian times a vector*, you can make use of the</p>
+<p>above-defined operators to do it more efficiently than actually computing</p>
+<p>the exact Hessian and then performing the product. Due to the symmetry of the</p>
+<p>Hessian matrix, you have two options that will</p>
+<p>give you the same result, though these options might exhibit differing performances.</p>
+<p>Hence, we suggest profiling the methods before using either one of the two:</p>
+<p>&gt;&gt;&gt; x = T.dvector(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; v = T.dvector(&#x27;v&#x27;)</p>
+<p>&gt;&gt;&gt; y = T.sum(x ** 2)</p>
+<p>&gt;&gt;&gt; gy = T.grad(y, x)</p>
+<p>&gt;&gt;&gt; vH = T.grad(T.sum(gy * v), x)</p>
+<p>&gt;&gt;&gt; f = theano.function([x, v], vH)</p>
+<p>&gt;&gt;&gt; f([4, 4], [2, 2])</p>
+<p>array([ 4., 4.])</p>
+<p>or, making use of the *R-operator*:</p>
+<p>&gt;&gt;&gt; x = T.dvector(&#x27;x&#x27;)</p>
+<p>&gt;&gt;&gt; v = T.dvector(&#x27;v&#x27;)</p>
+<p>&gt;&gt;&gt; y = T.sum(x ** 2)</p>
+<p>&gt;&gt;&gt; gy = T.grad(y, x)</p>
+<p>&gt;&gt;&gt; Hv = T.Rop(gy, x, v)</p>
+<p>&gt;&gt;&gt; f = theano.function([x, v], Hv)</p>
+<p>&gt;&gt;&gt; f([4, 4], [2, 2])</p>
+<p>array([ 4., 4.])</p>
+<p>Final Pointers</p>
+<p>==============</p>
+<p>* The ``grad`` function works symbolically: it receives and returns Theano variables.</p>
+<p>* ``grad`` can be compared to a macro since it can be applied repeatedly.</p>
+<p>* Scalar costs only can be directly handled by ``grad``. Arrays are handled through repeated applications.</p>
+<p>* Built-in functions allow to compute efficiently *vector times Jacobian* and *vector times Hessian*.</p>
+<p>* Work is in progress on the optimizations required to compute efficiently the full</p>
+<p>Jacobian and the Hessian matrix as well as the *Jacobian times vector*.</p>
+<p>Footer</p>
+<p>© 2026 GitHub, Inc.</p>
+<p>Footer navigation</p>
+<p>Terms</p>
+<p>Privacy</p>
+<p>Security</p>
+<p>Status</p>
+<p>Community</p>
+<p>Docs</p>
+<p>Contact</p>
+<p>Manage cookies</p>
+<p>Do not share my personal information</p>
+<p>You can’t perform that action at this time.</p>
+</body></html>

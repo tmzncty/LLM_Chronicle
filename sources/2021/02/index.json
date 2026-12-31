@@ -32,6 +32,14 @@
       "snapshot": "hw-4.html",
       "archived_at": "2026-12-31",
       "sha256": "5fe07060ac7ad995729d497cdb8ec919068173b59d8f1f8b86f1a150ac089736"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Release PaddlePaddle 2.0.0 · PaddlePaddle/Paddle · GitHub（2021-02-01）",
+      "url": "https://github.com/PaddlePaddle/Paddle/releases/tag/v2.0.0",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a5fe4f46b39844ff6dac832713169e2489cbfcd18f3e5330a05d3689e388d79a"
     }
   ],
   "updated_at": "2026-12-31"

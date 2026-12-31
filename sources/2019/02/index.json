@@ -66,6 +66,22 @@
       "url": "https://web.archive.org/web/20191001000000/https://thegradient.pub/openais-gpt-2-the-model-the-hype-and-the-controversy/",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Massively Scale Your Deep Learning Training with NCCL 2.4 | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/massively-scale-deep-learning-training-nccl-2-4/",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fad3b1d89798fdf4284d4fef12dfc938ed0f47ca0b9ca41aa8c66d13a0f524ad"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Introducing TensorFlow Datasets — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2019/02/introducing-tensorflow-datasets.html",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f9ed7923afdd013727e70af7ae02d65338f2034f65f77108585a35f22629335c"
     }
   ],
   "updated_at": "2026-12-31",

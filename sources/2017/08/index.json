@@ -25,6 +25,30 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "46a8abfb498e480a85d28948cdb40848b1e8fd46de83327a53899aac4c3eaf67"
+    },
+    {
+      "ref": "[^4]",
+      "title": "TensorFlow Serving 1.0 - Google Developers Blog",
+      "url": "https://developers.googleblog.com/tensorflow-serving-10/",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ae758deb429d1ceeddc829155491b80477183a6a2a182a58f7a2ef1bd579b86a"
+    },
+    {
+      "ref": "[^5]",
+      "title": "OpenAI Baselines: ACKTR & A2C（2017-08-18）",
+      "url": "https://openai.com/index/openai-baselines-acktr-a2c/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "43d6012c887e3a6aa1ac0dd868c6b6b5948a4b469038aeb9d657d7f077180ad3"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Release Higher order gradients, Distributed PyTorch, Broadcasting, Advanced Indexing, New Layers and more · pytorch/pytorch · GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v0.2.0",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5df01c9a4b437914cf18b3ee994f2b2492fc9cc2f7fb886c85041f42ff9506bb"
     }
   ]
 }

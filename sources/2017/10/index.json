@@ -57,6 +57,30 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "3c2794e85e70954a4cc9e14d51564998a7e8a4ce64cba844f96a94703452df8f"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Cooperative Groups: Flexible CUDA Thread Programming | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/cooperative-groups/",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c93d2bd208a3ffdd6f6cc4ba6486dfcce01b55ba04eeb334ea7d561651397c42"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Programming Tensor Cores in CUDA 9 | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/programming-tensor-cores-cuda-9/",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d4bffb92e8da574e223588bdc78fd267560076957dae5fd28f277f9e22d80809"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Eager Execution: An imperative, define-by-run interface to TensorFlow - Google Developers Blog",
+      "url": "https://developers.googleblog.com/eager-execution-an-imperative-define-by-run-interface-to-tensorflow/",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5e2a6aea5be718a3a5c2908f8bd44b23439747aebdd9211f5d2c12a7f9cd8923"
     }
   ]
 }

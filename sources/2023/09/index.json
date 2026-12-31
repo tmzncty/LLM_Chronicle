@@ -220,6 +220,14 @@
       "snapshot": "hist-27.html",
       "archived_at": "2026-12-31",
       "sha256": "1bb7e742cd3a7213e8a6d465b4d1f71ea71333806a3b601744d6eded11191f1d"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Release ONNX Runtime v1.16.0 · microsoft/onnxruntime · GitHub（2023-09-20）",
+      "url": "https://github.com/microsoft/onnxruntime/releases/tag/v1.16.0",
+      "snapshot": "sw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "80fa8d1b28cbc9b079b00822c89e0401ad492d2091f1949f90d35b995742ae68"
     }
   ],
   "updated_at": "2026-12-31"

@@ -134,6 +134,38 @@
       "file_size": 14813,
       "sha256": "66b68536a7e5ddd181661144233652b90be6176aa5c63a27f9da9dcd9651002c",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^16]",
+      "title": "slime: An SGLang-Native Post-Training Framework for RL Scaling - LMSYS Org（2025-07-09）",
+      "url": "https://lmsys.org/blog/2025-07-09-slime/",
+      "snapshot": "sw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "17a234e004c19e51fc05037dc2f6f431eb49668c218ffa721f921cbe0af1fc27"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Stanford’s Marin foundation model: The first fully open model developed using JAX - Google Developers Blog",
+      "url": "https://developers.googleblog.com/stanfords-marin-foundation-model-first-fully-open-model-developed-using-jax/",
+      "snapshot": "sw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bf6981614d1123a9638c32140f2770316698f2abb8d6a747df97a647db02655b"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Release v0.5.0: agentic RL rollout, prototypes for disaggregated async training & GenerativeRM, better rollout load balance & improved sglang+megatron/vlm support · verl-project/verl · GitHub（2025-07-23）",
+      "url": "https://github.com/volcengine/verl/releases/tag/v0.5.0",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e620cf0a0b158959adec49a77b9a5642b310584749bc78e2aaa4e67565f4f360"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Release Release 0.3.0 · NVIDIA-NeMo/RL · GitHub",
+      "url": "https://github.com/NVIDIA-NeMo/RL/releases/tag/v0.3.0",
+      "snapshot": "sw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "06df37656a64b4e44c0db599ad35024189e8e9bf3284cb1a7389c568b62d961f"
     }
   ]
 }

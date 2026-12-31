@@ -16,6 +16,14 @@
       "snapshot": "arxiv-2109-07958.html",
       "archived_at": "2026-12-31",
       "file_size": 42181
+    },
+    {
+      "ref": "[^3]",
+      "title": "[2109.02846] Datasets: A Community Library for Natural Language Processing（2021-09-07，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2109.02846",
+      "snapshot": "sw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a828a628167e38b5661a072dfb647edb8ea9475ad084d77d37ef9b41aca7433a"
     }
   ],
   "updated_at": "2026-12-31"

@@ -37,6 +37,22 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "e8ec3749176621a7ef1a1e1ae4b127aabc9e71ff2e60b5679e19874cbca8687d"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Getting Started with CUDA Graphs | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/cuda-graphs/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b4a08fd085c92c1752f80086004c25e9b3a301c5d4c5db1979048f720e8bd235"
+    },
+    {
+      "ref": "[^6]",
+      "title": "TensorFlow 2.0 is now available! — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2019/09/tensorflow-20-is-now-available.html",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9325de9eef75d7ae51fa50186bea5c0811fb58b47750abd9d762a9cf528f96d1"
     }
   ],
   "updated_at": "2026-12-31"

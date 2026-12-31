@@ -1,0 +1,187 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>TensorFlow Lite is now LiteRT - Google Developers Blog</title></head><body>
+<p>TensorFlow Lite is now LiteRT - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>AI Edge</p>
+<p>TensorFlow Lite is now LiteRT</p>
+<p>SEPT. 4, 2024</p>
+<p>Google AI Edge Team</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>LiteRT (short for Lite Runtime) is the new name for TensorFlow Lite (TFLite). While the name is new, it&#x27;s still the same trusted, high-performance runtime for on-device AI, now with an expanded vision.</p>
+<p>Since its debut in 2017, TFLite has enabled developers to bring ML-powered experiences to over 100K apps running on 2.7B devices. More recently, TFLite has grown beyond its TensorFlow roots to support models authored in</p>
+<p>PyTorch</p>
+<p>,</p>
+<p>JAX</p>
+<p>, and</p>
+<p>Keras</p>
+<p>with the same leading performance. The name LiteRT captures this multi-framework vision for the future: enabling developers to start with any popular framework and run their model on-device with exceptional performance.</p>
+<p>LiteRT, part of the</p>
+<p>Google AI Edge</p>
+<p>suite of tools, is the runtime that lets you seamlessly deploy ML and AI models on Android, iOS, and embedded devices. With AI Edge&#x27;s robust model conversion and optimization tools, you can ready both open-source and custom models for on-device development.</p>
+<p>This change will roll out progressively. Starting today, you’ll see the LiteRT name reflected in the developer documentation, which is moving to</p>
+<p>ai.google.dev/edge/litert</p>
+<p>, and in other references across the AI Edge website. The documentation at</p>
+<p>tensorflow.org/lite</p>
+<p>now redirects to corresponding pages at</p>
+<p>ai.google.dev/edge/litert</p>
+<p>.</p>
+<p>The main TensorFlow brand will not be affected, nor will apps already using TensorFlow Lite.</p>
+<p>How to access LiteRT</p>
+<p>Our goal is that this change is minimally disruptive, requiring as few code changes from developers as possible.</p>
+<p>If you currently use TensorFlow Lite via packages,</p>
+<p>you’ll need to update any dependencies to use the new LiteRT from</p>
+<p>Maven</p>
+<p>,</p>
+<p>PyPi</p>
+<p>,</p>
+<p>Cocoapods</p>
+<p>.</p>
+<p>If you currently use TensorFlow Lite via Google Play Services</p>
+<p>, no change is necessary at this time.</p>
+<p>If you currently build TensorFlow Lite from source,</p>
+<p>please continue building from the</p>
+<p>TensorFlow repo</p>
+<p>until code has been fully moved to the new</p>
+<p>LiteRT repo</p>
+<p>later this year.</p>
+<p>Frequently asked questions</p>
+<p>1.</p>
+<p>What is changing beyond the new name, LiteRT?</p>
+<p>For now, the only change is the new name, LiteRT. Your production apps will not be affected. With a new name and refreshed vision, look out for more updates coming to LiteRT, improving how you deploy classic ML models, LLMs, and diffusion models with GPU and NPU acceleration across platforms.</p>
+<p>2.</p>
+<p>What’s happening to the</p>
+<p>TensorFlow Lite Support Library</p>
+<p>(including TensorFlow Lite Tasks)?</p>
+<p>The TensorFlow Lite support library and TensorFlow Lite Tasks will remain in the /tensorflow repository at this time. We encourage you to use</p>
+<p>MediaPipe Tasks</p>
+<p>for future development.</p>
+<p>3.</p>
+<p>What’s happening to TensorFlow Lite Model Maker?</p>
+<p>You can continue to access TFLite Model Maker via</p>
+<p>https://pypi.org/project/tflite-model-maker/</p>
+<p>4.</p>
+<p>What if I want to contribute code?</p>
+<p>For now, please contribute code to the existing TensorFlow Lite repository. We’ll make a separate announcement when we’re ready for contributions to the LiteRT repository.</p>
+<p>5.</p>
+<p>What’s happening to the .tflite file extension and file format?</p>
+<p>No changes are being made to the .tflite file extension or format. Conversion tools will continue to output .tflite flatbuffer files, and .tflite files will be readable by LiteRT.</p>
+<p>6.</p>
+<p>How do I convert models to .tflite format?</p>
+<p>For Tensorflow, Keras and Jax you can continue to use the same flows. For PyTorch support check out</p>
+<p>ai-edge-torch</p>
+<p>.</p>
+<p>7.</p>
+<p>Will there be any changes to classes and methods?</p>
+<p>No. Aside from package names, you won’t have to change any code you’ve written for now.</p>
+<p>8.</p>
+<p>Will there be any changes to</p>
+<p>TensorFlow.js</p>
+<p>?</p>
+<p>No, TensorFlow.js will continue to function independently as part of the Tensorflow codebase.</p>
+<p>9.</p>
+<p>My production app uses TensorFlow Lite. Will it be affected?</p>
+<p>Apps that have already deployed TensorFlow Lite will not be affected. This includes apps that access TensorFlow Lite via Google Play Services. (TFLite is compiled into the apps at build time, so once they’re deployed, apps have no dependency.)</p>
+<p>10.</p>
+<p>Why “LiteRT”?</p>
+<p>“LiteRT” (short for Lite Runtime) reflects the legacy of TensorFlow Lite, a pioneering “lite”, on-device runtime, plus Google’s commitment to supporting today’s thriving multi-framework ecosystem.</p>
+<p>11.</p>
+<p>Is TensorFlow Lite still being actively developed?</p>
+<p>Yes, but under the name LiteRT. Active development will continue on the runtime (now called LiteRT), as well as the conversion and optimization tools. To ensure you&#x27;re using the most up-to-date version of the runtime, please use</p>
+<p>LiteRT</p>
+<p>.</p>
+<p>12.</p>
+<p>Where can I see examples of LiteRT in practice?</p>
+<p>You can find examples for Python, Android, and iOS in the official</p>
+<p>LiteRT samples repo</p>
+<p>.</p>
+<p>We’re excited for the future of on-device ML, and are committed to our vision of making LiteRT the easiest to use, highest performance runtime for a wide range of models.</p>
+<p>posted in:</p>
+<p>AI Edge</p>
+<p>AI</p>
+<p>Announcements</p>
+<p>Explore</p>
+<p>TensorFlow</p>
+<p>TensorFlow Lite</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI Edge</p>
+<p>Mobile</p>
+<p>AI</p>
+<p>How-To Guides</p>
+<p>Announcements</p>
+<p>LiteRT: Maximum performance, simplified</p>
+<p>MAY 20, 2025</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Tutorials</p>
+<p>Case Studies</p>
+<p>Go agentic across robotics domains with Gemini Helium and Google Antigravity</p>
+<p>DEC. 18, 2026</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Tutorials</p>
+<p>How-To Guides</p>
+<p>Using decision models with A2UI</p>
+<p>DEC. 21, 2026</p>
+<p>AI Edge</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Announcements</p>
+<p>Industry Trends</p>
+<p>On-device small language models with multimodality, RAG, and Function Calling</p>
+<p>MAY 20, 2025</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

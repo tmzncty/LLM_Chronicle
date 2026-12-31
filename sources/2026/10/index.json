@@ -587,6 +587,46 @@
       "snapshot": "hw-69.html",
       "archived_at": "2026-12-31",
       "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^70]",
+      "title": "Bringing Elastically Deterministic Data Loading to TorchTitan with Zephon - PyTorch",
+      "url": "https://pytorch.org/blog/bringing-elastically-deterministic-data-loading-to-torchtitan-with-zephon/",
+      "snapshot": "sw-70.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4a4ffe63a42911a2d6dce1dd9e8b2892bf4e3dd9212d09894c80ad753fdbd60c"
+    },
+    {
+      "ref": "[^71]",
+      "title": "Achieving near-zero-downtime scaling in Elastic Expert Parallelism（2026-10-19）",
+      "url": "https://vllm.ai/blog/2026-10-19-elastic-ep-near-zero-downtime",
+      "snapshot": "sw-71.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a4700638deb1b6d59eb2a14cc0854ca31f1691c42d84d3819968308d7ed38492"
+    },
+    {
+      "ref": "[^72]",
+      "title": "Elastic Expert Parallelism in vLLM（2026-05-14）",
+      "url": "https://vllm.ai/blog/2026-05-14-elastic-expert-parallelism",
+      "snapshot": "sw-72.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bf98ea718ae87f3d64646047e0b6d73a05518f35c9daa68d0e28393a5e5421db"
+    },
+    {
+      "ref": "[^73]",
+      "title": "TorchTitan Update: New SOTA Models, Performance at Scale, TitanRL - PyTorch",
+      "url": "https://pytorch.org/blog/torchtitan-update-new-sota-models-performance-at-scale-titanrl/",
+      "snapshot": "sw-73.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7270cd14fb795cff282f301f09d298b573a3dc38482638bb5409e12d28c71fe1"
+    },
+    {
+      "ref": "[^74]",
+      "title": "Announcing the SGLang AWS Trainium Plugin Beta - LMSYS Org（2026-10-22）",
+      "url": "https://lmsys.org/blog/2026-10-22-sglang-trainium-beta/",
+      "snapshot": "sw-74.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d345f3996fe18f82bd472444e31edaafbe5e4faa11633a8f5b219d47b2efb498"
     }
   ],
   "updated_at": "2026-12-31"

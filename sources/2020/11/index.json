@@ -49,6 +49,14 @@
       "snapshot": "hw-6.html",
       "archived_at": "2026-12-31",
       "sha256": "247fa9b3a3a8badc484d49ccfc638da2e86c2d47bec1ce99aa666096935f95a3"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Release Transformers v4.0.0: Fast tokenizers, model outputs, file reorganization · huggingface/transformers · GitHub（2020-11-30）",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v4.0.0",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "340d6f5d0ddd96dae101a1659c155db6d7e7972452dddd860c363d694f4ee95a"
     }
   ]
 }

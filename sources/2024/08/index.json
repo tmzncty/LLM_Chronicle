@@ -203,6 +203,30 @@
       "snapshot": "hw-25.html",
       "archived_at": "2026-12-31",
       "sha256": "3c5fd2eae2514e06f1f194e5e7259c46e30141d15bb9fe07b6b6cc86c6936ef6"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Release ROCm 6.2.0 Release · ROCm/legacy-rocm-build · GitHub",
+      "url": "https://github.com/ROCm/legacy-rocm-build/releases/tag/rocm-6.2.0",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d3910e47928645e14434831a955a628d806e108d4ba8c4973e63aa34dd83352e"
+    },
+    {
+      "ref": "[^27]",
+      "title": "[2408.05517] SWIFT:A Scalable lightWeight Infrastructure for Fine-Tuning（2024-08-10，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2408.05517",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "55d0bfec5e7e2c56f23d9f37a9eaa600595a7141a6efe9d2ee43308ff5ba8b13"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Release ONNX Runtime v1.19.0 · microsoft/onnxruntime · GitHub（2024-08-19）",
+      "url": "https://github.com/microsoft/onnxruntime/releases/tag/v1.19.0",
+      "snapshot": "sw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f228979b271103af324ebcba579c88c15ddf5c4f2b389308d401c483ad1241f7"
     }
   ],
   "updated_at": "2026-12-31"

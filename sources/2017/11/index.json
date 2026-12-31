@@ -25,6 +25,14 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "90318c1bf3327240070423d308e7e11aa7b077902dc22a88f4149789b6b3614a"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Announcing TensorFlow Lite - Google Developers Blog",
+      "url": "https://developers.googleblog.com/announcing-tensorflow-lite/",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8156817facd113e360db884d60cde5ac5b4ec878e1f987f70d0b3bce27b6d625"
     }
   ]
 }

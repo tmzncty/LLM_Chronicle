@@ -173,6 +173,54 @@
       "snapshot": "hw-22.html",
       "archived_at": "2026-12-31",
       "sha256": "db7b27dc3258829f6b2efee147149d223276f19c97458f73b8e76db72b77fc63"
+    },
+    {
+      "ref": "[^23]",
+      "title": "SGLang v0.3 Release: 7x Faster DeepSeek MLA, 1.5x Faster torch.compile, Multi-Image/Video LLaVA-OneVision - LMSYS Org（2024-09-04）",
+      "url": "https://lmsys.org/blog/2024-09-04-sglang-v0-3/",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5649e21bf5545a00a9da762ca485f87db55418c6495e8834cd2091d29dbd1740"
+    },
+    {
+      "ref": "[^24]",
+      "title": "TensorFlow Lite is now LiteRT - Google Developers Blog",
+      "url": "https://developers.googleblog.com/tensorflow-lite-is-now-litert/",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a4af8a6fb6f871b4b2ec9fb82155ad8ea8a7d480acc1721a1cd1296f53749b9a"
+    },
+    {
+      "ref": "[^25]",
+      "title": "vLLM v0.6.0: 2.7x Throughput Improvement and 5x Latency Reduction（2024-09-05）",
+      "url": "https://vllm.ai/blog/2024-09-05-perf-update",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2b969285916619edcc3b5c80413587ee2f2ab6754eed2e2d241412b558d516ff"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Accelerate 1.0.0（2024-09-13）",
+      "url": "https://huggingface.co/blog/accelerate-v1",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ba4f5de935a50d6fdc04ee8442f642bca6ff555d6dfc3d9317eaa0b57802f0a"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Release v0.11.0 · huggingface/trl · GitHub",
+      "url": "https://github.com/huggingface/trl/releases/tag/v0.11.0",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "13fa82adb760312d134d8822d48dde81448dd5089cc9680f70a4420c796c34b5"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2409.19256] HybridFlow: A Flexible and Efficient RLHF Framework（2024-09-28，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2409.19256",
+      "snapshot": "sw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "58b63eb590def0d8251eb03dc4100edd811ddd893e9e1738802c8cc8dd8529b0"
     }
   ],
   "updated_at": "2026-12-31",

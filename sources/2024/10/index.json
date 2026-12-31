@@ -270,6 +270,62 @@
       "snapshot": "hw-35.html",
       "archived_at": "2026-12-31",
       "sha256": "d59c463a8d1d146dbca8e8f162905ba7c74d90a3db8d7bb90b747942449b732e"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Release Accelerate 1.0.0 is here! · huggingface/accelerate · GitHub（2024-10-07）",
+      "url": "https://github.com/huggingface/accelerate/releases/tag/v1.0.0",
+      "snapshot": "sw-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "076b827bd3fb6777cabd67a0eed73c1f775a143a7ee5dc7cb716827cb61ba853"
+    },
+    {
+      "ref": "[^37]",
+      "title": "Accelerate 1.0.0（2024-09-13）",
+      "url": "https://huggingface.co/blog/accelerate-v1",
+      "snapshot": "sw-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ba4f5de935a50d6fdc04ee8442f642bca6ff555d6dfc3d9317eaa0b57802f0a"
+    },
+    {
+      "ref": "[^38]",
+      "title": "[2410.06511] TorchTitan: One-stop PyTorch native solution for production ready LLM pre-training",
+      "url": "https://arxiv.org/abs/2410.06511",
+      "snapshot": "sw-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e7a5028d11b256ef1d3953ef73dac08a0977437cfa582be0cd2dce66e60360a6"
+    },
+    {
+      "ref": "[^39]",
+      "title": "How Speculative Decoding Boosts vLLM Performance by up to 2.8x（2024-10-17）",
+      "url": "https://vllm.ai/blog/2024-10-17-spec-decode",
+      "snapshot": "sw-39.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cf7341f1b316b5eb4670e7e567195cd9febfe32d4ba0c94edb49c81ee2fa33d7"
+    },
+    {
+      "ref": "[^40]",
+      "title": "PyTorch 2.5 Release Blog - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch2-5/",
+      "snapshot": "sw-40.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7b7b380e12e7706926264368c307c8512ad9451b3ddf899f1593136e3e42c852"
+    },
+    {
+      "ref": "[^41]",
+      "title": "Transformers.js v3: WebGPU Support, New Models & Tasks, and More…（2024-10-22）",
+      "url": "https://huggingface.co/blog/transformersjs-v3",
+      "snapshot": "sw-41.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9248b9edabf23bcaa6efd9096cdb055f001db4d4916805491c4aaa200a8533d2"
+    },
+    {
+      "ref": "[^42]",
+      "title": "Introducing Keras Hub: Your one-stop shop for pretrained models - Google Developers Blog",
+      "url": "https://developers.googleblog.com/introducing-keras-hub-for-pretrained-models/",
+      "snapshot": "sw-42.html",
+      "archived_at": "2026-12-31",
+      "sha256": "59db844e766b6677deb66477d64f2e320af1dff560b309ca23a46cd3d2aed031"
     }
   ]
 }

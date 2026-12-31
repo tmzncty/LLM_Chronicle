@@ -56,6 +56,54 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "dfe9b29358e4346bc4bd4147a8a1675c87c7fc4d72a39c325e3e8cb5ea7271b7"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, the World’s Largest and Most Powerful Generative Language Model - Microsoft Research（2021-10-11）",
+      "url": "https://www.microsoft.com/en-us/research/blog/using-deepspeed-and-megatron-to-train-megatron-turing-nlg-530b-the-worlds-largest-and-most-powerful-generative-language-model/",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a1a74962b1b9b4181b32aa5890c9ae337a55189c43870a89cf7d62ad617d9a09"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2201.11990] Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model（2022-01-28，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2201.11990",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d39d03d4c4cfcb5317f4eaaa1576085fdbbee1307fc9b7b21dff09f36c23594b"
+    },
+    {
+      "ref": "[^10]",
+      "title": "MindSpore 1.5.0 Release Notes",
+      "url": "https://raw.githubusercontent.com/mindspore-ai/mindspore/r1.6/RELEASE.md",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "14c10850b01f016a37e9fb597bff4ba94f02a3990665d3cbdaaf51ccb90a879f"
+    },
+    {
+      "ref": "[^11]",
+      "title": "MindSpore 现有版本维护状态",
+      "url": "https://raw.githubusercontent.com/mindspore-ai/mindspore/master/README_CN.md",
+      "snapshot": "sw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f6b030b29f0c187e3e5ed3e58fbbb0779bcd742766595533b8f11725b3039da"
+    },
+    {
+      "ref": "[^12]",
+      "title": "PyTorch 1.10 Release, including CUDA Graphs APIs, Frontend and Compiler Improvements - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-10-released/",
+      "snapshot": "sw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db414cd89f5ea6fc03104bcf1afb1a5b24030bd4b3bb1c14e2dada359541a4ad"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2110.14883] Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training（2021-10-28，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2110.14883",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cecd515fc4039108a6d4d5eb28afaff3f54c033ae45e3174960eea83ae001c1e"
     }
   ],
   "updated_at": "2026-12-31"

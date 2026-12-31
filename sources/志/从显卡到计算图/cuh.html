@@ -1,0 +1,288 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>An Easy Introduction to CUDA C and C++ | NVIDIA Technical Blog</title></head><body>
+<p>An Easy Introduction to CUDA C and C++ | NVIDIA Technical Blog</p>
+<p>DEVELOPER</p>
+<p>Home</p>
+<p>Blog</p>
+<p>Forums</p>
+<p>Docs</p>
+<p>Downloads</p>
+<p>Training</p>
+<p>Join</p>
+<p>Technical Blog</p>
+<p>Subscribe</p>
+<p>Related Resources</p>
+<p>Simulation / Modeling / Design</p>
+<p>English</p>
+<p>中文</p>
+<p>An Easy Introduction to CUDA C and C++</p>
+<p>Oct 31, 2012</p>
+<p>By</p>
+<p>Mark Harris</p>
+<p>Like</p>
+<p>Discuss (48)</p>
+<p>L</p>
+<p>T</p>
+<p>F</p>
+<p>R</p>
+<p>E</p>
+<p>AI-Generated Summary</p>
+<p>The CUDA programming model uses a heterogeneous approach where the CPU (host) manages memory and launches kernels that execute in parallel on the GPU (device) using many threads.</p>
+<p>A typical CUDA C program follows a sequence: allocate host and device memory with malloc and</p>
+<p>CUDA Toolkit</p>
+<p>functions cudaMalloc and cudaFree, initialize host data, transfer data to the device with cudaMemcpy, launch kernels using an execution configuration, and copy results back to the host.</p>
+<p>The SAXPY example demonstrates a kernel declared with __global__ that computes a global thread index from blockIdx, blockDim, and threadIdx to perform element-wise operations on arrays in device memory.</p>
+<p>Kernel launches use triple chevron syntax with grid and block dimensions, such as saxpy&lt;&lt;&gt;&gt;(N, 2.0f, d_x, d_y), to specify how many thread blocks and threads per block execute the kernel.</p>
+<p>The CUDA C compiler nvcc, included in the CUDA Toolkit, compiles .cu files into executables that can be run directly on the command line.</p>
+<p>Next Steps</p>
+<p>Explore the</p>
+<p>Six Ways to SAXPY</p>
+<p>post for additional CUDA C examples and performance comparisons.</p>
+<p>Read the</p>
+<p>even easier introduction to CUDA</p>
+<p>for updated guidance on getting started with CUDA programming.</p>
+<p>Powered by NVIDIA Nemotron. AI-generated content may summarize information incompletely. Verify important information.</p>
+<p>Learn more</p>
+<p>Update (January 2017): Check out a new,</p>
+<p>even easier introduction to CUDA</p>
+<p>!</p>
+<p>This post is the first in a series on CUDA C and C++, which is the C/C++ interface to the CUDA parallel computing platform. This series of posts assumes familiarity with programming in C. We will be running a parallel series of posts about CUDA Fortran targeted at Fortran programmers . These two series will cover the basic concepts of parallel computing on the CUDA platform. From here on unless I state otherwise, I will use the term “CUDA C” as shorthand for “CUDA C and C++”. CUDA C is essentially C/C++ with a few extensions that allow one to execute functions on the GPU using many threads in parallel.</p>
+<p>CUDA Programming Model Basics</p>
+<p>Before we jump into CUDA C code, those new to CUDA will benefit from a basic description of the CUDA programming model and some of the terminology used.</p>
+<p>The CUDA programming model is a heterogeneous model in which both the CPU and GPU are used. In CUDA, the</p>
+<p>host</p>
+<p>refers to the CPU and its memory, while the</p>
+<p>device</p>
+<p>refers to the GPU and its memory. Code run on the host can manage memory on both the host and device, and also launches</p>
+<p>kernels</p>
+<p>which are functions executed on the device. These kernels are executed by many GPU threads in parallel.</p>
+<p>Given the heterogeneous nature of the CUDA programming model, a typical sequence of operations for a CUDA C program is:</p>
+<p>Declare and allocate host and device memory.</p>
+<p>Initialize host data.</p>
+<p>Transfer data from the host to the device.</p>
+<p>Execute one or more kernels.</p>
+<p>Transfer results from the device to the host.</p>
+<p>Keeping this sequence of operations in mind, let’s look at a CUDA C example.</p>
+<p>A First CUDA C Program</p>
+<p>In a recent post, I illustrated</p>
+<p>Six Ways to SAXPY</p>
+<p>, which includes a CUDA C version. SAXPY stands for “Single-precision A*X Plus Y”, and is a good “hello world” example for parallel computation. In this post I will dissect a more complete version of the CUDA C SAXPY, explaining in detail what is done and why. The complete SAXPY code is:</p>
+<p>#include &lt;stdio.h&gt; __global__ void saxpy(int n, float a, float *x, float *y) { int i = blockIdx.x*blockDim.x + threadIdx.x; if (i &lt; n) y[i] = a*x[i] + y[i]; } int main(void) { int N = 1&lt;&lt;20; float *x, *y, *d_x, *d_y; x = (float*)malloc(N*sizeof(float)); y = (float*)malloc(N*sizeof(float)); cudaMalloc(&amp;d_x, N*sizeof(float)); cudaMalloc(&amp;d_y, N*sizeof(float)); for (int i = 0; i &lt; N; i++) { x[i] = 1.0f; y[i] = 2.0f; } cudaMemcpy(d_x, x, N*sizeof(float), cudaMemcpyHostToDevice); cudaMemcpy(d_y, y, N*sizeof(float), cudaMemcpyHostToDevice); // Perform SAXPY on 1M elements saxpy&lt;&lt;&lt;(N+255)/256, 256&gt;&gt;&gt;(N, 2.0f, d_x, d_y); cudaMemcpy(y, d_y, N*sizeof(float), cudaMemcpyDeviceToHost); float maxError = 0.0f; for (int i = 0; i &lt; N; i++) maxError = max(maxError, abs(y[i]-4.0f)); printf(&quot;Max error: %f\n&quot;, maxError); cudaFree(d_x); cudaFree(d_y); free(x); free(y); }</p>
+<p>The function</p>
+<p>saxpy</p>
+<p>is the kernel that runs in parallel on the GPU, and the</p>
+<p>main</p>
+<p>function is the host code. Let’s begin our discussion of this program with the host code.</p>
+<p>Host Code</p>
+<p>The main function declares two pairs of arrays.</p>
+<p>float *x, *y, *d_x, *d_y; x = (float*)malloc(N*sizeof(float)); y = (float*)malloc(N*sizeof(float)); cudaMalloc(&amp;d_x, N*sizeof(float)); cudaMalloc(&amp;d_y, N*sizeof(float));</p>
+<p>The pointers</p>
+<p>x</p>
+<p>and</p>
+<p>y</p>
+<p>point to the</p>
+<p>host</p>
+<p>arrays, allocated with</p>
+<p>malloc</p>
+<p>in the typical fashion, and the</p>
+<p>d_x</p>
+<p>and</p>
+<p>d_y</p>
+<p>arrays point to</p>
+<p>device</p>
+<p>arrays allocated with the</p>
+<p>cudaMalloc</p>
+<p>function from the CUDA runtime API. The host and device in CUDA have separate memory spaces, both of which can be managed from host code (CUDA C kernels can also allocate device memory on devices that support it).</p>
+<p>The host code then initializes the host arrays. Here we set</p>
+<p>x</p>
+<p>to an array of ones, and</p>
+<p>y</p>
+<p>to an array of twos.</p>
+<p>for (int i = 0; i &lt; N; i++) { x[i] = 1.0f; y[i] = 2.0f; }</p>
+<p>To initialize the device arrays, we simply copy the data from</p>
+<p>x</p>
+<p>and</p>
+<p>y</p>
+<p>to the corresponding device arrays</p>
+<p>d_x</p>
+<p>and</p>
+<p>d_y</p>
+<p>using</p>
+<p>cudaMemcpy</p>
+<p>, which works just like the standard C</p>
+<p>memcpy</p>
+<p>function, except that it takes a fourth argument which specifies the direction of the copy. In this case we use</p>
+<p>cudaMemcpyHostToDevice</p>
+<p>to specify that the first (destination) argument is a device pointer and the second (source) argument is a host pointer.</p>
+<p>cudaMemcpy(d_x, x, N*sizeof(float), cudaMemcpyHostToDevice); cudaMemcpy(d_y, y, N*sizeof(float), cudaMemcpyHostToDevice);</p>
+<p>After running the kernel, to get the results back to the host, we copy from the device array pointed to by</p>
+<p>d_y</p>
+<p>to the host array pointed to by</p>
+<p>y</p>
+<p>by using</p>
+<p>cudaMemcpy</p>
+<p>with</p>
+<p>cudaMemcpyDeviceToHost</p>
+<p>.</p>
+<p>cudaMemcpy(y, d_y, N*sizeof(float), cudaMemcpyDeviceToHost);</p>
+<p>Launching a Kernel</p>
+<p>The</p>
+<p>saxpy</p>
+<p>kernel is launched by the statement:</p>
+<p>saxpy&lt;&lt;&lt;(N+255)/256, 256&gt;&gt;&gt;(N, 2.0, d_x, d_y);</p>
+<p>The information between the triple chevrons is the</p>
+<p>execution configuration</p>
+<p>, which dictates how many device threads execute the kernel in parallel. In CUDA there is a hierarchy of threads in software which mimics how thread processors are grouped on the GPU. In the CUDA programming model we speak of launching a kernel with a</p>
+<p>grid</p>
+<p>of</p>
+<p>thread blocks</p>
+<p>. The first argument in the execution configuration specifies the number of thread blocks in the grid, and the second specifies the number of threads in a thread block.</p>
+<p>Thread blocks and grids can be made one-, two- or three-dimensional by passing dim3 (a simple struct defined by CUDA with</p>
+<p>x</p>
+<p>,</p>
+<p>y</p>
+<p>, and</p>
+<p>z</p>
+<p>members) values for these arguments, but for this simple example we only need one dimension so we pass integers instead. In this case we launch the kernel with thread blocks containing 256 threads, and use integer arithmetic to determine the number of thread blocks required to process all</p>
+<p>N</p>
+<p>elements of the arrays (</p>
+<p>(N+255)/256</p>
+<p>).</p>
+<p>For cases where the number of elements in the arrays is not evenly divisible by the thread block size, the kernel code must check for out-of-bounds memory accesses.</p>
+<p>Cleaning Up</p>
+<p>After we are finished, we should free any allocated memory. For device memory allocated with</p>
+<p>cudaMalloc()</p>
+<p>, simply call</p>
+<p>cudaFree()</p>
+<p>. For host memory, use</p>
+<p>free()</p>
+<p>as usual.</p>
+<p>cudaFree(d_x); cudaFree(d_y); free(x); free(y);</p>
+<p>Device Code</p>
+<p>We now move on to the kernel code.</p>
+<p>__global__ void saxpy(int n, float a, float *x, float *y) { int i = blockIdx.x*blockDim.x + threadIdx.x; if (i &lt; n) y[i] = a*x[i] + y[i]; }</p>
+<p>In CUDA, we define kernels such as</p>
+<p>saxpy</p>
+<p>using the</p>
+<p>__global__</p>
+<p>declaration specifier. Variables defined within device code do not need to be specified as device variables because they are assumed to reside on the device. In this case the</p>
+<p>n</p>
+<p>,</p>
+<p>a</p>
+<p>and</p>
+<p>i</p>
+<p>variables will be stored by each thread in a register, and the pointers</p>
+<p>x</p>
+<p>and</p>
+<p>y</p>
+<p>must be pointers to the device memory address space. This is indeed true because we passed</p>
+<p>d_x</p>
+<p>and</p>
+<p>d_y</p>
+<p>to the kernel when we launched it from the host code. The first two arguments,</p>
+<p>n</p>
+<p>and</p>
+<p>a</p>
+<p>, however, were not explicitly transferred to the device in host code. Because function arguments are passed by value by default in C/C++, the CUDA runtime can automatically handle the transfer of these values to the device. This feature of the CUDA Runtime API makes launching kernels on the GPU very natural and easy—it is almost the same as calling a C function.</p>
+<p>There are only two lines in our</p>
+<p>saxpy</p>
+<p>kernel. As mentioned earlier, the kernel is executed by multiple threads in parallel. If we want each thread to process an element of the resultant array, then we need a means of distinguishing and identifying each thread. CUDA defines the variables</p>
+<p>blockDim</p>
+<p>,</p>
+<p>blockIdx</p>
+<p>, and</p>
+<p>threadIdx</p>
+<p>. These predefined variables are of type</p>
+<p>dim3</p>
+<p>, analogous to the execution configuration parameters in host code. The predefined variable</p>
+<p>blockDim</p>
+<p>contains the dimensions of each thread block as specified in the second execution configuration parameter for the kernel launch. The predefined variables</p>
+<p>threadIdx</p>
+<p>and</p>
+<p>blockIdx</p>
+<p>contain the index of the thread within its thread block and the thread block within the grid, respectively. The expression:</p>
+<p>int i = blockDim.x * blockIdx.x + threadIdx.x</p>
+<p>generates a global index that is used to access elements of the arrays. We didn’t use it in this example, but there is also</p>
+<p>gridDim</p>
+<p>which contains the dimensions of the grid as specified in the first execution configuration parameter to the launch.</p>
+<p>Before this index is used to access array elements, its value is checked against the number of elements,</p>
+<p>n</p>
+<p>, to ensure there are no out-of-bounds memory accesses. This check is required for cases where the number of elements in an array is not evenly divisible by the thread block size, and as a result the number of threads launched by the kernel is larger than the array size. The second line of the kernel performs the element-wise work of the SAXPY, and other than the bounds check, it is identical to the inner loop of a host implementation of SAXPY.</p>
+<p>if (i &lt; n) y[i] = a*x[i] + y[i];</p>
+<p>Compiling and Running the Code</p>
+<p>The CUDA C compiler, nvcc, is part of the</p>
+<p>NVIDIA CUDA Toolkit</p>
+<p>. To compile our SAXPY example, we save the code in a file with a .cu extension, say</p>
+<p>saxpy.cu</p>
+<p>. We can then compile it with nvcc.</p>
+<p>nvcc -o saxpy saxpy.cu</p>
+<p>We can then run the code:</p>
+<p>% ./saxpy Max error: 0.000000</p>
+<p>Summary and Conclusions</p>
+<p>With this walkthrough of a simple CUDA C implementation of SAXPY, you now know the basics of programming CUDA C. There are only a few extensions to C required to “port” a C code to CUDA C: the</p>
+<p>__global__</p>
+<p>declaration specifier for device kernel functions; the execution configuration used when launching a kernel; and the built-in device variables</p>
+<p>blockDim</p>
+<p>,</p>
+<p>blockIdx</p>
+<p>, and</p>
+<p>threadIdx</p>
+<p>used to identify and differentiate GPU threads that execute the kernel in parallel.</p>
+<p>One advantage of the heterogeneous CUDA programming model is that porting an existing code from C to CUDA C can be done incrementally, one kernel at a time.</p>
+<p>In the next post of this series, we will look at some performance measurements and metrics.</p>
+<p>Note: this post is based on the post “</p>
+<p>An Easy Introduction to CUDA Fortran</p>
+<p>” by</p>
+<p>Gregory Reutsch</p>
+<p>.</p>
+<p>Discuss (48)</p>
+<p>Like</p>
+<p>Tags</p>
+<p>Simulation / Modeling / Design</p>
+<p>|</p>
+<p>General</p>
+<p>|</p>
+<p>CUDA</p>
+<p>|</p>
+<p>Beginner Technical</p>
+<p>|</p>
+<p>C++</p>
+<p>About the Authors</p>
+<p>About Mark Harris</p>
+<p>Mark is an NVIDIA Distinguished Engineer working on</p>
+<p>RAPIDS</p>
+<p>. Mark has over twenty years of experience developing software for GPUs, ranging from graphics and games, to physically-based simulation, to parallel algorithms and high-performance computing. While a Ph.D. student at The University of North Carolina he recognized a nascent trend and coined a name for it: GPGPU (General-Purpose computing on Graphics Processing Units).</p>
+<p>Follow @harrism on Twitter</p>
+<p>View all posts by Mark Harris</p>
+<p>Comments</p>
+<p>Related posts</p>
+<p>CUDA Refresher: The CUDA Programming Model</p>
+<p>CUDA Refresher: The CUDA Programming Model</p>
+<p>How to Access Global Memory Efficiently in CUDA Fortran Kernels</p>
+<p>How to Access Global Memory Efficiently in CUDA Fortran Kernels</p>
+<p>How to Overlap Data Transfers in CUDA Fortran</p>
+<p>How to Overlap Data Transfers in CUDA Fortran</p>
+<p>How to Implement Performance Metrics in CUDA Fortran</p>
+<p>How to Implement Performance Metrics in CUDA Fortran</p>
+<p>An Easy Introduction to CUDA Fortran</p>
+<p>An Easy Introduction to CUDA Fortran</p>
+<p>Related posts</p>
+<p>Flexible Floating Point Precision and Analysis in CCCL</p>
+<p>Flexible Floating Point Precision and Analysis in CCCL</p>
+<p>Build Your Next AI Project Using Open Models on NVIDIA Jetson</p>
+<p>Build Your Next AI Project Using Open Models on NVIDIA Jetson</p>
+<p>Develop NVIDIA OptiX Applications Faster with MockOptix</p>
+<p>Develop NVIDIA OptiX Applications Faster with MockOptix</p>
+<p>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</p>
+<p>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</p>
+<p>Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo</p>
+<p>Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo</p>
+<p>Theme</p>
+<p>Light</p>
+<p>System</p>
+<p>Dark</p>
+<p>L</p>
+<p>T</p>
+<p>F</p>
+<p>R</p>
+<p>E</p>
+</body></html>

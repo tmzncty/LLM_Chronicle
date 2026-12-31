@@ -40,6 +40,30 @@
       "snapshot": "hist-5.html",
       "archived_at": "2026-12-31",
       "sha256": "e73596fc5f4df57c146d6843168ddfb73c07a066283fe9120776ab4b649d4fae"
+    },
+    {
+      "ref": "[^6]",
+      "title": "DeepSpeed: Extreme-scale model training for everyone - Microsoft Research（2020-09-10）",
+      "url": "https://www.microsoft.com/en-us/research/blog/deepspeed-extreme-scale-model-training-for-everyone/",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "767be5a8339994f9a2bb624956108932fe653cff0dc48f57801ecf88f93107e5"
+    },
+    {
+      "ref": "[^7]",
+      "title": "MindSpore 1.0.0 Release Notes",
+      "url": "https://raw.githubusercontent.com/mindspore-ai/mindspore/v1.0.0/RELEASE.md",
+      "snapshot": "sw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c1214641db6713dcceb9b414084e2f5d7f9548f9eb6e8d13feeaab1475a59b65"
+    },
+    {
+      "ref": "[^8]",
+      "title": "MindSpore 现有版本维护状态",
+      "url": "https://raw.githubusercontent.com/mindspore-ai/mindspore/master/README_CN.md",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f6b030b29f0c187e3e5ed3e58fbbb0779bcd742766595533b8f11725b3039da"
     }
   ],
   "updated_at": "2026-12-31"

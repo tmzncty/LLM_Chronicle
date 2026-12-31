@@ -106,6 +106,22 @@
       "snapshot": "hist-10.html",
       "archived_at": "2026-12-31",
       "sha256": "e828f961638f3a653a0c40ac2d3fe12a491c678d7f4312791434e37d96a3fb4b"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2006.09503] Memory-Efficient Pipeline-Parallel DNN Training（2020-06-16，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2006.09503",
+      "snapshot": "sw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e6bde5f7fb36fd3f81fc9748310a376357dfd7c93daa4309bb2a5f2530745cc4"
+    },
+    {
+      "ref": "[^12]",
+      "title": "[1806.03377] PipeDream: Fast and Efficient Pipeline Parallel DNN Training（2018-06-08，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/1806.03377",
+      "snapshot": "sw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ff40ba8b5c0ce1ad0409bc11cdaa4e0ed186b4175034a540a43910bab08c842a"
     }
   ],
   "updated_at": "2026-12-31"

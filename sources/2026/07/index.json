@@ -162,6 +162,38 @@
       "status": "archived_text_only",
       "file_size": 13093,
       "sha256": "1501e6b4d0b5cfd202d53c996fdf847e44a939b20bd07b0d281a8bbd4cd3a94f"
+    },
+    {
+      "ref": "[^23]",
+      "title": "LiteRT.js, Google's high performance Web AI Inference - Google Developers Blog",
+      "url": "https://developers.googleblog.com/litertjs-googles-high-performance-web-ai-inference/",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "da613ccae0fcb27ddc1e5bb4f1f265d130ae06cf6b3387c390e860f1006a7d25"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Release ROCm 7.14.0 Release · ROCm/legacy-rocm-build · GitHub",
+      "url": "https://github.com/ROCm/legacy-rocm-build/releases/tag/rocm-7.14.0",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ecd30afe27f2fdd7e3601b39be9b4247ef7268b89ae91f7b4ba37bd694d6c8c6"
+    },
+    {
+      "ref": "[^25]",
+      "title": "RadixArk Joins Forces with Google to Bring Full SGLang Features to TPUs - LMSYS Org（2026-07-30）",
+      "url": "https://lmsys.org/blog/2026-07-30-sglang-google-tpu/",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ffc85bc79920b8c8955dab812945d4312cf3a6b1c3aba33e6f8c74eeb9bbcf07"
+    },
+    {
+      "ref": "[^26]",
+      "title": "SGLang-Jax: An Open-Source Solution for Native TPU Inference - LMSYS Org（2025-10-29）",
+      "url": "https://lmsys.org/blog/2025-10-29-sglang-jax/",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "841b1990430d0d99dfdbd02288cf0f60bc5f9fa889f88e0076a2cf60c31efba4"
     }
   ],
   "updated_at": "2026-12-31"

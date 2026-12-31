@@ -89,6 +89,14 @@
       "snapshot": "hist-9.html",
       "archived_at": "2026-12-31",
       "sha256": "7973cd02030ee23182edfa3147e683dd40fce1ffd669cb6c0c7e31b40c68a712"
+    },
+    {
+      "ref": "[^10]",
+      "title": "JAX on the Web with TensorFlow.js — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2022/08/jax-on-web-with-tensorflowjs.html",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "89c25dd7cb345e2f91716fccf38afcc838a329d7c30ee685516fa9059e832dc0"
     }
   ],
   "updated_at": "2026-12-31",

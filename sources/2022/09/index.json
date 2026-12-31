@@ -102,6 +102,30 @@
       "snapshot": "hw-12.html",
       "archived_at": "2026-12-31",
       "sha256": "05274299622c7ca81fbdd9fce3ebc680c3bd7b46187a296c153b45128399e74a"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Release PaddleNLP v2.4.0 · PaddlePaddle/PaddleNLP · GitHub",
+      "url": "https://github.com/PaddlePaddle/PaddleNLP/releases/tag/v2.4.0",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5c5847976de1ddebb7f1ef483bd9871adc1fdc64c9d0580068d3e18c9f6bb4b5"
+    },
+    {
+      "ref": "[^14]",
+      "title": "PyTorch strengthens its governance by joining the Linux Foundation - PyTorch",
+      "url": "https://pytorch.org/blog/pytorchfoundation/",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b15c3e173f63ed3f59f4d12c60804117d6c629077356da8b45438ade8611d1b3"
+    },
+    {
+      "ref": "[^15]",
+      "title": "How 🤗 Accelerate runs very large models thanks to PyTorch（2022-09-27）",
+      "url": "https://huggingface.co/blog/accelerate-large-models",
+      "snapshot": "sw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6488be74f41f821bc5ddc671c7fb1484f284585bd89c6551563d1d7bd624ca2b"
     }
   ],
   "updated_at": "2026-12-31"

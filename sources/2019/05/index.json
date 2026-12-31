@@ -41,6 +41,14 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^6]",
+      "title": "A Transformer Chatbot Tutorial with TensorFlow 2.0 — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2019/05/transformer-chatbot-tutorial-with-tensorflow-2.html",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2b0c16a4ca3f2e681764ee1f9941e8f232e5a32da40e5a695e4f302ea65c5be7"
     }
   ]
 }

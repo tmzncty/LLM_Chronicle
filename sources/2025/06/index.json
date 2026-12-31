@@ -105,6 +105,22 @@
       "snapshot": "hw-11.html",
       "archived_at": "2026-12-31",
       "sha256": "01dbe04d06527830050abeb3a490fbabe601669a68ff124ad8b13a67684a0fe3"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Fault Tolerant Llama: training with 2000 synthetic failures every ~15 seconds and no checkpoints on Crusoe L40S - PyTorch",
+      "url": "https://pytorch.org/blog/fault-tolerant-llama-training-with-2000-synthetic-failures-every-15-seconds-and-no-checkpoints-on-crusoe-l40s/",
+      "snapshot": "sw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9d05fff2d3656d018b9bc809117dedce8fae603e494deb3f0c56851345d17976"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Release v2.0.0 · PaddlePaddle/FastDeploy · GitHub",
+      "url": "https://github.com/PaddlePaddle/FastDeploy/releases/tag/release/2.0.0",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "429334d9fd544cd520e5660f973e23dd78a4543637bbb5f0a048b3647014e97c"
     }
   ]
 }

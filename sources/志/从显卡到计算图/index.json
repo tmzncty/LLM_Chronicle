@@ -1,0 +1,225 @@
+{
+  "topic": "从显卡到计算图",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "url": "https://github.com/OpenNMT/OpenNMT",
+      "title": "GitHub - OpenNMT/OpenNMT: Open Source Neural Machine Translation in Torch (deprecated) · GitHub",
+      "snapshot": "nmtorg.html",
+      "archived_at": "2026-12-31",
+      "file_size": 8580,
+      "sha256": "b17055f5f76884850516aaf3fc0e21ba9efe0dfbbfcd42d428c65f85953e9b5b",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://arxiv.org/abs/1701.02810",
+      "title": "[1701.02810] OpenNMT: Open-Source Toolkit for Neural Machine Translation",
+      "snapshot": "nmt.html",
+      "archived_at": "2026-12-31",
+      "file_size": 5884,
+      "sha256": "b55d6c542bfaee78f52a47aa49f3bacc1868eefae4690f36f285acf180768eca",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
+      "title": "CUDA at 20: How the Platform Transformed Scientific Computing | NVIDIA Blog",
+      "snapshot": "cu1.html",
+      "archived_at": "2026-12-31",
+      "file_size": 5932,
+      "sha256": "41781207a0975a7549557a47bd49429134f9e707725ad29a7b8d497ce1ab3232",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://developer.nvidia.com/blog/easy-introduction-cuda-c-and-c/",
+      "title": "An Easy Introduction to CUDA C and C++ | NVIDIA Technical Blog",
+      "snapshot": "cuh.html",
+      "archived_at": "2026-12-31",
+      "file_size": 15792,
+      "sha256": "d2e48c4bf08a60164e20888f6c5414cc382c239d62748ba1e8e695cbbd94eabf",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "snapshot": "alexnet.html",
+      "archived_at": "2026-12-31",
+      "file_size": 1921,
+      "sha256": "e30444041402be8b00632d16b94765a51a42bcbe212bfdf07986563e43ab2e02",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://arxiv.org/abs/1605.02688",
+      "title": "[1605.02688] Theano: A Python framework for fast computation of mathematical expressions",
+      "snapshot": "the2.html",
+      "archived_at": "2026-12-31",
+      "file_size": 9961,
+      "sha256": "941b37a00283849c4b49d14c70fa631fbaa602832f989990f764c94f226be214",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://arxiv.org/abs/1211.5590",
+      "title": "[1211.5590] Theano: new features and speed improvements",
+      "snapshot": "the.html",
+      "archived_at": "2026-12-31",
+      "file_size": 5771,
+      "sha256": "24c3cae396522c5fb37f1b4bfff9d28717d4be3511e2f520c7492d7146407ecf",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://github.com/Theano/Theano/blob/rel-0.9.0/doc/tutorial/gradients.txt",
+      "title": "Theano/doc/tutorial/gradients.txt at rel-0.9.0 · Theano/Theano · GitHub",
+      "snapshot": "thg.html",
+      "archived_at": "2026-12-31",
+      "file_size": 19992,
+      "sha256": "85d6be69d47e9cb70caa9ab3da482353579a57c12525d94d4f075fa1f3953098",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://caffe.berkeleyvision.org/",
+      "title": "Caffe | Deep Learning Framework",
+      "snapshot": "caffe.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6939,
+      "sha256": "5354779cfa32c87f5d73ab4dee0dca7a8c4677e929cec70bb47ff71451ca4e8b",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://arxiv.org/abs/1408.5093",
+      "title": "[1408.5093] Caffe: Convolutional Architecture for Fast Feature Embedding",
+      "snapshot": "caf.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6499,
+      "sha256": "7e087fd5918a70bd98848c33e70bcb1e94f4bfa9a0673288c15a5a2ac187be32",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://arxiv.org/abs/1410.0759",
+      "title": "[1410.0759] cuDNN: Efficient Primitives for Deep Learning",
+      "snapshot": "cud.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6732,
+      "sha256": "2e2613b779eadb610b6b8b9e9292ab8f4f38ca736bb33691e6d248691b79e81d",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://torch.ch/",
+      "title": "Torch | Scientific computing for LuaJIT.",
+      "snapshot": "torch.html",
+      "archived_at": "2026-12-31",
+      "file_size": 2200,
+      "sha256": "f67044709de5850d99911169fd533cbe296a96a0565b19a81e9aa0bda5f2361a",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://arxiv.org/abs/1511.07889",
+      "title": "[1511.07889] rnn : Recurrent Library for Torch",
+      "snapshot": "rn.html",
+      "archived_at": "2026-12-31",
+      "file_size": 5703,
+      "sha256": "7c28cf1c2211989d04367f7ab55526178405a53b08a4c1161f18cda5eaff0b2e",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://blog.google/technology/ai/tensorflow-smarter-machine-learning-for/",
+      "title": "TensorFlow: smarter machine learning, for everyone",
+      "snapshot": "tfpress.html",
+      "archived_at": "2026-12-31",
+      "file_size": 9339,
+      "sha256": "2b6509b4c1ef15ae4d81be1891a53633d564071836d78d5189fb3772ed692b15",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi",
+      "title": "TensorFlow: A System for Large-Scale Machine Learning | USENIX",
+      "snapshot": "tfg.html",
+      "archived_at": "2026-12-31",
+      "file_size": 4442,
+      "sha256": "0512ef0d73b32023fb0551106a4f843862b5a6535906f2ade63189d6d50ba541",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://arxiv.org/abs/1912.01703",
+      "title": "[1912.01703] PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+      "snapshot": "pt.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6870,
+      "sha256": "311ad7b29759b5a615d14fa692c9e61f0bdf650efa10e568dbe9dd479870ff96",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v0.1.1",
+      "title": "Release alpha-1 release · pytorch/pytorch · GitHub",
+      "snapshot": "pt0.html",
+      "archived_at": "2026-12-31",
+      "file_size": 9739,
+      "sha256": "9a7a45353698c187159c928b0137b72628e00f3f55721c6f99c96a6a57cb0235",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v0.1.6",
+      "title": "Release Beta is here. · pytorch/pytorch · GitHub",
+      "snapshot": "pt2.html",
+      "archived_at": "2026-12-31",
+      "file_size": 10658,
+      "sha256": "53c555d86db6f17f8a5a7d5554ccc495b235d3cb7778b2ae7f8621d9bd2d7f34",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://developers.googleblog.com/announcing-tensorflow-10/",
+      "title": "Announcing TensorFlow 1.0 - Google Developers Blog",
+      "snapshot": "tf1.html",
+      "archived_at": "2026-12-31",
+      "file_size": 5838,
+      "sha256": "ff6aed1ca32b7c4023da79dd5d5d39bb5c0f3f377cc45b32b6471810c023cf87",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^20]",
+      "url": "https://developers.googleblog.com/xla-tensorflow-compiled/",
+      "title": "XLA - TensorFlow, compiled - Google Developers Blog",
+      "snapshot": "xla.html",
+      "archived_at": "2026-12-31",
+      "file_size": 7969,
+      "sha256": "72b00a48e85def7bf04916bf46f9156bfe906f71d672d4a332cae15060105150",
+      "screenshot": null,
+      "wayback_url": null
+    }
+  ]
+}

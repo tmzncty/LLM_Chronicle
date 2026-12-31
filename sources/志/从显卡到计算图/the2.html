@@ -1,0 +1,439 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>[1605.02688] Theano: A Python framework for fast computation of mathematical expressions</title></head><body>
+<p>[1605.02688] Theano: A Python framework for fast computation of mathematical expressions</p>
+<p>Skip to main content</p>
+<p>Search</p>
+<p>Submit</p>
+<p>Donate</p>
+<p>Log in</p>
+<p>Search arXiv</p>
+<p>Press Enter to search ·</p>
+<p>Advanced search</p>
+<p>Computer Science &gt; Symbolic Computation</p>
+<p>arXiv:1605.02688</p>
+<p>(cs)</p>
+<p>[Submitted on 9 May 2016]</p>
+<p>Title:</p>
+<p>Theano: A Python framework for fast computation of mathematical expressions</p>
+<p>Authors:</p>
+<p>The</p>
+<p>Theano Development Team</p>
+<p>:</p>
+<p>Rami Al-Rfou</p>
+<p>,</p>
+<p>Guillaume Alain</p>
+<p>,</p>
+<p>Amjad Almahairi</p>
+<p>,</p>
+<p>Christof Angermueller</p>
+<p>,</p>
+<p>Dzmitry Bahdanau</p>
+<p>,</p>
+<p>Nicolas Ballas</p>
+<p>,</p>
+<p>Frédéric Bastien</p>
+<p>,</p>
+<p>Justin Bayer</p>
+<p>,</p>
+<p>Anatoly Belikov</p>
+<p>,</p>
+<p>Alexander Belopolsky</p>
+<p>,</p>
+<p>Yoshua Bengio</p>
+<p>,</p>
+<p>Arnaud Bergeron</p>
+<p>,</p>
+<p>James Bergstra</p>
+<p>,</p>
+<p>Valentin Bisson</p>
+<p>,</p>
+<p>Josh Bleecher Snyder</p>
+<p>,</p>
+<p>Nicolas Bouchard</p>
+<p>,</p>
+<p>Nicolas Boulanger-Lewandowski</p>
+<p>,</p>
+<p>Xavier Bouthillier</p>
+<p>,</p>
+<p>Alexandre de Brébisson</p>
+<p>,</p>
+<p>Olivier Breuleux</p>
+<p>,</p>
+<p>Pierre-Luc Carrier</p>
+<p>,</p>
+<p>Kyunghyun Cho</p>
+<p>,</p>
+<p>Jan Chorowski</p>
+<p>,</p>
+<p>Paul Christiano</p>
+<p>,</p>
+<p>Tim Cooijmans</p>
+<p>,</p>
+<p>Marc-Alexandre Côté</p>
+<p>,</p>
+<p>Myriam Côté</p>
+<p>,</p>
+<p>Aaron Courville</p>
+<p>,</p>
+<p>Yann N. Dauphin</p>
+<p>,</p>
+<p>Olivier Delalleau</p>
+<p>,</p>
+<p>Julien Demouth</p>
+<p>,</p>
+<p>Guillaume Desjardins</p>
+<p>,</p>
+<p>Sander Dieleman</p>
+<p>,</p>
+<p>Laurent Dinh</p>
+<p>,</p>
+<p>Mélanie Ducoffe</p>
+<p>,</p>
+<p>Vincent Dumoulin</p>
+<p>,</p>
+<p>Samira Ebrahimi Kahou</p>
+<p>,</p>
+<p>Dumitru Erhan</p>
+<p>,</p>
+<p>Ziye Fan</p>
+<p>,</p>
+<p>Orhan Firat</p>
+<p>,</p>
+<p>Mathieu Germain</p>
+<p>,</p>
+<p>Xavier Glorot</p>
+<p>,</p>
+<p>Ian Goodfellow</p>
+<p>,</p>
+<p>Matt Graham</p>
+<p>,</p>
+<p>Caglar Gulcehre</p>
+<p>,</p>
+<p>Philippe Hamel</p>
+<p>,</p>
+<p>Iban Harlouchet</p>
+<p>,</p>
+<p>Jean-Philippe Heng</p>
+<p>,</p>
+<p>Balázs Hidasi</p>
+<p>,</p>
+<p>Sina Honari</p>
+<p>,</p>
+<p>Arjun Jain</p>
+<p>,</p>
+<p>Sébastien Jean</p>
+<p>,</p>
+<p>Kai Jia</p>
+<p>,</p>
+<p>Mikhail Korobov</p>
+<p>,</p>
+<p>Vivek Kulkarni</p>
+<p>,</p>
+<p>Alex Lamb</p>
+<p>,</p>
+<p>Pascal Lamblin</p>
+<p>,</p>
+<p>Eric Larsen</p>
+<p>,</p>
+<p>César Laurent</p>
+<p>,</p>
+<p>Sean Lee</p>
+<p>,</p>
+<p>Simon Lefrancois</p>
+<p>,</p>
+<p>Simon Lemieux</p>
+<p>,</p>
+<p>Nicholas Léonard</p>
+<p>,</p>
+<p>Zhouhan Lin</p>
+<p>,</p>
+<p>Jesse A. Livezey</p>
+<p>,</p>
+<p>Cory Lorenz</p>
+<p>,</p>
+<p>Jeremiah Lowin</p>
+<p>,</p>
+<p>Qianli Ma</p>
+<p>,</p>
+<p>Pierre-Antoine Manzagol</p>
+<p>,</p>
+<p>Olivier Mastropietro</p>
+<p>,</p>
+<p>Robert T. McGibbon</p>
+<p>,</p>
+<p>Roland Memisevic</p>
+<p>,</p>
+<p>Bart van Merriënboer</p>
+<p>,</p>
+<p>Vincent Michalski</p>
+<p>,</p>
+<p>Mehdi Mirza</p>
+<p>,</p>
+<p>Alberto Orlandi</p>
+<p>,</p>
+<p>Christopher Pal</p>
+<p>,</p>
+<p>Razvan Pascanu</p>
+<p>,</p>
+<p>Mohammad Pezeshki</p>
+<p>,</p>
+<p>Colin Raffel</p>
+<p>,</p>
+<p>Daniel Renshaw</p>
+<p>,</p>
+<p>Matthew Rocklin</p>
+<p>,</p>
+<p>Adriana Romero</p>
+<p>,</p>
+<p>Markus Roth</p>
+<p>,</p>
+<p>Peter Sadowski</p>
+<p>,</p>
+<p>John Salvatier</p>
+<p>,</p>
+<p>François Savard</p>
+<p>,</p>
+<p>Jan Schlüter</p>
+<p>,</p>
+<p>John Schulman</p>
+<p>,</p>
+<p>Gabriel Schwartz</p>
+<p>,</p>
+<p>Iulian Vlad Serban</p>
+<p>,</p>
+<p>Dmitriy Serdyuk</p>
+<p>,</p>
+<p>Samira Shabanian</p>
+<p>,</p>
+<p>Étienne Simon</p>
+<p>,</p>
+<p>Sigurd Spieckermann</p>
+<p>,</p>
+<p>S. Ramana Subramanyam</p>
+<p>,</p>
+<p>Jakub Sygnowski</p>
+<p>,</p>
+<p>Jérémie Tanguay</p>
+<p>,</p>
+<p>Gijs van Tulder</p>
+<p>,</p>
+<p>Joseph Turian</p>
+<p>,</p>
+<p>Sebastian Urban</p>
+<p>,</p>
+<p>Pascal Vincent</p>
+<p>,</p>
+<p>Francesco Visin</p>
+<p>,</p>
+<p>Harm de Vries</p>
+<p>,</p>
+<p>David Warde-Farley</p>
+<p>,</p>
+<p>Dustin J. Webb</p>
+<p>,</p>
+<p>Matthew Willson</p>
+<p>,</p>
+<p>Kelvin Xu</p>
+<p>,</p>
+<p>Lijun Xue</p>
+<p>,</p>
+<p>Li Yao</p>
+<p>,</p>
+<p>Saizheng Zhang</p>
+<p>,</p>
+<p>Ying Zhang</p>
+<p>et al. (13 additional authors not shown)</p>
+<p>View a PDF of the paper titled Theano: A Python framework for fast computation of mathematical expressions, by The Theano Development Team: Rami Al-Rfou and 111 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>Abstract:</p>
+<p>Theano is a Python library that allows to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently. Since its introduction, it has been one of the most used CPU and GPU mathematical compilers - especially in the machine learning community - and has shown steady performance improvements. Theano is being actively and continuously developed since 2008, multiple frameworks have been built on top of it and it has been used to produce many state-of-the-art machine learning models.</p>
+<p>The present article is structured as follows. Section I provides an overview of the Theano software and its community. Section II presents the principal features of Theano and how to use them, and compares them with other similar projects. Section III focuses on recently-introduced functionalities and improvements. Section IV compares the performance of Theano against Torch7 and TensorFlow on several machine learning models. Section V discusses current limitations of Theano and potential ways of improving it.</p>
+<p>Comments:</p>
+<p>19 pages, 5 figures</p>
+<p>Subjects:</p>
+<p>Symbolic Computation (cs.SC)</p>
+<p>; Machine Learning (cs.LG); Mathematical Software (cs.MS)</p>
+<p>Cite as:</p>
+<p>arXiv:1605.02688</p>
+<p>[cs.SC]</p>
+<p>(or</p>
+<p>arXiv:1605.02688v1</p>
+<p>[cs.SC]</p>
+<p>for this version)</p>
+<p>https://doi.org/10.48550/arXiv.1605.02688</p>
+<p>Focus to learn more</p>
+<p>arXiv-issued DOI via DataCite</p>
+<p>Submission history</p>
+<p>From: Simon Lefrancois [</p>
+<p>view email</p>
+<p>]</p>
+<p>[v1]</p>
+<p>Mon, 9 May 2016 18:32:34 UTC (118 KB)</p>
+<p>Full-text links:</p>
+<p>Access Paper:</p>
+<p>View a PDF of the paper titled Theano: A Python framework for fast computation of mathematical expressions, by The Theano Development Team: Rami Al-Rfou and 111 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>TeX Source</p>
+<p>view license</p>
+<p>Additional Features</p>
+<p>Audio Summary</p>
+<p>Current browse context:</p>
+<p>cs.SC</p>
+<p>&lt; prev</p>
+<p>|</p>
+<p>next &gt;</p>
+<p>new</p>
+<p>|</p>
+<p>recent</p>
+<p>|</p>
+<p>2016-05</p>
+<p>Change to browse by:</p>
+<p>cs</p>
+<p>cs.LG</p>
+<p>cs.MS</p>
+<p>References &amp; Citations</p>
+<p>SciX</p>
+<p>Google Scholar</p>
+<p>Semantic Scholar</p>
+<p>DBLP</p>
+<p>- CS Bibliography</p>
+<p>listing</p>
+<p>|</p>
+<p>bibtex</p>
+<p>Rami Al-Rfou&#x27;</p>
+<p>Guillaume Alain</p>
+<p>Amjad Almahairi</p>
+<p>et al.</p>
+<p>Christof Angermüller</p>
+<p>…</p>
+<p>export BibTeX citation</p>
+<p>Loading...</p>
+<p>BibTeX formatted citation</p>
+<p>×</p>
+<p>loading...</p>
+<p>Data provided by:</p>
+<p>Bookmark</p>
+<p>Bibliographic Tools</p>
+<p>Bibliographic and Citation Tools</p>
+<p>Bibliographic Explorer Toggle</p>
+<p>Bibliographic Explorer</p>
+<p>(</p>
+<p>What is the Explorer?</p>
+<p>)</p>
+<p>Connected Papers Toggle</p>
+<p>Connected Papers</p>
+<p>(</p>
+<p>What is Connected Papers?</p>
+<p>)</p>
+<p>Litmaps Toggle</p>
+<p>Litmaps</p>
+<p>(</p>
+<p>What is Litmaps?</p>
+<p>)</p>
+<p>scite.ai Toggle</p>
+<p>scite Smart Citations</p>
+<p>(</p>
+<p>What are Smart Citations?</p>
+<p>)</p>
+<p>Code, Data, Media</p>
+<p>Code, Data and Media Associated with this Article</p>
+<p>alphaXiv Toggle</p>
+<p>alphaXiv</p>
+<p>(</p>
+<p>What is alphaXiv?</p>
+<p>)</p>
+<p>Links to Code Toggle</p>
+<p>CatalyzeX Code Finder for Papers</p>
+<p>(</p>
+<p>What is CatalyzeX?</p>
+<p>)</p>
+<p>DagsHub Toggle</p>
+<p>DagsHub</p>
+<p>(</p>
+<p>What is DagsHub?</p>
+<p>)</p>
+<p>GotitPub Toggle</p>
+<p>Gotit.pub</p>
+<p>(</p>
+<p>What is GotitPub?</p>
+<p>)</p>
+<p>Huggingface Toggle</p>
+<p>Hugging Face</p>
+<p>(</p>
+<p>What is Huggingface?</p>
+<p>)</p>
+<p>ScienceCast Toggle</p>
+<p>ScienceCast</p>
+<p>(</p>
+<p>What is ScienceCast?</p>
+<p>)</p>
+<p>Demos</p>
+<p>Demos</p>
+<p>Replicate Toggle</p>
+<p>Replicate</p>
+<p>(</p>
+<p>What is Replicate?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>Hugging Face Spaces</p>
+<p>(</p>
+<p>What is Spaces?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>TXYZ.AI</p>
+<p>(</p>
+<p>What is TXYZ.AI?</p>
+<p>)</p>
+<p>Related Papers</p>
+<p>Recommenders and Search Tools</p>
+<p>Link to Influence Flower</p>
+<p>Influence Flower</p>
+<p>(</p>
+<p>What are Influence Flowers?</p>
+<p>)</p>
+<p>Core recommender toggle</p>
+<p>CORE Recommender</p>
+<p>(</p>
+<p>What is CORE?</p>
+<p>)</p>
+<p>Author</p>
+<p>Venue</p>
+<p>Institution</p>
+<p>Topic</p>
+<p>About arXivLabs</p>
+<p>arXivLabs: experimental projects with community collaborators</p>
+<p>arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.</p>
+<p>Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.</p>
+<p>Have an idea for a project that will add value for arXiv&#x27;s community?</p>
+<p>Learn more about arXivLabs</p>
+<p>.</p>
+<p>Which authors of this paper are endorsers?</p>
+<p>|</p>
+<p>Disable MathJax</p>
+<p>(</p>
+<p>What is MathJax?</p>
+<p>)</p>
+<p>We gratefully acknowledge support from our</p>
+<p>major funders</p>
+<p>,</p>
+<p>member institutions</p>
+<p>,</p>
+<p>, and all contributors.</p>
+<p>About</p>
+<p>·</p>
+<p>Help</p>
+<p>·</p>
+<p>Contact</p>
+<p>·</p>
+<p>Subscribe</p>
+<p>·</p>
+<p>Copyright</p>
+<p>·</p>
+<p>Privacy</p>
+<p>·</p>
+<p>Accessibility</p>
+<p>·</p>
+<p>Operational Status</p>
+<p>(opens in new tab)</p>
+</body></html>

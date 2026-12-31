@@ -75,6 +75,14 @@
       "snapshot": "hw-9.html",
       "archived_at": "2026-12-31",
       "sha256": "0776f5f58a75fceecbd2f415937bc718ede784966d5970ecadeeb85abb454cc3"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Release TensorRT-LLM Release 0.17.0 · NVIDIA/TensorRT-LLM · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v0.17.0",
+      "snapshot": "sw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3a6544645a8c2cc41c6d070d2589dd7976f2994c7f2f8cff53055b02c4929bf9"
     }
   ]
 }

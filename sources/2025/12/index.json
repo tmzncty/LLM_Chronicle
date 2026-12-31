@@ -88,6 +88,38 @@
       "snapshot": "hw-11.html",
       "archived_at": "2026-12-31",
       "sha256": "3119c9e18c28abe358a3616b214254879196fa832e8fe146a63bd6fc0f29c2ea"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Transformers v5: Simple model definitions powering the AI ecosystem（2025-12-01）",
+      "url": "https://huggingface.co/blog/transformers-v5",
+      "snapshot": "sw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1e16a13342164c8181a62282788b86ed2c32cb65f486ca34948e76e45f082e91"
+    },
+    {
+      "ref": "[^13]",
+      "title": "vLLM Router: A High-Performance and Prefill/Decode Aware Load Balancer for Large-scale Serving（2025-12-13）",
+      "url": "https://vllm.ai/blog/2025-12-13-vllm-router-release",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6d61b74612eedc921a84306c1bd1513806c132e59bacbd7a32accfb69ec310d9"
+    },
+    {
+      "ref": "[^14]",
+      "title": "MindIE-LLM 2025 年 12 月提交记录",
+      "url": "https://api.github.com/repos/Ascend/MindIE-LLM/commits?until=2025-12-31T23:59:59Z&per_page=100",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2390b8bce91f23b2ca8a9abe9b982c09968aef821a19f2351e37facc28d55cc1"
+    },
+    {
+      "ref": "[^15]",
+      "title": "昇腾大语言模型推理引擎 MindIE-LLM",
+      "url": "https://raw.githubusercontent.com/Ascend/MindIE-LLM/master/README.md",
+      "snapshot": "sw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "678da2c77bfb30e4728fe9cca98a328de6d309e4838a587c5de3729b262988a5"
     }
   ]
 }

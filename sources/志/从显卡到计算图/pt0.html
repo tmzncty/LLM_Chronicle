@@ -1,0 +1,264 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Release alpha-1 release · pytorch/pytorch · GitHub</title></head><body>
+<p>Release alpha-1 release · pytorch/pytorch · GitHub</p>
+<p>Skip to content</p>
+<p>Navigation Menu</p>
+<p>Sign in</p>
+<p>Products</p>
+<p>Platform</p>
+<p>GitHub</p>
+<p>Repository hosting, code review, and collaboration</p>
+<p>Copilot</p>
+<p>AI coding agent for tasks, projects, and automated work</p>
+<p>Build &amp; Ship</p>
+<p>Actions</p>
+<p>CI/CD and automation</p>
+<p>Code Quality</p>
+<p>Quality analysis, fixes, and enforcement</p>
+<p>Codespaces</p>
+<p>Cloud development environments</p>
+<p>Secure</p>
+<p>Code Security</p>
+<p>Vulnerability detection and remediation</p>
+<p>Secret Protection</p>
+<p>Secret scanning and leak prevention</p>
+<p>All Features</p>
+<p>Developers</p>
+<p>Learn</p>
+<p>Documentation</p>
+<p>Training</p>
+<p>Certifications</p>
+<p>Build</p>
+<p>Build with Copilot</p>
+<p>Customize Copilot</p>
+<p>Integrations</p>
+<p>Explore</p>
+<p>Trending repos</p>
+<p>GitHub Sponsors</p>
+<p>Developer articles</p>
+<p>Changelog</p>
+<p>Changelog</p>
+<p>Your source for the latest features, improvements, and fixes across GitHub products, all in one place.</p>
+<p>Businesses</p>
+<p>By Stage</p>
+<p>Enterprises</p>
+<p>Small and medium teams</p>
+<p>Startups</p>
+<p>Nonprofits</p>
+<p>By Industry</p>
+<p>Healthcare</p>
+<p>Financial services</p>
+<p>Manufacturing</p>
+<p>Government</p>
+<p>See all industries</p>
+<p>Evaluate GitHub</p>
+<p>Why GitHub</p>
+<p>Customer Stories</p>
+<p>Business insights</p>
+<p>Trust Center</p>
+<p>Add-ons</p>
+<p>GitHub Advanced Security</p>
+<p>Enterprise-grade code security</p>
+<p>Copilot for business</p>
+<p>Enterprise-grade AI features</p>
+<p>Premium Support</p>
+<p>Enterprise-grade 24/7 support</p>
+<p>Resources</p>
+<p>Learn &amp; Connect</p>
+<p>Documentation</p>
+<p>Resource center</p>
+<p>Blog</p>
+<p>Events &amp; webinars</p>
+<p>Community Forum</p>
+<p>Customer Stories</p>
+<p>Integrations</p>
+<p>Support</p>
+<p>Customer support</p>
+<p>Training</p>
+<p>GitHub Status</p>
+<p>Company</p>
+<p>About</p>
+<p>Partners</p>
+<p>Changelog</p>
+<p>GitHub Universe</p>
+<p>GitHub Universe</p>
+<p>The event for developers, by developers — talks, workshops, and what’s next for GitHub.</p>
+<p>Pricing</p>
+<p>Search</p>
+<p>/</p>
+<p>Sign in</p>
+<p>Sign up</p>
+<p>Appearance settings</p>
+<p>You signed in with another tab or window.</p>
+<p>Reload</p>
+<p>to refresh your session.</p>
+<p>You signed out in another tab or window.</p>
+<p>Reload</p>
+<p>to refresh your session.</p>
+<p>You switched accounts on another tab or window.</p>
+<p>Reload</p>
+<p>to refresh your session.</p>
+<p>Dismiss alert</p>
+<p>pytorch</p>
+<p>pytorch</p>
+<p>Repository navigation</p>
+<p>Code</p>
+<p>Issues</p>
+<p>5k+</p>
+<p>(</p>
+<p>5k+</p>
+<p>)</p>
+<p>Pull requests</p>
+<p>4.5k</p>
+<p>(</p>
+<p>4.5k</p>
+<p>)</p>
+<p>Actions</p>
+<p>Projects</p>
+<p>Wiki</p>
+<p>Security and quality</p>
+<p>6</p>
+<p>(</p>
+<p>6</p>
+<p>)</p>
+<p>Insights</p>
+<p>More</p>
+<p>items</p>
+<p>Releases</p>
+<p>v0.1.1</p>
+<p>alpha-1 release</p>
+<p>Pre-release</p>
+<p>Pre-release</p>
+<p>Compare</p>
+<p>Choose a tag to compare</p>
+<p>Sorry, something went wrong.</p>
+<p>Filter</p>
+<p>Loading</p>
+<p>Sorry, something went wrong.</p>
+<p>Uh oh!</p>
+<p>There was an error while loading.</p>
+<p>Please reload this page</p>
+<p>.</p>
+<p>No results found</p>
+<p>View all tags</p>
+<p>soumith</p>
+<p>released this</p>
+<p>2016-09-01T05:01:36Z</p>
+<p>01 Sep 05:01</p>
+<p>v0.1.1</p>
+<p>2aee2d3</p>
+<p>It&#x27;s been a week since pytorch alpha-0.</p>
+<p>We&#x27;re excited to now present alpha-1 :)</p>
+<p>What&#x27;s new?</p>
+<p>We&#x27;ve built a working and unit-tested version of the new nn and autograd packages (torch.nn, torch.autograd) along with a basic draft optim package (torch.optim). The old packages will continue to be available at torch.legacy.*</p>
+<p>We&#x27;ve also built fully working serialization (torch.save / torch.load) with features that one expects out of the box like sharing staying intact.</p>
+<p>At this point, you can play around with things and get a feel of the new design.</p>
+<p>There&#x27;s an MNIST example at</p>
+<p>https://github.com/pytorch/examples</p>
+<p>A concern raised about pytorch was that Python is a slow language.</p>
+<p>It turns out that the MNIST example runs in exactly the same amount of time / epoch in both pytorch and (lua)Torch, and we haven&#x27;t yet done any optimizations in the code in pytorch yet.</p>
+<p>Another notable thing is that pytorch uses 1500MB of system memory vs (lua)Torch&#x27;s 2300MB. This is before we&#x27;ve added any in-place optimizations into pytorch. The design of the new nn allows us to add seamless memory optimizations without needing the user to mark things as in-place or out-of-place which will bring us more seamless memory savings in pytorch.</p>
+<p>More verbosely:</p>
+<p>torch.nn</p>
+<p>We&#x27;ve published an early version of the new nn package.</p>
+<p>There are only a few modules right now, but we&#x27;ll be adding more soon.</p>
+<p>There are a couple of advantages over to old package:</p>
+<p>Modules no longer hold temporary buffers and short-lived state. This allows to use the same module a number of times in forward pass, and the gradients will be summed automatically. For example, see how we use the same nn.ReLU object multiple times over here:</p>
+<p>https://github.com/pytorch/examples/blob/master/mnist/main.py#L43</p>
+<p>There&#x27;s no longer any need for using rigid container modules. Your model is defined by your code. You can select a completely different path across your model just by adding a number of</p>
+<p>if</p>
+<p>s. Any crazy branching schemes inside your model are allowed by design.</p>
+<p>It&#x27;s fully compatible with autograd. Instead of using</p>
+<p>nn.Add</p>
+<p>or</p>
+<p>nn.Index</p>
+<p>you can just write this in your model definition:</p>
+<p>y = module1(x_1)[0] + module2(x_2)</p>
+<p>.</p>
+<p>You can register both forward and backward hooks at each module, which allow you to inspect the intermediate outputs and gradients flowing through the network and the graph.</p>
+<p>[Not Yet Implemented] Safe in-place operations. Tensors used in in-place operations are marked as dirty, and trying to use them in any way raises an error.</p>
+<p>torch.autograd</p>
+<p>Autograd at the core of pytorch. Enabling it is just a matter of wrapping your tensors in</p>
+<p>Variable</p>
+<p>objects before starting the computation (</p>
+<p>x = Variable(x)</p>
+<p>). Then, when you have your output you can either call</p>
+<p>y.backward()</p>
+<p>if it&#x27;s a scalar, or provide gradient w.r.t. the variable as an argument (</p>
+<p>y.backward(grad_output)</p>
+<p>). Gradients w.r.t. variables are then available in their</p>
+<p>.grad</p>
+<p>attributes. Please note that only gradients of leaf variables (i.e. created by the user) are computed. If you want to access any gradients of intermediate values, you&#x27;ll have to use a hook system.</p>
+<p>If you don&#x27;t want to compute gradient for some variables, you can even mark them in a constructor with</p>
+<p>requires_grad=False</p>
+<p>, and they will be optimized out from the backward pass.</p>
+<p>torch.optim</p>
+<p>Please note that this api is still a bit experimental, and is likely to undergo changes soon.</p>
+<p>optim has a different, more object oriented API. First, you have to create an optimizer object</p>
+<p>optimizer = optim.sgd(model, lr=1e-3, momentum=0.9)</p>
+<p>. If you don&#x27;t want to merge the model and criterion in a single object, it&#x27;s also possible to pass a tuple of</p>
+<p>(model, criterion)</p>
+<p>as the first argument to a constructor. Then, in your training loop you just call</p>
+<p>loss = optimizer.step(input)</p>
+<p>(in case of separate model and criterion input should be a tuple of</p>
+<p>(input, target)</p>
+<p>). This accumulates all the gradients and performs a single optimization step on the parameters.</p>
+<p>Serialization</p>
+<p>Tensors supported</p>
+<p>pickle</p>
+<p>protocol since the beginning of alpha, but pickle can&#x27;t handle storage/data sharing properly and requires all the data to be copied before serialization.</p>
+<p>We&#x27;ve created</p>
+<p>torch.load</p>
+<p>and</p>
+<p>torch.save</p>
+<p>, that have the same interface and solve both of these problems.</p>
+<p>Tensor operators</p>
+<p>Thanks to</p>
+<p>@bart</p>
+<p>we&#x27;ve added support for</p>
+<p>@</p>
+<p>operator for matrix multiplication, and changes the</p>
+<p>*</p>
+<p>to elementwise multiplication.</p>
+<p>Plans for alpha-2:</p>
+<p>Hook system for nn and autograd (for accessing intermediate values)</p>
+<p>More nn modules, autograd options, and optim algorithms</p>
+<p>Inter-process sharing of tensors (for multiprocess data loading or hogwild training)</p>
+<p>New CUDA memory allocator (non-synchronizing CUDA tensors allocations)</p>
+<p>Assets</p>
+<p>2</p>
+<p>Loading</p>
+<p>Uh oh!</p>
+<p>There was an error while loading.</p>
+<p>Please reload this page</p>
+<p>.</p>
+<p>❤️</p>
+<p>5</p>
+<p>Boqian-Ma, hws1302, DaiDongyang, mtolgacangoz, and kiankyars reacted with heart emoji</p>
+<p>🚀</p>
+<p>6</p>
+<p>edgarriba, DaiDongyang, lin72h, mtolgacangoz, kiankyars, and kongaskristjan reacted with rocket emoji</p>
+<p>👀</p>
+<p>2</p>
+<p>xxraincandyxx and kiankyars reacted with eyes emoji</p>
+<p>All reactions</p>
+<p>❤️</p>
+<p>5 reactions</p>
+<p>🚀</p>
+<p>6 reactions</p>
+<p>👀</p>
+<p>2 reactions</p>
+<p>9 people reacted</p>
+<p>Footer</p>
+<p>© 2026 GitHub, Inc.</p>
+<p>Footer navigation</p>
+<p>Terms</p>
+<p>Privacy</p>
+<p>Security</p>
+<p>Status</p>
+<p>Community</p>
+<p>Docs</p>
+<p>Contact</p>
+<p>Manage cookies</p>
+<p>Do not share my personal information</p>
+<p>You can’t perform that action at this time.</p>
+</body></html>

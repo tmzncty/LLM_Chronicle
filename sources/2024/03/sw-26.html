@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Large Language Models On-Device with MediaPipe and TensorFlow Lite - Google Developers Blog</title></head><body>
+<p>Large Language Models On-Device with MediaPipe and TensorFlow Lite - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Large Language Models On-Device with MediaPipe and TensorFlow Lite</p>
+<p>MARCH 7, 2024</p>
+<p>Mark Sherwood</p>
+<p>Senior Product Manager</p>
+<p>Juhyun Lee</p>
+<p>Software Engineer</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>TensorFlow Lite</p>
+<p>has been a powerful tool for on-device machine learning since its</p>
+<p>release in 2017</p>
+<p>, and</p>
+<p>MediaPipe</p>
+<p>further extended that power in</p>
+<p>2019</p>
+<p>by supporting complete ML pipelines. While these tools initially focused on smaller on-device models, today marks a dramatic shift with the</p>
+<p>experimental MediaPipe LLM Inference API</p>
+<p>.</p>
+<p>This new release enables Large Language Models (LLMs) to run fully on-device across platforms. This new capability is particularly transformative considering the memory and compute demands of LLMs, which are over a hundred times larger than traditional on-device models. Optimizations across the on-device stack make this possible, including new ops, quantization, caching, and weight sharing.</p>
+<p>The experimental cross-platform MediaPipe LLM Inference API, designed to streamline on-device LLM integration for web developers, supports Web, Android, and iOS with initial support for four openly available LLMs:</p>
+<p>Gemma</p>
+<p>,</p>
+<p>Phi 2</p>
+<p>,</p>
+<p>Falcon</p>
+<p>, and</p>
+<p>Stable LM</p>
+<p>. It gives researchers and developers the flexibility to prototype and test popular openly available LLM models on-device.</p>
+<p>On Android, the MediaPipe LLM Inference API is intended for experimental and research use only. Production applications with LLMs can use the</p>
+<p>Gemini API</p>
+<p>or</p>
+<p>Gemini Nano on-device through Android AICore</p>
+<p>. AICore is the new system-level capability introduced in Android 14 to provide Gemini-powered solutions for high-end devices, including integrations with the latest ML accelerators, use-case optimized LoRA adapters, and safety filters. To start using Gemini Nano on-device with your app, apply to the</p>
+<p>Early Access Preview</p>
+<p>.</p>
+<p>LLM Inference API</p>
+<p>Starting today, you can test out the MediaPipe LLM Inference API via our</p>
+<p>web demo</p>
+<p>or by building our</p>
+<p>sample demo</p>
+<p>apps. You can experiment and integrate it into your projects via our</p>
+<p>Web</p>
+<p>,</p>
+<p>Android</p>
+<p>, or</p>
+<p>iOS SDKs</p>
+<p>.</p>
+<p>Using the LLM Inference API allows you to bring LLMs on-device in just a few steps. These steps apply across web, iOS, and Android, though the SDK and native API will be platform specific. The following code samples show the web SDK.</p>
+<p>Pick model weights compatible with one of our supported model architectures</p>
+<p>2. Convert the model weights into a TensorFlow Lite Flatbuffer using the MediaPipe Python Package</p>
+<p>from mediapipe.tasks.python.genai import converter config = converter.ConversionConfig(...) converter.convert_checkpoint(config)</p>
+<p>Python</p>
+<p>Copied</p>
+<p>3. Include the LLM Inference SDK in your application</p>
+<p>import { FilesetResolver, LlmInference } from &quot;https://cdn.jsdelivr.net/npm/@mediapipe/tasks-genai”</p>
+<p>Python</p>
+<p>Copied</p>
+<p>4. Host the TensorFlow Lite Flatbuffer along with your application.</p>
+<p>5. Use the LLM Inference API to take a text prompt and get a text response from your model</p>
+<p>const fileset = await FilesetResolver.forGenAiTasks(&quot;https://cdn.jsdelivr.net/npm/@mediapipe/tasks-genai/wasm&quot;); const llmInference = await LlmInference.createFromModelPath(fileset, “model.bin”); const responseText = await llmInference.generateResponse(&quot;Hello, nice to meet you&quot;); document.getElementById(&#x27;output&#x27;).textContent = responseText;</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Please see our</p>
+<p>documentation</p>
+<p>and</p>
+<p>code examples</p>
+<p>for a detailed walk through of each of these steps.</p>
+<p>Here are real time gifs of Gemma 2B running via the MediaPipe LLM Inference API.</p>
+<p>Gemma 2B running on-device in browser via the MediaPipe LLM Inference API</p>
+<p>Gemma 2B running on-device on iOS (left) and Android (right) via the MediaPipe LLM Inference API</p>
+<p>Models</p>
+<p>Our initial release supports the following four model architectures. Any model weights compatible with these architectures will work with the LLM Inference API. Use the base model weights, use a community fine-tuned version of the weights, or fine tune weights using your own data.</p>
+<p>Model Performance</p>
+<p>Through significant optimizations, some of which are detailed below, the MediaPipe LLM Inference API is able to deliver state-of-the-art latency on-device, focusing on CPU and GPU to support multiple platforms. For sustained performance in a production setting on select premium phones,</p>
+<p>Android AICore</p>
+<p>can take advantage of hardware-specific neural accelerators.</p>
+<p>When measuring latency for an LLM, there are a few terms and measurements to consider. Time to First Token and Decode Speed will be the two most meaningful as these measure how quickly you get the start of your response and how quickly the response generates once it starts.</p>
+<p>The</p>
+<p>Prefill Speed</p>
+<p>and</p>
+<p>Decode Speed</p>
+<p>are dependent on model, hardware, and max tokens. They can also change depending on the current load of the device.</p>
+<p>The following speeds were taken on high end devices using a max tokens of 1280 tokens, an input prompt of 1024 tokens, and int8 weight quantization. The exception being Gemma 2B (int4), found</p>
+<p>here on Kaggle</p>
+<p>, which uses a mixed 4/8-bit weight quantization.</p>
+<p>Benchmarks</p>
+<p>On the GPU, Falcon 1B and Phi 2 use fp32 activations, while Gemma and StableLM 3B use fp16 activations as the latter models showed greater robustness to precision loss according to our quality eval studies. The lowest bit activation data type that maintained model quality was chosen for each. Note that Gemma 2B (int4) was the only model we could run on iOS due to its memory constraints, and we are working on enabling other models on iOS as well.</p>
+<p>Performance Optimizations</p>
+<p>To achieve the performance numbers above, countless optimizations were made across MediaPipe, TensorFlow Lite, XNNPack (our CPU neural network operator library), and our GPU-accelerated runtime. The following are a select few that resulted in meaningful performance improvements.</p>
+<p>Weights Sharing:</p>
+<p>The LLM inference process comprises 2 phases: a prefill phase and a decode phase. Traditionally, this setup would require 2 separate inference contexts, each independently managing resources for its corresponding ML model. Given the memory demands of LLMs, we&#x27;ve added a feature that allows sharing the weights and the KV cache across inference contexts. Although sharing weights might seem straightforward, it has significant performance implications when sharing between compute-bound and memory-bound operations. In typical ML inference scenarios, where weights are not shared with other operators, they are meticulously configured for each fully connected operator separately to ensure optimal performance. Sharing weights with another operator implies a loss of per-operator optimization and this mandates the authoring of new kernel implementations that can run efficiently even on sub-optimal weights.</p>
+<p>Optimized Fully Connected Ops:</p>
+<p>XNNPack’s FULLY_CONNECTED operation has undergone two significant optimizations for LLM inference. First, dynamic range quantization seamlessly merges the computational and memory benefits of full integer quantization with the precision advantages of floating-point inference. The utilization of int8/int4 weights not only enhances memory throughput but also achieves remarkable performance, especially with the efficient, in-register decoding of 4-bit weights requiring only one additional instruction. Second, we actively leverage the I8MM instructions in ARM v9 CPUs which enable the multiplication of a 2x8 int8 matrix by an 8x2 int8 matrix in a single instruction, resulting in twice the speed of the NEON dot product-based implementation.</p>
+<p>Balancing Compute and Memory:</p>
+<p>Upon profiling the LLM inference, we identified distinct limitations for both phases: the prefill phase faces restrictions imposed by the compute capacity, while the decode phase is constrained by memory bandwidth. Consequently, each phase employs different strategies for dequantization of the shared int8/int4 weights. In the prefill phase, each convolution operator first dequantizes the weights into floating-point values before the primary computation, ensuring optimal performance for computationally intensive convolutions. Conversely, the decode phase minimizes memory bandwidth by adding the dequantization computation to the main mathematical convolution operations.</p>
+<p>Custom Operators:</p>
+<p>For GPU-accelerated LLM inference on-device, we rely extensively on custom operations to mitigate the inefficiency caused by numerous small shaders. These custom ops allow for special operator fusions and various LLM parameters such as token ID, sequence patch size, sampling parameters, to be packed into a specialized custom tensor used mostly within these specialized operations.</p>
+<p>Pseudo-Dynamism:</p>
+<p>In the attention block, we encounter dynamic operations that increase over time as the context grows. Since our GPU runtime lacks support for dynamic ops/tensors, we opt for fixed operations with a predefined maximum cache size. To reduce the computational complexity, we introduce a parameter enabling the skipping of certain value calculations or the processing of reduced data.</p>
+<p>Optimized KV Cache Layout:</p>
+<p>Since the entries in the KV cache ultimately serve as weights for convolutions, employed in lieu of matrix multiplications, we store these in a specialized layout tailored for convolution weights. This strategic adjustment eliminates the necessity for extra conversions or reliance on unoptimized layouts, and therefore contributes to a more efficient and streamlined process.</p>
+<p>What&#x27;s Next</p>
+<p>We are thrilled with the optimizations and the performance in today’s experimental release of the MediaPipe LLM Inference API. This is just the start. Over 2024, we will expand to more platforms and models, offer broader conversion tools, complimentary on-device components, high level tasks, and more.</p>
+<p>You can check out the official sample on</p>
+<p>GitHub</p>
+<p>demonstrating everything you’ve just learned about and read through our official</p>
+<p>documentation</p>
+<p>for even more details. Keep an eye on the</p>
+<p>Google for Developers</p>
+<p>YouTube channel for updates and tutorials.</p>
+<p>Acknowledgements</p>
+<p>We’d like to thank all team members who contributed to this work: T.J. Alumbaugh, Alek Andreev, Frank Ban, Jeanine Banks, Frank Barchard, Pulkit Bhuwalka, Buck Bourdon, Maxime Brénon, Chuo-Ling Chang, Lin Chen, Linkun Chen, Yu-hui Chen, Nikolai Chinaev, Clark Duvall, Rosário Fernandes, Mig Gerard, Matthias Grundmann, Ayush Gupta, Mohammadreza Heydary, Ekaterina Ignasheva, Ram Iyengar, Grant Jensen, Alex Kanaukou, Prianka Liz Kariat, Alan Kelly, Kathleen Kenealy, Ho Ko, Sachin Kotwani, Andrei Kulik, Yi-Chun Kuo, Khanh LeViet, Yang Lu, Lalit Singh Manral, Tyler Mullen, Karthik Raveendran, Raman Sarokin, Sebastian Schmidt, Kris Tonthat, Lu Wang, Zoe Wang, Tris Warkentin, Geng Yan, Tenghui Zhu, and the Gemma team.</p>
+<p>posted in:</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

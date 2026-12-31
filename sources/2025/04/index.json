@@ -119,6 +119,30 @@
       "snapshot": "hw-15.html",
       "archived_at": "2026-12-31",
       "sha256": "9a722085bdad59770b10bbe5a3354807af2291cea580537a882573533b1bf494"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Release v0.8.0 · axolotl-ai-cloud/axolotl · GitHub",
+      "url": "https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.8.0",
+      "snapshot": "sw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ff50b5ca36bffeb667499ee1d864b64b0a989f51567caf655f531065be55ecdc"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Transformers modeling backend integration in vLLM（2025-04-11）",
+      "url": "https://vllm.ai/blog/2025-04-11-transformers-backend",
+      "snapshot": "sw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "76a13a00f75bdd62b6d89296fae9c5ec94dcb5e7ed65826e9faa91a6abdf1d64"
+    },
+    {
+      "ref": "[^18]",
+      "title": "[2504.14960] MoE Parallel Folding: Heterogeneous Parallelism Mappings for Efficient Large-Scale MoE Model Training with Megatron Core（2025-04-21，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2504.14960",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4651f8772d2de22fcd2beada9f40f93454e36ca79adc53a841ce5662d0e495fd"
     }
   ]
 }

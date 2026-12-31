@@ -180,6 +180,70 @@
       "snapshot": "hw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "2711ef6cce9e1cbcaea6a703ffaed883f124c17e006e64871cdc20177d070b54"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Release TensorRT v10.0.0 · NVIDIA/TensorRT · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT/releases/tag/v10.0.0",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "39d18304a9ba4caefcf6449417bb82a94196b1b61c367e444ff424b50f64ea40"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Unsloth Gradient Checkpointing - 4x longer context windows",
+      "url": "https://unsloth.ai/blog/long-context",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ae0fbfdab57e039074fc6328fa2e9868428eeeeb02445b7c43393c456f94a351"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Release v0.10.0 · ml-explore/mlx · GitHub（2024-04-11）",
+      "url": "https://github.com/ml-explore/mlx/releases/tag/v0.10.0",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "52422e27fdfa7530b3a333d5211f8bff0738077c9c4506850d7b7d103694dec3"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Release v2.0.0 · huggingface/text-generation-inference · GitHub（2024-04-12）",
+      "url": "https://github.com/huggingface/text-generation-inference/releases/tag/v2.0.0",
+      "snapshot": "sw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5ee3e1fd78c6e05952e052e015d4a70f6202c65e19025c86694efaa44566f353"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Release v1.0.0 · huggingface/text-generation-inference · GitHub（2023-07-28）",
+      "url": "https://github.com/huggingface/text-generation-inference/releases/tag/v1.0.0",
+      "snapshot": "sw-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "186960161a18f7a0b231a5b1127f6a5448970c433da75054889ee09f663fca61"
+    },
+    {
+      "ref": "[^30]",
+      "title": "torchtune: Easily fine-tune LLMs using PyTorch - PyTorch",
+      "url": "https://pytorch.org/blog/torchtune-fine-tune-llms/",
+      "snapshot": "sw-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ab90e0076244984e3dbea27396088a800ca96ff96e17163ef0bcc2579cb63342"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Release LMDeploy Release V0.4.0 · InternLM/lmdeploy · GitHub",
+      "url": "https://github.com/InternLM/lmdeploy/releases/tag/v0.4.0",
+      "snapshot": "sw-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c261c716d03fa0589de0192cc508bd2f9c8c7a8f6b8a224630fea3d7e8ce5f9f"
+    },
+    {
+      "ref": "[^32]",
+      "title": "ExecuTorch Alpha: Taking LLMs and AI to the Edge with Our Community and Partners - PyTorch",
+      "url": "https://pytorch.org/blog/executorch-alpha/",
+      "snapshot": "sw-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b82b62a90de01e040194faa931afd4438eedb40fc103d926e0c255ae3bed80e6"
     }
   ],
   "updated_at": "2026-12-31"

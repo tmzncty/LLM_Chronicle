@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Change log — JAX documentation</title></head><body>
+<p>Change log — JAX documentation</p>
+<p>jax 0.4.1 (Dec 13, 2022)</p>
+<p>#</p>
+<p>Changes</p>
+<p>Support for Python 3.7 has been dropped, in accordance with JAX’s</p>
+<p>Python and NumPy version support policy</p>
+<p>.</p>
+<p>We introduce</p>
+<p>jax.Array</p>
+<p>which is a unified array type that subsumes</p>
+<p>DeviceArray</p>
+<p>,</p>
+<p>ShardedDeviceArray</p>
+<p>, and</p>
+<p>GlobalDeviceArray</p>
+<p>types in JAX. The</p>
+<p>jax.Array</p>
+<p>type helps make parallelism a core feature of JAX, simplifies and unifies JAX internals, and allows us to unify</p>
+<p>jit</p>
+<p>and</p>
+<p>pjit</p>
+<p>.</p>
+<p>jax.Array</p>
+<p>has been enabled by default in JAX 0.4 and makes some breaking change to the</p>
+<p>pjit</p>
+<p>API. The</p>
+<p>jax.Array migration guide</p>
+<p>can help you migrate your codebase to</p>
+<p>jax.Array</p>
+<p>. You can also look at the</p>
+<p>Distributed arrays and automatic parallelization</p>
+<p>tutorial to understand the new concepts.</p>
+<p>PartitionSpec</p>
+<p>and</p>
+<p>Mesh</p>
+<p>are now out of experimental. The new API endpoints are</p>
+<p>jax.sharding.PartitionSpec</p>
+<p>and</p>
+<p>jax.sharding.Mesh</p>
+<p>.</p>
+<p>jax.experimental.maps.Mesh</p>
+<p>and</p>
+<p>jax.experimental.PartitionSpec</p>
+<p>are deprecated and will be removed in 3 months.</p>
+<p>with_sharding_constraint</p>
+<p>s new public endpoint is</p>
+<p>jax.lax.with_sharding_constraint</p>
+<p>.</p>
+<p>If using ABSL flags together with</p>
+<p>jax.config</p>
+<p>, the ABSL flag values are no longer read or written after the JAX configuration options are initially populated from the ABSL flags. This change improves performance of reading</p>
+<p>jax.config</p>
+<p>options, which are used pervasively in JAX.</p>
+<p>The jax2tf.call_tf function now uses for TF lowering the first TF device of the same platform as used by the embedding JAX computation. Before, it was using the 0th device for the JAX-default backend.</p>
+<p>A number of</p>
+<p>jax.numpy</p>
+<p>functions now have their arguments marked as positional-only, matching NumPy.</p>
+<p>jnp.msort</p>
+<p>is now deprecated, following the deprecation of</p>
+<p>np.msort</p>
+<p>in numpy 1.24. It will be removed in a future release, in accordance with the</p>
+<p>API compatibility</p>
+<p>policy. It can be replaced with</p>
+<p>jnp.sort(a,</p>
+<p>axis=0)</p>
+<p>.</p>
+<p>jaxlib 0.4.1 (Dec 13, 2022)</p>
+<p>#</p>
+<p>Changes</p>
+<p>Support for Python 3.7 has been dropped, in accordance with JAX’s</p>
+<p>Python and NumPy version support policy</p>
+<p>.</p>
+<p>The behavior of</p>
+<p>XLA_PYTHON_CLIENT_MEM_FRACTION=.XX</p>
+<p>has been changed to allocate XX% of the total GPU memory instead of the previous behavior of using currently available GPU memory to calculate preallocation. Please refer to</p>
+<p>GPU memory allocation</p>
+<p>for more details.</p>
+<p>The deprecated method</p>
+<p>.block_host_until_ready()</p>
+<p>has been removed. Use</p>
+<p>.block_until_ready()</p>
+<p>instead.</p>
+<p>jax 0.4.0 (Dec 12, 2022)</p>
+<p>#</p>
+<p>The release was yanked.</p>
+<p>jaxlib 0.4.0 (Dec 12, 2022)</p>
+<p>#</p>
+<p>The release was yanked.</p>
+</body></html>

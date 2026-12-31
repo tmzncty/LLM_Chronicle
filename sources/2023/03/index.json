@@ -325,6 +325,30 @@
       "snapshot": "hw-39.html",
       "archived_at": "2026-12-31",
       "sha256": "72b79532503597bcfaa83d9519c7d8510acdf861bc561e08cb46056b824a1d77"
+    },
+    {
+      "ref": "[^40]",
+      "title": "OpenXLA is available now to accelerate and simplify machine learning | Google Open Source Blog",
+      "url": "https://opensource.googleblog.com/2023/03/openxla-is-ready-to-accelerate-and-simplify-ml-development.html",
+      "snapshot": "sw-40.html",
+      "archived_at": "2026-12-31",
+      "sha256": "36b69e5b8e66d3e3f31eee290af2a88443364e72013c781e694e19ef4d84bf6d"
+    },
+    {
+      "ref": "[^41]",
+      "title": "Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU",
+      "url": "https://huggingface.co/blog/trl-peft",
+      "snapshot": "sw-41.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ef56db0d0fb46062d57277409c9b39daae3c44f85cb8beb02c4941b0a22ca4da"
+    },
+    {
+      "ref": "[^42]",
+      "title": "What’s new in TensorFlow 2.12 and Keras 2.12? — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2023/03/whats-new-in-tensorflow-212.html",
+      "snapshot": "sw-42.html",
+      "archived_at": "2026-12-31",
+      "sha256": "897fa47d40263608ce1f88fc568a7c809f9516e1238e97c04994aff83a5d6731"
     }
   ],
   "updated_at": "2026-12-31",

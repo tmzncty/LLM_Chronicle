@@ -1,0 +1,214 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Run Gemma 4 faster on desktop with new LiteRT accelerators - Google Developers Blog</title></head><body>
+<p>Run Gemma 4 faster on desktop with new LiteRT accelerators - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Run Gemma 4 faster on desktop with new LiteRT accelerators</p>
+<p>DEC. 17, 2026</p>
+<p>Marissa Ikonomidis</p>
+<p>Staff Software Engineer</p>
+<p>Jingjiang Li</p>
+<p>Staff Software Engineer</p>
+<p>Matt Kreileder</p>
+<p>Software Engineer</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>Google AI Edge’s</p>
+<p>cross-platform on-device inference runtime,</p>
+<p>LiteRT</p>
+<p>, already runs</p>
+<p>Gemma 4</p>
+<p>on desktops and laptops, across Windows, macOS, and Linux. Out of the box, it leverages our open-source backends:</p>
+<p>XNNPACK</p>
+<p>for CPU and</p>
+<p>ML Drift</p>
+<p>for GPU. Now, LiteRT is even faster, with new GPU and Neural Processing Unit (NPU) backends built with our silicon collaborators. Developers building desktop AI apps can now run Gemma 4 models</p>
+<p>up to 1.6x faster</p>
+<p>,</p>
+<p>and with far less energy on NPUs.</p>
+<p>Running inference directly on users&#x27; desktops and laptops enables apps to run LLMs offline, respond with low latency, reduce per-token cloud costs, and keep sensitive data on-device.</p>
+<p>Today, we are highlighting three new, optimized desktop accelerator backends available through our portable LiteRT API, with no vendor-specific rewrites or manual engine builds required by developers:</p>
+<p>NVIDIA TensorRT RTX:</p>
+<p>Run long-context local code generation with Gemma 4 26B-A4B on NVIDIA RTX GPUs. At 64k context on an NVIDIA GeForce RTX 5080, LiteRT runs prefill 1.6x faster and decode 1.4x faster than llama.cpp, while supporting up to 256k context execution.</p>
+<p>Apple Core AI:</p>
+<p>Run a portable Gemma 4 E2B model on the Apple Neural Engine for document summarization, finishing 1.5x faster with 13.2x less energy than LiteRT&#x27;s GPU on MacBook Pro with M4 Pro.</p>
+<p>OpenVINO™ toolkit:</p>
+<p>Run Gemma 4 12B on the Intel® NPU on Intel® Core™ Ultra Series 3 processors for offline voice rewrites and long-context workflows, achieving ~1.3x faster decode at roughly half the SoC decode energy per token compared to LiteRT&#x27;s performance on the integrated GPU using ML Drift&#x27;s WebGPU backend on an Intel® Core™ Ultra 9 Processor 386H.</p>
+<p>Below, we explain how each integration works under the hood, share hardware benchmarks, and show how to try each backend with real-world Gemma 4 demos, quickstart guides, and pre-converted models on</p>
+<p>Hugging Face</p>
+<p>.</p>
+<p>Accelerating long-context inference on NVIDIA RTX GPUs with TensorRT RTX</p>
+<p>Equipped with native NVIDIA RTX GPU acceleration via</p>
+<p>TensorRT RTX</p>
+<p>on Windows and Linux, LiteRT delivers faster long-context inference on open-weight models like</p>
+<p>Gemma 4 26B-A4B</p>
+<p>. This results in prefill and decode to be 1.6x faster and 1.4x faster, respectively, compared to other solutions like llama.cpp at 64k context on an NVIDIA GeForce RTX 5080. Running Gemma 4 26B-A4B locally at these speeds helps support offline coding loops, reduce per-token cloud costs, and keep proprietary code on-device so you can reserve cloud calls for heavier reasoning.</p>
+<p>Co-engineered with NVIDIA, the TensorRT RTX backend keeps your code and models portable across NVIDIA RTX GPUs without requiring manual model compilation or custom NVIDIA CUDA code. On the first load, TensorRT RTX 1.7 just-in-time (JIT) compiles and caches compiled models (aka TensorRT engines) tuned to the user&#x27;s GPU. Using its weight-stripped compiled subgraphs and CUDA virtual memory support, LiteRT shares one weight store across compiled models for faster compilation and a smaller disk and memory footprint. For long-context Mixture-of-Experts (MoE) models, LiteRT adds its own CUDA kernels for quantized math, MoE routing, and attention to the TensorRT RTX compiled models as plugins, alongside TensorRT RTX&#x27;s native graph fusions and CUDA graphs, for faster kernel execution and lower per-token overhead.</p>
+<p>In warm-cache runs on an NVIDIA GeForce RTX 5080, a 64k-context prompt prefills at 7,157 tokens/s, cutting the time to first token by over 40% from 15.1 seconds on llama.cpp to 9.0 seconds, while decode climbs by 48% from 108.2 to 159.8 tokens/s. The backend also supports 256k context on this 16 GB VRAM card. Because expert weights take ~11.6 GB, LiteRT keeps KV caches in VRAM and streams overflow weights over CUDA host-mapped memory with a single configuration setting, avoiding manual per-layer flags.</p>
+<p>Gemma 4 26B-A4B prefill (top) and decode (bottom) throughput on the NVIDIA GeForce RTX 5080. Google internal benchmarks (Dec 2026). Each bar is the mean of one run&#x27;s repetitions after warm-up on Windows 11 (High performance power plan) with FP16 KV cache: LiteRT-LM with TensorRT RTX 1.7 (blockwise INT4 quantization-aware training (QAT)) vs. llama.cpp v1.1.1 (Unsloth QAT UD-Q4_K_XL, CUDA backend). Benchmarks were run without the Multi-Token Prediction (MTP) drafter for direct comparison. Running 128k and 256k context requires at least 20 GiB of free host memory.</p>
+<p>The same portable backend scales to laptops such as the Microsoft Surface Laptop Ultra with NVIDIA RTX Spark. At 32k context, warm-cache prefill runs at 3,687 tokens/s, cutting time to first token by 42% from 14.8 seconds on llama.cpp to 8.6 seconds, while decode reaches 72.7 tokens/s.</p>
+<p>Gemma 4 26B-A4B prefill (top) and decode (bottom) throughput on Microsoft Surface Laptop Ultra with NVIDIA RTX Spark. Google internal benchmarks (Dec 2026). Each bar is the mean of one run&#x27;s repetitions after warm-up on Windows 11 with FP16 KV cache: LiteRT-LM with TensorRT RTX 1.7 (blockwise INT4 quantization-aware training (QAT)) vs. llama.cpp v1.1.1 (Unsloth QAT UD-Q4_K_XL, CUDA backend). Benchmarks were run without the Multi-Token Prediction (MTP) drafter for direct comparison.</p>
+<p>Try it out</p>
+<p>You can run Gemma 4 26B-A4B with LiteRT and TensorRT RTX as an opt-in backend in the</p>
+<p>Antigravity SDK</p>
+<p>, Google&#x27;s coding agent toolkit, by following our</p>
+<p>Antigravity opt-in guide</p>
+<p>. To integrate TensorRT RTX directly into your own Windows or Linux app, please follow the</p>
+<p>NVIDIA TensorRT RTX quickstart guide</p>
+<p>.</p>
+<p>Sorry, your browser doesn&#x27;t support playback for this video</p>
+<p>Using the Antigravity SDK to build a CUDA kernel optimizer that iteratively benchmarks and optimizes performance to generate a custom CUDA kernel, running Gemma 4 26B-A4B on an NVIDIA GeForce RTX 5090 with LiteRT and TensorRT RTX 1.7. Generated-kernel speedups compare against PyTorch 2.10.0+cu128 on this kernel, and displayed throughput reflects a single illustrative run. Results vary by workload and configuration. Video shown at 2x speed.</p>
+<p>Offloading inference to the Apple Neural Engine</p>
+<p>Running</p>
+<p>Gemma 4 E2B</p>
+<p>on the Apple Neural Engine via LiteRT’s new</p>
+<p>Core AI</p>
+<p>accelerator uses 13.2x less energy and finishes long-context summarization 1.5x faster than our default GPU backend on a MacBook Pro with M4 Pro. This enables developers to ship one portable model across macOS and iOS for battery-sensitive background tasks while leaving the GPU free for graphics, video calls, and app UI.</p>
+<p>Built in collaboration with Apple, LiteRT&#x27;s Core AI accelerator removes the need for device-specific builds: on first load, Core AI automatically specializes and caches the model on-device for the user&#x27;s Apple silicon and OS version. To keep long-context prefill scaling smoothly on the Neural Engine, the plugin also applies blocked attention, computing attention in smaller blocks so large prompts stay fast.</p>
+<p>We benchmarked Gemma 4 E2B on a MacBook Pro with M4 Pro to reflect machines widely used by developers today, and the same model is designed to scale with Neural Engine hardware on newer Apple devices. Below are the results for condensing a ~24-page document (16,000 tokens) into a 128-token summary.</p>
+<p>Measured on MacBook Pro with M4 Pro (48 GB unified memory, macOS 27.2.1) running Gemma 4 E2B (INT4 per-channel QAT) with LiteRT. Google internal benchmarks (Dec 2026) comparing LiteRT&#x27;s default Metal GPU backend against LiteRT with Core AI on the Neural Engine. Energy reflects System-on-Chip (SoC) power above idle (CPU + GPU + Neural Engine) via powermetrics on a 16,000-token (~12,000-word) prompt and ~128-token generation. Benchmarks were run without the Multi-Token Prediction (MTP) drafter. Results vary by configuration.</p>
+<p>Try it out</p>
+<p>Experience Gemma 4 E2B running on the Apple Neural Engine in Google AI Edge’s</p>
+<p>Foresight</p>
+<p>app, our experimental meeting companion, or follow the</p>
+<p>Apple Core AI quickstart guide</p>
+<p>to integrate Core AI into your own macOS or iOS app.</p>
+<p>Sorry, your browser doesn&#x27;t support playback for this video</p>
+<p>Foresight summarizing a meeting transcript offline with Gemma 4 E2B on MacBook Pro with M4 Pro.</p>
+<p>Running power-efficient workloads on Intel® NPUs with OpenVINO™</p>
+<p>LiteRT accelerates</p>
+<p>Gemma 4 12B</p>
+<p>on the Intel® NPU on Intel® Core™ Ultra Series 3 processors via</p>
+<p>OpenVINO™ toolkit</p>
+<p>, delivering ~1.30x faster decode at roughly half the System-on-Chip (SoC) decode energy per token compared to LiteRT&#x27;s performance on the integrated GPU on an</p>
+<p>Intel® Core™ Ultra 9 Processor 386H</p>
+<p>. Offloading sustained, long-context workloads to the Intel® NPU lowers power draw while keeping the GPU free for video calls, rendering, and other apps.</p>
+<p>Once you select the NPU backend through LiteRT&#x27;s standard API, LiteRT delegates supported graph operations to OpenVINO™ automatically with no vendor-specific runtime code, while keeping CPU fallback available for compatibility. To keep both short interactive prompts and long 32k-token inputs practical in one deployment, LiteRT packages multiple context lengths into a single model file and selects the smallest graph that fits at runtime.</p>
+<p>On the Intel® Core™ Ultra 9 Processor 386H, which combines an up to 50-TOPS NPU (Intel® AI Boost) with an up to 40-TOPS, 4-Xe-Core Integrated GPU (Intel® Graphics), Gemma 4 12B on the NPU reaches 332.5 tokens/s prefill and 11.8 tokens/s decode on a ~24,000-word (32,640-token) prompt.</p>
+<p>Mean of 3 runs (early Nov 2026) on Windows 11 (AC, Balanced power mode) with a 32,640-token prompt and 128-token output (2nd+ token average; compile time and energy excluded). Chart values are relative, rounded approximations (~) normalized to the 1.00x LiteRT integrated GPU baseline (Intel® Graphics (Xe3 architecture), WebGPU D3D12) vs. Intel® AI Boost (NPU) (OpenVINO™ 2026.5.0). Energy reflects the SoC power domain only. Decode speedup and SoC energy are independent metrics (not a combined efficiency score), and the GPU baseline reflects current LiteRT performance as of Nov 2026 rather than best possible GPU performance. Benchmarks were run without the Multi-Token Prediction (MTP) drafter. Performance varies by configuration; see http://intel.com/PerformanceIndex.</p>
+<p>Try it out</p>
+<p>Experience Gemma 4 12B on the Intel® NPU firsthand in</p>
+<p>Eloquent</p>
+<p>(now also available on Windows), Google AI Edge’s showcase app pairing offline voice dictation with on-device rewrites and spoken inline edits powered by Gemma. Additionally, follow the</p>
+<p>quickstart guide</p>
+<p>to deploy on Intel® NPUs in your own apps. LiteRT with OpenVINO™ also supports larger models like Gemma 4 26B-A4B; for a deeper look at running both models on the Intel® NPU, read</p>
+<p>the OpenVINO™ blog post</p>
+<p>.</p>
+<p>Link to Youtube Video</p>
+<p>(visible only when JS is disabled)</p>
+<p>Eloquent running Gemma 4 12B offline on an Intel® NPU on Windows, converting a dictated note into a Hindi email while keeping the GPU free for other tasks.</p>
+<p>Get started</p>
+<p>Explore the stack:</p>
+<p>Learn about</p>
+<p>Google AI Edge</p>
+<p>and start building locally with</p>
+<p>LiteRT</p>
+<p>and</p>
+<p>LiteRT-LM</p>
+<p>.</p>
+<p>Download models:</p>
+<p>Get pre-converted Gemma 4 models from</p>
+<p>the LiteRT Hugging Face Community</p>
+<p>.</p>
+<p>See it in action:</p>
+<p>Try the</p>
+<p>Antigravity SDK</p>
+<p>,</p>
+<p>Foresight</p>
+<p>, and</p>
+<p>Eloquent</p>
+<p>or run them directly with the</p>
+<p>LiteRT-LM CLI</p>
+<p>.</p>
+<p>Pick your accelerator:</p>
+<p>Follow the quickstart guides for</p>
+<p>NVIDIA TensorRT RTX</p>
+<p>,</p>
+<p>Apple Neural Engine</p>
+<p>, and</p>
+<p>OpenVINO™</p>
+<p>.</p>
+<p>Join the community:</p>
+<p>Share feedback and projects on</p>
+<p>LiteRT-LM GitHub</p>
+<p>.</p>
+<p>Acknowledgements</p>
+<p>Thank you to the contributors across Google who helped make this possible:</p>
+<p>Alan Ma, Ander Dobo, Andrew Zhang, Chintan Parikh, Cormac Brick, David Massoud, Erin Walsh, Fengwu Yao, Jianing Wei, Jingjiang Li, Kimish Patel, Lu Wang, Majid Dadashi, Maria Lyubimtseva, Marissa Ikonomidis, Matt Kreileder, Matthias Grundmann, Mogan Shieh, Queenie Zhang, Sachin Kotwani, Salil Tambe, Shuangfeng Li, Somdatta Banerjee, Suleman Shahid, Suril Shah, Tyler Mullen, Wai Hon Law, Weiyi Wang, Xiaoming Hu, Xinan Cheng, Yu-hui Chen.</p>
+<p>Thank you as well to our collaborators on the NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™ teams!</p>
+<p>Intel, the Intel logo, and other Intel marks are trademarks of Intel Corporation or its subsidiaries. Other names and brands may be claimed as the property of others.</p>
+<p>posted in:</p>
+<p>AI</p>
+<p>How-To Guides</p>
+<p>Announcements</p>
+<p>Learn</p>
+<p>Explore</p>
+<p>Influence</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>How-To Guides</p>
+<p>Learn</p>
+<p>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</p>
+<p>DEC. 18, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Tutorials</p>
+<p>How-To Guides</p>
+<p>Using decision models with A2UI</p>
+<p>DEC. 21, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

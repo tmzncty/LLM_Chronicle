@@ -25,6 +25,30 @@
       "snapshot": "hw-3.html",
       "archived_at": "2026-12-31",
       "sha256": "8174609b2d87aad0fcd2b141aa2b6302b7a01f148ba35c3043817731aa1401e5"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Release Performance improvements, new layers, ship models to other frameworks (via ONNX), CUDA9, CuDNNv7, lots of bug fixes · pytorch/pytorch · GitHub",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v0.3.0",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed2a3e0733bed29952d46125ff6cda0b0b8ed3dca76e6d4d39040e112e1c28d4"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Release v1.0 · onnx/onnx · GitHub（2017-12-06）",
+      "url": "https://github.com/onnx/onnx/releases/tag/v1.0",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2aa4cddcb43e85594b195feae611276f400df3285600feda7129ea9f678fdbb4"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1712.05889] Ray: A Distributed Framework for Emerging AI Applications（2017-12-16，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/1712.05889",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6574d40528df3da0d3a63b18a10a7f5a1123b7706613f906e8d185a67e73e203"
     }
   ]
 }

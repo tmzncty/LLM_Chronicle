@@ -697,6 +697,38 @@
       "snapshot": "hw-87.html",
       "archived_at": "2026-12-31",
       "sha256": "9b1803550d75cbccd06e0075a1c9976e4c1974ff7240bd0e46f472b0efe7972f"
+    },
+    {
+      "ref": "[^88]",
+      "title": "ExecuTorch WebGPU: PyTorch Models on the GPU, in the Browser - PyTorch",
+      "url": "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
+      "snapshot": "sw-88.html",
+      "archived_at": "2026-12-31",
+      "sha256": "88c57da1564eddff2e38d579007b68e5c61ea0e9f260e9cf98a33edcb871cb57"
+    },
+    {
+      "ref": "[^89]",
+      "title": "Encoder Disaggregation in vLLM: Scaling Multimodal Serving with EPD（2026-11-11）",
+      "url": "https://vllm.ai/blog/2026-11-11-encoder-disaggregation-epd",
+      "snapshot": "sw-89.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c4d67ca14134580ebaf4dc5f4f423f3f2ccdd4ee1a8e5a440f55a9a547afdc4e"
+    },
+    {
+      "ref": "[^90]",
+      "title": "Training a 1T-Parameter MoE on EU public infrastructure with PyTorch and TorchTitan - PyTorch",
+      "url": "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+      "snapshot": "sw-90.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3e50ef78957abbcff4842613010ce28dc4dae9f1b85f10260958f5c4451fbf86"
+    },
+    {
+      "ref": "[^91]",
+      "title": "Release v1.3.0 · NVIDIA/TensorRT-LLM · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0",
+      "snapshot": "sw-91.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b131368a948a5e01931158314e8101caee84cbf2dddd2774b44ccd157c33e521"
     }
   ]
 }

@@ -17,6 +17,22 @@
       "snapshot": "hw-2.html",
       "archived_at": "2026-12-31",
       "sha256": "98e4d7af378f818e2dc9d1bb071b61dd489547ea21859f9b5e7773b09bf66e9d"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Spinning Up in Deep RL（2018-11-08）",
+      "url": "https://openai.com/index/spinning-up-in-deep-rl/",
+      "snapshot": "sw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "42d1a5855a0423f46b194a84c6331d305fa5990309a43acf1d88d3c9200d0d74"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Pushing the limits of GPU performance with XLA — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2018/11/pushing-limits-of-gpu-performance-with-xla.html",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e4b21612b396a399cd50c51014ea7314704c5de7b66f571be991767595f27cb7"
     }
   ]
 }

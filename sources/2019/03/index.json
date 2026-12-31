@@ -29,6 +29,14 @@
       "snapshot": "hw-3.html",
       "archived_at": "2026-12-31",
       "sha256": "d559c09639bacf0c921936a1694e1c5e9f25093a7b3026e3b6c0a1b50694ea92"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Introducing TensorFlow Federated — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2019/03/introducing-tensorflow-federated.html",
+      "snapshot": "sw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6a7ecc51edf9a944b68235c5abdee3250efd7eeb6a5d506ff0cc93a4ad018b48"
     }
   ],
   "updated_at": "2026-12-31"

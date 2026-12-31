@@ -154,6 +154,46 @@
       "snapshot": "hist-18.html",
       "archived_at": "2026-12-31",
       "sha256": "bdc66abbba65d23a5882c89371eef8d4bdbea9b1ea73b8b046bf3e51ebb18c38"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Train Generative AI Models More Efficiently with New NVIDIA Megatron-Core Functionalities | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/train-generative-ai-models-more-efficiently-with-new-nvidia-megatron-core-functionalities/",
+      "snapshot": "sw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b5ef53f2f0622710d52cdebdfaf14552fde7719ec1ec970bdacc7aa63a12dc17"
+    },
+    {
+      "ref": "[^20]",
+      "title": "MindSpore 2.3.0 Release Notes",
+      "url": "https://raw.githubusercontent.com/mindspore-ai/mindspore/master/RELEASE_CN.md",
+      "snapshot": "sw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "42ac49b48c6573a51f145e7a98b5d6b174c995874a3e4b5a99b58483301dd883"
+    },
+    {
+      "ref": "[^21]",
+      "title": "MindSpore 现有版本维护状态",
+      "url": "https://raw.githubusercontent.com/mindspore-ai/mindspore/master/README_CN.md",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f6b030b29f0c187e3e5ed3e58fbbb0779bcd742766595533b8f11725b3039da"
+    },
+    {
+      "ref": "[^22]",
+      "title": "vLLM’s Open Governance and Performance Roadmap（2024-07-25）",
+      "url": "https://vllm.ai/blog/2024-07-25-lfai-perf",
+      "snapshot": "sw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d09ad5148fdfb50b4646eb82173ff13d0bd4819b36a5e50e01796223462f33de"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Tool support · Ollama Blog（2024-07-25）",
+      "url": "https://ollama.com/blog/tool-support",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "746a43525f3304ba46becbc5e16f8993df0086aab0569eaa588b2760e02e08ad"
     }
   ],
   "updated_at": "2026-12-31"

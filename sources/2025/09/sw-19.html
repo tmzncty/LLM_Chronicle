@@ -1,0 +1,203 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing Tunix: A JAX-Native Library for LLM Post-Training - Google Developers Blog</title></head><body>
+<p>Introducing Tunix: A JAX-Native Library for LLM Post-Training - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Introducing Tunix: A JAX-Native Library for LLM Post-Training</p>
+<p>SEPT. 30, 2025</p>
+<p>Srikanth Kilaru</p>
+<p>Senior Product Manager</p>
+<p>Google ML Frameworks</p>
+<p>Tianshu Bao</p>
+<p>Senior Staff Software Engineer</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>For developers and researchers in the</p>
+<p>JAX</p>
+<p>ecosystem, the path from a pre-trained model to a fully aligned, production-ready LLM just got a lot simpler.</p>
+<p>Today, we&#x27;re excited to introduce</p>
+<p>Tunix</p>
+<p>, a new open-source, JAX-native library built specifically for LLM post-training. Tunix closes a critical gap by providing a comprehensive and developer-friendly toolkit for aligning models at scale.</p>
+<p>Built for performance on TPUs, especially when combined with</p>
+<p>MaxText</p>
+<p>, Tunix offers:</p>
+<p>A Complete Suite of Algorithms:</p>
+<p>Get production-ready trainers for Supervised Fine-Tuning (SFT), preference tuning, knowledge distillation, and advanced Reinforcement Learning methods like PPO, GRPO and GSPO in a single, unified library.</p>
+<p>A &quot;White-Box&quot; Design:</p>
+<p>Take full control of your work. Tunix is designed to optimize the developer experience, enabling you to easily customize the training loop and other post-training code without going through layers of abstraction.</p>
+<p>Seamless JAX Integration:</p>
+<p>As a JAX-native library,</p>
+<p>Tunix</p>
+<p>is a powerful and easy-to-use solution for aligning the open-source models you already use.</p>
+<p>What is available in this initial release</p>
+<p>This initial release provides modular and easy-to-use APIs for the most common post-training workflows, seamlessly integrated with the JAX ecosystem:</p>
+<p>Supervised Fine-Tuning (SFT)</p>
+<p>: The</p>
+<p>PeftTrainer</p>
+<p>is model-agnostic and supports both full-weight fine-tuning and popular parameter-efficient tuning methods like LoRA and QLoRA (via our integration with the</p>
+<p>qwix</p>
+<p>library).</p>
+<p>Preference Tuning:</p>
+<p>DPOTrainer</p>
+<p>streamlines alignment by implementing</p>
+<p>Direct Preference Optimization (DPO)</p>
+<p>. This powerful technique uses a simple dataset of preferred and rejected responses, bypassing the need to train and manage a separate reward model.</p>
+<p>Reinforcement Learning (RL):</p>
+<p>Tunix provides a suite of RL trainers to align model behavior with human preferences and instructions:</p>
+<p>PPOLearner</p>
+<p>:</p>
+<p>Provides the gold-standard actor-critic method for RLHF by implementing</p>
+<p>Proximal Policy Optimization (PPO)</p>
+<p>. This is essential for training models on complex, sequential tasks, especially for emerging agentic workflows involving tool use.</p>
+<p>GRPOLearner</p>
+<p>:</p>
+<p>Offers a highly efficient, critic-free RL algorithm. It implements</p>
+<p>Group Relative Policy Optimization(GRPO)</p>
+<p>, which normalizes rewards across a group of generated responses to guide the model without the complexity and cost of a separate critic model.</p>
+<p>Group Sequence Policy Optimization (GSPO-token)</p>
+<p>:</p>
+<p>Offers a variant of GRPO algorithm that provides better flexibility for adjusting token level advantage computation, and can improve stability for multi-turn RL training.</p>
+<p>Knowledge distillation:</p>
+<p>The</p>
+<p>DistillationTrainer</p>
+<p>enables model compression by training a smaller, more efficient &#x27;student&#x27; model to replicate the outputs of a larger &#x27;teacher&#x27; model. This is a critical technique for deploying high-performing models in production environments with tight latency or cost constraints. Tunix provides the following distillation algorithms out of the box:</p>
+<p>Logit-based Distillation: leverages teacher model’s final output probabilities as “soft target” to guide the student model.</p>
+<p>Attention transfer: leverages the teacher model’s attention features to guide the student model.</p>
+<p>PyPI package:</p>
+<p>Tunix is available as a package is released on PyPI -</p>
+<p>pip install google-tunix</p>
+<p>Examples:</p>
+<p>Examples for all the supported algorithms with canonical implementation of a few leading open source models in the</p>
+<p>Tunix repo</p>
+<p>.</p>
+<p>Agentic AI:</p>
+<p>Tunix enables training of Agents that reason using LLMs and interact with external environments.</p>
+<p>Quantitative results</p>
+<p>We have crafted several python notebooks to help users onboard Tunix. The results below demonstrate the effectiveness of</p>
+<p>Tunix&#x27;s GRPO implementation</p>
+<p>. On the GSM8K math reasoning benchmark, fine-tuning the Gemma 2 2B-IT model with Tunix resulted in a ~</p>
+<p>12% relative improvement in pass@1 answer accuracy</p>
+<p>. We observed promising gains across all metrics, showcasing the library&#x27;s ability to quickly and effectively align model behavior.</p>
+<p>To account for the stochastic nature of text generation, we evaluated performance using both pass@1 (greedy search) and pass@5 (sampling with diversity) to measure correctness across one or five attempts. Our evaluation focused on three key metrics:</p>
+<p>Answer accuracy:</p>
+<p>The percentage of predictions with the correct final numerical answer.</p>
+<p>Answer (partial) accuracy:</p>
+<p>A more flexible metric where the model&#x27;s answer is within 10% of the correct answer (ratio between 0.9 and 1.1).</p>
+<p>Format accuracy:</p>
+<p>The percentage of samples where the model correctly uses the required reasoning and answer tokens.</p>
+<p>For validation, our baseline pass@1 accuracy of ~52% aligns closely with the ~51% reported by</p>
+<p>Eleuther’s LM Eval Harness</p>
+<p>for the base model, confirming our setup&#x27;s validity. While absolute accuracy is sensitive to prompt formatting (e.g. using &lt;start_answer&gt; vs. &lt;answer&gt;), the significant performance lift from post-training remains consistent across different settings.</p>
+<p>Link to Youtube Video</p>
+<p>(visible only when JS is disabled)</p>
+<p>Trusted by researchers and innovators</p>
+<p>From leading academic labs to AI startups, Tunix is already empowering the next wave of ML development. We&#x27;re developing Tunix in collaboration with our partners to solve real-world challenges in model alignment and agentic AI. Here’s what they have to say:</p>
+<p>&quot;My research focuses on data-centric learning, which involves preparing high-quality data to improve model performance, especially in the post-training phase of large language models (LLMs). A key challenge is to quickly iterate on data samples to identify which are helpful and which are not. For this, Tunix is the perfect library. Its &#x27;white-box&#x27; design gives my team full control over the training loop, allowing us to easily modify and adapt the code for our specific research needs. This customizability is a significant advantage over other frameworks and is crucial for accelerating our iterative data analysis.&quot;</p>
+<p>—</p>
+<p>Hongfu Liu</p>
+<p>, Assistant Professor of Computer Science, Brandeis University; Senior Area Chair for NeurIPS; Area Chair for ICLR</p>
+<p>&quot;A primary bottleneck in post-training reinforcement learning is the scarcity of environments with verifiable rewards. Gaming provides a perfect, multi-turn environment to solve this, and Tunix is the ideal framework for this research. It allows us to build directly on JAX, leveraging TPUs and easy parallelization. Compared to other alternatives, Tunix is a lightweight library with a clean, manageable codebase. It offers high-level customization of models and hyperparameters without the excessive abstraction layers of other frameworks. This streamlined approach is crucial for our work, and we found the learning curve to be gentle, as you don&#x27;t need to be a JAX expert to be effective.&quot;</p>
+<p>—</p>
+<p>Hao Zhang</p>
+<p>, Assistant Professor, UC San Diego, Co-creator of vLLM, Chatbot Arena (LMSys), and Inventor of Disaggregated Serving</p>
+<p>Precur AI is a startup building an Agent Compiler that transforms background workflows into reliable and efficient code-driven agents. Hanjun Dai, Cofounder and CTO, says:</p>
+<p>&quot;Our company focuses on background agents running 24/7 without supervision. A key goal is agent robustness, so we post-train “agent kernels” - the models optimized for long-horizon but repetitive tasks. Tunix&#x27;s breadth of design, covering SFT, RL, and distillation, allows us to keep our entire agent development stack unified. Its native integration with the JAX and TPU ecosystem is a significant advantage. The ease of customization with Flax for development and Qwix for quantized serving makes it a clean and powerful framework that fits very easily into our workflow.&quot;</p>
+<p>—</p>
+<p>Hanjun Dai</p>
+<p>, Cofounder and CTO, PreCur AI</p>
+<p>Community and Collaboration - Get Involved</p>
+<p>We are building Tunix in the open and invite you to join our community, try it out, and contribute.</p>
+<p>Contribute to Tunix</p>
+<p>: We&#x27;re actively looking for collaborators and would love to support your contributions. Whether you&#x27;re interested in developing new agentic features or environments, enhancing algorithms, or forming a research partnership, please use</p>
+<p>this form</p>
+<p>to tell us how you&#x27;d like to get involved.</p>
+<p>GitHub Repository and Documentation:</p>
+<p>You can find the source code, issue tracker, in-depth documentation, and join discussions at our</p>
+<p>GitHub repository</p>
+<p>and on</p>
+<p>tunix.readthedocs.io</p>
+<p>.</p>
+<p>Hands-on Examples:</p>
+<p>The best way to start is by running the code. We have prepared a</p>
+<p>set of python notebooks</p>
+<p>that you can run to get started with each of our core trainers.</p>
+<p>MaxText</p>
+<p>:</p>
+<p>MaxText</p>
+<p>is a high performance, highly scalable, open-source LLM library and reference implementation written in pure Python/</p>
+<p>JAX</p>
+<p>and targeting Google Cloud TPUs and GPUs for training.</p>
+<p>We&#x27;re excited to share Tunix with the JAX community and look forward to seeing what you build.</p>
+<p>posted in:</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Announcements</p>
+<p>Launch</p>
+<p>Learn</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Tutorials</p>
+<p>Case Studies</p>
+<p>Go agentic across robotics domains with Gemini Helium and Google Antigravity</p>
+<p>DEC. 18, 2026</p>
+<p>Mobile</p>
+<p>Web</p>
+<p>Tutorials</p>
+<p>How-To Guides</p>
+<p>Using decision models with A2UI</p>
+<p>DEC. 21, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

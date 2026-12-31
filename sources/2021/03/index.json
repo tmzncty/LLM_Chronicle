@@ -31,6 +31,14 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "32302d1f98bab20a72e94a60bd780af897c68318ef2eec65c1f65cb25366ad74"
+    },
+    {
+      "ref": "[^5]",
+      "title": "PyTorch 1.8 Release, including Compiler and Distributed Training updates, and New Mobile Tutorials - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-8-released/",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9565a88a0d982b069ad4bed6284443358fa1ef976bd267e3e7a614c318bcc84b"
     }
   ],
   "updated_at": "2026-12-31"

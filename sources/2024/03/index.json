@@ -197,6 +197,62 @@
       "snapshot": "hw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "ee9cff57cc3ad52005d65c0a477507b1be5b6c63606a1cb6be249a5d4a41dbc7"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2403.02310] Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve（2024-03-04，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2403.02310",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a9f2b1e2e334ece7fc8df55be3386292b0d23739dca62e3ba167b653aed55b44"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Large Language Models On-Device with MediaPipe and TensorFlow Lite - Google Developers Blog",
+      "url": "https://developers.googleblog.com/large-language-models-on-device-with-mediapipe-and-tensorflow-lite/",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bd95071bb83fc448b02d423741f7be41f6667d156efa4e28c0ad18b05912c781"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Release DeepSpeed v0.14.0 · deepspeedai/DeepSpeed · GitHub（2024-03-08）",
+      "url": "https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.14.0",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "973e1c4c51b92b01130a4d94e3cb75061694068c2de2366f255503459373fe25"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Release Version 1.0.0 · Oneflow-Inc/oneflow · GitHub",
+      "url": "https://github.com/Oneflow-Inc/oneflow/releases/tag/v1.0.0",
+      "snapshot": "sw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6e06454f2458f4776de94fedf5ad2801cd7a331a2358450c9e7d08c90fdf0892"
+    },
+    {
+      "ref": "[^29]",
+      "title": "What's new in TensorFlow 2.16 — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2024/03/whats-new-in-tensorflow-216.html",
+      "snapshot": "sw-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3762f82a0a866bade6b96af8ce613a5a75a4325e26bbc4cf7b2f80ffeddf2e00"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Ollama now supports AMD graphics cards · Ollama Blog（2024-03-14）",
+      "url": "https://ollama.com/blog/amd-preview",
+      "snapshot": "sw-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1cd199c7eb19121d868337bb9e1eb56a0e98c908b72fbd786be2f0c0c80fd2c7"
+    },
+    {
+      "ref": "[^31]",
+      "title": "[2403.13372] LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models（2024-03-20，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2403.13372",
+      "snapshot": "sw-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5e25b7da85871fd335bcdcb3271d9dfb4b9de2186bc817911732a6b4f85df92c"
     }
   ],
   "updated_at": "2026-12-31"

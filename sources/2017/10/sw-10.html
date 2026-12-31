@@ -1,0 +1,193 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Eager Execution: An imperative, define-by-run interface to TensorFlow - Google Developers Blog</title></head><body>
+<p>Eager Execution: An imperative, define-by-run interface to TensorFlow - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Eager Execution: An imperative, define-by-run interface to TensorFlow</p>
+<p>OCT. 31, 2017</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>Posted by Asim Shankar and Wolff Dobson, Google Brain Team</p>
+<p>Today, we introduce</p>
+<p>eager execution</p>
+<p>for TensorFlow.</p>
+<p>Eager execution is an imperative, define-by-run interface where operations are executed immediately as they are called from Python. This makes it easier to get started with TensorFlow, and can make research and development more intuitive.</p>
+<p>The benefits of eager execution include:</p>
+<p>Fast debugging with immediate run-time errors and integration with Python tools</p>
+<p>Support for dynamic models using easy-to-use Python control flow</p>
+<p>Strong support for custom and higher-order gradients</p>
+<p>Almost all of the available TensorFlow operations</p>
+<p>Eager execution is available now as an experimental feature, so we&#x27;re looking for feedback from the community to guide our direction.</p>
+<p>To understand this all better, let&#x27;s look at some code. This gets pretty technical; familiarity with TensorFlow will help.</p>
+<p>Using Eager Execution</p>
+<p>When you enable eager execution, operations execute immediately and return their values to Python without requiring a</p>
+<p>Session.run()</p>
+<p>. For example, to multiply two matrices together, we write this:</p>
+<p>import tensorflow as tf import tensorflow.contrib.eager as tfe tfe.enable_eager_execution() x = [[2.]] m = tf.matmul(x, x)</p>
+<p>It&#x27;s straightforward to inspect intermediate results with</p>
+<p>print</p>
+<p>or the Python debugger.</p>
+<p>print(m) # The 1x1 matrix [[4.]]</p>
+<p>Dynamic models can be built with Python flow control. Here&#x27;s an example of the</p>
+<p>Collatz conjecture</p>
+<p>using TensorFlow&#x27;s arithmetic operations:</p>
+<p>a = tf.constant(12) counter = 0 while not tf.equal(a, 1): if tf.equal(a % 2, 0): a = a / 2 else: a = 3 * a + 1 print(a)</p>
+<p>Here, the use of the</p>
+<p>tf.constant(12)</p>
+<p>Tensor</p>
+<p>object will promote all math operations to tensor operations, and as such all return values with be tensors.</p>
+<p>Gradients</p>
+<p>Most TensorFlow users are interested in automatic differentiation. Because different operations can occur during each call, we record all forward operations to a tape, which is then played backwards when computing gradients. After we&#x27;ve computed the gradients, we discard the tape.</p>
+<p>If you&#x27;re familiar with the</p>
+<p>autograd</p>
+<p>package, the API is very similar. For example:</p>
+<p>def square(x): return tf.multiply(x, x) grad = tfe.gradients_function(square) print(square(3.)) # [9.] print(grad(3.)) # [6.]</p>
+<p>The</p>
+<p>gradients_function</p>
+<p>call takes a Python function</p>
+<p>square()</p>
+<p>as an argument and returns a Python callable that computes the partial derivatives of</p>
+<p>square()</p>
+<p>with respect to its inputs. So, to get the derivative of</p>
+<p>square()</p>
+<p>at 3.0, invoke</p>
+<p>grad(3.0)</p>
+<p>, which is 6.</p>
+<p>The same</p>
+<p>gradients_function</p>
+<p>call can be used to get the second derivative of square:</p>
+<p>gradgrad = tfe.gradients_function(lambda x: grad(x)[0]) print(gradgrad(3.)) # [2.]</p>
+<p>As we noted, control flow can cause different operations to run, such as in this example.</p>
+<p>def abs(x): return x if x &gt; 0. else -x grad = tfe.gradients_function(abs) print(grad(2.0)) # [1.] print(grad(-2.0)) # [-1.]</p>
+<p>Custom Gradients</p>
+<p>Users may want to define custom gradients for an operation, or for a function. This may be useful for multiple reasons, including providing a more efficient or more numerically stable gradient for a sequence of operations.</p>
+<p>Here is an example that illustrates the use of custom gradients. Let&#x27;s start by looking at the function</p>
+<p>log(1 + e</p>
+<p>x</p>
+<p>)</p>
+<p>, which commonly occurs in the computation of cross entropy and log likelihoods.</p>
+<p>def log1pexp(x): return tf.log(1 + tf.exp(x)) grad_log1pexp = tfe.gradients_function(log1pexp) # The gradient computation works fine at x = 0. print(grad_log1pexp(0.)) # [0.5] # However it returns a `nan` at x = 100 due to numerical instability. print(grad_log1pexp(100.)) # [nan]</p>
+<p>We can use a custom gradient for the above function that analytically simplifies the gradient expression. Notice how the gradient function implementation below reuses an expression (</p>
+<p>tf.exp(x)</p>
+<p>) that was computed during the forward pass, making the gradient computation more efficient by avoiding redundant computation.</p>
+<p>@tfe.custom_gradient def log1pexp(x): e = tf.exp(x) def grad(dy): return dy * (1 - 1 / (1 + e)) return tf.log(1 + e), grad grad_log1pexp = tfe.gradients_function(log1pexp) # Gradient at x = 0 works as before. print(grad_log1pexp(0.)) # [0.5] # And now gradient computation at x=100 works as well. print(grad_log1pexp(100.)) # [1.0]</p>
+<p>Building models</p>
+<p>Models can be organized in classes. Here&#x27;s a model class that creates a (simple) two layer network that can classify the standard MNIST handwritten digits.</p>
+<p>class MNISTModel(tfe.Network): def __init__(self): super(MNISTModel, self).__init__() self.layer1 = self.track_layer(tf.layers.Dense(units=10)) self.layer2 = self.track_layer(tf.layers.Dense(units=10)) def call(self, input): &quot;&quot;&quot;Actually runs the model.&quot;&quot;&quot; result = self.layer1(input) result = self.layer2(result) return result</p>
+<p>We recommend using the classes (not the functions) in tf.layers since they create and contain model parameters (variables). Variable lifetimes are tied to the lifetime of the layer objects, so be sure to keep track of them.</p>
+<p>Why are we using</p>
+<p>tfe.Network</p>
+<p>? A Network is a container for layers and is a</p>
+<p>tf.layer.Layer</p>
+<p>itself, allowing</p>
+<p>Network</p>
+<p>objects to be embedded in other</p>
+<p>Network</p>
+<p>objects. It also contains utilities to assist with inspection, saving, and restoring.</p>
+<p>Even without training the model, we can imperatively call it and inspect the output:</p>
+<p># Let&#x27;s make up a blank input image model = MNISTModel() batch = tf.zeros([1, 1, 784]) print(batch.shape) # (1, 1, 784) result = model(batch) print(result) # tf.Tensor([[[ 0. 0., ...., 0.]]], shape=(1, 1, 10), dtype=float32)</p>
+<p>Note that we do not need any placeholders or sessions. The first time we pass in the input, the sizes of the layers&#x27; parameters are set.</p>
+<p>To train any model, we define a loss function to optimize, calculate gradients, and use an optimizer to update the variables. First, here&#x27;s a loss function:</p>
+<p>def loss_function(model, x, y): y_ = model(x) return tf.nn.softmax_cross_entropy_with_logits(labels=y, logits=y_)</p>
+<p>And then, our training loop:</p>
+<p>optimizer = tf.train.GradientDescentOptimizer(learning_rate=0.001) for (x, y) in tfe.Iterator(dataset): grads = tfe.implicit_gradients(loss_function)(model, x, y) optimizer.apply_gradients(grads)</p>
+<p>implicit_gradients()</p>
+<p>calculates the derivatives of</p>
+<p>loss_function</p>
+<p>with respect to all the TensorFlow variables used during its computation.</p>
+<p>We can move computation to a GPU the same way we&#x27;ve always done with TensorFlow:</p>
+<p>with tf.device(&quot;/gpu:0&quot;): for (x, y) in tfe.Iterator(dataset): optimizer.minimize(lambda: loss_function(model, x, y))</p>
+<p>(Note: We&#x27;re shortcutting storing our loss and directly calling the</p>
+<p>optimizer.minimize</p>
+<p>, but you could also use the</p>
+<p>apply_gradients()</p>
+<p>method above; they are equivalent.)</p>
+<p>Using Eager with Graphs</p>
+<p>Eager execution makes development and debugging far more interactive, but TensorFlow graphs have a lot of advantages with respect to distributed training, performance optimizations, and production deployment.</p>
+<p>The same code that executes operations when eager execution is enabled will construct a graph describing the computation when it is not. To convert your models to graphs, simply run the same code in a new Python session where eager execution hasn&#x27;t been enabled, as seen, for example, in the</p>
+<p>MNIST example</p>
+<p>. The value of model variables can be saved and restored from checkpoints, allowing us to move between eager (imperative) and graph (declarative) programming easily. With this, models developed with eager execution enabled can be easily exported for production deployment.</p>
+<p>In the near future, we will provide utilities to selectively convert portions of your model to graphs. In this way, you can fuse parts of your computation (such as internals of a custom RNN cell) for high-performance, but also keep the flexibility and readability of eager execution.</p>
+<p>How does my code change?</p>
+<p>Using eager execution should be intuitive to current TensorFlow users. There are only a handful of eager-specific APIs; most of the existing APIs and operations work with eager enabled. Some notes to keep in mind:</p>
+<p>As with TensorFlow generally, we recommend that if you have not yet switched from queues to using</p>
+<p>tf.data</p>
+<p>for input processing, you should. It&#x27;s easier to use and usually faster. For help, see</p>
+<p>this blog post</p>
+<p>and</p>
+<p>the documentation page</p>
+<p>.</p>
+<p>Use object-oriented layers, like</p>
+<p>tf.layer.Conv2D()</p>
+<p>or Keras layers; these have explicit storage for variables.</p>
+<p>For most models, you can write code so that it will work the same for both eager execution and graph construction. There are some exceptions, such as dynamic models that use Python control flow to alter the computation based on inputs.</p>
+<p>Once you invoke</p>
+<p>tfe.enable_eager_execution()</p>
+<p>, it cannot be turned off. To get graph behavior, start a new Python session.</p>
+<p>Getting started and the future</p>
+<p>This is still a preview release, so you may hit some rough edges. To get started today:</p>
+<p>Install the</p>
+<p>nightly</p>
+<p>build of TensorFlow.</p>
+<p>Check out the</p>
+<p>README</p>
+<p>(including known issues)</p>
+<p>Get detailed instructions in the eager execution</p>
+<p>User Guide</p>
+<p>Browse the eager</p>
+<p>examples in Github</p>
+<p>Follow the</p>
+<p>changelog</p>
+<p>for updates.</p>
+<p>There&#x27;s a lot more to talk about with eager execution and we&#x27;re excited… or, rather, we&#x27;re</p>
+<p>eager</p>
+<p>for you to try it today!</p>
+<p>Feedback</p>
+<p>is absolutely welcome.</p>
+<p>posted in:</p>
+<p>TensorFlow</p>
+<p>Google Brain</p>
+<p>Machine Learning</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>

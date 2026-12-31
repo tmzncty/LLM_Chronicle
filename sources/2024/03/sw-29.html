@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>What&#x27;s new in TensorFlow 2.16 — The TensorFlow Blog</title></head><body>
+<p>What&#x27;s new in TensorFlow 2.16 — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2024/03/whats-new-in-tensorflow-216.html</p>
+<p>Announcement</p>
+<p>·</p>
+<p>Estimator</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVyX9h9jqUfN0LpVCwPg0iWNd4XDkKWd5hL7Wn9CwGLBZ5NyrEFTHHXu6yCxCaLL2szdaQMCkDuRdV4-JapbV329DYTjaH6ThpbzJlbvgunZK9dUgii1kAqcs-4zhyphenhyphenccaLsfffj7K3-8HFLybyOeaHjVl_n7jdPmD33o0TERamUgTdH7H3qhBLS2GuwtY/s1600/Tensorflow-septmber-update-social%20%282%29%20%281%29.png</p>
+<p>March 13, 2024 —</p>
+<p>Posted by the TensorFlow team</p>
+<p>TensorFlow 2.16 has been released! Highlights of this release (and 2.15) include Clang as default compiler for building TensorFlow CPU wheels on Windows, Keras 3 as default version, support for Python 3.12, and much more! For the full release note, please click</p>
+<p>here</p>
+<p>.</p>
+<p>Note:</p>
+<p>Release updates on the new multi-backend Keras will be published on</p>
+<p>keras.io</p>
+<p>starting with Keras …</p>
+<p>Announcement</p>
+<p>·</p>
+<p>Estimator</p>
+<p>·</p>
+<p>What&#x27;s new in TensorFlow 2.16</p>
+<p>March 13, 2024</p>
+<p>Posted by the TensorFlow team</p>
+<p>TensorFlow 2.16 has been released! Highlights of this release (and 2.15) include Clang as default compiler for building TensorFlow CPU wheels on Windows, Keras 3 as default version, support for Python 3.12, and much more! For the full release note, please click</p>
+<p>here</p>
+<p>.</p>
+<p>Note:</p>
+<p>Release updates on the new multi-backend Keras will be published on</p>
+<p>keras.io</p>
+<p>starting with Keras 3.0. For more information, please see</p>
+<p>https://keras.io/keras_3/</p>
+<p>.</p>
+<p>TensorFlow Core</p>
+<p>Clang 17</p>
+<p>Clang is now the preferred compiler to build TensorFlow CPU wheels on the Windows Platform starting with this release. The currently supported version is LLVM/clang 17. The official Wheels-published on PyPI will be based on Clang; however, users retain the option to build wheels using the MSVC compiler</p>
+<p>following the steps mentioned</p>
+<p>, as has been the case before. Intel owned the implementation and delivery of this change within the 3P Official Build program.</p>
+<p>Keras 3</p>
+<p>Keras 3 will be the default Keras version for TensorFlow 2.16 onwards. You may need to update your script to use Keras 3. Please refer to the new Keras documentation for Keras 3 (</p>
+<p>https://keras.io/keras_3</p>
+<p>). Keras 2 will continue to be released alongside TensorFlow as</p>
+<p>tf_keras</p>
+<p>. To continue using Keras 2 with TensorFlow 2.16+:</p>
+<p>Install</p>
+<p>tf-keras</p>
+<p>vía</p>
+<p>pip install tf-keras~=2.16</p>
+<p>Switch</p>
+<p>tf.keras</p>
+<p>to use</p>
+<p>Keras 2 (tf-keras)</p>
+<p>, by setting environment variable</p>
+<p>TF_USE_LEGACY_KERAS=1</p>
+<p>directly or in your Python program by doing</p>
+<p>import os;os.environ[&quot;TF_USE_LEGACY_KERAS&quot;]=”1”</p>
+<p>. Please note that this needs to be set before importing TensorFlow and will set it for all packages in your Python runtime program.</p>
+<p>Estimator API</p>
+<p>tf.estimator</p>
+<p>API is removed. If you need to use the estimator API, you need to use TF 2.15 or an earlier version.</p>
+<p>Apple Silicon</p>
+<p>If you previously installed TensorFlow using</p>
+<p>pip install tensorflow-macos</p>
+<p>, please update your installation method. Use</p>
+<p>pip install tensorflow</p>
+<p>from now on.</p>
+<p>tensorflow-macos</p>
+<p>package will no longer receive updates. Future updates will be released to</p>
+<p>tensorflow</p>
+<p>.</p>
+<p>Announcement</p>
+<p>Estimator</p>
+<p>Keras</p>
+<p>TensorFlow Core</p>
+<p>Next post</p>
+<p>Announcement</p>
+<p>·</p>
+<p>Estimator</p>
+<p>·</p>
+<p>What&#x27;s new in TensorFlow 2.16</p>
+<p>March 13, 2024</p>
+<p>—</p>
+<p>Posted by the TensorFlow team</p>
+<p>TensorFlow 2.16 has been released! Highlights of this release (and 2.15) include Clang as default compiler for building TensorFlow CPU wheels on Windows, Keras 3 as default version, support for Python 3.12, and much more! For the full release note, please click</p>
+<p>here</p>
+<p>.</p>
+<p>Note:</p>
+<p>Release updates on the new multi-backend Keras will be published on</p>
+<p>keras.io</p>
+<p>starting with Keras …</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

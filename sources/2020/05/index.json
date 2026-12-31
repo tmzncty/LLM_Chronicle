@@ -56,6 +56,14 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "8d4e818cbc289ca67aca8152b7cf98731f81ba86b45399e0490a635cee042f09"
+    },
+    {
+      "ref": "[^8]",
+      "title": "CUDA 11 Features Revealed | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/cuda-11-features-revealed/",
+      "snapshot": "sw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "022c178320daeb4acc1e03f8ba72f0741f708b63d83cef497c09712643b3d065"
     }
   ],
   "updated_at": "2026-12-31"

@@ -96,6 +96,22 @@
       "snapshot": "hw-11.html",
       "archived_at": "2026-12-31",
       "sha256": "05274299622c7ca81fbdd9fce3ebc680c3bd7b46187a296c153b45128399e74a"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Introducing PyTorch Fully Sharded Data Parallel (FSDP) API - PyTorch",
+      "url": "https://pytorch.org/blog/introducing-pytorch-fully-sharded-data-parallel-api/",
+      "snapshot": "sw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "49f29158d8f450ff5c0129ffa7cfe010d6d2c1c33f5915d6855b2fcf351af124"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Release Version 0.7.0 · Oneflow-Inc/oneflow · GitHub",
+      "url": "https://github.com/Oneflow-Inc/oneflow/releases/tag/v0.7.0",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "af09305e6dde3f590f79a188aed8023fe326008ab0437ccb417e3e103340e81a"
     }
   ],
   "updated_at": "2026-12-31"

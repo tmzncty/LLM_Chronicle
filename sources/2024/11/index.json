@@ -130,6 +130,22 @@
       "snapshot": "hw-17.html",
       "archived_at": "2026-12-31",
       "sha256": "80550e09445951a389f29659cbb52cd13090a6d61d0f9ee61dcd705e65eea1f6"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Release NVIDIA Neural Modules 2.0.0 · NVIDIA-NeMo/Speech · GitHub",
+      "url": "https://github.com/NVIDIA-NeMo/Speech/releases/tag/v2.0.0",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fd98ed4b58e3e582b50b78d379a682466df5116bda677681aeda20693fb65adf"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Supercharging Training using float8 and FSDP2 - PyTorch",
+      "url": "https://pytorch.org/blog/training-using-float8-fsdp2/",
+      "snapshot": "sw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2316d4e0d87d87f9f9a9c172ecaa2c3963c5d9967e1067afbc45505f0574cfc3"
     }
   ]
 }

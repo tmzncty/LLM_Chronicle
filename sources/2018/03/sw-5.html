@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing TensorFlow Hub: A Library for Reusable Machine Learning Modules in TensorFlow — The TensorFlow Blog</title></head><body>
+<p>Introducing TensorFlow Hub: A Library for Reusable Machine Learning Modules in TensorFlow — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2018/03/introducing-tensorflow-hub-library.html</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>TensorFlow Hub</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIIgMNKMJkE4SP1oTZlsiKINz4gP61TTWOfzUTvcwVm51o02Bjutza4Q-D6n2kf2bLNP0ZSIORQ_3t4nuTmspSipcUcDkQy2OullJ8btVXFTPfVvxxfVuKsV7tnKKz1CfLoT4kratTYK8/s1600/ingredients.png</p>
+<p>March 30, 2018 —</p>
+<p>Posted by</p>
+<p>Josh Gordon</p>
+<p>, Developer Advocate for TensorFlow</p>
+<p>One of the things that’s so fundamental in software development that it’s easy to overlook is the idea of a repository of shared code. As programmers, libraries immediately make us more effective. In a sense, they change the problem solving process of programming. When using a library, we often think of programming in terms of building bloc…</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>TensorFlow Hub</p>
+<p>·</p>
+<p>Introducing TensorFlow Hub: A Library for Reusable Machine Learning Modules in TensorFlow</p>
+<p>March 30, 2018</p>
+<p>Posted by</p>
+<p>Josh Gordon</p>
+<p>, Developer Advocate for TensorFlow</p>
+<p>One of the things that’s so fundamental in software development that it’s easy to overlook is the idea of a repository of shared code. As programmers, libraries immediately make us more effective. In a sense, they change the problem solving process of programming. When using a library, we often think of programming in terms of building blocks — or modules — that can be tied together.</p>
+<p>How might a library look for a machine learning developer? Of course, in addition to sharing code, we’d also like to share pretrained models. Sharing a pretrained model makes it possible for a developer to customize it for their domain, without having access to the computing resources or the data used to train the model originally on hand. For example, NASNet took thousands of GPU-hours to train. By sharing the learned weights, a model developer can make it easier for others to reuse and build upon their work.</p>
+<p>&quot;Ingredients&quot; of a machine learning model that can be packaged and shared through</p>
+<p>TensorFlow Hub</p>
+<p>. In a sense, sharing a pre-trained model also shares the compute time and dataset used to develop the model, in addition to architecture itself.</p>
+<p>It’s the idea of a library for machine learning developers that inspired</p>
+<p>TensorFlow Hub</p>
+<p>, and today we’re happy to share it with the community. TensorFlow Hub is a platform to publish, discover, and reuse parts of machine learning modules in TensorFlow. By a module, we mean a self-contained piece of a TensorFlow graph, along with its weights, that can be reused across other, similar tasks. By reusing a module, a developer can train a model using a smaller dataset, improve generalization, or simply speed up training. Let’s look at a couple examples to make this concrete.</p>
+<p>Image Retraining</p>
+<p>As a first example, let’s look at a technique you can use to train an image classifier, starting from only a small amount of training data. Modern image recognition models have millions of parameters, and of course, training one from scratch requires a large amount of labeled data and computing power. Using a technique called</p>
+<p>Image Retraining</p>
+<p>, you can train a model using a much smaller amount of data, and much less computing time. Here’s how this looks in TensorFlow Hub.</p>
+<p># Download and use NASNet feature vector module. module = hub.Module( “https://tfhub.dev/google/imagenet/nasnet_large/feature_vector/1&quot;) features = module(my_images) logits = tf.layers.dense(features, NUM_CLASSES) probabilities = tf.nn.softmax(logits)</p>
+<p>The basic idea is to reuse an existing image recognition module to extract features from your images, and then train a new classifier on top of these. As you can see above, TensorFlow Hub modules can be instantiated from a URL (or, from a filesystem path) while a TensorFlow graph is being constructed. There are variety of</p>
+<p>modules</p>
+<p>on TensorFlow Hub for you to choose from, including various flavors of NASNet,</p>
+<p>MobileNet</p>
+<p>(including its recent V2), Inception, ResNet, and others. To use a module, you</p>
+<p>import</p>
+<p>TensorFlow Hub, then copy/paste the module’s URL into your code.</p>
+<p>Some of the image</p>
+<p>modules</p>
+<p>available on TensorFlow Hub.</p>
+<p>Each module has a defined interface that allows it to be used in a replaceable way, with little or no knowledge of its internals. In this case, this module has a method that you can use to retrieve the expected image size. As a developer, you need only provide a batch of images in the correct shape, and call the module on them to retrieve the feature representation. This module takes care of preprocessing your images for you, so you can go directly from a batch of images to a feature representation in a single step. From here, you can learn a linear model, or other type of classifier, on top of these.</p>
+<p>In this case, notice the module we’re using is hosted by Google, and is versioned (so you can rely on the module not changing as you work on your experiments). Modules can be applied like an ordinary Python function to build part of the graph. Once exported to disk, modules are self-contained, and can be used by others without access to the code and data used to create and train it (though of course you can publish those, too).</p>
+<p>Text Classification</p>
+<p>Let’s take a look at a second example. Imagine you’d like to train a model to classify movie reviews as positive or negative, starting with only a small amount of training data (say, on the order of several hundred positive and negative movie reviews). Since you have a limited number of examples, you decide to leverage a dataset of word embeddings, previously trained on a much larger corpus. Here’s how this looks using a TensorFlow Hub.</p>
+<p># Download a module and use it to retrieve word embeddings. embed = hub.Module(“https://tfhub.dev/google/nnlm-en-dim50/1&quot;) embeddings = embed([“The movie was great!”])</p>
+<p>As before, we start by selecting a</p>
+<p>module</p>
+<p>. TensorFlow Hub has a variety of text modules for you to explore, including Neural network language models in a variety of languages (EN, JP, DE, and ES), as well as Word2vec trained on Wikipedia, and NNLM embeddings trained on Google News.</p>
+<p>Some of the text</p>
+<p>modules</p>
+<p>shared on TensorFlow Hub.</p>
+<p>In this case, we’ll use a module for word embeddings. The code above downloads a module, uses it to preprocess a sentence, then retrieves the embeddings for each token. This means you can go directly from a sentence in your dataset to a format suitable for a classifier in a single step. The module takes care of tokenizing the sentence, and other logic like handling out-of-vocabulary words. Both the preprocessing logic and the embeddings are encapsulated in a module, making it easier to experiment with various datasets of word embeddings, or different preprocessing strategies, without having to substantially change your code.</p>
+<p>A text classification tutorial using TensorFlow Hub.</p>
+<p>If you’d like to try this out, use this</p>
+<p>tutorial</p>
+<p>to take it for a spin, and to learn how TensorFlow Hub modules work with TensorFlow Estimators.</p>
+<p>Universal Sentence Encoder</p>
+<p>We’ve also shared a TensorFlow Hub module for something new! Below is an example using the Universal Sentence Encoder. It’s a</p>
+<p>sentence-level</p>
+<p>embedding module trained on a wide variety of datasets (in other words, “universal”). Some of the things it’s good at are semantic similarity, custom text classification, and clustering.</p>
+<p>This notebook</p>
+<p>shows how to train simple binary text classifier on top of any TF-Hub module that can embed sentences.</p>
+<p>As in image retraining, relatively little labeled data is required to adapt the module to your own task. Let’s try it on a restaurant reviews, for example.</p>
+<p># Use pre-trained universal sentence encoder to build text vector review = hub.text_embedding_column( “review”, “https://tfhub.dev/google/universal-sentence-encoder/1&quot;) features = { “review”: np.array([“this movie is a masterpiece”, “this movie was terrible”, …]) } labels = np.array([[1], [0], …]) input_fn = tf.estimator.input.numpy_input_fn(features, labels, shuffle=True) estimator = tf.estimator.DNNClassifier(hidden_units, [review]) estimator.train(input_fn, max_steps=100)</p>
+<p>Check out the this tutorial to learn more.</p>
+<p>Other Modules</p>
+<p>TensorFlow Hub is about more than image and text classification. On the website, you’ll also find a couple</p>
+<p>modules</p>
+<p>for Progressive GAN and G</p>
+<p>oogle Landmarks Deep Local Features</p>
+<p>.</p>
+<p>Considerations</p>
+<p>There are a couple of important considerations when using TensorFlow Hub modules. First, remember that modules contain runnable code. Always use modules from a trusted source. Second, as in all of Machine Learning,</p>
+<p>fairness</p>
+<p>is an</p>
+<p>important</p>
+<p>consideration. Both of the examples we’ve shown above leverage large pre-trained datasets. When reusing such a dataset, it’s important to be mindful of what data it contains (and whether there are any existing biases there), and how these might impact the product you are building, and its users.</p>
+<p>Next Steps</p>
+<p>We hope you find TensorFlow Hub useful in your projects! To get started, head to</p>
+<p>tensorflow.org/hub</p>
+<p>. If you run into any bugs, you can file an</p>
+<p>issue on GitHub</p>
+<p>. To stay in touch, you can star the</p>
+<p>GitHub project</p>
+<p>, and follow TensorFlow on</p>
+<p>Twitter</p>
+<p>. Thanks for reading!</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow Hub</p>
+<p>Next post</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>TensorFlow Hub</p>
+<p>·</p>
+<p>Introducing TensorFlow Hub: A Library for Reusable Machine Learning Modules in TensorFlow</p>
+<p>March 30, 2018</p>
+<p>—</p>
+<p>Posted by</p>
+<p>Josh Gordon</p>
+<p>, Developer Advocate for TensorFlow</p>
+<p>One of the things that’s so fundamental in software development that it’s easy to overlook is the idea of a repository of shared code. As programmers, libraries immediately make us more effective. In a sense, they change the problem solving process of programming. When using a library, we often think of programming in terms of building bloc…</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

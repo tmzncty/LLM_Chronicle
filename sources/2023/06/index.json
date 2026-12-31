@@ -188,6 +188,38 @@
       "snapshot": "hw-23.html",
       "archived_at": "2026-12-31",
       "sha256": "563f2395672a6b09485df6c1312328e9f78851856c4496638352479fa0c43142"
+    },
+    {
+      "ref": "[^24]",
+      "title": "[2306.00978] AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration（2023-06-01，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2306.00978",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "67521cd1296017a3a7cc517d6ff27c4113288e98a864fab8160d9fdb90eb58e4"
+    },
+    {
+      "ref": "[^25]",
+      "title": "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention（2023-06-20）",
+      "url": "https://vllm.ai/blog/2023-06-20-vllm",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2c8e7fe48d895fa8d0bf56a97b688267031af4b6c68d0fe3ac0aa405ecddc21c"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2309.06180] Efficient Memory Management for Large Language Model Serving with PagedAttention（2023-09-12，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2309.06180",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "055935e41ab313af3669a9dc5341e67e37b5f2bc79f03eb998b8a6352872677f"
+    },
+    {
+      "ref": "[^27]",
+      "title": "DeepSpeed ZeRO++: A leap in speed for LLM and chat model training with 4X less communication - Microsoft Research（2023-06-22）",
+      "url": "https://www.microsoft.com/en-us/research/blog/deepspeed-zero-a-leap-in-speed-for-llm-and-chat-model-training-with-4x-less-communication/",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b3c1d0b2f190f5413051429b6e03a3765b8cc1dfe56a91e27a23b5e8a105de6c"
     }
   ]
 }

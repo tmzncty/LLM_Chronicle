@@ -1,0 +1,184 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>What’s new in TensorFlow 2.12 and Keras 2.12? — The TensorFlow Blog</title></head><body>
+<p>What’s new in TensorFlow 2.12 and Keras 2.12? — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2023/03/whats-new-in-tensorflow-212.html</p>
+<p>TensorFlow Core</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4Rm9rtDB4jMm-DzSAPH-_DS6S0qjrnmIz5WZ__2KT22zDhQUGPvbS0FgR5vz0TFw62PTrwP_y0jIH47s9VZRj0uOSHQMzyO-GAoWwGpXvYY693DZ9r3StwgsxVzqNdhlFp2hnzn-KKbzakS1sX0dxlQzB0wyxzO5nmDRO3mRCP8yZogvNrKS3RGIO/s1600/Tensorflow-septmber-update-social%20%282%29.png</p>
+<p>March 28, 2023 —</p>
+<p>Posted by the TensorFlow &amp; Keras teams</p>
+<p>TensorFlow 2.12 and Keras 2.12 have been released! Highlights of this release include the new Keras model saving and exporting format, the keras.utils.FeatureSpace utility, SavedModel fingerprinting, Python 3.11 wheels for TensorFlow and many more.TensorFlow CoreSavedModel FingerprintingModels saved with tf.saved_model.save now come with a fingerprint fil…</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>What’s new in TensorFlow 2.12 and Keras 2.12?</p>
+<p>March 28, 2023</p>
+<p>Posted by the TensorFlow &amp; Keras teams</p>
+<p>TensorFlow 2.12 and Keras 2.12 have been released! Highlights of this release include the new Keras model saving and exporting format, the</p>
+<p>keras.utils.FeatureSpace</p>
+<p>utility, SavedModel fingerprinting, Python 3.11 wheels for TensorFlow and many more.</p>
+<p>TensorFlow Core</p>
+<p>SavedModel Fingerprinting</p>
+<p>Models saved with</p>
+<p>tf.saved_model.save</p>
+<p>now come with a fingerprint file containing hashes to uniquely identify the SavedModel. Multiple fingerprints are derived from the model content, allowing you to compare the structure, graph, signatures, and weights across models. Read more about fingerprinting in the</p>
+<p>RFC</p>
+<p>and check out the</p>
+<p>read_fingerprint</p>
+<p>API and</p>
+<p>Fingerprint</p>
+<p>class.</p>
+<p>tf.function</p>
+<p>tf.function</p>
+<p>now uses the Python</p>
+<p>inspect</p>
+<p>library to consistently mimic the decorated function’s signature. WYSIWYG: decorated and non-decorated behavior is identical, even for complex uses like wrapping (</p>
+<p>functools.wraps</p>
+<p>) and partial application (</p>
+<p>functools.partial</p>
+<p>).</p>
+<p>We now detect incompatible</p>
+<p>tf.function</p>
+<p>input types (such as mismatched</p>
+<p>functools.wraps</p>
+<p>calls). Additionally, we have improved type constraining logic (</p>
+<p>input_signature</p>
+<p>) for better error messages and consistency (e.g. a function with no parameters now automatically has</p>
+<p>input_signature=[]</p>
+<p>).</p>
+<p>Additionally, we have added</p>
+<p>experimental.extension_type.as_dict()</p>
+<p>to convert</p>
+<p>tf.experimental.ExtensionType</p>
+<p>s to Python</p>
+<p>dict</p>
+<p>s.</p>
+<p>Keras</p>
+<p>New model format</p>
+<p>The biggest new Keras feature in this release is the new model export formats. We&#x27;ve completely reworked Keras saving and serialization to cleanly separate two key use cases:</p>
+<p>1.</p>
+<p>Python saving &amp; reloading.</p>
+<p>This is when you save a Keras model to re-instantiate it later in a Python runtime, exactly as it was. We achieve this with a new file format, called the</p>
+<p>&quot;Keras v3&quot;</p>
+<p>format (</p>
+<p>.keras</p>
+<p>). You can start using it by calling</p>
+<p>model.save(&quot;your_model.keras&quot;, save_format=&quot;keras_v3&quot;)</p>
+<p>.</p>
+<p>2.</p>
+<p>Model export</p>
+<p>for inference in a runtime that might not support Python at all (e.g. the TF Serving runtime). You can create a lightweight (single-file) export via</p>
+<p>model.export(&quot;your_model&quot;)</p>
+<p>– and reload it in TF Serving or Python via</p>
+<p>tf.saved_model.load(&quot;your_model&quot;)</p>
+<p>. By default, this format only preserves a single serving endpoint, the forward pass of the model, available upon reload as</p>
+<p>.serve()</p>
+<p>. Further customization is available through the</p>
+<p>keras.export.ExportArchive</p>
+<p>class.</p>
+<p>In the 2.13 release,</p>
+<p>keras_v3</p>
+<p>will become the default for all files with the</p>
+<p>.keras</p>
+<p>extension. The format supports non-numerical state such as vocabulary files and lookup tables, and it is easy to save custom layers with exotic state elements (such as a</p>
+<p>FIFOQueue</p>
+<p>). The format does not rely on loading arbitrary code through bytecode or pickling, so it is safe by default. This is a big advance for secure ML. Note that due to this safety-first mindset, Python</p>
+<p>lambdas</p>
+<p>are disallowed at loading time. If you want to use a</p>
+<p>lambda</p>
+<p>, and you trust the source of the model, you can pass</p>
+<p>safe_mode=False</p>
+<p>to the loading method.</p>
+<p>The legacy formats (&quot;h5&quot; and &quot;Keras SavedModel&quot; format based on TF SavedModel) will stay supported in perpetuity. However, we recommend that you consider adopting the new Keras v3 format for richer Python-side model saving/reloading, and using</p>
+<p>export()</p>
+<p>for inference-optimized model export.</p>
+<p>FeatureSpace</p>
+<p>Another exciting feature is the introduction of the</p>
+<p>keras.utils.FeatureSpace</p>
+<p>utility. It enables one-step indexing and preprocessing of structured data – including feature hashing and feature crossing. See the [feature space tutorial](</p>
+<p>https://keras.io/examples/structured_data/structured_data_classification_with_feature_space/</p>
+<p>) for more information.</p>
+<p>Like all Keras APIs,</p>
+<p>FeatureSpace</p>
+<p>is built with progressive disclosure of complexity in mind, so it is fully customizable – you can even specify custom feature types that rely on your own preprocessing layers. For instance, if you want to create a feature that encodes a text paragraph, that&#x27;s just two lines of code:</p>
+<p>from</p>
+<p>tensorflow.keras</p>
+<p>import</p>
+<p>layers, utils custom_layer = layers.TextVectorization(output_mode=</p>
+<p>&quot;tf_idf&quot;</p>
+<p>) feature_space = utils.FeatureSpace( features={</p>
+<p>&quot;text&quot;</p>
+<p>: FeatureSpace.feature( preprocessor=custom_layer, dtype=</p>
+<p>&quot;string&quot;</p>
+<p>, output_mode=</p>
+<p>&quot;float&quot;</p>
+<p>), }, output_mode=</p>
+<p>&quot;concat&quot;</p>
+<p>, )</p>
+<p>There are just the release highlights – there are many more Keras-related improvements included, so be sure to check out the</p>
+<p>release notes</p>
+<p>!</p>
+<p>tf.data</p>
+<p>Warm starting</p>
+<p>tf.data</p>
+<p>has added support for warm-starting input processing. If</p>
+<p>warm_start=True</p>
+<p>(on</p>
+<p>tf.data.experimental.OptimizationOptions</p>
+<p>), tf.data will start preemptively start background threads during iterator creation (instead of waiting for the first call to</p>
+<p>GetNext</p>
+<p>). This allows users to improve latency to the initial</p>
+<p>GetNext</p>
+<p>call at the expense of higher memory usage.</p>
+<p>Re-randomizing across epochs</p>
+<p>tf.data</p>
+<p>added a new</p>
+<p>rerandomize_each_iteration</p>
+<p>argument to</p>
+<p>tf.data.Dataset.random()</p>
+<p>, to control whether the sequence of generated random numbers should be re-randomized every epoch, or not (the default behavior). If</p>
+<p>seed</p>
+<p>is set and</p>
+<p>rerandomize_each_iteration=True</p>
+<p>,</p>
+<p>random()</p>
+<p>will produce a different (deterministic) sequence of numbers every epoch. This can be useful when training over a relatively smaller number of input examples to ensure that the model doesn’t learn the sequence itself.</p>
+<p>Infra Updates</p>
+<p>Protobuf python runtime version was upgraded to 4.21.9. All protobuf *_pb2.py stubs are generated now with protoc 3.21.9. The minimal supported protobuf runtime version is 3.20.3.</p>
+<p>We released Python 3.11 wheels for the TensorFlow packages with this release!</p>
+<p>We removed Python 3.7 support from this version. Going forward, we will no longer release patches for Python 3.7.</p>
+<p>TensorFlow Core</p>
+<p>Next post</p>
+<p>TensorFlow Core</p>
+<p>·</p>
+<p>What’s new in TensorFlow 2.12 and Keras 2.12?</p>
+<p>March 28, 2023</p>
+<p>—</p>
+<p>Posted by the TensorFlow &amp; Keras teams</p>
+<p>TensorFlow 2.12 and Keras 2.12 have been released! Highlights of this release include the new Keras model saving and exporting format, the keras.utils.FeatureSpace utility, SavedModel fingerprinting, Python 3.11 wheels for TensorFlow and many more.TensorFlow CoreSavedModel FingerprintingModels saved with tf.saved_model.save now come with a fingerprint fil…</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

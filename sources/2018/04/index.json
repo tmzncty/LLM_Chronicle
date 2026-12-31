@@ -8,6 +8,14 @@
       "snapshot": "arxiv-1804-07461.html",
       "archived_at": "2026-12-31",
       "file_size": 42415
+    },
+    {
+      "ref": "[^2]",
+      "title": "PyTorch 0.4.0 Migration Guide - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-0_4_0-migration-guide/",
+      "snapshot": "sw-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6d80d87fdd8b5a6eb36ed80ea27e0f17f5cb9f5aff601e09065eeb1254a8bcbb"
     }
   ],
   "updated_at": "2026-12-31"

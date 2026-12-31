@@ -45,6 +45,14 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "02f3790d7e82b0eb4ebba6248f36b4c97333823e4effefc735d2881d2106271c"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Fit More and Train Faster With ZeRO via DeepSpeed and FairScale（2021-01-19）",
+      "url": "https://huggingface.co/blog/zero-deepspeed-fairscale",
+      "snapshot": "sw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "473a858937d4ef00c536a50164cd7a90287a0bc0dae5466227e074e04a344365"
     }
   ],
   "updated_at": "2026-12-31"

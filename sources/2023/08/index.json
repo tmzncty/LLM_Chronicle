@@ -192,6 +192,30 @@
       "snapshot": "hw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "9777a10592f5060da7b4787f30f17cd18bcc7dce6a505f1a197493efc77d5810"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Release v2.6.0 · PaddlePaddle/PaddleNLP · GitHub（2023-08-15）",
+      "url": "https://github.com/PaddlePaddle/PaddleNLP/releases/tag/v2.6.0",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fbbe9c3b97fe2e9cac196ef1c877aa2907537712ea3426aa5e51dc78faf6f56e"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Release InternLM-v0.2.0 · InternLM/InternLM · GitHub",
+      "url": "https://github.com/InternLM/InternLM/releases/tag/v0.2.0",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3a05cb2795b6b29c0254c9e17c8edf4142e0b44ef33ecc77ab263499b460d585"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Release XTuner Release V0.1.0 · InternLM/xtuner · GitHub",
+      "url": "https://github.com/InternLM/xtuner/releases/tag/v0.1.0",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d419285832fee759d3f39b5bc4aca3917f569ce026ba2f61848c9f9b7800212f"
     }
   ],
   "updated_at": "2026-12-31"

@@ -63,6 +63,14 @@
       "snapshot": "hw-8.html",
       "archived_at": "2026-12-31",
       "sha256": "e13c4c7ef9e225e7e1662601e0f130c8f06c5717806dec864b682200adf455f7"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Making BERT Easier with Preprocessing Models From TensorFlow Hub — The TensorFlow Blog",
+      "url": "https://blog.tensorflow.org/2020/12/making-bert-easier-with-preprocessing-models-from-tensorflow-hub.html",
+      "snapshot": "sw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3a5195f05dd715e9667b7afaa832fe9d2fb92ba38a4c7434bb30ca037ccb0a55"
     }
   ],
   "updated_at": "2026-12-31"

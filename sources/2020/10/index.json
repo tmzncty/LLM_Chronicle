@@ -32,6 +32,14 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "e223f6fba6650914708e5615e4c6ccbb8e59317c8a21837ffa0c588480c83190"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Release TensorRT v7.2.1 · NVIDIA/TensorRT · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT/releases/tag/7.2.1",
+      "snapshot": "sw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f317b03e23d1c7325ffe3351e778e6d95ed36b786f21f1609bd4936afa70079a"
     }
   ],
   "updated_at": "2026-12-31"

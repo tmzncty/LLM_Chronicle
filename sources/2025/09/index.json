@@ -106,6 +106,62 @@
       "snapshot": "hw-12.html",
       "archived_at": "2026-12-31",
       "sha256": "63886122574667ffbbb4e8a3a5c372d42582a02e6367f9496a27eaa46d87dbed"
+    },
+    {
+      "ref": "[^13]",
+      "title": "SGLang HiCache: Fast Hierarchical KV Caching with Your Favorite Storage Backends - LMSYS Org（2025-09-10）",
+      "url": "https://lmsys.org/blog/2025-09-10-sglang-hicache/",
+      "snapshot": "sw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0142170406b5891ef7db427f3597f6f540de41702857ebcd195aec08d07fad68"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Release ROCm 7.0.0 Release · ROCm/legacy-rocm-build · GitHub",
+      "url": "https://github.com/ROCm/legacy-rocm-build/releases/tag/rocm-7.0.0",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7501f012b85e9edb1df8fe4fb429d164d9a49e14dea6173534db79c3ef41aeed"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Cloud models · Ollama Blog（2025-09-19）",
+      "url": "https://ollama.com/blog/cloud-models",
+      "snapshot": "sw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "356c636e779e37ae7247158f6eeb7a9d6314d752a62d63249d2572b6cb874f95"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Towards Deterministic Inference in SGLang and Reproducible RL Training - LMSYS Org（2025-09-22）",
+      "url": "https://lmsys.org/blog/2025-09-22-sglang-deterministic/",
+      "snapshot": "sw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e152affb51912196ffd4d9ca147a33ffbc32e02d439288809685889241806d69"
+    },
+    {
+      "ref": "[^17]",
+      "title": "New model scheduling · Ollama Blog（2025-09-23）",
+      "url": "https://ollama.com/blog/new-model-scheduling",
+      "snapshot": "sw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "84a256958e4335f8223ee9032fc46329bf3d0a01f81603357aba1bdd1d716a2c"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Release v1.0.0 · NVIDIA/TensorRT-LLM · GitHub",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.0.0",
+      "snapshot": "sw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "985fab900275aeb4471916c2aef870fe7ecec1db545ccfa63c6e2a0b819bd7b0"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Introducing Tunix: A JAX-Native Library for LLM Post-Training - Google Developers Blog",
+      "url": "https://developers.googleblog.com/introducing-tunix-a-jax-native-library-for-llm-post-training/",
+      "snapshot": "sw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dd239108706c4a04afc879d9005cf78b5f46e3a408b63f81c491cf1bb73f2cfa"
     }
   ],
   "updated_at": "2026-12-31"

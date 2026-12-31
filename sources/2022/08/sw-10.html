@@ -1,0 +1,940 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>JAX on the Web with TensorFlow.js — The TensorFlow Blog</title></head><body>
+<p>JAX on the Web with TensorFlow.js — The TensorFlow Blog</p>
+<p>menu</p>
+<p>search</p>
+<p>Return to TensorFlow Home</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>TensorFlow Forum</p>
+<p>TensorFlow YouTube</p>
+<p>TensorFlow Twitter</p>
+<p>TensorFlow GitHub</p>
+<p>search</p>
+<p>Tags</p>
+<p>All</p>
+<p>TensorFlow Core</p>
+<p>TensorFlow.js</p>
+<p>TensorFlow Lite</p>
+<p>TFX</p>
+<p>Community</p>
+<p>Return to TensorFlow Home</p>
+<p>https://blog.tensorflow.org/2022/08/jax-on-web-with-tensorflowjs.html</p>
+<p>Flax</p>
+<p>·</p>
+<p>JAX</p>
+<p>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPgzXuw86PD1HNCCIhrah5h-OLyLNYYyTOnYclaxK5V-nxZvM4VD5qPlqm04cyUYPI8XMoP22aQ3rtz4TyySQIDNleKUDAnbf94PrHY_yXA4OX0LZyI_ljw0rXipCv5Y419LW_cmNt0w0lzep5GfJ5KzUaR23wsXqpewIRKiyRDFbO-2HffMx6p2LX/w660-h196/Tensorflow-Jax-on-the-Web-01.png</p>
+<p>August 31, 2022 —</p>
+<p>Posted by</p>
+<p>Andreas Steiner</p>
+<p>and</p>
+<p>Marc van Zee</p>
+<p>, Google Research, Brain Team</p>
+<p>Introduction In this blog post we demonstrate how to convert and run Python-based</p>
+<p>JAX</p>
+<p>functions and</p>
+<p>Flax</p>
+<p>machine learning models in the browser using</p>
+<p>TensorFlow.js</p>
+<p>. We have produced three examples of JAX-to-TensorFlow.js conversion each with increasing complexity: A simple JAX function An image classification Flax model traine…</p>
+<p>Flax</p>
+<p>·</p>
+<p>JAX</p>
+<p>·</p>
+<p>JAX on the Web with TensorFlow.js</p>
+<p>August 31, 2022</p>
+<p>Posted by</p>
+<p>Andreas Steiner</p>
+<p>and</p>
+<p>Marc van Zee</p>
+<p>, Google Research, Brain Team</p>
+<p>Introduction</p>
+<p>In this blog post we demonstrate how to convert and run Python-based</p>
+<p>JAX</p>
+<p>functions and</p>
+<p>Flax</p>
+<p>machine learning models in the browser using</p>
+<p>TensorFlow.js</p>
+<p>. We have produced three examples of JAX-to-TensorFlow.js conversion each with increasing complexity:</p>
+<p>A simple JAX function</p>
+<p>An image classification Flax model trained on the MNIST dataset</p>
+<p>A full image/text</p>
+<p>Vision Transformer</p>
+<p>(ViT) demo, which was used for the Google AI blog post</p>
+<p>Locked-Image Tuning: Adding Language Understanding to Image Models</p>
+<p>(a preview of the demo is shown in Figure 1 below)</p>
+<p>For each example, there are Google Colab notebooks you can use to try the JAX-to-TensorFlow.js conversion yourself.</p>
+<p>Figure 1.</p>
+<p>TensorFlow.js model matching user-provided text prompts to a precomputed image embedding (</p>
+<p>try it out yourself</p>
+<p>). See</p>
+<p>Example 3: LiT Demo</p>
+<p>below for implementation details.</p>
+<p>Background: JAX and TensorFlow.js</p>
+<p>JAX is a NumPy-like library developed by Google Research for high performance computing. It uses</p>
+<p>XLA</p>
+<p>to compile programs optimized for GPUs and</p>
+<p>TPUs</p>
+<p>. Flax is a popular neural network library built on top of JAX. Researchers have been using JAX/Flax to train very large models with billions of parameters (such as</p>
+<p>PaLM</p>
+<p>for language understanding and generation, or</p>
+<p>Imagen</p>
+<p>for image generation), making full use of modern hardware. If you&#x27;re new to JAX and Flax, start with</p>
+<p>this JAX 101 tutorial</p>
+<p>and</p>
+<p>this Flax Getting Started example</p>
+<p>.</p>
+<p>TensorFlow started as a library for ML towards the end of 2015 and has since become a rich ecosystem that includes tools for productionizing ML pipelines (</p>
+<p>TFX</p>
+<p>), data visualization (</p>
+<p>TensorBoard</p>
+<p>), deploying ML models to edge devices (</p>
+<p>TensorFlow Lite</p>
+<p>), and devices running on a web browser or any device capable of executing JavaScript (</p>
+<p>TensorFlow.js</p>
+<p>). Models developed in JAX or Flax can tap into this rich ecosystem by first converting such a model to the TensorFlow</p>
+<p>SavedModel</p>
+<p>format, and then using the same tooling as if they had been developed in TensorFlow natively.</p>
+<p>This is now made even easier for TensorFlow.js through the new Python API —</p>
+<p>tfjs.converters.convert_jax()</p>
+<p>— which allows users to convert a JAX model written in Python to a web format (</p>
+<p>.json</p>
+<p>) directly, so that the model can be used in the browser with Tensorflow.js.</p>
+<p>To learn how to perform JAX-to-TensorFlow.js conversion, check out the three examples below.</p>
+<p>Example 1: Converting a simple JAX function</p>
+<p>In this introductory example, you’ll convert a few simple JAX functions using</p>
+<p>converters.convert_jax()</p>
+<p>.</p>
+<p>Internally, this function does the following:</p>
+<p>It converts to the</p>
+<p>Tensorflow SavedModel</p>
+<p>format, which contains a complete TensorFlow program, including trained parameters (that is,</p>
+<p>tf.Variable</p>
+<p>s</p>
+<p>) and computation.</p>
+<p>Then, it constructs a TensorFlow.js model from that SavedModel (refer to Figure 2 for more details).</p>
+<p>Figure 2.</p>
+<p>High-level visualization of the conversion steps inside</p>
+<p>converters.convert_jax()</p>
+<p>, which converts a JAX function to a Tensorflow.js model.</p>
+<p>To convert a Flax model to TensorFlow.js, you need a few things:</p>
+<p>A function that runs the forward pass of the model.</p>
+<p>The model parameters (this is usually a dict-like structure).</p>
+<p>A specification of the shapes and dtypes of the inputs to the function.</p>
+<p>The following examples uses a single parameter</p>
+<p>weight</p>
+<p>and implements a function</p>
+<p>prod</p>
+<p>, which multiplies the input with the parameter (in a real example,</p>
+<p>params</p>
+<p>will contain the all weights of the modules used in the neural network):</p>
+<p>def</p>
+<p>prod</p>
+<p>(</p>
+<p>params</p>
+<p>,</p>
+<p>xs</p>
+<p>):</p>
+<p>return</p>
+<p>params</p>
+<p>[</p>
+<p>&#x27;weight&#x27;</p>
+<p>]</p>
+<p>*</p>
+<p>xs</p>
+<p>Let&#x27;s call this function with some values and verify the output makes sense:</p>
+<p>params</p>
+<p>=</p>
+<p>{</p>
+<p>&#x27;weight&#x27;</p>
+<p>:</p>
+<p>np</p>
+<p>.</p>
+<p>array</p>
+<p>([</p>
+<p>0.5</p>
+<p>,</p>
+<p>1</p>
+<p>])}</p>
+<p># This represents a batch of 3 inputs, each of length 2.</p>
+<p>xs</p>
+<p>=</p>
+<p>np</p>
+<p>.</p>
+<p>arange</p>
+<p>(</p>
+<p>6</p>
+<p>).</p>
+<p>reshape</p>
+<p>((</p>
+<p>3</p>
+<p>,</p>
+<p>2</p>
+<p>))</p>
+<p>prod</p>
+<p>(</p>
+<p>params</p>
+<p>,</p>
+<p>xs</p>
+<p>)</p>
+<p>This gives the following output, where each batch element is element-wise multiplied by</p>
+<p>[</p>
+<p>0.5, 1</p>
+<p>]</p>
+<p>:</p>
+<p>[[</p>
+<p>0.</p>
+<p>1.</p>
+<p>]</p>
+<p>[</p>
+<p>1.</p>
+<p>3.</p>
+<p>]</p>
+<p>[</p>
+<p>2.</p>
+<p>5.</p>
+<p>]]</p>
+<p>Next, let&#x27;s convert this to TensorFlow.js using</p>
+<p>convert_jax</p>
+<p>and use the helper function</p>
+<p>get_tfjs_predict_fn</p>
+<p>(which can be found in the Colab), allowing us to verify that the outputs for the JAX function and the web model match. (Note: this helper function will only work in Colab, as it uses some tooling to run the web model using Javascript.)</p>
+<p>tfjs.converters</p>
+<p>.</p>
+<p>convert_jax</p>
+<p>(</p>
+<p>prod</p>
+<p>,</p>
+<p>params</p>
+<p>,</p>
+<p>input_signatures</p>
+<p>=[</p>
+<p>tf</p>
+<p>.</p>
+<p>TensorSpec</p>
+<p>((</p>
+<p>3</p>
+<p>,</p>
+<p>2</p>
+<p>),</p>
+<p>tf</p>
+<p>.</p>
+<p>float32</p>
+<p>)],</p>
+<p>model_dir</p>
+<p>=</p>
+<p>model_dir</p>
+<p>)</p>
+<p>tfjs_predict_fn</p>
+<p>=</p>
+<p>get_tfjs_predict_fn</p>
+<p>(</p>
+<p>model_dir</p>
+<p>)</p>
+<p>tfjs_predict_fn</p>
+<p>(</p>
+<p>xs</p>
+<p>)</p>
+<p># Same output as JAX.</p>
+<p>Dynamic shapes are supported as usual in Tensorflow by passing the value</p>
+<p>None</p>
+<p>for the dynamic dimensions in</p>
+<p>input_signature</p>
+<p>. Additionally, one should pass the argument</p>
+<p>polymorphic_shapes</p>
+<p>specifying names for dynamic dimensions. Note that</p>
+<p>polymorphism</p>
+<p>is a term coming from type theory, but here we use it to mean that the function works for multiple related shapes, e.g., for multiple batch sizes. This is necessary for shape checking in the JAX function (see</p>
+<p>Colab</p>
+<p>for more examples, and</p>
+<p>here</p>
+<p>for more documentation on this notation).</p>
+<p>tfjs.converters</p>
+<p>.</p>
+<p>convert_jax</p>
+<p>(</p>
+<p>prod</p>
+<p>,</p>
+<p>params</p>
+<p>,</p>
+<p>input_signatures</p>
+<p>=[</p>
+<p>tf</p>
+<p>.</p>
+<p>TensorSpec</p>
+<p>((</p>
+<p>None</p>
+<p>,</p>
+<p>2</p>
+<p>),</p>
+<p>tf</p>
+<p>.</p>
+<p>float32</p>
+<p>)],</p>
+<p>polymorphic_shapes</p>
+<p>=[</p>
+<p>&#x27;(b, 2)&#x27;</p>
+<p>)],</p>
+<p>model_dir</p>
+<p>=</p>
+<p>model_dir</p>
+<p>)</p>
+<p>tfjs_predict_fn</p>
+<p>=</p>
+<p>get_tfjs_predict_fn</p>
+<p>(</p>
+<p>model_dir</p>
+<p>)</p>
+<p>tfjs_predict_fn</p>
+<p>(</p>
+<p>np</p>
+<p>.</p>
+<p>array</p>
+<p>([[</p>
+<p>1.</p>
+<p>,</p>
+<p>2.</p>
+<p>]]))</p>
+<p># Outputs: [[0.5, 2. ]]</p>
+<p>Example 2: MNIST Model</p>
+<p>Let&#x27;s use the same conversion code snippet from before, but this time we&#x27;ll use TensorFlow.js to run a real ML model. Flax provides a</p>
+<p>Colab example</p>
+<p>of an MNIST classifier that we&#x27;ll use as a starting point.</p>
+<p>After cloning the repository, the model can be trained using:</p>
+<p>train_ds</p>
+<p>,</p>
+<p>test_ds</p>
+<p>=</p>
+<p>train</p>
+<p>.</p>
+<p>get_datasets</p>
+<p>()</p>
+<p>state</p>
+<p>=</p>
+<p>train</p>
+<p>.</p>
+<p>train_and_evaluate</p>
+<p>(</p>
+<p>config</p>
+<p>,</p>
+<p>workdir</p>
+<p>=</p>
+<p>f</p>
+<p>&#x27;./workdir&#x27;</p>
+<p>)</p>
+<p>This yields a</p>
+<p>state.apply_fn</p>
+<p>that can be used to compute logits for input images. Note that the function expects the first argument to be the model weights</p>
+<p>state.params</p>
+<p>. Given a batch of input images shaped [</p>
+<p>batch_size, 28, 28, 1</p>
+<p>], this will produce the logits for the probability distribution over the ten labels for every model (shaped [</p>
+<p>batch_size, 10</p>
+<p>]).</p>
+<p>logits</p>
+<p>=</p>
+<p>state</p>
+<p>.</p>
+<p>apply_fn</p>
+<p>({</p>
+<p>&#x27;params&#x27;</p>
+<p>:</p>
+<p>state</p>
+<p>.</p>
+<p>params</p>
+<p>},</p>
+<p>imgs</p>
+<p>)</p>
+<p>The MNIST model&#x27;s</p>
+<p>state.apply_fn()</p>
+<p>is then converted exactly the same way as in the previous section – after all, it&#x27;s a</p>
+<p>pure</p>
+<p>function that takes</p>
+<p>params</p>
+<p>and</p>
+<p>images</p>
+<p>as inputs and returns</p>
+<p>logits</p>
+<p>:</p>
+<p>tfjs.converters</p>
+<p>.</p>
+<p>convert_jax</p>
+<p>(</p>
+<p>state</p>
+<p>.</p>
+<p>apply_fn</p>
+<p>,</p>
+<p>{</p>
+<p>&#x27;params&#x27;</p>
+<p>:</p>
+<p>state</p>
+<p>.</p>
+<p>params</p>
+<p>},</p>
+<p>input_signatures</p>
+<p>=[</p>
+<p>tf</p>
+<p>.</p>
+<p>TensorSpec</p>
+<p>((</p>
+<p>1</p>
+<p>,</p>
+<p>28</p>
+<p>,</p>
+<p>28</p>
+<p>,</p>
+<p>1</p>
+<p>),</p>
+<p>tf</p>
+<p>.</p>
+<p>float32</p>
+<p>)],</p>
+<p>model_dir</p>
+<p>=</p>
+<p>tfjs_model_dir</p>
+<p>,</p>
+<p>)</p>
+<p>On the JavaScript side, you load the model asynchronously, showing a simple progress update in the</p>
+<p>status</p>
+<p>text, making sure to give some feedback while the model weights are transferred:</p>
+<p>tf</p>
+<p>.</p>
+<p>loadGraphModel</p>
+<p>(modelDir +</p>
+<p>&#x27;/model.json&#x27;</p>
+<p>,</p>
+<p>{</p>
+<p>onProgress</p>
+<p>:</p>
+<p>p</p>
+<p>=&gt;</p>
+<p>status</p>
+<p>.</p>
+<p>innerText</p>
+<p>=</p>
+<p>`loading model: ${Math.round(p*100)}%`</p>
+<p>})</p>
+<p>A minimal UI is loaded from</p>
+<p>this snippet</p>
+<p>, and in the callback function you call the TensorFlow.js model and output the predictions. The function parameter</p>
+<p>img</p>
+<p>is a</p>
+<p>Uint8Array</p>
+<p>of length</p>
+<p>28*28</p>
+<p>, which is first converted to a TensorFlow.js</p>
+<p>tf.tensor</p>
+<p>, before computing the model outputs, and converting them to probabilities via the</p>
+<p>tf.softmax()</p>
+<p>function. The output values from the computation are then waited for synchronously by calling</p>
+<p>.dataSync()</p>
+<p>, and converted to JavaScript arrays before they&#x27;re displayed.</p>
+<p>ui</p>
+<p>.</p>
+<p>onUpdate</p>
+<p>(</p>
+<p>img</p>
+<p>=&gt;</p>
+<p>{</p>
+<p>const</p>
+<p>imgs</p>
+<p>=</p>
+<p>tf</p>
+<p>.</p>
+<p>tensor</p>
+<p>(</p>
+<p>img</p>
+<p>).</p>
+<p>cast</p>
+<p>(</p>
+<p>&#x27;float32&#x27;</p>
+<p>).</p>
+<p>reshape</p>
+<p>([</p>
+<p>1</p>
+<p>,</p>
+<p>28</p>
+<p>,</p>
+<p>28</p>
+<p>,</p>
+<p>1</p>
+<p>])</p>
+<p>const</p>
+<p>logits</p>
+<p>=</p>
+<p>model</p>
+<p>.</p>
+<p>predict</p>
+<p>(</p>
+<p>imgs</p>
+<p>)</p>
+<p>const</p>
+<p>preds</p>
+<p>=</p>
+<p>tf</p>
+<p>.</p>
+<p>softmax</p>
+<p>(</p>
+<p>logits</p>
+<p>)</p>
+<p>const</p>
+<p>{</p>
+<p>values</p>
+<p>,</p>
+<p>indices</p>
+<p>}</p>
+<p>=</p>
+<p>tf</p>
+<p>.</p>
+<p>topk</p>
+<p>(</p>
+<p>preds</p>
+<p>,</p>
+<p>10</p>
+<p>)</p>
+<p>ui</p>
+<p>.</p>
+<p>showPreds</p>
+<p>([...</p>
+<p>values</p>
+<p>.</p>
+<p>dataSync</p>
+<p>()],</p>
+<p>[...</p>
+<p>indices</p>
+<p>.</p>
+<p>dataSync</p>
+<p>()])</p>
+<p>})</p>
+<p>The Colab then starts a webserver and tunnels the port so you can scan a QR code on a mobile phone and directly connect to the demo. Even though the training reports around 99.1% accuracy on the test set, you&#x27;ll see that the model can easily be fooled with digits that are easy to recognize for the human eye, but hard for a model that has only seen digits from the MNIST dataset (Figure 3).</p>
+<p>Figure 3.</p>
+<p>Our model from the Colab with 99.1% accuracy on the MNIST test dataset is still surprisingly bad at recognizing hand-written digits. On the left, the model predicts all kinds of digits instead of &quot;one&quot;. On the right side, the &quot;one&quot; is drawn more like the data from the training set.</p>
+<p>Example 3: LiT Demo</p>
+<p>Writing a more realistic application with a TensorFlow.js model is a bit more involved. This section goes through the main steps that were used to create the demo app from the Google AI blog post</p>
+<p>Locked-Image Tuning: Adding Language Understanding to Image Models</p>
+<p>. Refer to that post for technical details on the implementation of the ML model. Also make sure to check out the final</p>
+<p>LiT Demo</p>
+<p>.</p>
+<p>Adapting the model</p>
+<p>Before starting to implement an ML demo, it&#x27;s a good moment to think carefully about the different options and their respective strengths and weaknesses.</p>
+<p>At a high level, you have two options: running the ML model on server-side infrastructure, or running the ML model on the edge (i.e. on the visiting user&#x27;s device).</p>
+<p>Running a model on a server has the advantage that it can use exactly the same framework / code that was used to develop the model. There are libraries like</p>
+<p>Streamlit</p>
+<p>or</p>
+<p>Gradio</p>
+<p>that make it very easy to quickly build interactive web apps around such centrally-hosted models. The servers running the model can be rather powerful, using lots of RAM and accelerators to run state-of-the-art ML models in near-real time, and such a website can be loaded even by the smallest mobile device.</p>
+<p>Running the demo on-device puts a limit on the size of the model that you can use, but comes with convincing advantages:</p>
+<p>No data is ever sent off the device, which is desirable both for privacy reasons and to bring down latency.</p>
+<p>Free scaling: For instance, a normal webserver (such as one running on</p>
+<p>GitHub Pages</p>
+<p>) can serve hundreds or thousands of users simultaneously free of charge. And running a powerful model on server-side infrastructure at this scale would be very expensive (massive compute is not cheap).</p>
+<p>The model you use for the demo consists of two parts: an image encoder, and a text encoder (see Figure 4).</p>
+<p>For computing image embeddings you use a large model, and for text embeddings—a small model. To make the demo run faster and produce better results, the expensive image embeddings are pre-computed, so the Tensorflow.js model only needs to compute the text embeddings and then compare the image and text embeddings to compute similarities.</p>
+<p>Figure 4.</p>
+<p>Image/text models like</p>
+<p>LiT</p>
+<p>(or</p>
+<p>CLIP</p>
+<p>) consist of two encoders that can be used separately to create vector representations of images and texts. Usually both image and text encoders are of similar size (LiT-B16B model, left image). For the demo, we precompute image embeddings using a large image encoder, and then run inference on the text on-device using a tiny text encoder (LiT-L16Ti model, right image).</p>
+<p>For the demo, we now get those powerful ViT-Large image representations for free, because we can precompute them for all demo images. This allows us to make for a compelling demo with a limited compute budget. In addition to the &quot;tiny&quot; text encoder, we have also prepared a &quot;small&quot; text encoder for the same image embeddings (LiT-L16S), which performs a bit better, but uses more bandwidth to download the model weights, and requires more GPU memory to run on-device. We have evaluated the different models with the code from</p>
+<p>this Colab</p>
+<p>:</p>
+<p>Image encoder</p>
+<p>Text encoder</p>
+<p>Zeroshot performance</p>
+<p>Model</p>
+<p>Params</p>
+<p>FLOPs</p>
+<p>Params</p>
+<p>FLOPs</p>
+<p>CIFAR-100</p>
+<p>ImageNet</p>
+<p>LiT-B16B</p>
+<p>86M</p>
+<p>(344 MB)</p>
+<p>36B</p>
+<p>109M</p>
+<p>(436 MB)</p>
+<p>2.7B</p>
+<p>79.2%</p>
+<p>71.7%</p>
+<p>LiT-L16S (&quot;small&quot; text encoder)</p>
+<p>303M</p>
+<p>(1.2 GB)</p>
+<p>123B</p>
+<p>28M</p>
+<p>(111 MB)</p>
+<p>0.7B</p>
+<p>75.8%</p>
+<p>60.7%</p>
+<p>LiT-L16Ti (&quot;tiny&quot; text encoder)</p>
+<p>303M</p>
+<p>(1.2 GB)</p>
+<p>123B</p>
+<p>9M</p>
+<p>(36 MB)</p>
+<p>0.2B</p>
+<p>73.2%</p>
+<p>53.4%</p>
+<p>Note though that the &quot;zeroshot performance&quot; should only be taken as a proxy. In the end, the model performance needs to be good enough for the demo, and in this case our manual testing showed that even the tiny text transformer was able to compute similarities good enough for the demo. Next, we tested the performance of the tiny and small text encoders using this TensorFlow.js</p>
+<p>benchmark tool</p>
+<p>on different platforms (using the &quot;custom model&quot; option, and benchmarking 5x16 tokens on the</p>
+<p>WebGL</p>
+<p>backend):</p>
+<p>LiT-L16T (&quot;tiny&quot; text encoder) -</p>
+<p>benchmark</p>
+<p>LiT-L16S (&quot;small&quot; text encoder) -</p>
+<p>benchmark</p>
+<p>Load time</p>
+<p>Warmup</p>
+<p>Average/10</p>
+<p>Peak memory</p>
+<p>Load time</p>
+<p>Warmup</p>
+<p>Average/10</p>
+<p>Peak memory</p>
+<p>MacBook Pro (Intel i7 2.6GHz / Radeon Pro 5300M)</p>
+<p>1.1s</p>
+<p>0.15s</p>
+<p>0.12s</p>
+<p>33.9 MB</p>
+<p>3.9s</p>
+<p>0.8s</p>
+<p>0.8s</p>
+<p>122 MB</p>
+<p>iPad Air (4th gen)</p>
+<p>1.3s</p>
+<p>0.6s</p>
+<p>0.5s</p>
+<p>33.9 MB</p>
+<p>2.7s</p>
+<p>2.4s</p>
+<p>2.5s</p>
+<p>141 MB</p>
+<p>Samsung S21 G5 (cell phone)</p>
+<p>2.0s</p>
+<p>1.3s</p>
+<p>1.1s</p>
+<p>33.9 MB</p>
+<p>-</p>
+<p>-</p>
+<p>-</p>
+<p>-</p>
+<p>Note that the results for the model with the &quot;small&quot; text encoder are missing for &quot;Samsung S21 G5&quot; in the above table because the model did not fit into memory. In terms of performance, the model with the &quot;tiny&quot; text encoder produces results within approximately 0.1-1 seconds, which still feels quite responsive, even on the smallest platform tested.</p>
+<p>The Lit-LiT web app</p>
+<p>Preparing the model for this application is a bit more complicated, because we need not only convert the text transformer model weights, but also a matching tokenizer, and the precomputed image embeddings. The Colab loads a LiT model and showcases how to use it, and then prepares contents needed by the web app:</p>
+<p>The tiny/small text encoder converted to TensorFlow.js and the matching tokenizer vocabulary.</p>
+<p>Images in JPG format, as seen by the model (in particular, this means a fixed 224x224 pixel crop)</p>
+<p>Pre-computed image embeddings (since the converted model will only be able to compute embeddings for the texts).</p>
+<p>A selection of example prompts for every image. The embeddings of these prompts are also precomputed to allow to show precomputed answers if the prompts are not modified.</p>
+<p>These files are prepared inside the</p>
+<p>data</p>
+<p>/</p>
+<p>directory and then downloaded as a ZIP file. This file can then be uploaded to a web hosting, from where it is loaded by the web app (for example on GitHub Pages:</p>
+<p>vision_transformer/lit/data</p>
+<p>).</p>
+<p>The code for the entire client-side application is available on GitHub:</p>
+<p>https://github.com/google-research/big_vision/tree/main/big_vision/tools/lit_demo/</p>
+<p>.</p>
+<p>The application is built using</p>
+<p>Lit web components</p>
+<p>. The</p>
+<p>main</p>
+<p>index.html</p>
+<p>declares the demo application:</p>
+<p>&lt;lit-demo-app&gt;&lt;/lit-demo-app&gt;</p>
+<p>This web component is defined in</p>
+<p>lit-demo-app.ts</p>
+<p>in the</p>
+<p>src/components</p>
+<p>subdirectory, next to all the other web components (image carousel, model controls etc).</p>
+<p>For the actual computation of image/text similarities, the component</p>
+<p>image-prompts.ts</p>
+<p>calls functions from the module</p>
+<p>src/lit_demo/compute.ts</p>
+<p>, which wraps all the TensorFlow.js specific code.</p>
+<p>export</p>
+<p>class</p>
+<p>Model</p>
+<p>{</p>
+<p>/** Tokenizes text. */</p>
+<p>tokenize</p>
+<p>(</p>
+<p>texts</p>
+<p>:</p>
+<p>string</p>
+<p>[]):</p>
+<p>tf</p>
+<p>.</p>
+<p>Tensor</p>
+<p>{</p>
+<p>/* ... */</p>
+<p>}</p>
+<p>/** Computes text embeddings. */</p>
+<p>embed</p>
+<p>(</p>
+<p>tokens</p>
+<p>:</p>
+<p>tf</p>
+<p>.</p>
+<p>Tensor</p>
+<p>):</p>
+<p>tf</p>
+<p>.</p>
+<p>Tensor</p>
+<p>{</p>
+<p>return</p>
+<p>this</p>
+<p>.</p>
+<p>model</p>
+<p>!.</p>
+<p>execute</p>
+<p>({</p>
+<p>inputs</p>
+<p>:</p>
+<p>tokens</p>
+<p>})</p>
+<p>as</p>
+<p>tf</p>
+<p>.</p>
+<p>Tensor</p>
+<p>;</p>
+<p>}</p>
+<p>/** Computes similarities texts / pre-computed image embeddings. */</p>
+<p>computeSimilarities</p>
+<p>(</p>
+<p>texts</p>
+<p>:</p>
+<p>string</p>
+<p>[],</p>
+<p>imgidxs</p>
+<p>:</p>
+<p>number</p>
+<p>[])</p>
+<p>{</p>
+<p>const</p>
+<p>textEmbeddings</p>
+<p>=</p>
+<p>this</p>
+<p>.</p>
+<p>embed</p>
+<p>(</p>
+<p>this</p>
+<p>.</p>
+<p>tokenize</p>
+<p>(</p>
+<p>texts</p>
+<p>));</p>
+<p>const</p>
+<p>imageEmbeddingsTransposed</p>
+<p>=</p>
+<p>tf</p>
+<p>.</p>
+<p>transpose</p>
+<p>(</p>
+<p>tf</p>
+<p>.</p>
+<p>concat</p>
+<p>(</p>
+<p>imgidxs</p>
+<p>.</p>
+<p>map</p>
+<p>(</p>
+<p>idx</p>
+<p>=&gt;</p>
+<p>tf</p>
+<p>.</p>
+<p>slice</p>
+<p>(</p>
+<p>this</p>
+<p>.</p>
+<p>zimgs</p>
+<p>!,</p>
+<p>idx</p>
+<p>,</p>
+<p>1</p>
+<p>))));</p>
+<p>return</p>
+<p>tf</p>
+<p>.</p>
+<p>matMul</p>
+<p>(</p>
+<p>textEmbeddings</p>
+<p>,</p>
+<p>imageEmbeddingsTransposed</p>
+<p>);</p>
+<p>}</p>
+<p>/** Applies softmax to `computeSimilarities()`. */</p>
+<p>computeProbabilities</p>
+<p>(</p>
+<p>texts</p>
+<p>:</p>
+<p>string</p>
+<p>[],</p>
+<p>imgidx</p>
+<p>:</p>
+<p>number</p>
+<p>):</p>
+<p>number</p>
+<p>[]</p>
+<p>{</p>
+<p>const</p>
+<p>sims</p>
+<p>=</p>
+<p>this</p>
+<p>.</p>
+<p>computeSimilarities</p>
+<p>(</p>
+<p>texts</p>
+<p>,</p>
+<p>[</p>
+<p>imgidx</p>
+<p>]);</p>
+<p>const</p>
+<p>row</p>
+<p>=</p>
+<p>tf</p>
+<p>.</p>
+<p>squeeze</p>
+<p>(</p>
+<p>tf</p>
+<p>.</p>
+<p>slice</p>
+<p>(</p>
+<p>tf</p>
+<p>.</p>
+<p>transpose</p>
+<p>(</p>
+<p>sims</p>
+<p>),</p>
+<p>0</p>
+<p>,</p>
+<p>1</p>
+<p>));</p>
+<p>return</p>
+<p>[...</p>
+<p>tf</p>
+<p>.</p>
+<p>softmax</p>
+<p>(</p>
+<p>tf</p>
+<p>.</p>
+<p>mul</p>
+<p>(</p>
+<p>this</p>
+<p>.</p>
+<p>def</p>
+<p>!.</p>
+<p>temperature</p>
+<p>,</p>
+<p>row</p>
+<p>)).</p>
+<p>dataSync</p>
+<p>()];</p>
+<p>}</p>
+<p>}</p>
+<p>The parent directory of the</p>
+<p>data/</p>
+<p>exported by the Colab above is referenced via the baseUrl in the file</p>
+<p>src/lit/constants.ts</p>
+<p>. By default it refers to the models from the official demo. When replacing the</p>
+<p>baseUrl</p>
+<p>with a different server, make sure to enable</p>
+<p>cross origin resource sharing</p>
+<p>.</p>
+<p>In addition to the complete application, it&#x27;s also possible to export the functional parts without the UI as a single JavaScript file that can be linked statically. See the file</p>
+<p>playground.html</p>
+<p>as an example, and refer to the instructions in</p>
+<p>README.md</p>
+<p>for how to compile the entire application or the functional part before deploying the application.</p>
+<p>&lt;!-- Loads global symbol `lit`. --&gt;</p>
+<p>&lt;script</p>
+<p>src</p>
+<p>=</p>
+<p>&quot;exports_bin.js&quot;</p>
+<p>&gt;&lt;/script&gt;</p>
+<p>&lt;script&gt;</p>
+<p>async</p>
+<p>function</p>
+<p>demo</p>
+<p>()</p>
+<p>{</p>
+<p>lit</p>
+<p>.</p>
+<p>setBaseUrl</p>
+<p>(</p>
+<p>&#x27;https://google-research.github.io/vision_transformer/lit&#x27;</p>
+<p>);</p>
+<p>const</p>
+<p>model</p>
+<p>=</p>
+<p>new</p>
+<p>lit</p>
+<p>.</p>
+<p>Model</p>
+<p>(</p>
+<p>&#x27;tiny&#x27;</p>
+<p>);</p>
+<p>await model</p>
+<p>.</p>
+<p>load</p>
+<p>();</p>
+<p>console</p>
+<p>.</p>
+<p>log</p>
+<p>(</p>
+<p>model</p>
+<p>.</p>
+<p>computeProbabilities</p>
+<p>([</p>
+<p>&#x27;a dog&#x27;</p>
+<p>,</p>
+<p>&#x27;a cat&#x27;</p>
+<p>],</p>
+<p>/*imgIdx=*/</p>
+<p>1</p>
+<p>);</p>
+<p>}</p>
+<p>demo</p>
+<p>();</p>
+<p>&lt;/script&gt;</p>
+<p>Conclusion</p>
+<p>In this article you learned how to convert JAX functions and Flax models into the TensorFlow.js format that can be executed in a browser or on devices capable of running JavaScript.</p>
+<p>The first example demonstrated how to convert a JAX function to a TensorFlow.js model, which can then be loaded in Colab for verification, or run on any device with a modern web browser – this is an exactly the same conversion that can be applied to more complex Flax models. The second example showed how to train an ML model in Colab, and test it interactively on a mobile phone.The third example provided a</p>
+<p>full template</p>
+<p>for running an on-device ML model (check out the</p>
+<p>live demo</p>
+<p>). We hope that this application can serve you as a good starting point for your own client-side demos using JAX models with TensorFlow.js.</p>
+<p>Flax</p>
+<p>JAX</p>
+<p>TensorFlow.js</p>
+<p>Next post</p>
+<p>Flax</p>
+<p>·</p>
+<p>JAX</p>
+<p>·</p>
+<p>JAX on the Web with TensorFlow.js</p>
+<p>August 31, 2022</p>
+<p>—</p>
+<p>Posted by</p>
+<p>Andreas Steiner</p>
+<p>and</p>
+<p>Marc van Zee</p>
+<p>, Google Research, Brain Team</p>
+<p>Introduction In this blog post we demonstrate how to convert and run Python-based</p>
+<p>JAX</p>
+<p>functions and</p>
+<p>Flax</p>
+<p>machine learning models in the browser using</p>
+<p>TensorFlow.js</p>
+<p>. We have produced three examples of JAX-to-TensorFlow.js conversion each with increasing complexity: A simple JAX function An image classification Flax model traine…</p>
+<p>Build, deploy, and experiment easily with TensorFlow</p>
+<p>Get started</p>
+<p>Google</p>
+<p>Privacy</p>
+<p>Terms</p>
+<p>Contributions notice</p>
+</body></html>

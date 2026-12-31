@@ -104,6 +104,14 @@
       "snapshot": "hw-13.html",
       "archived_at": "2026-12-31",
       "sha256": "37b5c3b925bbbcb9d15dc2b128ea8227a2cacad63cdf023ac4b06a43bcc0b8f2"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Release PaddleNLP v2.3.0 · PaddlePaddle/PaddleNLP · GitHub",
+      "url": "https://github.com/PaddlePaddle/PaddleNLP/releases/tag/v2.3.0",
+      "snapshot": "sw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8f07af9bdfd298ef30ca6f638bc4b86eded6611d799382862b3a06a79de3448e"
     }
   ],
   "updated_at": "2026-12-31"

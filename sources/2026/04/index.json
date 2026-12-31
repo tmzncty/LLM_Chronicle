@@ -181,6 +181,30 @@
       "snapshot": "hw-22.html",
       "archived_at": "2026-12-31",
       "sha256": "643e4b53c79a209a19211e8e9b63e8f41c762ef4c82bd464823947265740fa54"
+    },
+    {
+      "ref": "[^23]",
+      "title": "ExecuTorch Becomes a Part of PyTorch Core to Expand On-Device Inference Capabilities - PyTorch",
+      "url": "https://pytorch.org/blog/executorch-becomes-part-of-pytorch-core/",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6d761645c1c7667e8e5675800560d854a1c2a3f27bad9c1e46d10ec95eab6320"
+    },
+    {
+      "ref": "[^24]",
+      "title": "PyTorch Foundation Announces Safetensors as Newest Contributed Project to Secure AI Model Execution - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-foundation-announces-safetensors-as-newest-contributed-project-to-secure-ai-model-execution/",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "988e516ba14ea465d5bf7f8873e38794d06c46c6d2ea6d3f3abe04a73bc1f787"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Release v2.5.0 · PaddlePaddle/FastDeploy · GitHub",
+      "url": "https://github.com/PaddlePaddle/FastDeploy/releases/tag/v2.5.0",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3d876c16d155d3a74d04d1d77caef4a49093bd5acd5b99f1c7bbb18124aa4069"
     }
   ]
 }

@@ -140,6 +140,62 @@
       "file_size": 4944,
       "sha256": "13cc6f5216d60d455adce17e2ada624e58bd4cfdc3e185171df5f393841d8e8e",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^21]",
+      "title": "[2501.01005] FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving（2025-01-02，arXiv 初稿提交日）",
+      "url": "https://arxiv.org/abs/2501.01005",
+      "snapshot": "sw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ba913ca44b7bfa8cba14de13e4e0b243773d1429225f70944f051795e9f329b9"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Introducing multi-backends (TRT-LLM, vLLM) support for Text Generation Inference（2025-01-16）",
+      "url": "https://huggingface.co/blog/tgi-multi-backend",
+      "snapshot": "sw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fa43e0e47c8ceb754212f314e8c274d8b1f5d1448b53b827c89c0481b8999ebc"
+    },
+    {
+      "ref": "[^23]",
+      "title": "vLLM V1: A Major Upgrade to vLLM's Core Architecture（2025-01-27）",
+      "url": "https://vllm.ai/blog/2025-01-27-v1-alpha-release",
+      "snapshot": "sw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "269e0a9e5aa932677ff2b4bec3de45d80af05f745782c778bb8b315d6af8b14b"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Release v1.10.0 release · NVIDIA/cudnn-frontend · GitHub",
+      "url": "https://github.com/NVIDIA/cudnn-frontend/releases/tag/v1.10.0",
+      "snapshot": "sw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "19186f6d3d5a958a0bc83b137ebbf6be06623344be3917cc1a4f05a570ccb59d"
+    },
+    {
+      "ref": "[^25]",
+      "title": "PyTorch 2.6 Release Blog - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch2-6/",
+      "snapshot": "sw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1605959a5be9b04bbba4339de96328c28b941dfb8b91207e01dcff9d52041a15"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Release v0.14.0 · huggingface/trl · GitHub",
+      "url": "https://github.com/huggingface/trl/releases/tag/v0.14.0",
+      "snapshot": "sw-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "56caac47a0905f7d780cdaba5a2febab861b77851ed98b2eaf60c4c9f968f064"
+    },
+    {
+      "ref": "[^27]",
+      "title": "GRPO Trainer · Hugging Face",
+      "url": "https://huggingface.co/docs/trl/v0.15.0/en/grpo_trainer",
+      "snapshot": "sw-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8a4d4ddff66eb7c24d19d710729dd9779efa4c40521f31598ada1e44957545fc"
     }
   ],
   "updated_at": "2026-12-31",

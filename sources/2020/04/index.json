@@ -80,6 +80,14 @@
       "snapshot": "hw-10.html",
       "archived_at": "2026-12-31",
       "sha256": "d559c09639bacf0c921936a1694e1c5e9f25093a7b3026e3b6c0a1b50694ea92"
+    },
+    {
+      "ref": "[^11]",
+      "title": "PyTorch 1.5 released, new and updated APIs including C++ frontend API parity with Python - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-1-dot-5-released-with-new-and-updated-apis/",
+      "snapshot": "sw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e697af9208f43c99444be61881776dec0b626e6c3385c5c37c9078e78ea9fe3a"
     }
   ],
   "updated_at": "2026-12-31"

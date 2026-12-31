@@ -1,0 +1,517 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x) - Google Developers Blog</title></head><body>
+<p>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x) - Google Developers Blog</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Search</p>
+<p>Community/Events</p>
+<p>Learn</p>
+<p>Blog</p>
+<p>YouTube</p>
+<p>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</p>
+<p>DEC. 8, 2026</p>
+<p>Ignacio Cano</p>
+<p>Staff Software Engineer</p>
+<p>Farzin Houshmand</p>
+<p>Senior Software Engineer</p>
+<p>Kumud Bhandari</p>
+<p>Senior Software Engineer</p>
+<p>Emma Sevastian</p>
+<p>Staff Software Engineer</p>
+<p>Karthik S. Murthy</p>
+<p>Staff Software Engineer</p>
+<p>Amit Sabne</p>
+<p>Senior Staff Software Engineer</p>
+<p>Share</p>
+<p>Facebook</p>
+<p>Twitter</p>
+<p>LinkedIn</p>
+<p>Mail</p>
+<p>Executive Summary</p>
+<p>Scaling attention on modern AI accelerators often involves balancing low-level hardware specialization with software portability. To achieve peak utilization on Google Cloud TPUs, highly specialized kernels (such as those written in Pallas) offer direct, fine-grained control over explicit memory hierarchy management (HBM-to-VMEM block transfers and scratchpad allocation), tile size selection, instruction scheduling, and asynchronous DMA pipelining. However, writing and maintaining low-level specialized kernels requires significant domain expertise and ongoing engineering effort as attention variants proliferate (e.g., asymmetric head dimensions, Grouped Query Attention, sliding-window or block-sparse masks, logit soft capping, and varied batch/sequence regimes).</p>
+<p>As an alternative, a non-kernel, idiomatic JAX approach combined with targeted compiler codesign offers high productivity while delivering competitive performance. By expressing Splash (Sparse Flash) Attention directly in standard</p>
+<p>JAX primitives</p>
+<p>(</p>
+<p>jnp.einsum, lax.fori_loop, lax.dynamic_slice</p>
+<p>), developers can guide compiler lowering and scheduling using declarative controls, such as explicit tensor layout constraints (</p>
+<p>with_layout_constraint</p>
+<p>), user guided fusion boundaries (</p>
+<p>must_fuse_call</p>
+<p>), asynchronous VMEM buffering levels (</p>
+<p>buffering_level</p>
+<p>), and windows or tiles (</p>
+<p>output_window_bounds, kernel_window_bounds</p>
+<p>).</p>
+<p>This post walks through our optimization journey of Splash Attention using JAX and XLA on Ironwood (TPU v7x). We began by benchmarking a non-kernel JAX implementation against the best-known specialized Splash Attention kernel on a 128-head MHA configuration on TPU v7x (Ironwood). While initial prototypes lagged significantly at 0.36x of the custom kernel’s performance, iterative compiler co-design and loop restructurings boosted runtime to 1.10x faster than the custom kernel (2,691 µs vs. 2,954 µs). While custom kernels are an excellent, battle-tested solution for extracting low-level hardware performance, non-kernel JAX serves as a compelling, high-productivity alternative. Moving beyond a single shape to a broader suite of 20 benchmark configurations, we identified and eliminated bottlenecks on longer sequences, ultimately reaching a 1.15x geometric mean speedup over the custom kernel baseline.</p>
+<p>1. Background: (Splash) Attention</p>
+<p>Standard self attention computes pairwise dot products between Query (Q) and Key (K) tensors across sequence length S, scaling quadratically in both compute and memory (O(S</p>
+<p>2</p>
+<p>)). Materializing the full S × S attention score matrix in High Bandwidth Memory (HBM) creates a severe memory bandwidth and capacity bottleneck.</p>
+<p>FlashAttention</p>
+<p>resolves this by partitioning Q, K, and Value (V) tensors into tiles that fit inside on chip SRAM (VMEM on TPU) and maintaining running softmax statistics across blocks without writing intermediate score matrices to HBM.</p>
+<p>Splash Attention</p>
+<p>(Sparse Flash Attention) extends this tiled formulation to exploit structured block sparsity, such as causal autoregressive masks or document boundary segment masks:</p>
+<p>Block Sparse Tiling:</p>
+<p>Sequences of length S</p>
+<p>q</p>
+<p>and S</p>
+<p>kv</p>
+<p>are partitioned into microblocks of shape B</p>
+<p>q</p>
+<p>× B</p>
+<p>kv</p>
+<p>(for example, 1024 × 1024 or 2048 × 2048). A block level predicate evaluates whether block (i, j) contains any active attention weights. Blocks that are completely masked out (such as strictly upper triangular regions where j · B</p>
+<p>kv</p>
+<p>≥ (i + 1) · B</p>
+<p>q</p>
+<p>under a causal mask) are skipped entirely.</p>
+<p>Online Softmax Recurrence:</p>
+<p>For each active query block i and key value block j, the algorithm computes unscaled attention logits S</p>
+<p>ij</p>
+<p>= Q</p>
+<p>i</p>
+<p>K</p>
+<p>j</p>
+<p>T</p>
+<p>and updates three running state tensors:</p>
+<p>Running Row Maximum:</p>
+<p>Unnormalized Exponential Weights &amp; Local Row Sum:</p>
+<p>Rescaled Normalizer &amp; Partial Output Accumulation:</p>
+<p>Both the running normalizer ℓ</p>
+<p>i</p>
+<p>old</p>
+<p>and the previously accumulated partial output O</p>
+<p>i</p>
+<p>old</p>
+<p>are rescaled by exp(m</p>
+<p>i</p>
+<p>old</p>
+<p>- m</p>
+<p>i</p>
+<p>new</p>
+<p>) to account for the updated row maximum m</p>
+<p>i</p>
+<p>new</p>
+<p>before accumulating the current block&#x27;s contribution:</p>
+<p>Once all active key-value blocks j for query block i have been processed, the accumulated output is normalized by the final running row sum:</p>
+<p>2. Workload Optimization Journey on Ironwood (TPU v7x)</p>
+<p>We launched our optimization campaign focusing on Splash Forward Attention on Ironwood on a single chip. We chose a Multi-Head Attention (MHA) configuration with a causal mask (</p>
+<p>batch_size=1</p>
+<p>,</p>
+<p>q_seq_len=4096</p>
+<p>,</p>
+<p>kv_seq_len=4096</p>
+<p>,</p>
+<p>block_q=1024</p>
+<p>,</p>
+<p>block_kv=1024</p>
+<p>) designed to stress-test XLA&#x27;s lowering pipeline: with 128 query and KV heads (</p>
+<p>num_q_heads=128, num_kv_heads=128</p>
+<p>) and asymmetric dimensions (</p>
+<p>qk_head_dim=192, v_head_dim=128</p>
+<p>) falling below the native 256×256 MXU tile boundaries, it creates pressure on layout transformations, scoped VMEM tiling, and memory bandwidth.</p>
+<p>Below we describe the five iterative optimizations that took our initial JAX implementation from</p>
+<p>0.36x</p>
+<p>to</p>
+<p>1.10x</p>
+<p>of the custom kernel.</p>
+<p>MHA Config Speedup Progression on Ironwood (TPU v7x): Relative Speed (Custom Kernel Time / JAX Time, higher is better; 1.00x dashed line marks parity).</p>
+<p>Step 1: Sinking dynamic_slice into the Inner Loop (0.36x -&gt; 0.72x)</p>
+<p>In our Splash Attention loop, we use</p>
+<p>jax.lax.dynamic_slice_in_dim</p>
+<p>at each step (i, j) to fetch the active query block Q</p>
+<p>i</p>
+<p>(of length</p>
+<p>block_q</p>
+<p>at offset</p>
+<p>i * block_q</p>
+<p>) and key-value blocks K</p>
+<p>j</p>
+<p>, V</p>
+<p>j</p>
+<p>(of length</p>
+<p>block_kv</p>
+<p>at offset</p>
+<p>j * block_kv</p>
+<p>) from the full-sequence tensors in HBM. Ideally, a</p>
+<p>dynamic-slice</p>
+<p>should be completely &quot;free&quot; in terms of extra memory copies: XLA should fuse the slice directly into the consumer matrix multiplication so the hardware DMA engine simply adjusts its starting HBM read address to fetch only the required block straight into VMEM.</p>
+<p>However, in our initial non-kernel JAX implementation, runtime was</p>
+<p>8,196 us</p>
+<p>compared to</p>
+<p>2,954 us</p>
+<p>for the custom kernel (</p>
+<p>0.36x</p>
+<p>ratio):</p>
+<p>First Principles Diagnosis:</p>
+<p>Inspecting the</p>
+<p>Xprof</p>
+<p>hardware trace revealed massive memory traffic and standalone copy operations. Because the</p>
+<p>jax.lax.dynamic_slice_in_dim</p>
+<p>calls for K</p>
+<p>j</p>
+<p>and V</p>
+<p>j</p>
+<p>were placed in the outer loop and Q</p>
+<p>i</p>
+<p>was sliced outside the inner attention compute function (which was guarded by a conditional mask check), XLA could not fuse the slices into the consumer</p>
+<p>jnp.einsum</p>
+<p>contractions across loop and conditional boundaries. Instead, XLA executed the dynamic slices as standalone operations—reading each tile from HBM and materializing a newly allocated sliced intermediate tensor back to HBM before the matmul read it again—while strict entry parameter layout constraints triggered additional full-tensor layout copies.</p>
+<p>Engineering Fix &amp; Impact:</p>
+<p>Through compiler co-design, we improved XLA to relax how entry parameter layout constraints are propagated, while sinking the</p>
+<p>dynamic_slice_in_dim</p>
+<p>instructions in JAX directly into</p>
+<p>compute_attention_block</p>
+<p>immediately preceding the</p>
+<p>jnp.einsum</p>
+<p>contractions. Together, these implementation and compiler improvements enabled XLA to fuse the dynamic slice addressing directly into the producer operands of the matrix multiplications—turning the slices into zero-copy windowed DMA reads from HBM into VMEM without materializing intermediate tensors or inserting redundant layout copies. Runtime dropped from</p>
+<p>8,196 us</p>
+<p>to</p>
+<p>4,090 us</p>
+<p>, a</p>
+<p>2.00x speedup</p>
+<p>that doubled our performance ratio from</p>
+<p>0.36x to 0.72x</p>
+<p>.</p>
+<p>def outer_loop_body(j, carried): output, l, m = carried # BEFORE: Slicing K and V outside the inner loop forced HBM materialization # k_j_slice = jax.lax.dynamic_slice_in_dim(k, j * block_kv, block_kv, axis=-2) # v_j_slice = jax.lax.dynamic_slice_in_dim(v, j * block_kv, block_kv, axis=-2) def inner_loop_body(i, carried_inner): output, l, m = carried_inner # BEFORE: Slicing Q outside compute_attention_block prevented fusion # q_slice = jax.lax.dynamic_slice_in_dim(q, i * block_q, block_q, axis=-2) def compute_attention_block(output, l, m): ... # AFTER: Sink dynamic slices directly before the einsum so XLA fuses them k_j_slice = jax.lax.dynamic_slice_in_dim(k, j * block_kv, block_kv, axis=-2) v_j_slice = jax.lax.dynamic_slice_in_dim(v, j * block_kv, block_kv, axis=-2) q_slice = jax.lax.dynamic_slice_in_dim(q, i * block_q, block_q, axis=-2) s_i_j_dup = jnp.einsum( &quot;bxhqc,bxkc-&gt;bxhqk&quot;, q_slice, k_j_slice, preferred_element_type=data_type ) ...</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Step 2: Eliminating Cross Lane Unit (XLU) Shuffling via Declarative Layout Constraints (0.72x -&gt; 0.83x)</p>
+<p>In XLA, a tensor&#x27;s</p>
+<p>shape</p>
+<p>defines its logical dimensions (e.g.,</p>
+<p>[rows, cols]</p>
+<p>), while its</p>
+<p>layout</p>
+<p>specifies how those logical elements are ordered in linear physical memory via a dimension ordering (</p>
+<p>minor_to_major</p>
+<p>in XLA, or</p>
+<p>major_to_minor</p>
+<p>in JAX&#x27;s</p>
+<p>Layout</p>
+<p>API). The</p>
+<p>most-minor</p>
+<p>dimension is the one whose elements are laid out contiguously in memory, while the</p>
+<p>most-major</p>
+<p>dimension has the largest stride. For example, for a 2D matrix of shape</p>
+<p>[2, 3]</p>
+<p>:</p>
+<p>Row-major (</p>
+<p>major_to_minor=(0, 1)</p>
+<p>):</p>
+<p>Dimension 1 (columns) is most-minor, so elements within the same row are contiguous in memory:</p>
+<p>[a00, a01, a02, a10, a11, a12]</p>
+<p>.</p>
+<p>Column-major (</p>
+<p>major_to_minor=(1, 0)</p>
+<p>):</p>
+<p>Dimension</p>
+<p>0</p>
+<p>(rows) is most-minor, so elements within the same column are contiguous in memory:</p>
+<p>[a00, a10, a01, a11, a02, a12]</p>
+<p>.</p>
+<p>On TPUs, physical layout directly dictates how tensor dimensions map onto 2D vector registers (</p>
+<p>8 sublanes × 128 lanes</p>
+<p>, where the most-minor dimension maps across the 128 lanes and the second-most-minor maps across the 8 sublanes) and into the 256×256 Matrix Multiply Unit (MXU). When two operations disagree on which dimension is most-minor, the compiler must insert cross-lane transposes, which execute on the Cross Lane Unit (XLU) and can become a major bottleneck.</p>
+<p>Profiling the</p>
+<p>4,090 us</p>
+<p>implementation exposed a key bottleneck inside the inner loop:</p>
+<p>Cross Lane Shuffling in P</p>
+<p>ij</p>
+<p>× V</p>
+<p>j</p>
+<p>:</p>
+<p>XLA has several distinct code-generation strategies for lowering matrix multiplications onto the TPU MXU—some more optimal than others—selected based on which logical dimensions (batch, contracting, or non-contracting features) occupy the most-minor physical dimensions of the input and output tensors. Under default tensor layouts, the 5D output of the P</p>
+<p>ij</p>
+<p>× V</p>
+<p>j</p>
+<p>contraction (</p>
+<p>bxhqc</p>
+<p>, with dimensions</p>
+<p>[batch, kv_heads, q_groups, block_q, head_dim]</p>
+<p>) had its head dimension (</p>
+<p>c</p>
+<p>, axis 4) rather than its query dimension (</p>
+<p>q</p>
+<p>, axis 3) in the most-minor physical position. This caused XLA to pick a lowering strategy that transposed data across lanes via the</p>
+<p>XLU</p>
+<p>on every tile. Inspecting the Xprof trace confirmed heavy XLU utilization during this contraction.</p>
+<p>Engineering Fix &amp; Impact:</p>
+<p>We applied a single declarative layout constraint in JAX (</p>
+<p>major_to_minor=(0, 1, 2, 4, 3)</p>
+<p>, swapping axes 3 and 4 so</p>
+<p>q</p>
+<p>is most-minor) to the P</p>
+<p>ij</p>
+<p>× V</p>
+<p>j</p>
+<p>output:</p>
+<p>from jax.experimental import layout DLL = layout.Layout # Contract attention probabilities with Value block pv = jnp.einsum( &quot;bxhqk,bxkc-&gt;bxhqc&quot;, p_i_j, v_j_slice, preferred_element_type=data_type, ) # Align the output physical dimension ordering (placing `q` most-minor) so XLA # selects a direct matmul lowering strategy that avoids XLU transposes pv = layout.with_layout_constraint( pv, DLL(major_to_minor=(0, 1, 2, 4, 3)) )</p>
+<p>Python</p>
+<p>Copied</p>
+<p>Forcing</p>
+<p>major_to_minor=(0, 1, 2, 4, 3)</p>
+<p>matched the layout expected by XLA&#x27;s direct (transpose-free) matmul code-generation strategy, significantly reducing XLU usage in Xprof and cutting latency from</p>
+<p>4,090 us</p>
+<p>to</p>
+<p>3,565 us</p>
+<p>(</p>
+<p>1.15x speedup</p>
+<p>, bringing the ratio vs. the custom kernel to</p>
+<p>0.83x</p>
+<p>).</p>
+<p>User-Guided Fusions (</p>
+<p>must_fuse_call</p>
+<p>), Windows (Tiles), and Buffering Levels</p>
+<p>In standard JAX, there is no explicit concept of a &quot;fusion&quot;; fusions are formed automatically by XLA during compilation to group operations that execute together on chip without writing intermediate results back to HBM. However, we recently introduced</p>
+<p>user-guided fusions</p>
+<p>via</p>
+<p>@must_fuse_call</p>
+<p>annotations, allowing developers to explicitly instruct XLA to fuse a specific group of instructions together and configure low-level lowering parameters on that fused region.</p>
+<p>Once a fusion is formed, two key parameters govern how XLA stages and schedules its execution in on-chip SRAM (VMEM):</p>
+<p>Windows (Tile Sizes):</p>
+<p>Because full inputs and output tensors do not fit in VMEM all at once, XLA partitions a fusion&#x27;s</p>
+<p>inputs and output tensors</p>
+<p>into smaller VMEM tiles—referred to in XLA as</p>
+<p>windows</p>
+<p>—and loops over them, transferring one window of tensor data at a time from HBM to VMEM for execution on the MXU and VPU. For a fused matrix multiplication, the tiling space has two degrees of freedom: once we specify the tile size for the</p>
+<p>matmul output</p>
+<p>(</p>
+<p>output_window_bounds</p>
+<p>) and the tile size for the</p>
+<p>weights (RHS)</p>
+<p>operand (</p>
+<p>kernel_window_bounds</p>
+<p>), the required tile size for the</p>
+<p>activations (LHS)</p>
+<p>operand is uniquely determined.</p>
+<p>Buffering Levels (</p>
+<p>buffering_level</p>
+<p>):</p>
+<p>As XLA loops over consecutive windows of a fusion, it uses asynchronous DMA transfers to prefetch upcoming windows from HBM into VMEM while the TensorCore computes on the current window. The</p>
+<p>buffering_level</p>
+<p>controls how many rotating VMEM staging buffers are allocated per operand (e.g., double buffering vs. triple or quintuple buffering) to hide HBM memory transfer latency behind compute.</p>
+<p>While XLA&#x27;s cost model uses advanced heuristics to select default window sizes and buffering levels for every fusion, those heuristics can sometimes fall short on complex attention shapes. Exposing both</p>
+<p>buffering_level</p>
+<p>and window bounds as configuration knobs on</p>
+<p>@must_fuse_call</p>
+<p>unlocked the next two optimization steps.</p>
+<p>Step 3: Asynchronous VMEM Multi Buffering (0.83x -&gt; 0.86x)</p>
+<p>Even with optimal matmul lowering from Step 2, Xprof traces showed the TensorCore stalling on HBM-to-VMEM DMA transfers between consecutive loop windows.</p>
+<p>Engineering Fix &amp; Impact:</p>
+<p>Using</p>
+<p>@must_fuse_call</p>
+<p>, we increased the fusion buffering depth to</p>
+<p>buffering_level=3</p>
+<p>(triple buffering), instructing XLA to allocate three rotating VMEM staging buffers per operand and overlap asynchronous DMA prefetches for windows w + 1 and w + 2 with MXU execution on window w. Latency on the configuration we tuned for dropped from</p>
+<p>3,565 us</p>
+<p>to</p>
+<p>3,424 us</p>
+<p>(</p>
+<p>0.86x</p>
+<p>ratio vs. the custom kernel at</p>
+<p>2,954 us</p>
+<p>).</p>
+<p>Step 4: Tuning Fusion Windows / Tiles (0.86x -&gt; 0.91x)</p>
+<p>Next, we wrapped each logical phase of the attention block in</p>
+<p>@must_fuse_call</p>
+<p>and swept candidate</p>
+<p>output_window_bounds</p>
+<p>and</p>
+<p>kernel_window_bounds</p>
+<p>across the fused contractions to find tile sizes that better balanced VMEM occupancy and MXU utilization than XLA&#x27;s default cost-model choices.</p>
+<p>Engineering Fix &amp; Impact:</p>
+<p>Applying the best-performing window bounds to the 3-fusion implementation reduced JAX runtime from</p>
+<p>3,424 us</p>
+<p>to</p>
+<p>3,263 us</p>
+<p>vs.</p>
+<p>2,954 us</p>
+<p>for the custom kernel, reaching</p>
+<p>0.91x</p>
+<p>(</p>
+<p>2.51x cumulative speedup</p>
+<p>).</p>
+<p>Step 5: Algorithmic &amp; Fusion Refinements (0.91x -&gt; 1.10x)</p>
+<p>At</p>
+<p>0.91x</p>
+<p>, the main remaining overhead in our 3-fusion implementation was a duplicated Q</p>
+<p>i</p>
+<p>K</p>
+<p>j</p>
+<p>T</p>
+<p>contraction: to avoid materializing the full</p>
+<p>[B, H_kv, G, block_q, block_kv]</p>
+<p>attention score matrix S</p>
+<p>ij</p>
+<p>in HBM between the row-maximum reduction and the exponential, the implementation computed Q</p>
+<p>i</p>
+<p>K</p>
+<p>j</p>
+<p>T</p>
+<p>twice</p>
+<p>—once in the first fusion to compute m</p>
+<p>ij</p>
+<p>= max</p>
+<p>k</p>
+<p>(S</p>
+<p>ij</p>
+<p>), and a second time in the next fusion to compute P</p>
+<p>ij</p>
+<p>= exp(S</p>
+<p>ij</p>
+<p>- m</p>
+<p>ij</p>
+<p>).</p>
+<p>To close the remaining gap and push our implementation past the custom kernel, we iteratively explored algorithmic restructurings, benchmarked them on TPU hardware, and inspected Xprof traces. Because the implementation is written in standard high-level JAX, we could rapidly iterate on non-trivial mathematical and fusion transformations:</p>
+<p>Eliminating the Duplicate Q</p>
+<p>i</p>
+<p>K</p>
+<p>j</p>
+<p>T</p>
+<p>Matmul (Single-Pass QK):</p>
+<p>Instead of waiting for the current block&#x27;s exact row maximum m</p>
+<p>ij</p>
+<p>before exponentiating, we restructured the softmax recurrence to scale logits relative to a pre-block reference value (with a fast numerical fallback guard) and reschedule the running rescaling outside the fusion. This collapsed the two Q</p>
+<p>i</p>
+<p>K</p>
+<p>j</p>
+<p>T</p>
+<p>fusions into a</p>
+<p>single fused pass</p>
+<p>that computes the probabilities P</p>
+<p>ij</p>
+<p>, row maximum m</p>
+<p>ij</p>
+<p>, and row sum ℓ</p>
+<p>ij</p>
+<p>together.</p>
+<p>Causal Diagonal Specialization:</p>
+<p>Splitting blocks strictly below the causal diagonal into an unmasked fast path avoided unnecessary mask slicing and element-wise masking on fully unmasked blocks.</p>
+<p>Deeper Multi-Buffering (</p>
+<p>buffering_level=5</p>
+<p>):</p>
+<p>Hoisting lightweight scalar rescaling factors outside the P</p>
+<p>ij</p>
+<p>× V</p>
+<p>j</p>
+<p>fusion reduced VMEM live-range pressure inside the fusion, unlocking quintuple asynchronous DMA buffering (</p>
+<p>buffering_level=5</p>
+<p>).</p>
+<p>Together, these algorithmic and fusion improvements cut non-kernel JAX runtime on the configuration we tuned for from</p>
+<p>3,263 us</p>
+<p>down to</p>
+<p>2,691 us</p>
+<p>vs.</p>
+<p>2,954 us</p>
+<p>for the custom kernel, boosting our</p>
+<p>0.91x</p>
+<p>into a</p>
+<p>1.10x speedup over the custom kernel</p>
+<p>(a</p>
+<p>3.05x cumulative speedup</p>
+<p>over our initial non-kernel JAX baseline).</p>
+<p>Many of these optimizations have been upstreamed to</p>
+<p>MaxText</p>
+<p>.</p>
+<p>3. Generalizing Across Configurations: Scaling to 20 Attention Benchmarks</p>
+<p>Optimizing our implementation for a single anchor configuration raised a natural question:</p>
+<p>how well does this JAX + XLA codesign approach generalize across a broader range of batch sizes, head counts, head dimensions, and sequence lengths?</p>
+<p>To find out, we evaluated our implementation across</p>
+<p>20 benchmark configurations using causal masks</p>
+<p>on</p>
+<p>Ironwood (TPU v7x)</p>
+<p>, spanning batch sizes</p>
+<p>b</p>
+<p>∈ {1, 2, 4, 8, 16, 32, 512}, sequence lengths</p>
+<p>s</p>
+<p>∈ {512, 1024 (1k), 2048 (2k), 4096 (4k), 8192 (8k), 16384 (16k)}, query/KV head counts</p>
+<p>h</p>
+<p>∈ {8, 16, 32} (both Multi-Head Attention and Grouped Query Attention with</p>
+<p>h32_kv8</p>
+<p>, i.e.,</p>
+<p>q_heads=32</p>
+<p>,</p>
+<p>kv_heads=8</p>
+<p>), and head dimensions</p>
+<p>d</p>
+<p>∈ {64, 128, 192, 256}.</p>
+<p>Across this full 20-benchmark suite (ordered below by increasing batch size), the JAX implementation generalized well, achieving up to</p>
+<p>2.43x</p>
+<p>speedup on short/medium sequence lengths, a</p>
+<p>0.98x geometric mean</p>
+<p>out-of-the-box, and a</p>
+<p>1.15x geometric mean speedup</p>
+<p>with tuned knobs (buffering levels and windows) relative to the custom kernel baseline. The chart below plots the relative performance (</p>
+<p>Custom Kernel Time / JAX Time</p>
+<p>, where</p>
+<p>&gt; 1.00x</p>
+<p>indicates lower latency for JAX) across all 20 configurations and the overall geometric mean on Ironwood (TPU v7x):</p>
+<p>Ironwood (TPU v7x) Results: Speedup Ratio (Custom Kernel Time / JAX Time, higher is better) across all 20 Benchmark Configurations (b=batch, s=seq_len, h=heads, d=head_dim).</p>
+<p>Conclusion</p>
+<p>Our Splash Attention journey on Ironwood (TPU v7x) shows that idiomatic, high-level JAX paired with targeted XLA compiler co-design is a compelling path for writing high-performance TPU workloads. While custom low-level kernels remain a powerful, battle-tested approach when fine-grained, manual control over memory hierarchies and hardware scheduling is needed, we can also unlock substantial performance directly from standard JAX primitives.</p>
+<p>Combining strong out-of-the-box XLA compiler heuristics with the flexibility to pass in declarative knobs (</p>
+<p>with_layout_constraint, must_fuse_call, buffering_level</p>
+<p>, and</p>
+<p>window_bounds</p>
+<p>) gives developers a rich spectrum of options when programming TPUs. With this compiler co-design approach, we can achieve comparable—and in many cases even better—performance than custom low-level kernels, while keeping workloads in clean, maintainable, differentiable Python code that generalizes seamlessly across diverse attention shapes on Ironwood (TPU v7x).</p>
+<p>posted in:</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Best Practices</p>
+<p>Problem-Solving</p>
+<p>Learn</p>
+<p>Solve</p>
+<p>JAX</p>
+<p>Ironwood</p>
+<p>Splash Attention</p>
+<p>TPU v7x</p>
+<p>Resources</p>
+<p>Previous</p>
+<p>Next</p>
+<p>Related Posts</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Case Studies</p>
+<p>Best Practices</p>
+<p>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</p>
+<p>DEC. 22, 2026</p>
+<p>AI</p>
+<p>Cloud</p>
+<p>Tutorials</p>
+<p>Best Practices</p>
+<p>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</p>
+<p>DEC. 22, 2026</p>
+<p>Connect</p>
+<p>Blog</p>
+<p>Bluesky</p>
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>X (Twitter)</p>
+<p>YouTube</p>
+<p>Programs</p>
+<p>Google Developer Program</p>
+<p>Google Developer Groups</p>
+<p>Google Developer Experts</p>
+<p>Accelerators</p>
+<p>Women Techmakers</p>
+<p>Google Cloud &amp; NVIDIA</p>
+<p>Developer consoles</p>
+<p>Google API Console</p>
+<p>Google Cloud Platform Console</p>
+<p>Google Play Console</p>
+<p>Firebase Console</p>
+<p>Actions on Google Console</p>
+<p>Cast SDK Developer Console</p>
+<p>Chrome Web Store Dashboard</p>
+<p>Google Home Developer Console</p>
+<p>Android</p>
+<p>Chrome</p>
+<p>Firebase</p>
+<p>Google Cloud Platform</p>
+<p>All products</p>
+<p>Manage cookies</p>
+<p>Terms</p>
+<p>Privacy</p>
+</body></html>
