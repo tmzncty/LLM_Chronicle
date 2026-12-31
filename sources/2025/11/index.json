@@ -130,6 +130,38 @@
       "snapshot": "sw-13.html",
       "archived_at": "2026-12-31",
       "sha256": "82199a8b53ce71cbed9a670dc0a4ecc8cafdbda8c09c6b07bc030b8d426d47ee"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Getty Images -v- Stability AI - Courts and Tribunals Judiciary",
+      "url": "https://www.judiciary.uk/judgments/getty-images-v-stability-ai/",
+      "snapshot": "ds-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9aac5e39c9f378c1d6ca840eb7d4520053b3ca963ed233c2076782c1e98bd851"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Getty Images v Stability AI，[2025] EWHC 2863 (Ch)，第 4–5、199–201 页",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf",
+      "snapshot": "ds-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e6c2c97ae46c74dac0a7d80e9a828dafaf0e3e4f73f8128a2c5aeccd6b6c6ab6"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Hugging Face · allenai/dolma3_mix-6T",
+      "url": "https://huggingface.co/api/datasets/allenai/dolma3_mix-6T",
+      "snapshot": "ds-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "963be17026118e20d274484cdca48bac7640caad08ae8147b709154d8040901c"
+    },
+    {
+      "ref": "[^17]",
+      "title": "[2511.21912] Tracing How Annotators Think: Augmenting Preference Judgments with Reading Processes（arXiv 初稿提交于 2025-11-26，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2511.21912",
+      "snapshot": "ds-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a90ab1b849d7755d668d7dabd02c5b0c09af2fcc6f39eff262c5da536061c957"
     }
   ]
 }

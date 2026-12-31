@@ -166,6 +166,62 @@
       "snapshot": "sw-19.html",
       "archived_at": "2026-12-31",
       "sha256": "06df37656a64b4e44c0db599ad35024189e8e9bf3284cb1a7389c568b62d961f"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Content Independence Day: no AI crawl without compensation! | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "38b4a93d02fa6b27822c49c498cea5e8d6421f56fbda2d5a6caee01678574571"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Declare your AIndependence: block AI bots, scrapers and crawlers with a single click | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/declaring-your-aindependence-block-ai-bots-scrapers-and-crawlers-with-a-single-click/",
+      "snapshot": "ds-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fddac5a1eba65ba343c91efdbe83627b99e5fbfa247ff3e7064b409d2f25bdd7"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Common Crawl - Blog - The First WMDQS-Masakhane LangID Hackathon",
+      "url": "https://commoncrawl.org/blog/the-first-wmdqs-masakhane-langid-hackathon",
+      "snapshot": "ds-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e38f2d5bff3283343c4024a4fe226842c099757658c11dc11ab1d4c47d995fa5"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Anthropic AI Class Certification: Important Information for Authors - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-ai-class-action-important-information-for-authors/",
+      "snapshot": "ds-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "740344eea133b549217f06861f9f656a52a8d779b90108e5765838b3e86bf4c8"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Common Crawl - Blog - WMDQS Shared Task on Language Identification",
+      "url": "https://commoncrawl.org/blog/wmdqs-shared-task-on-language-identification",
+      "snapshot": "ds-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1be7e1e9b1b1391c18cc02598fc72ae1cbbd0c09e5a9cf46797e9a7877121047"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Explanatory Notice and Template for the Public Summary of Training Content for general-purpose AI models | Shaping Europe’s digital future",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b6017f448e5653b0e019fa2a5a3a98a8e3acfb8a1890432d3d391294874cd31e"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Article 53: Obligations for providers of general-purpose AI models | AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "52cee76482b5158190224037c9a4aac8fa49d979975efb6852f8a619347b8a9c"
     }
   ]
 }

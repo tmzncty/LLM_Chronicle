@@ -1,0 +1,67 @@
+<!doctype html><meta charset="utf-8"><title>datatrove</title><p>https://github.com/huggingface/datatrove/releases/tag/v0.3.0</p><pre>datatrove v0.3.0
+2024-08-28T15:47:00Z https://api.github.com/repos/huggingface/datatrove/releases/172394197
+## What&#x27;s Changed
+* Added c4 badwords filter, added batch tokenization to tokenscounter by @guipenedo in https://github.com/huggingface/datatrove/pull/160
+* Add a skip parameter to all readers (defaults to zero) by @rantav in https://github.com/huggingface/datatrove/pull/167
+* Adds n-gram based decontamination by @guipenedo in https://github.com/huggingface/datatrove/pull/172
+* Fix: Handle Non-dict Objects in to_dict Without Errors by @justHungryMan in https://github.com/huggingface/datatrove/pull/139
+* Adds `tasks_per_job` to slurm executor by @guipenedo in https://github.com/huggingface/datatrove/pull/153
+* Unsigned int tokenizer and srun args by @marianna13 in https://github.com/huggingface/datatrove/pull/154
+* Enhance BaseReader to allow custom adapters access to instance variables by @justHungryMan in https://github.com/huggingface/datatrove/pull/169
+* remove ListFilter from the process_common_crawl_dump example by @QasidSaleem in https://github.com/huggingface/datatrove/pull/181
+* Hf dataset update by @hynky1999 in https://github.com/huggingface/datatrove/pull/170
+* Optimize URLFilter and add option to disable integrated wordlists by @its5Q in https://github.com/huggingface/datatrove/pull/174
+* Add progres for files by @hynky1999 in https://github.com/huggingface/datatrove/pull/176
+* Make colorization configurable for both files and console output by @guipenedo in https://github.com/huggingface/datatrove/pull/185
+* Migrate dedup to xxhash by @guipenedo in https://github.com/huggingface/datatrove/pull/179
+* [WIP] Multi-Lingual Tokenization by @beme248 in https://github.com/huggingface/datatrove/pull/147
+* Add more word tokenizers by @vsabolcec in https://github.com/huggingface/datatrove/pull/187
+* Speed up CI with uv by @guipenedo in https://github.com/huggingface/datatrove/pull/188
+* Url Index + missing hash_config struct inference by @hynky1999 in https://github.com/huggingface/datatrove/pull/191
+* Migrate pipeline blocks to new word tokenizers by @guipenedo in https://github.com/huggingface/datatrove/pull/189
+* Fix snapshot representation and numeric conversion in example Code (fineweb) by @justHungryMan in https://github.com/huggingface/datatrove/pull/192
+* Extend randomize_start feature to local executor by @justHungryMan in https://github.com/huggingface/datatrove/pull/193
+* Add description for randomize_start by @justHungryMan in https://github.com/huggingface/datatrove/pull/194
+* Allow an integer parameter for &#x27;randomize_start&#x27; in executor/base.py  by @justHungryMan in https://github.com/huggingface/datatrove/pull/199
+* Issues w/ DatatroveFolderDataset by @TJ-Solergibert in https://github.com/huggingface/datatrove/pull/203
+* code consistency about radomize_start_duration by @justHungryMan in https://github.com/huggingface/datatrove/pull/207
+* feat(ci): add trufflehog secrets detection by @McPatate in https://github.com/huggingface/datatrove/pull/211
+* fix(ci): remove unnecessary permissions by @McPatate in https://github.com/huggingface/datatrove/pull/212
+* Add label_only option to LanguageFilter by @justHungryMan in https://github.com/huggingface/datatrove/pull/210
+* Fixes text normalization by @hynky1999 in https://github.com/huggingface/datatrove/pull/218
+* Summary stats by @hynky1999 in https://github.com/huggingface/datatrove/pull/158
+* Speedup json writer by @its5Q in https://github.com/huggingface/datatrove/pull/175
+* add alternative fasttext lid models by @guipenedo in https://github.com/huggingface/datatrove/pull/226
+* Adds paths_file to readers by @guipenedo in https://github.com/huggingface/datatrove/pull/228
+* Add an example for filtering an HF dataset and push to hub by @loubnabnl in https://github.com/huggingface/datatrove/pull/201
+* checks if min_num_sentences is disabled or not before computing the n… by @QasidSaleem in https://github.com/huggingface/datatrove/pull/232
+* DocumentTokenizerContextShuffler fixes by @sippycoder in https://github.com/huggingface/datatrove/pull/229
+* add dependencies lid.py, io.py #239 by @aiqwe in https://github.com/huggingface/datatrove/pull/241
+* Add withdirs to extra_options only when not using glob_pattern by @olga1988olga in https://github.com/huggingface/datatrove/pull/244
+* Add token and char count to histogram stats by @guipenedo in https://github.com/huggingface/datatrove/pull/251
+* fix correct type inference for cached filesystems by @hynky1999 in https://github.com/huggingface/datatrove/pull/257
+* Simple enhancement for readibility by @aiqwe in https://github.com/huggingface/datatrove/pull/253
+* Fix `test_basic_article_trafilatura` test failure by @tylerjthomas9 in https://github.com/huggingface/datatrove/pull/264
+* Update MinhashConfig with detailed settings and add default language … by @justHungryMan in https://github.com/huggingface/datatrove/pull/252
+* Update README.md by @shizhediao in https://github.com/huggingface/datatrove/pull/276
+* Implement zstd Compression Support for JSONL and Parquet Files by @justHungryMan in https://github.com/huggingface/datatrove/pull/230
+* Update filter_hf_dataset.py by @shizhediao in https://github.com/huggingface/datatrove/pull/274
+* Add expand_metadata Option to JsonlWriter by @justHungryMan in https://github.com/huggingface/datatrove/pull/268
+* Add shuffle option on huggingface reader by @justHungryMan in https://github.com/huggingface/datatrove/pull/224
+
+## New Contributors
+* @rantav made their first contribution in https://github.com/huggingface/datatrove/pull/167
+* @QasidSaleem made their first contribution in https://github.com/huggingface/datatrove/pull/181
+* @its5Q made their first contribution in https://github.com/huggingface/datatrove/pull/174
+* @beme248 made their first contribution in https://github.com/huggingface/datatrove/pull/147
+* @vsabolcec made their first contribution in https://github.com/huggingface/datatrove/pull/187
+* @TJ-Solergibert made their first contribution in https://github.com/huggingface/datatrove/pull/203
+* @McPatate made their first contribution in https://github.com/huggingface/datatrove/pull/211
+* @loubnabnl made their first contribution in https://github.com/huggingface/datatrove/pull/201
+* @sippycoder made their first contribution in https://github.com/huggingface/datatrove/pull/229
+* @aiqwe made their first contribution in https://github.com/huggingface/datatrove/pull/241
+* @olga1988olga made their first contribution in https://github.com/huggingface/datatrove/pull/244
+* @tylerjthomas9 made their first contribution in https://github.com/huggingface/datatrove/pull/264
+* @shizhediao made their first contribution in https://github.com/huggingface/datatrove/pull/276
+
+**Full Changelog**: https://github.com/huggingface/datatrove/compare/v0.2.0...v0.3.0</pre>

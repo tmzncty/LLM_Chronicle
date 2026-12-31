@@ -729,6 +729,46 @@
       "snapshot": "sw-91.html",
       "archived_at": "2026-12-31",
       "sha256": "b131368a948a5e01931158314e8101caee84cbf2dddd2774b44ccd157c33e521"
+    },
+    {
+      "ref": "[^92]",
+      "title": "[2611.01539] The Structure of Disagreement in Emotion Annotation（arXiv 初稿提交于 2026-11-01，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2611.01539",
+      "snapshot": "ds-92.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c000c2c6d016519db245d1053920250bf8cee6bdbb703396a37928adcbf43670"
+    },
+    {
+      "ref": "[^93]",
+      "title": "[2611.13614v1] Emilia2: A Large-Scale Dataset for Controllable Long-Form Speech Generation",
+      "url": "https://arxiv.org/abs/2611.13614v1",
+      "snapshot": "ds-93.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d39fc0b3752d192c1e4d76d0ce1d3a4bbfd587c991c69ba649e8c9eff415a9ae"
+    },
+    {
+      "ref": "[^94]",
+      "title": "Fair Use Goes to the Judge: The Final Briefs in Authors Guild v. OpenAI - The Authors Guild",
+      "url": "https://authorsguild.org/news/final-briefs-in-authors-guild-v-openai/",
+      "snapshot": "ds-94.html",
+      "archived_at": "2026-12-31",
+      "sha256": "04df60850bad916e0d248e4c8608e275b626fab6eb12ea53f5c9622ea9c7614e"
+    },
+    {
+      "ref": "[^95]",
+      "title": "Common Crawl - Blog - Measuring what the crawler sees",
+      "url": "https://commoncrawl.org/blog/measuring-what-the-crawler-sees",
+      "snapshot": "ds-95.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e5ccfbe198372f023f53e9c7ad2c6d680702037108b6390c2395cbfe635b93c1"
+    },
+    {
+      "ref": "[^96]",
+      "title": "Anthropic Settlement Update: Payments Start November 23 - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-settlement-update-check-your-claim-by-november-20/",
+      "snapshot": "ds-96.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0437e2c08f1f2fab67266797e452bde08b8d4f1bbd0d61fa984ec8c0c2d8bf74"
     }
   ]
 }

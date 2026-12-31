@@ -61,6 +61,14 @@
       "snapshot": "sw-8.html",
       "archived_at": "2026-12-31",
       "sha256": "badb5d2ca625d817b9bb747d45392fb7871a454274bbe73008cf5a002941932a"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2105.10990] Wisdom for the Crowd: Discoursive Power in Annotation Instructions for Computer Vision（arXiv 初稿提交于 2021-05-23，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2105.10990",
+      "snapshot": "ds-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "71678fb28947704d12f5aad8f758ba2eb905050e75267c67ce90af4ba8562dfd"
     }
   ]
 }

@@ -49,6 +49,14 @@
       "snapshot": "sw-6.html",
       "archived_at": "2026-12-31",
       "sha256": "6574d40528df3da0d3a63b18a10a7f5a1123b7706613f906e8d185a67e73e203"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[1712.05796] A Data-Driven Analysis of Workers' Earnings on Amazon Mechanical Turk（arXiv 初稿提交于 2017-12-14，内容据所引版本）",
+      "url": "https://arxiv.org/abs/1712.05796",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "40c56dc80fd3adaa4fd89468f1a7cb75d903204a4e007a1a470274cad021f33f"
     }
   ]
 }

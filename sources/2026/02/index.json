@@ -184,6 +184,22 @@
       "snapshot": "sw-21.html",
       "archived_at": "2026-12-31",
       "sha256": "67603f1d8ce716d0051eb3ace02ed87ed7359a9bcd0f60c7ecd4fdeba7b7d21f"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Common Crawl - Blog - CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Data",
+      "url": "https://commoncrawl.org/blog/commonlid-re-evaluating-state-of-the-art-language-identification-performance-on-web-data",
+      "snapshot": "ds-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2c48dd388666154868af5dfd8b9cee4bcede13c77c75416ebe431f3030659576"
+    },
+    {
+      "ref": "[^23]",
+      "title": "NeMo-Curator v1.1.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v1.1.0",
+      "snapshot": "ds-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d1bb312e82616bdbdd1e69891a4d9c3ffab44f758be8338b43d6ddc7c9a7ed44"
     }
   ]
 }

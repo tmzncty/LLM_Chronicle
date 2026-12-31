@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>NeMo-Curator</title><p>https://github.com/NVIDIA-NeMo/Curator/releases/tag/v1.1.0</p><pre>NeMo-Curator v1.1.0
+2026-02-23T22:04:05Z https://api.github.com/repos/NVIDIA-NeMo/Curator/releases/289612759
+### New Features
+
+- **Stage and Pipeline Benchmarking**: Benchmarking for all modalities (text, image, video, audio)
+- **YAML Configuration**: Declarative pipeline configuration with pre-built configs for code filtering, deduplication, heuristic filtering, and FastText
+- **Pipeline Performance and Metric Logging**: Automatic tracking of processing time, throughput, and resource usage; detailed logs and error reporting for failed stages
+
+### Improvements
+
+- **Video**: Removed InternVideo2; vLLM 0.15.1, FFmpeg 8.0.1
+- **Audio**: Enhanced ASR/WER docs, robust manifest handling
+- **Image**: Optimized batch sizes (batch_size=100, num_threads=16), memory guidance
+- **Text**: Better memory management for large-scale semantic deduplication
+- **Deduplication**: Cloud storage (S3, GCS, Azure) for ParquetReader/Writer, non-blocking ID generation, empty batch handling
+
+### Dependency Updates
+
+- Transformers 4.55.2, vLLM 0.15.1, FFmpeg 8.0.1
+- Security patches: aiohttp, urllib3, python-multipart, setuptools
+
+### Bug Fixes
+
+- FastText numpy&gt;2 compatibility, NeMo doc links, ID generator blocking, vLLM video API, Gliner/SDG tutorials, semantic dedup test reliability
+
+### Infrastructure
+
+- Secrets detection, Dependabot, enhanced install tests, AWS runner support, Docker/uv optimization, Cursor rules
+
+### Breaking Changes
+
+- **InternVideo2 Removed**: Use Cosmos-Embed1 for video embeddings
+
+### Documentation
+
+- Heuristic filter guide, distributed classifier memory guidance, installation troubleshooting, memory management, AWS credentials</pre>

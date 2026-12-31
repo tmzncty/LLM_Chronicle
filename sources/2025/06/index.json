@@ -121,6 +121,62 @@
       "snapshot": "sw-13.html",
       "archived_at": "2026-12-31",
       "sha256": "429334d9fd544cd520e5660f973e23dd78a4543637bbb5f0a048b3647014e97c"
+    },
+    {
+      "ref": "[^14]",
+      "title": "dolma v1.2.0",
+      "url": "https://github.com/allenai/dolma/releases/tag/v1.2.0",
+      "snapshot": "ds-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "88fef066bace12ef9ac28d14a7310e8e0aae0de2c26f2ccbf6a66b63da479125"
+    },
+    {
+      "ref": "[^15]",
+      "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy | OpenAI",
+      "url": "https://openai.com/index/response-to-nyt-data-demands/",
+      "snapshot": "ds-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18c10be8a2123a47db7a1f4bb7f9f13a5cc7c3b1591ebd765090041a422875d5"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Bartz v. Anthropic，卷宗 231，2025-06-23，特别参见第 31–32 页",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf",
+      "snapshot": "ds-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b20787511ec95e8e6c5318aee86562933931abaf489431eeae0ba11de05b5837"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Mixed Decision in Anthropic AI Case: Authors Guild Responds to Summary Judgment in Bartz v. Anthropic - The Authors Guild",
+      "url": "https://authorsguild.org/news/mixed-decision-in-anthropic-ai-case/",
+      "snapshot": "ds-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ccab78303e90fda1b04895c30abbe76994a9b7e666300273d4e22a465ad6769e"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Kadrey v. Meta Platforms，卷宗 598，2025-06-25，见第 3–4 页及结论",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.598.0.pdf",
+      "snapshot": "ds-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b81190ed289ae320482e60028d38d13ee18a1f7184c849a51277a50c8b902e73"
+    },
+    {
+      "ref": "[^19]",
+      "title": "AG on Meta AI Ruling: Meta Gets a Technical Win, but the Law Favors Authors - The Authors Guild",
+      "url": "https://authorsguild.org/news/meta-ai-ruling-meta-gets-technical-win-but-law-favors-authors/",
+      "snapshot": "ds-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "803a1eb3426fc5f52ebbc0cacbd30cabe87ba2e4f9c1cafdc5356900b04e1475"
+    },
+    {
+      "ref": "[^20]",
+      "title": "[2506.20920] FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language",
+      "url": "https://arxiv.org/abs/2506.20920",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "16782a46a4eeb42692d8ac3bda233278041c2475a93ccfb5924a93e56f77b6fc"
     }
   ]
 }

@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>datatrove</title><p>https://github.com/huggingface/datatrove/releases/tag/v0.4.0</p><pre>datatrove v0.4.0
+2024-12-06T18:43:59Z https://api.github.com/repos/huggingface/datatrove/releases/189465632
+## What&#x27;s Changed
+* Readme nits by @hynky1999 in https://github.com/huggingface/datatrove/pull/280
+* Fixed a bug that in the reader pipline, the document count is always less that the actual number of documents by the number of files. by @lyuwen in https://github.com/huggingface/datatrove/pull/286
+* Fix languages listify bug by @BramVanroy in https://github.com/huggingface/datatrove/pull/294
+* [Fixbug] Ensure only one task will be launched for each srun cmd by @silverriver in https://github.com/huggingface/datatrove/pull/296
+* [fixbug]: Fixed the issue in MinhashBuildIndex where get_datafolder w… by @Youggls in https://github.com/huggingface/datatrove/pull/307
+* FineWeb-2: multilingual, numpy 2.0, minhash improvements by @guipenedo and @hynky1999 in https://github.com/huggingface/datatrove/pull/285:
+  - upgrades to support numpy 2.0
+  - added additional word tokenizers and revamped word tokenizer assignment mechanism
+  - MinHash optimizations + new rust tool to speed up step3
+  - MinHash cluster sizes feature
+  - fixed memory leaks from some word tokenizers
+  - updated url blocklists
+  - added caching to some word tokenization calls
+  - glotlid support
+  - general bugfixes
+
+
+
+
+## New Contributors
+* @lyuwen made their first contribution in https://github.com/huggingface/datatrove/pull/286
+* @BramVanroy made their first contribution in https://github.com/huggingface/datatrove/pull/294
+* @silverriver made their first contribution in https://github.com/huggingface/datatrove/pull/296
+* @Youggls made their first contribution in https://github.com/huggingface/datatrove/pull/307
+
+**Full Changelog**: https://github.com/huggingface/datatrove/compare/v0.3.0...v0.4.0</pre>

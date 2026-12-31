@@ -56,6 +56,22 @@
       "snapshot": "hw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "b6e252690fbf22cdf5bfd46a1deef13915a6de218d0ddf5f6de8aa710bd250bb"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[1911.06154] CCAligned: A Massive Collection of Cross-Lingual Web-Document Pairs（按初稿提交日）",
+      "url": "https://arxiv.org/abs/1911.06154",
+      "snapshot": "ds-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c2ce4df3fa948492398ce82cb643ccc08f734e555d61d9cb98bc751dbbd2c0a4"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[1911.05507] Compressive Transformers for Long-Range Sequence Modelling",
+      "url": "https://arxiv.org/abs/1911.05507",
+      "snapshot": "ds-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "24ebe5bd438aebdb09be1f93470d0db4d84ee09f30ddfb97b137fac113247f09"
     }
   ],
   "updated_at": "2026-12-31"

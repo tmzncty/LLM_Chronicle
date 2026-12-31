@@ -98,6 +98,22 @@
       "snapshot": "sw-11.html",
       "archived_at": "2026-12-31",
       "sha256": "82defb7ea007a7ffd902b442c209116b9c53c7ad90f9497a7624af7b809dfd3c"
+    },
+    {
+      "ref": "[^12]",
+      "title": "[2201.05955] WANLI: Worker and AI Collaboration for Natural Language Inference Dataset Creation（arXiv 初稿提交于 2022-01-16，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2201.05955",
+      "snapshot": "ds-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1823d383612b39da610769e074b4ef8cd8c151faf20f2085267749bc6c6db109"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2201.06642] Towards a Cleaner Document-Oriented Multilingual Crawled Corpus",
+      "url": "https://arxiv.org/abs/2201.06642",
+      "snapshot": "ds-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0209739f71ae2bf65ff2828c5cd19f7e974456b017caa6a8f4ca4712f75c5570"
     }
   ],
   "updated_at": "2026-12-31"

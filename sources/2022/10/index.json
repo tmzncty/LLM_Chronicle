@@ -77,6 +77,22 @@
       "snapshot": "hw-10.html",
       "archived_at": "2026-12-31",
       "sha256": "0c7419569e6232f2fde6f42c63e50e6907ea8642978394320783083814be4076"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2210.02697v1] DexGraspNet: A Large-Scale Robotic Dexterous Grasp Dataset for General Objects Based on Simulation",
+      "url": "https://arxiv.org/abs/2210.02697v1",
+      "snapshot": "ds-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbcea0983109514df109f7181a72c92e672f83e5c8183f21cce03ee04089c8b7"
+    },
+    {
+      "ref": "[^12]",
+      "title": "[2210.08402] LAION-5B: An open large-scale dataset for training next generation image-text models",
+      "url": "https://arxiv.org/abs/2210.08402",
+      "snapshot": "ds-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "778fed09c44b06bf67645a5bdbd075d21b1b2f3c3f641866648842c81a8dcde0"
     }
   ],
   "updated_at": "2026-12-31"

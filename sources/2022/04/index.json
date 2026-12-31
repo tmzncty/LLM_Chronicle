@@ -102,6 +102,30 @@
       "snapshot": "hist-11.html",
       "archived_at": "2026-12-31",
       "sha256": "14bed9b1fed2cbda9920ec9ddc89b09a30b396788df511add81ffbe6ef089d9b"
+    },
+    {
+      "ref": "[^12]",
+      "title": "[2204.01075] Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI（arXiv 初稿提交于 2022-04-03，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2204.01075",
+      "snapshot": "ds-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "72b8f68844c6a564702ce3e443d2864836b7becda668bb6aed312831d84ed124"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2204.05862] Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback（arXiv 初稿提交于 2022-04-12，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2204.05862",
+      "snapshot": "ds-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "908d915a52ce8f94824a25064d63135be88d86e640f60bcc5e62026f74a24721"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Training a helpful and harmless assistant with RLHF \\ Anthropic",
+      "url": "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
+      "snapshot": "ds-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "63a765f033ca66d33c1c1d6058d7f299f7cc05a160043723437131d00f0e6453"
     }
   ],
   "updated_at": "2026-12-31"

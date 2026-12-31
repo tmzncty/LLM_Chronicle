@@ -479,6 +479,38 @@
       "snapshot": "sw-64.html",
       "archived_at": "2026-12-31",
       "sha256": "d6ea9fa311678e8a3e6580476c3e838e8bc92691d4d3916d307099284cc4a0a7"
+    },
+    {
+      "ref": "[^65]",
+      "title": "In re OpenAI, Inc., Copyright Infringement Litigation，25-md-3143，卷宗 1881，原告申请部分简易判决的书状，公开删节版",
+      "url": "https://authorsguild.org/app/uploads/2026/09/2026-09-05-Redaction-dckt-1881_0.pdf",
+      "snapshot": "ds-65.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3287cb9c7689ef7eb3c15ed83a2856a7764da19cd0ba1bad9d0fae52813082df"
+    },
+    {
+      "ref": "[^66]",
+      "title": "Authors Guild and Co-Plaintiffs File Motion for Summary Judgment v. OpenAI and Microsoft - The Authors Guild",
+      "url": "https://authorsguild.org/news/plaintiffs-file-motion-for-summary-judgment-v-openai-and-microsoft/",
+      "snapshot": "ds-66.html",
+      "archived_at": "2026-12-31",
+      "sha256": "04de98f015449b74f55c71a27a90bb7672ef9879db7ba37e95c952326ebde0f6"
+    },
+    {
+      "ref": "[^67]",
+      "title": "[2609.30297v1] Bootstrapping Conversational Recommendation Agents At Spotify: Synthetic Data Generation and Self-Improvement Loops",
+      "url": "https://arxiv.org/abs/2609.30297v1",
+      "snapshot": "ds-67.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7bac0c0606699849f7e8836b7e3e525a551bb97b791072e11fa1264ec81925ce"
+    },
+    {
+      "ref": "[^68]",
+      "title": "datatrove v0.10.1",
+      "url": "https://github.com/huggingface/datatrove/releases/tag/v0.10.1",
+      "snapshot": "ds-68.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3d28b2d44dfc03da6f4924545b45fd01bfb1214d226997cd5e425ef9da1f62f4"
     }
   ],
   "updated_at": "2026-12-31"

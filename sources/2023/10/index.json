@@ -183,6 +183,54 @@
       "snapshot": "sw-23.html",
       "archived_at": "2026-12-31",
       "sha256": "201c6d2d51655fb7edf5be6148e45150b693d6797b9a4fe99a15e938a2ed53b3"
+    },
+    {
+      "ref": "[^24]",
+      "title": "[2310.01377] UltraFeedback: Boosting Language Models with Scaled AI Feedback（arXiv 初稿提交于 2023-10-02，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2310.01377",
+      "snapshot": "ds-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "badf8d6d08954148bb7af11630d18de6899f76a4f99bafe985c160ffe5b57af0"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2310.06786] OpenWebMath: An Open Dataset of High-Quality Mathematical Web Text",
+      "url": "https://arxiv.org/abs/2310.06786",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "165c59d8c7c2d934bcff2965af16121deaa432a521925de80d1f5183e5ea47dd"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2310.08864v1] Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+      "url": "https://arxiv.org/abs/2310.08864v1",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "67695d682d49a63f7d7bdf154d030f0738b847b5a2faf72acd2f0dc7c2696bd0"
+    },
+    {
+      "ref": "[^27]",
+      "title": "[2310.16787] The Data Provenance Initiative: A Large Scale Audit of Dataset Licensing & Attribution in AI（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2310.16787",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d751d009814999371cdd0aca21e19c2a8114752cf267af62cf595b7fea3e52cd"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2310.17589] An Open Source Data Contamination Report for Large Language Models（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2310.17589",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d767bae29daf8cfc559b68655cac1ae6d3cf34b63f163dfba65297e984e2534a"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2310.17623] Proving Test Set Contamination in Black Box Language Models（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2310.17623",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d3fdfd271182f87f732ef2014e85219698ec7c283dc6793c5b7ab5d5933dd648"
     }
   ],
   "updated_at": "2026-12-31"

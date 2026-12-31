@@ -205,6 +205,22 @@
       "snapshot": "sw-25.html",
       "archived_at": "2026-12-31",
       "sha256": "3d876c16d155d3a74d04d1d77caef4a49093bd5acd5b99f1c7bbb18124aa4069"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2604.11290v1] Polyglot Teachers: Evaluating Language Models for Multilingual Synthetic Data Generation",
+      "url": "https://arxiv.org/abs/2604.11290v1",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "164d51cd0610c581dbb0937f902b4bdf44f4cc13d40d5558e1897a8551821dd0"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Anthropic Settlement Update: 91.3 Percent of Books Claimed in Settlement - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-settlement-update-91-percent-of-books-claimed/",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f594d910e5825087976c703573fdadf41dad4e89fbef4bc9e8605ca965265139"
     }
   ]
 }

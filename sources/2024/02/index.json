@@ -218,6 +218,38 @@
       "snapshot": "sw-26.html",
       "archived_at": "2026-12-31",
       "sha256": "c23ff26f1ebbf1a9a73f0834c2f335ade230b6d5294cda089c22d04bda231e31"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Common Crawl - Blog - Balancing Discovery and Privacy: A Look Into Opt–Out Protocols",
+      "url": "https://commoncrawl.org/blog/balancing-discovery-and-privacy-a-look-into-opt-out-protocols",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1dfb4f9a6cf821412a1b04e15599a6e573be5a750100add8b5c07ddc4c20c532"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2402.10176v1] OpenMathInstruct-1: A 1.8 Million Math Instruction Tuning Dataset",
+      "url": "https://arxiv.org/abs/2402.10176v1",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9cd48baa5372a66c028acb68f3aeea4b67bc7ceba1e295b934daadf5ef9ee62b"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Common Crawl - Blog - A Further Look Into the Prevalence of Various ML Opt–Out Protocols",
+      "url": "https://commoncrawl.org/blog/a-further-look-into-the-prevalence-of-various-ml-opt-out-protocols",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fea22e2a4cfdf1797a42ace7f69682cecc0917a85656d96e3cb4f3bc6f9b5a9e"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Google expands partnership with Reddit",
+      "url": "https://blog.google/inside-google/company-announcements/expanded-reddit-partnership/",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a5ba969883971906f29569f92b4ffbeb0f7650113771fdce523b30fc62ecfa83"
     }
   ],
   "updated_at": "2026-12-31"

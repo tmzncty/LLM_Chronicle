@@ -175,6 +175,22 @@
       "snapshot": "sw-18.html",
       "archived_at": "2026-12-31",
       "sha256": "59cc42de80305ee85f87dd5a1b5ef9e8ff598c805a3ff0a31fef439c775991bb"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Common Crawl - Blog - CommonLID Update: New Tools, Growing Impact",
+      "url": "https://commoncrawl.org/blog/commonlid-update-new-tools-growing-impact",
+      "snapshot": "ds-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dea0d48849bc5ce0caff3785a13bb8576df990067e0036d2b86e7df185c044a7"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Common Crawl - Blog - CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Data",
+      "url": "https://commoncrawl.org/blog/commonlid-re-evaluating-state-of-the-art-language-identification-performance-on-web-data",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2c48dd388666154868af5dfd8b9cee4bcede13c77c75416ebe431f3030659576"
     }
   ],
   "updated_at": "2026-12-31"

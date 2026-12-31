@@ -194,6 +194,38 @@
       "snapshot": "sw-23.html",
       "archived_at": "2026-12-31",
       "sha256": "746a43525f3304ba46becbc5e16f8993df0086aab0569eaa588b2760e02e08ad"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Declare your AIndependence: block AI bots, scrapers and crawlers with a single click | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/declaring-your-aindependence-block-ai-bots-scrapers-and-crawlers-with-a-single-click/",
+      "snapshot": "ds-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fddac5a1eba65ba343c91efdbe83627b99e5fbfa247ff3e7064b409d2f25bdd7"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2407.05361v1] Emilia: An Extensive, Multilingual, and Diverse Speech Dataset for Large-Scale Speech Generation",
+      "url": "https://arxiv.org/abs/2407.05361v1",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5c9f915af9bb45b0b723394397ceb14c6c4c55690028fb4b36fa38475621c3d2"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2407.14933] Consent in Crisis: The Rapid Decline of the AI Data Commons（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2407.14933",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "429dbf4455e68914ca3562f8f6448e6659df7f25fbac1d26e47b27e82fe1755b"
+    },
+    {
+      "ref": "[^27]",
+      "title": "AI models collapse when trained on recursively generated data | Nature",
+      "url": "https://www.nature.com/articles/s41586-024-07566-y",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "58ef2f720b872e3f7f9ee49933f6c95d39d02336df95f8d0c67fb48555d72cca"
     }
   ],
   "updated_at": "2026-12-31"

@@ -293,6 +293,22 @@
       "snapshot": "sw-37.html",
       "archived_at": "2026-12-31",
       "sha256": "a5e739d86069716a67f370bc9bd40e9c00c9009c4823c8d53185737e9cb3ae49"
+    },
+    {
+      "ref": "[^38]",
+      "title": "Report and impact assessment on Copyright and Artificial Intelligence - GOV.UK",
+      "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence",
+      "snapshot": "ds-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "378141177bbdb14b2659237a85d66626f70f5ede571b0507eff460297cb93f91"
+    },
+    {
+      "ref": "[^39]",
+      "title": "Report on Copyright and Artificial Intelligence - GOV.UK",
+      "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
+      "snapshot": "ds-39.html",
+      "archived_at": "2026-12-31",
+      "sha256": "97f26f82c8e203e866f6931f94c096529abc07098d2b65d1309766bb7a740b51"
     }
   ],
   "unreferenced_sources": [

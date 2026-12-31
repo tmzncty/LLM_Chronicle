@@ -143,6 +143,22 @@
       "snapshot": "sw-18.html",
       "archived_at": "2026-12-31",
       "sha256": "4651f8772d2de22fcd2beada9f40f93454e36ca79adc53a841ce5662d0e495fd"
+    },
+    {
+      "ref": "[^19]",
+      "title": "[2504.05535] COIG-P: A High-Quality and Large-Scale Chinese Preference Dataset for Alignment with Human Values",
+      "url": "https://arxiv.org/abs/2504.05535",
+      "snapshot": "ds-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "077784e50199615ca0c277e959af7aaa3d054068e3d7eb7f3acabe459181248f"
+    },
+    {
+      "ref": "[^20]",
+      "title": "[2504.16084v1] TTRL: Test-Time Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2504.16084v1",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f006013e6381460ac387b1151b6e27bdbdbd3c84629e6cf6f0aa22bf4ce4dbd4"
     }
   ]
 }

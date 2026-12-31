@@ -253,6 +253,70 @@
       "snapshot": "sw-31.html",
       "archived_at": "2026-12-31",
       "sha256": "5e25b7da85871fd335bcdcb3271d9dfb4b9de2186bc817911732a6b4f85df92c"
+    },
+    {
+      "ref": "[^32]",
+      "title": "[2403.07857v1] Fairness Feedback Loops: Training on Synthetic Data Amplifies Bias",
+      "url": "https://arxiv.org/abs/2403.07857v1",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f74d3681e1e5d11f45a01f94c734f734a9faed8b8758f44c5816dc59e8bc778c"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Global news partnerships: Le Monde and Prisa Media | OpenAI",
+      "url": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5daf121ecf3a8f7d2d625cdc77711e587d7078c92877c3b9f671f058d84b9541"
+    },
+    {
+      "ref": "[^34]",
+      "title": "[2403.12945v1] DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+      "url": "https://arxiv.org/abs/2403.12945v1",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1d5e2090d899fad8274b0ee27c1d9f2b2877fdcee9a4d91be962be01a16377a4"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Cosmopedia: how to create large-scale synthetic data for pre-training Large Language Models",
+      "url": "https://huggingface.co/blog/cosmopedia",
+      "snapshot": "ds-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4cc16f1c355654b078b567f22b064a8677b7408ca1196dece4fe2533cf31c7b1"
+    },
+    {
+      "ref": "[^36]",
+      "title": "[2403.18058] COIG-CQIA: Quality is All You Need for Chinese Instruction Fine-tuning",
+      "url": "https://arxiv.org/abs/2403.18058",
+      "snapshot": "ds-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "873b761594093a4d76c13fc4e5e260c7ea4ddae164d9c19a24de92c1061305df"
+    },
+    {
+      "ref": "[^37]",
+      "title": "数据卡 · M-A-P/COIG-CQIA",
+      "url": "https://huggingface.co/datasets/M-A-P/COIG-CQIA/raw/main/README.md",
+      "snapshot": "ds-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "443a6f35b9ef92a17246295acdeeecfe4dc8ae067ead87e55982fc2df01d9ac0"
+    },
+    {
+      "ref": "[^38]",
+      "title": "Hugging Face · wenbopan/Chinese-dpo-pairs",
+      "url": "https://huggingface.co/api/datasets/wenbopan/Chinese-dpo-pairs",
+      "snapshot": "ds-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0c2f742beb980cc7e7adacce1d792d606b122fedca291a287f4f8b18f56f9e42"
+    },
+    {
+      "ref": "[^39]",
+      "title": "数据卡 · wenbopan/Chinese-dpo-pairs",
+      "url": "https://huggingface.co/datasets/wenbopan/Chinese-dpo-pairs/raw/main/README.md",
+      "snapshot": "ds-39.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8fe6da8566d65eab77c5946a5297d543bb8ec590b4e77df32b103e24a3a87dd0"
     }
   ],
   "updated_at": "2026-12-31"

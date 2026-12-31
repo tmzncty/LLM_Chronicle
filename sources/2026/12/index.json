@@ -5327,6 +5327,62 @@
       "snapshot": "sw-794.html",
       "archived_at": "2026-12-31",
       "sha256": "3d95eecf40c6df1953de75caab5415a92eff2fcbbd6a29d6b2a7d4e664a1d348"
+    },
+    {
+      "ref": "[^795]",
+      "title": "[2612.10488v1] Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers",
+      "url": "https://arxiv.org/abs/2612.10488v1",
+      "snapshot": "ds-795.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d3b3bfb631551cee7c116f0a419acc47e8379e831ae0e1045f5837b34044133c"
+    },
+    {
+      "ref": "[^796]",
+      "title": "Anthropic Settlement Update: Next Payments the Week of December 14; Review Your Portal by December 11 - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-settlement-update-next-payments-december-14/",
+      "snapshot": "ds-796.html",
+      "archived_at": "2026-12-31",
+      "sha256": "befed0cb14a44e794e8dcc7a817cd8790209607f9ae0fdc8c90709fe647ad34c"
+    },
+    {
+      "ref": "[^797]",
+      "title": "datatrove v0.11.0",
+      "url": "https://github.com/huggingface/datatrove/releases/tag/v0.11.0",
+      "snapshot": "ds-797.html",
+      "archived_at": "2026-12-31",
+      "sha256": "919f99f6d65c25766543e9223908f306eb27640dfd05a0c93caa8141a93c8303"
+    },
+    {
+      "ref": "[^798]",
+      "title": "[2612.29411v1] What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "url": "https://arxiv.org/abs/2612.29411v1",
+      "snapshot": "ds-798.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d5005048b8ead130e4499315006d54d0cc7bf21621331ba944319c7be9820588"
+    },
+    {
+      "ref": "[^799]",
+      "title": "Common Crawl - Blog - December 2026 Crawl Archive Now Available",
+      "url": "https://commoncrawl.org/blog/december-2026-crawl-archive-now-available",
+      "snapshot": "ds-799.html",
+      "archived_at": "2026-12-31",
+      "sha256": "869fe26b7f3d391c13161f8bb55febe9b85ce5f9efa32d4312fe661eac8e4687"
+    },
+    {
+      "ref": "[^800]",
+      "title": "[2612.36307v1] CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing",
+      "url": "https://arxiv.org/abs/2612.36307v1",
+      "snapshot": "ds-800.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a5b6c5f275d71bb15866b6dfec41c188375813312a69392f9ca82d9656a6fb7"
+    },
+    {
+      "ref": "[^801]",
+      "title": "[2612.48737v1] OpenPerspectiveAPI: Open Distillations of the Perspective API",
+      "url": "https://arxiv.org/abs/2612.48737v1",
+      "snapshot": "ds-801.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b4bf2db5650f7f7a25bfb4663eedf1467f2434db344bd18e15ace1388076e0b5"
     }
   ],
   "updated_at": "2026-12-31",

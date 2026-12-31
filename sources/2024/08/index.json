@@ -227,6 +227,38 @@
       "snapshot": "sw-28.html",
       "archived_at": "2026-12-31",
       "sha256": "f228979b271103af324ebcba579c88c15ddf5c4f2b389308d401c483ad1241f7"
+    },
+    {
+      "ref": "[^29]",
+      "title": "NeMo-Curator v0.4.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v0.4.0",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "22d12bb257239767b5f91b7eecb4265fb91f594a54ebc4b6a624d98f0b7e4958"
+    },
+    {
+      "ref": "[^30]",
+      "title": "datatrove v0.3.0",
+      "url": "https://github.com/huggingface/datatrove/releases/tag/v0.3.0",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c0203bb8ea2a630ed836ed7e2c445ed2b29c1bbc8bfb77f8b064a3195f32416d"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Hugging Face · BAAI/Infinity-Preference",
+      "url": "https://huggingface.co/api/datasets/BAAI/Infinity-Preference",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f12bc3db3db2f04d852ed39ab56d64dcb806c31e658839a35b46598df19bcfb"
+    },
+    {
+      "ref": "[^32]",
+      "title": "数据卡 · BAAI/Infinity-Preference",
+      "url": "https://huggingface.co/datasets/BAAI/Infinity-Preference/raw/main/README.md",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ff8a4d7a7d87329c3cfcd473535dee190cefb4f861a378474eeadd9a8dd82edc"
     }
   ],
   "updated_at": "2026-12-31"

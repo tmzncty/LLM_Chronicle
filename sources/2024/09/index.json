@@ -221,6 +221,38 @@
       "snapshot": "sw-28.html",
       "archived_at": "2026-12-31",
       "sha256": "58b63eb590def0d8251eb03dc4100edd811ddd893e9e1738802c8cc8dd8529b0"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2409.07431v1] Synthetic continued pretraining",
+      "url": "https://arxiv.org/abs/2409.07431v1",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5d2d04c05368e56e36c05dc09ca1d26f36ec193f9fac9fd1e8524bb2c0918a7a"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Hugging Face · BAAI/CCI3-HQ",
+      "url": "https://huggingface.co/api/datasets/BAAI/CCI3-HQ",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dd222b8718655ccdf99e5d4944c812d354349b22a27a1c7a9ed0d893a8fd8c78"
+    },
+    {
+      "ref": "[^31]",
+      "title": "Hugging Face · BAAI/CCI3-Data",
+      "url": "https://huggingface.co/api/datasets/BAAI/CCI3-Data",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0955bffc77289131e136e4fdc920333396096f7e27f616d8c17d01c4bb840807"
+    },
+    {
+      "ref": "[^32]",
+      "title": "dolma v1.0.14",
+      "url": "https://github.com/allenai/dolma/releases/tag/v1.0.14",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d19b064543c4b3f2df856be5e0f03ba04fdbbf6812ae8c56743c2074ed3e42e3"
     }
   ],
   "updated_at": "2026-12-31",

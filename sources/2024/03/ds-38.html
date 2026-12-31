@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Hugging Face · wenbopan/Chinese-dpo-pairs</title></head><body><pre style="white-space:pre-wrap">{
+  &quot;id&quot;: &quot;wenbopan/Chinese-dpo-pairs&quot;,
+  &quot;createdAt&quot;: &quot;2024-03-29T08:45:17.000Z&quot;,
+  &quot;lastModified&quot;: &quot;2024-04-02T09:19:22.000Z&quot;,
+  &quot;description&quot;: &quot;\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Chinese-dpo-pairs\n\t\n\nWell-curated 10K reference pairs in Chinese. Data are created by GPT-3.5 translation from multiple sources, including:\n\nflan_v2, sharegpt, ultrachat, evol_instruct and false_qa. Sampled from argilla/ultrafeedback-binarized-preferences-cleaned\nopen_orca. From Intel/orca_dpo_pairs\ntruthy_dpo. From jondurbin/truthy-dpo-v0.1\n\nTo ensure quality, I originally translated over 30K samples, then dropped all tranlations with unmatched line number or… See the full description on the dataset page: https://huggingface.co/datasets/wenbopan/Chinese-dpo-pairs.&quot;,
+  &quot;cardData&quot;: {
+    &quot;license&quot;: &quot;mit&quot;,
+    &quot;dataset_info&quot;: {
+      &quot;config_name&quot;: &quot;train&quot;,
+      &quot;features&quot;: [
+        {
+          &quot;name&quot;: &quot;prompt&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        },
+        {
+          &quot;name&quot;: &quot;system&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        },
+        {
+          &quot;name&quot;: &quot;chosen&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        },
+        {
+          &quot;name&quot;: &quot;rejected&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        },
+        {
+          &quot;name&quot;: &quot;source&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        },
+        {
+          &quot;name&quot;: &quot;id&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        }
+      ],
+      &quot;splits&quot;: [
+        {
+          &quot;name&quot;: &quot;train&quot;,
+          &quot;num_bytes&quot;: 28322152,
+          &quot;num_examples&quot;: 10735
+        }
+      ],
+      &quot;download_size&quot;: 17430997,
+      &quot;dataset_size&quot;: 28322152
+    },
+    &quot;configs&quot;: [
+      {
+        &quot;config_name&quot;: &quot;train&quot;,
+        &quot;data_files&quot;: [
+          {
+            &quot;split&quot;: &quot;train&quot;,
+            &quot;path&quot;: &quot;train/train-*&quot;
+          }
+        ],
+        &quot;default&quot;: true
+      }
+    ],
+    &quot;language&quot;: [
+      &quot;zh&quot;
+    ]
+  }
+}</pre></body></html>

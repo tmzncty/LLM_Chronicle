@@ -180,6 +180,54 @@
       "snapshot": "sw-21.html",
       "archived_at": "2026-12-31",
       "sha256": "58bd04472fe8c9de82d83956e92f4f1b3b43517cf23beb254dcfcd15fc592501"
+    },
+    {
+      "ref": "[^22]",
+      "title": "OpenAI and journalism | OpenAI",
+      "url": "https://openai.com/index/openai-and-journalism/",
+      "snapshot": "ds-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "51f195983e2a1915906f944e82be729bb5cf7b0bcbc7efab1417452497477806"
+    },
+    {
+      "ref": "[^23]",
+      "title": "The New York Times Sues OpenAI and Microsoft for Copyright Infringement - The Authors Guild",
+      "url": "https://authorsguild.org/news/new-york-times-sues-openai-and-microsoft-for-copyright-infringement/",
+      "snapshot": "ds-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e4cd9b4b676668a655d1c77e37360b0c205b4b42f4880c1cd97b6746b33acaa4"
+    },
+    {
+      "ref": "[^24]",
+      "title": "[2401.06059] Investigating Data Contamination for Pre-training Language Models（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2401.06059",
+      "snapshot": "ds-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5cc6946625559fb9af30ddc01078b6b710c3676c63af4ecb3be92ccb2a6bb348"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2401.10020v1] Self-Rewarding Language Models",
+      "url": "https://arxiv.org/abs/2401.10020v1",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d59f2fe82069cb478c2241f85d789de42ef6693cdd8aa55e7dcd1f8f42153031"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2401.13822] Navigating Dataset Documentations in AI: A Large-Scale Analysis of Dataset Cards on Hugging Face（arXiv 初稿提交于 2024-01-24，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2401.13822",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b0c9671e3fcf40c690c3a2edd00a3d0fb276cc58357acd56240e2e0bb188cae"
+    },
+    {
+      "ref": "[^27]",
+      "title": "[2402.00159] Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+      "url": "https://arxiv.org/abs/2402.00159",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b03427732295ccc41c5190547b616013a346deaedcf9dd8f23f3357ce04bd649"
     }
   ]
 }

@@ -16,6 +16,22 @@
       "snapshot": "sw-2.html",
       "archived_at": "2026-12-31",
       "sha256": "6d80d87fdd8b5a6eb36ed80ea27e0f17f5cb9f5aff601e09065eeb1254a8bcbb"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Parallel Corpus Filtering Task - EMNLP 2018 Third Conference on Machine Translation",
+      "url": "https://www.statmt.org/wmt18/parallel-corpus-filtering.html",
+      "snapshot": "ds-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "89627d1393bd0495f2bbfdf07766d0ba091811459533fe4eca807444f173fd4f"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Findings of the WMT 2018 Shared Task on Parallel Corpus Filtering - ACL Anthology",
+      "url": "https://aclanthology.org/W18-6453/",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d8dfabf05f777c97d248761ec70db149d5edf502c853d38d01b7212f02d80c91"
     }
   ],
   "updated_at": "2026-12-31"

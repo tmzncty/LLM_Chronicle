@@ -33,6 +33,22 @@
       "snapshot": "sw-4.html",
       "archived_at": "2026-12-31",
       "sha256": "e4b21612b396a399cd50c51014ea7314704c5de7b66f571be991767595f27cb7"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[1811.00982v1] The Open Images Dataset V4: Unified image classification, object detection, and visual relationship detection at scale",
+      "url": "https://arxiv.org/abs/1811.00982v1",
+      "snapshot": "ds-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c0e55ffc4886e2968fb9c4f7f7a4b930e06ecd7bba9dee5eda71f9107614c739"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1811.01136] Margin-based Parallel Corpus Mining with Multilingual Sentence Embeddings（按初稿提交日）",
+      "url": "https://arxiv.org/abs/1811.01136",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eeccc42c03c0a504f39e290579b01e2071bcbdd53dce675fef9349f940b4f893"
     }
   ]
 }

@@ -1,0 +1,157 @@
+{
+  "topic": "语料库的前史",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "CoRD | The Brown Corpus (BROWN)",
+      "url": "https://varieng.helsinki.fi/CoRD/corpora/BROWN/basic.html",
+      "snapshot": "basic.html",
+      "sha256": "c048b8a74ac674df0ab2e6f47d9affe84a2a6f9a9acab34b9134b5198d16cf3b",
+      "archived_at": "2026-12-31",
+      "file_size": 11493
+    },
+    {
+      "ref": "[^2]",
+      "title": "CoRD | The Brown Corpus (BROWN)",
+      "url": "https://varieng.helsinki.fi/CoRD/corpora/BROWN/",
+      "snapshot": "brown2.html",
+      "sha256": "18b3ebea325b916901e28a32e44517d257fa9b64e0a83392afb8852a237db8f9",
+      "archived_at": "2026-12-31",
+      "file_size": 6811
+    },
+    {
+      "ref": "[^3]",
+      "title": "CoRD | The Brown Corpus (BROWN)",
+      "url": "https://varieng.helsinki.fi/CoRD/corpora/BROWN/versions.html",
+      "snapshot": "vers.html",
+      "sha256": "66f06adb7f0b3a74c3d1262bfc892c7e1383ee75b2809e4cd78b463abce7d920",
+      "archived_at": "2026-12-31",
+      "file_size": 5310
+    },
+    {
+      "ref": "[^4]",
+      "title": "A Statistical Approach to Machine Translation - ACL Anthology",
+      "url": "https://aclanthology.org/J90-2002/",
+      "snapshot": "ibm.html",
+      "sha256": "dcda4e125d66315ec5a15728b33fdcc3c46d4946b152d2fbdc634e923a7a6233",
+      "archived_at": "2026-12-31",
+      "file_size": 27601,
+      "pdf_url": "https://aclanthology.org/J90-2002.pdf",
+      "pdf_sha256": "50627c381fd12971c94cbe79ab4eb7faef117ddcf289c4d286b476a94976df91"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Building a Large Annotated Corpus of English: The Penn Treebank - ACL Anthology",
+      "url": "https://aclanthology.org/J93-2004/",
+      "snapshot": "acl.html",
+      "sha256": "ade98fa7f00a2c9eb1ae37c25deb6d64787b8baf4c56654ff9eb2f55052801d9",
+      "archived_at": "2026-12-31",
+      "file_size": 25505,
+      "pdf_url": "https://aclanthology.org/J93-2004.pdf",
+      "pdf_sha256": "419b783be4976f3fdff3bdfdc602b518dde5f055e082da1c975487e82166372e"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Chinese Treebank Project",
+      "url": "https://www.cs.brandeis.edu/~clp/ctb/",
+      "snapshot": "ctb.html",
+      "sha256": "d13101b45f63127014dd751eedaa64ebae05d8c5fd130f2136c307038a801088",
+      "archived_at": "2026-12-31",
+      "file_size": 8019
+    },
+    {
+      "ref": "[^7]",
+      "title": "[bnc] About the British National Corpus",
+      "url": "https://www.natcorp.ox.ac.uk/corpus/index.xml",
+      "snapshot": "bnc2.html",
+      "sha256": "eab88a0c70d646648798ead7d69df6fbda46b78a1f5bd3e6f4162720b8ed525c",
+      "archived_at": "2026-12-31",
+      "file_size": 9053
+    },
+    {
+      "ref": "[^8]",
+      "title": "[bnc] How the BNC was created - About the British National Corpus",
+      "url": "https://www.natcorp.ox.ac.uk/corpus/index.xml?ID=creation",
+      "snapshot": "bnc3.html",
+      "sha256": "2b16b8d9bbc5d55aa12231a641c15adb9a88a03a8503401595608c0b863b3efb",
+      "archived_at": "2026-12-31",
+      "file_size": 9920
+    },
+    {
+      "ref": "[^9]",
+      "title": "A Neural Probabilistic Language Model",
+      "url": "https://www.jmlr.org/papers/v3/bengio03a.html",
+      "snapshot": "bengio.html",
+      "sha256": "c6e0fadfd09eea81a10af61cb13d23f67903d0f3ee651de12726c5505b14229b",
+      "archived_at": "2026-12-31",
+      "file_size": 3069
+    },
+    {
+      "ref": "[^10]",
+      "title": "All Our N-gram are Belong to You",
+      "url": "https://research.google/blog/all-our-n-gram-are-belong-to-you/",
+      "snapshot": "google.html",
+      "sha256": "68c9a5d514788bb927a5c17dc63c7aba9dd665195e31a296e8404c5069fb4540",
+      "archived_at": "2026-12-31",
+      "file_size": 148191
+    },
+    {
+      "ref": "[^11]",
+      "title": "[1312.3005] One Billion Word Benchmark for Measuring Progress in Statistical Language Modeling",
+      "url": "https://arxiv.org/abs/1312.3005",
+      "snapshot": "bill.html",
+      "sha256": "7dcce196d67afe1c09545ec12fd51009d0760592fe1bc9fdeeea8ed4cc5867ec",
+      "archived_at": "2026-12-31",
+      "file_size": 37523,
+      "pdf_url": "https://arxiv.org/pdf/1312.3005",
+      "pdf_sha256": "21324e2128b0885bd81a90a4ed84297b0a9bce6e3f51da98be32d6258acf3235"
+    },
+    {
+      "ref": "[^12]",
+      "title": "[1606.05250] SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+      "url": "https://arxiv.org/abs/1606.05250",
+      "snapshot": "squad.html",
+      "sha256": "a13d987c3e4aa4eba820c4cf6497eed680094e23c89ad1eff449f5f3bb0f834e",
+      "archived_at": "2026-12-31",
+      "file_size": 35769
+    },
+    {
+      "ref": "[^13]",
+      "title": "Europarl Parallel Corpus",
+      "url": "https://www.statmt.org/europarl/",
+      "snapshot": "euro.html",
+      "sha256": "761247a4d2c76d0e6a55d2363954d0c9cbc2cbd452accd94d6f1dd7d4fd223ce",
+      "archived_at": "2026-12-31",
+      "file_size": 10283
+    },
+    {
+      "ref": "[^14]",
+      "title": "Translation Task - ACL 2014 Ninth Workshop on Statistical Machine Translation",
+      "url": "https://www.statmt.org/wmt14/translation-task.html",
+      "snapshot": "wmt14.html",
+      "sha256": "c6e08cba9798ef753e1a898e45876b383f0062e80bff17f705024cb5b00c5543",
+      "archived_at": "2026-12-31",
+      "file_size": 28903
+    },
+    {
+      "ref": "[^15]",
+      "title": "[1706.03762] Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "snapshot": "att.html",
+      "sha256": "ddc09d64d185b2f3a85ab8f32de001fb535c519a80adb1713a9d77308c3fe865",
+      "archived_at": "2026-12-31",
+      "file_size": 38087,
+      "pdf_url": "https://arxiv.org/pdf/1706.03762",
+      "pdf_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Common Crawl - Terms of Use",
+      "url": "https://commoncrawl.org/terms-of-use",
+      "snapshot": "cc.html",
+      "sha256": "7a827a9bc0b56c6ff0662336591a50e6cf6a2ce07e29aefa3483d986e8b8a3ac",
+      "archived_at": "2026-12-31",
+      "file_size": 45489
+    }
+  ]
+}

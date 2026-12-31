@@ -216,6 +216,62 @@
       "snapshot": "sw-27.html",
       "archived_at": "2026-12-31",
       "sha256": "d419285832fee759d3f39b5bc4aca3917f569ce026ba2f61848c9f9b7800212f"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2308.01825v1] Scaling Relationship on Learning Mathematical Reasoning with Large Language Models",
+      "url": "https://arxiv.org/abs/2308.01825v1",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fbfc99620c91e83a7b171387fef25619b4436f2ddb77526dae5c4293e7f36a3c"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2308.06259v1] Self-Alignment with Instruction Backtranslation",
+      "url": "https://arxiv.org/abs/2308.06259v1",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c26c874eacdd286b39760630c2174cfc6e1c368228f3fa1164a32e1172bf3106"
+    },
+    {
+      "ref": "[^30]",
+      "title": "[2308.10755] WanJuan: A Comprehensive Multimodal Dataset for Advancing English and Chinese Large Models",
+      "url": "https://arxiv.org/abs/2308.10755",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "803e3e87c1989ad07b308730eed0dc5c5e8124c887c1cf6918f87988a9a26a45"
+    },
+    {
+      "ref": "[^31]",
+      "title": "OpenAI partners with Scale to provide support for enterprises fine-tuning models | OpenAI",
+      "url": "https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9dbc826e1aaa4cae1da38109c109825797af3e73876342aaf675fe1663495178"
+    },
+    {
+      "ref": "[^32]",
+      "title": "Introducing ChatGPT Enterprise | OpenAI",
+      "url": "https://openai.com/index/introducing-chatgpt-enterprise/",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "60fcfee296da7bdafc94547309889529c5d646f9b2465090b6e56d56857b224b"
+    },
+    {
+      "ref": "[^33]",
+      "title": "NewsNet Issue 1017 | U.S. Copyright Office",
+      "url": "https://www.copyright.gov/newsnet/2023/1017.html",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b5dd75aafbc65bfd871a355092dcc7dd6677f53906450749d3b4c27e28872101"
+    },
+    {
+      "ref": "[^34]",
+      "title": "美国版权局，Artificial Intelligence and Copyright，88 FR 59942，征询通知",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-08-30/pdf/2023-18624.pdf",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de3e97522915b99328555be43de62d7ec3e06f529f181d28743414303b26616c"
     }
   ],
   "updated_at": "2026-12-31"

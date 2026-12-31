@@ -53,6 +53,14 @@
       "snapshot": "sw-6.html",
       "archived_at": "2026-12-31",
       "sha256": "e952b42eb32f2f86e2783a2c514e7e64fc435924bc903cff530eaf58ff210a4b"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[1906.03327v1] HowTo100M: Learning a Text-Video Embedding by Watching Hundred Million Narrated Video Clips",
+      "url": "https://arxiv.org/abs/1906.03327v1",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "741f4a162bb6dd4302f2c35b9cea72e520af96597d5ec355119ca258f2ecb4e4"
     }
   ],
   "updated_at": "2026-12-31"

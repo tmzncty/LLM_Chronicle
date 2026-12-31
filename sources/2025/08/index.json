@@ -118,6 +118,14 @@
       "snapshot": "sw-14.html",
       "archived_at": "2026-12-31",
       "sha256": "049592fb85b4a425509a110563de5c4156d4b4714951aab908798414f4add7fe"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Anthropic Lawsuit Update: Settlement Reached with Pay-Out to Authors - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-lawsuit-update-settlement-reached-with-pay-out-to-authors/",
+      "snapshot": "ds-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4e9f3253d8e67aad1340d82c3dd65b0273ddc14e4427551ce005ac358e6340af"
     }
   ],
   "updated_at": "2026-12-31"

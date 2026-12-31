@@ -29,6 +29,14 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "8ea0c8fbc3602be5f6bc105ecce09ff5ab35617177b57b2fa9efd7273f0f7fef"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[1810.09634] Working in Pairs: Understanding the Effects of Worker Interactions in Crowdwork（arXiv 初稿提交于 2018-10-23，内容据所引版本）",
+      "url": "https://arxiv.org/abs/1810.09634",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e650a05e756f4b2a895e2e068d05ad28eeef3c1c62cd113f97762682cc59574"
     }
   ],
   "updated_at": "2026-12-31"

@@ -41,6 +41,22 @@
       "snapshot": "sw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "4afabffae438d7becaf7702ca2141429880e210a4cf8d0552453b351bb918fb3"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1908.07898] Are We Modeling the Task or the Annotator? An Investigation of Annotator Bias in Natural Language Understanding Datasets（arXiv 初稿提交于 2019-08-21，内容据所引版本）",
+      "url": "https://arxiv.org/abs/1908.07898",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "caabe195341968d05bc83bfb046aa3ad540965c7b983c8d55979e09dc66f1a4b"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[1908.09355v1] Patient Knowledge Distillation for BERT Model Compression",
+      "url": "https://arxiv.org/abs/1908.09355v1",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "892d2e7f109fdea29c4c0844f6a1774e44f27a52897acfe394e61dbf404eb029"
     }
   ]
 }

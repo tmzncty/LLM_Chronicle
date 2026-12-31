@@ -326,6 +326,22 @@
       "snapshot": "sw-42.html",
       "archived_at": "2026-12-31",
       "sha256": "59db844e766b6677deb66477d64f2e320af1dff560b309ca23a46cd3d2aed031"
+    },
+    {
+      "ref": "[^43]",
+      "title": "[2410.14632] Diverging Preferences: When do Annotators Disagree and do Models Know?（arXiv 初稿提交于 2024-10-18，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2410.14632",
+      "snapshot": "ds-43.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e6f6a9f68b37573b3001a737d8132f24d70fac2883aeb7e785ea287b5c8b406b"
+    },
+    {
+      "ref": "[^44]",
+      "title": "NeMo-Curator v0.5.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v0.5.0",
+      "snapshot": "ds-44.html",
+      "archived_at": "2026-12-31",
+      "sha256": "273ba348d8cc815fc1f5faf88f2fec8b2e9318599626a504abe88434794adce7"
     }
   ]
 }

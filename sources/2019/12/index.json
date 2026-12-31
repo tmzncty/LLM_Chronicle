@@ -41,6 +41,14 @@
       "snapshot": "hw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "802a15149d948865532a817e0343e27c03c4f61427ff4b5d33e8083b55e4d656"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1912.06670v1] Common Voice: A Massively-Multilingual Speech Corpus",
+      "url": "https://arxiv.org/abs/1912.06670v1",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "71e48ee53759a01cc7d528c336c16c98f027f7c180c372e79c57c8696d3fa2e0"
     }
   ]
 }

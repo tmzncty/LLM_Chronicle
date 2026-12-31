@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><title>数据卡 · BAAI/Infinity-Preference</title></head><body><pre style="white-space:pre-wrap">---
+license: apache-2.0
+task_categories:
+- text-generation
+- question-answering
+- text2text-generation
+language:
+- en
+- zh
+size_categories:
+- 10K&lt;n&lt;100K
+---
+
+## Infinity-Preference
+
+The focus of human preferences varies from task to task. Therefore, Infinity-Preference attempts to adjust preference attribute weights on each task based on (Infinity Instruct&#x27;s)[https://huggingface.co/datasets/BAAI/Infinity-Instruct] capability labelling system. This version contains 59438 evenly sampled instructions from Infinity-Instruct&#x27;s instruction set for each task type. Each instruction is accompanied by a preference pair sampled from Gemma-2-9B-IT. This preference pair is annotated by the task-specific preference attribute weights and ArmoRM. You can also use Infinity-Preference to produce on-policy data for more models. We will be releasing code for building task-specific weights soon.
+
+![image/png](https://cdn-uploads.huggingface.co/production/uploads/6397e7c22fe4fee54933f6c2/-6NRE3vdUlSH2QjPIrUab.png)
+
+## News
+
+- 🔥🔥🔥[2024/08/29] We release the first [Simpo](https://github.com/princeton-nlp/SimPO) model finetuned on Infinity-Preference, [Gemma2-9B-IT-Simpo-Infinity-Preference](https://huggingface.co/BAAI/Gemma2-9B-IT-Simpo-Infinity-Preference/settings). It achieves 73.4% LC win-rate on AlpacaEval 2.0 and 58.1% win-rate on Arena-Hard.
+
+## Diversity
+We did a visual analysis of the task distribution of Infinity-Preference as well as open source datasets and review lists based on the embedding of [BGE](https://huggingface.co/BAAI/bge-large-en-v1.5). Infinity-preference is the part in red, and you can see that Infinity-preference basically covers the task distribution of mainstream lists and datasets. It shows that Infinity-Preference is helpful to support the full modelling of each task type.
+
+![image/png](https://cdn-uploads.huggingface.co/production/uploads/6397e7c22fe4fee54933f6c2/7eK_KLwjAIOuT7Go5ZYyf.png)
+
+## Disclaimer
+
+The resources, including code, data, and model weights, associated with this project are restricted for academic research purposes only and cannot be used for commercial purposes. The content produced by any version of Infinity-Preference is influenced by uncontrollable variables such as randomness, and therefore, the accuracy of the output cannot be guaranteed by this project. This project does not accept any legal liability for the content of the model output, nor does it assume responsibility for any losses incurred due to the use of associated resources and output results.
+
+</pre></body></html>

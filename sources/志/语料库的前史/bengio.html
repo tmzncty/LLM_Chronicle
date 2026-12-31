@@ -1,0 +1,67 @@
+<html> 
+ <head>
+  <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+
+<!-- Google Scholar Meta Data -->
+
+<meta name="citation_title" content="A Neural Probabilistic Language Model">
+
+  <meta name="citation_author" content="Bengio, Yoshua">
+
+  <meta name="citation_author" content="Ducharme, Réjean">
+
+  <meta name="citation_author" content="Vincent, Pascal">
+
+  <meta name="citation_author" content="Jauvin, Christian">
+
+<meta name="citation_publication_date" content="2003">
+<meta name="citation_journal_title" content="Journal of Machine Learning Research">
+<meta name="citation_issn" content="ISSN 1533-7928">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="Feb">
+<meta name="citation_firstpage" content="1137">
+<meta name="citation_lastpage" content="1155">
+<meta name="citation_pdf_url" content="http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf">
+ 
+  <!--#include virtual="/css-scroll.txt"-->
+
+<body>
+ <div id="content">
+
+<h2>A Neural Probabilistic Language Model</h2>
+<p><b><i>Yoshua Bengio, R&eacute;jean Ducharme, Pascal Vincent, Christian Jauvin</b></i>; 
+3(Feb):1137-1155, 2003.</p>
+<h3>Abstract</h3>
+A goal of statistical language modeling is to learn the joint
+probability function of sequences of words in a language. This is
+intrinsically difficult because of the <b>curse of dimensionality</b>:
+a word sequence on which the model will be tested is likely to be
+different from all the word sequences seen during training.
+Traditional but very successful approaches based on n-grams obtain
+generalization by concatenating very short overlapping
+sequences seen in the training
+set.  We propose to fight the curse of dimensionality by
+<b>learning a distributed representation for words</b> which allows each
+training sentence to inform the model about an exponential number of
+semantically neighboring sentences.  The model learns simultaneously
+(1) a distributed representation for each word along with (2) the
+probability function for word sequences, expressed in terms of these
+representations. Generalization is obtained because a sequence of
+words that has never been seen before gets high probability if it is
+made of words that are similar (in the sense of having a nearby
+representation) to words forming an already seen sentence. Training
+such large models (with millions of parameters) within a reasonable
+time is itself a significant challenge.  We report on experiments
+using neural networks for the probability function, showing on two
+text corpora that the proposed approach significantly improves on
+state-of-the-art n-gram models, and that the proposed approach
+allows to take advantage of longer contexts.
+<p><font color=gray>[abs]</font>
+<a target=_blank href=http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf>[pdf]</a>
+<a target=_blank href=http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.ps.gz>[ps.gz]</a>
+<a target=_blank href=http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.ps>[ps]</a>
+</div> 
+ <!--#include virtual="/nav-bar.txt"--> 
+  </body>
+ </html>

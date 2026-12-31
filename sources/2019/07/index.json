@@ -61,6 +61,14 @@
       "snapshot": "sw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "bee4c97c8cff08a3983ef8b6785af0e84d877653d53bec2a224789be1664714d"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[1907.05791] WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia（按初稿提交日）",
+      "url": "https://arxiv.org/abs/1907.05791",
+      "snapshot": "ds-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8efa11962c332582d487c5748b29873fcf4a5e2cee0dc050c793e49d347bafa1"
     }
   ],
   "updated_at": "2026-12-31"

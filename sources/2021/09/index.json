@@ -24,6 +24,22 @@
       "snapshot": "sw-3.html",
       "archived_at": "2026-12-31",
       "sha256": "a828a628167e38b5661a072dfb647edb8ea9475ad084d77d37ef9b41aca7433a"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2110.07356v1] Medically Aware GPT-3 as a Data Generator for Medical Dialogue Summarization",
+      "url": "https://arxiv.org/abs/2110.07356v1",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8f4095ad760aa711a62e1bae148443eaee525d42edf5c775a804af73cb87a38c"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2109.13563] Agreeing to Disagree: Annotating Offensive Language Datasets with Annotators' Disagreement（arXiv 初稿提交于 2021-09-28，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2109.13563",
+      "snapshot": "ds-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "806761c35d547d89ce18e81c953961a04184885aa0a537afab1d7d22f4b98587"
     }
   ],
   "updated_at": "2026-12-31"

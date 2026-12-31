@@ -56,6 +56,22 @@
       "snapshot": "sw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "7761a96c56f0ad8f088ce7c1bf6ed340d2b8f0e686c812afcb8bc4fb29174e01"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2104.00650v1] Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval",
+      "url": "https://arxiv.org/abs/2104.00650v1",
+      "snapshot": "ds-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ebeb0cf3910e72abc1304dfe00ac2cea99ece74beff3b84db317db45ba6fb3fb"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2104.08758] Documenting Large Webtext Corpora: A Case Study on the Colossal Clean Crawled Corpus（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2104.08758",
+      "snapshot": "ds-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "785e6bead0564837b06dc93f9ad5d60c2d72c2e374d285139cda714bbb8a31ac"
     }
   ],
   "updated_at": "2026-12-31"

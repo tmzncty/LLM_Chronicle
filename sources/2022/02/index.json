@@ -17,6 +17,30 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "917f08d84e3b5b2fb395ccfe6fdd30a5aee2920f607065c7561e44c3fa9fa7c0"
+    },
+    {
+      "ref": "[^3]",
+      "title": "[2202.05144v1] InPars: Data Augmentation for Information Retrieval using Large Language Models",
+      "url": "https://arxiv.org/abs/2202.05144v1",
+      "snapshot": "ds-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "502bfed337ac0aad633da4e8101b38e0af202c7e05fda1cf666a42564f631dfd"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2202.06539] Deduplicating Training Data Mitigates Privacy Risks in Language Models（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2202.06539",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7b4b17658a6f2ecc02d8aefd93a9d9124eabbaa5851ceb08027d61ea12505577"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2107.06499] Deduplicating Training Data Makes Language Models Better",
+      "url": "https://arxiv.org/abs/2107.06499",
+      "snapshot": "ds-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2e0747bd7884bd9b8009051ac6a1227d8e21a9f6a56447db6e18e37dcad28898"
     }
   ]
 }

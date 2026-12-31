@@ -53,6 +53,14 @@
       "snapshot": "sw-6.html",
       "archived_at": "2026-12-31",
       "sha256": "9325de9eef75d7ae51fa50186bea5c0811fb58b47750abd9d762a9cf528f96d1"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[1909.10351v1] TinyBERT: Distilling BERT for Natural Language Understanding",
+      "url": "https://arxiv.org/abs/1909.10351v1",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f2028ab07400474a9c0b8c3be0337256465d407670e382f9f329d295c632dcf8"
     }
   ],
   "updated_at": "2026-12-31"

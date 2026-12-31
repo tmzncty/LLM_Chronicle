@@ -146,6 +146,14 @@
       "snapshot": "sw-19.html",
       "archived_at": "2026-12-31",
       "sha256": "2316d4e0d87d87f9f9a9c172ecaa2c3963c5d9967e1067afbc45505f0574cfc3"
+    },
+    {
+      "ref": "[^20]",
+      "title": "[2411.12372] RedPajama: an Open Dataset for Training Large Language Models",
+      "url": "https://arxiv.org/abs/2411.12372",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f2458f135642bdfc9087295a0a01dea5b557a636f5a1a09c8b7a57691f91bee6"
     }
   ]
 }

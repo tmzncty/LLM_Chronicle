@@ -244,6 +244,22 @@
       "snapshot": "sw-32.html",
       "archived_at": "2026-12-31",
       "sha256": "b82b62a90de01e040194faa931afd4438eedb40fc103d926e0c255ae3bed80e6"
+    },
+    {
+      "ref": "[^33]",
+      "title": "[2404.16019] The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models（arXiv 初稿提交于 2024-04-24，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2404.16019",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bc33f8ad14ea8b3dac3f177af7961165c59ba16bf80f18f843d1e07d1ee6f8e6"
+    },
+    {
+      "ref": "[^34]",
+      "title": "数据卡 · BAAI/CCI2-Data",
+      "url": "https://huggingface.co/datasets/BAAI/CCI2-Data/raw/main/README.md",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "014c39cd1cda487dd752a1dcf756cdd0385957f6ada9ff7c8606d99e9f9c67e6"
     }
   ],
   "updated_at": "2026-12-31"

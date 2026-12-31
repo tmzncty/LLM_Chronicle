@@ -228,6 +228,46 @@
       "snapshot": "sw-28.html",
       "archived_at": "2026-12-31",
       "sha256": "80fa8d1b28cbc9b079b00822c89e0401ad492d2091f1949f90d35b995742ae68"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2309.09400] CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages",
+      "url": "https://arxiv.org/abs/2309.09400",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d42c712937bfaa90c6db01c45c62d60bb77bca2fa60ccdd9bb3e8cf81a382eec"
+    },
+    {
+      "ref": "[^30]",
+      "title": "[2309.10818] SlimPajama-DC: Understanding Data Combinations for LLM Training（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2309.10818",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e0eb0828de4a2ebe56d84a1df64030539a39e222be86c0d99b7fc6373373d62d"
+    },
+    {
+      "ref": "[^31]",
+      "title": "The Authors Guild, John Grisham, Jodi Picoult, David Baldacci, George R.R. Martin, and 13 Other Authors File Class-Action Suit Against OpenAI - The Authors Guild",
+      "url": "https://authorsguild.org/news/ag-and-authors-file-class-action-suit-against-openai/",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9e3702489f7ea84976b6a12c93ac73a3556703e638c99212a888986f9582421c"
+    },
+    {
+      "ref": "[^32]",
+      "title": "[2309.12284v1] MetaMath: Bootstrap Your Own Mathematical Questions for Large Language Models",
+      "url": "https://arxiv.org/abs/2309.12284v1",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "86d6950147ab9b0d47c95d828b23707794bf95c4a3a975502ac5923b4983f00a"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Hugging Face · Duxiaoman-DI/FinCorpus",
+      "url": "https://huggingface.co/api/datasets/Duxiaoman-DI/FinCorpus",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "54355cb99bc645b5c92c12144e1928ccf55198911920a52dc2550911ade005a9"
     }
   ],
   "updated_at": "2026-12-31"

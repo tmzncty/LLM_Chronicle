@@ -117,6 +117,30 @@
       "snapshot": "hist-15.html",
       "archived_at": "2026-12-31",
       "sha256": "369bfb1864b83880fd57fa1b385f63bdcc9defa1d7bf64638bcdd6303ba875e0"
+    },
+    {
+      "ref": "[^16]",
+      "title": "MNBVC 超大规模中文语料集",
+      "url": "https://raw.githubusercontent.com/esbatmop/MNBVC/main/README.md",
+      "snapshot": "ds-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6031ea81f7ebba8b2f8af95d937b2506edcb063a8c65b305049cd0bbd2fa2d80"
+    },
+    {
+      "ref": "[^17]",
+      "title": "[2301.07597] How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection",
+      "url": "https://arxiv.org/abs/2301.07597",
+      "snapshot": "ds-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c25061f78ca64363c53b513dde6e8f33d4af0d66e89f4a2919531d07f3250be3"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Hugging Face · Hello-SimpleAI/HC3-Chinese",
+      "url": "https://huggingface.co/api/datasets/Hello-SimpleAI/HC3-Chinese",
+      "snapshot": "ds-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db7697b6cfd6a0e908977a40aeeeb62b958ab799683db5f01f282bb9e8fbf955"
     }
   ],
   "updated_at": "2026-12-31"

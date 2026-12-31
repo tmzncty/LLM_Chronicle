@@ -112,6 +112,22 @@
       "snapshot": "sw-13.html",
       "archived_at": "2026-12-31",
       "sha256": "af09305e6dde3f590f79a188aed8023fe326008ab0437ccb417e3e103340e81a"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2203.11480v1] WuDaoMM: A large-scale Multi-Modal Dataset for Pre-training models",
+      "url": "https://arxiv.org/abs/2203.11480v1",
+      "snapshot": "ds-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a2f33240ee75b68835d65c8d4fdf0ef0635ab44849a5b1e7bdffe2b0a352b1df"
+    },
+    {
+      "ref": "[^15]",
+      "title": "[2203.14712v1] Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities",
+      "url": "https://arxiv.org/abs/2203.14712v1",
+      "snapshot": "ds-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9ad880cfcb617bf78c346edc9f4decce70bd88f6f11f41c37525ee110b217654"
     }
   ],
   "updated_at": "2026-12-31"
