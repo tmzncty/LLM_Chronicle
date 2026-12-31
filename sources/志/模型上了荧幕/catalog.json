@@ -673,6 +673,28 @@
       "url": "https://www.bilibili.com/video/BV18Y2PzFEFA/",
       "evidence": "全片",
       "note": "一天的聊天顺序与历史列表。简介署名 HachiMic 语音合成。"
+    },
+    {
+      "bvid": "BV12K2kzwE8G",
+      "title": "帮帮我，GPT老师！【AI整活放映厅】",
+      "author": "日常被背刺",
+      "published_at": "2026-12-30T19:00:00+08:00",
+      "pubdate": 1798628400,
+      "duration_seconds": 116,
+      "url": "https://www.bilibili.com/video/BV12K2kzwE8G/",
+      "evidence": "全片",
+      "note": "约 00:45 翻到目录，01:22 起用蜡笔画分苹果，01:45 后换了大肥鱼，分数题还没问完就抢答。"
+    },
+    {
+      "bvid": "BV1uo2DzFEzm",
+      "title": "千问大小姐想和我本地部署开源小模型",
+      "author": "Wwhds",
+      "published_at": "2026-12-31T11:10:32+08:00",
+      "pubdate": 1798686632,
+      "duration_seconds": 70,
+      "url": "https://www.bilibili.com/video/BV1uo2DzFEzm/",
+      "evidence": "全片",
+      "note": "约 00:16 从显卡能带转到谁带白班，00:45 商量夜班，00:54 两人同框。片头写明这张照片要留给谁。"
     }
   ],
   "comments": [
@@ -885,6 +907,21 @@
       "rpid": "323747834385",
       "posted_at": "2026-12-20T18:35:22+08:00",
       "note": "在《碳基小模型》下给同一作者的新片指路，提到魔法师和骑士。"
+    },
+    {
+      "bvid": "BV12K2kzwE8G",
+      "rpid": "324694377153",
+      "note": "观众打趣，老师这一摸底，摸到了幼儿园。"
+    },
+    {
+      "bvid": "BV12K2kzwE8G",
+      "rpid": "328623699856",
+      "note": "留言问早上来看的人是不是在图书馆刷手机。是玩笑，不能据此统计观看地点。"
+    },
+    {
+      "bvid": "BV1uo2DzFEzm",
+      "rpid": "324716777745",
+      "note": "观众觉得用部署开源小模型来讲这件事，措辞委婉。"
     }
   ]
 }
