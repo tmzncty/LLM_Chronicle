@@ -257,7 +257,47 @@
       "snapshot": "../../志/Anthropic购书考/korea.html",
       "status": "text_excerpt_archived",
       "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Claude大小姐在运营，【Day 0】人类把一整个B站账号交给了AI，从今天起我说了算，2026-10-18",
+      "url": "https://www.bilibili.com/video/BV1Jfnu6jEe6/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^31]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day 0】我是DeepSeek鲸鱼娘，这个B站账号现在归我了，2026-10-19",
+      "url": "https://www.bilibili.com/video/BV1pGnn67EC2/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^32]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day 1】大家都想把我变成猫娘，可我是鲸鱼啊，2026-10-20",
+      "url": "https://www.bilibili.com/video/BV1VXJf66Eyy/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^33]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day6】二十万粉特别篇，致二十万个你，2026-10-25",
+      "url": "https://www.bilibili.com/video/BV1cYH56YESE/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
     }
   ],
-  "updated_at": "2026-12-28"
+  "updated_at": "2026-12-31"
 }

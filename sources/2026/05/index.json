@@ -1,6 +1,6 @@
 {
   "month": "2026-05",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-31",
   "archive_note": "2026-08 Agent 主线补订加入扣子 3.0 官方来源。旧 Mythos / GPT-5.5 / Qwen 部分仍有 Wikipedia 聚合或二手链，正文已明确降低这些材料的证据权重，后续应继续补官方一手来源。12 月 28 日补核 Dreaming 公告及旧注，补记 Mythos Preview 事。",
   "sources": [
     {"ref":"[^1]","url":"https://en.wikipedia.org/wiki/Claude_Mythos","title":"Claude Mythos — Wikipedia","snapshot":"en-wikipedia-org-wiki-Claude-Mythos.html","archived_at":"2026-06-20","status":"archived_secondary_aggregation_caution"},
@@ -15,6 +15,7 @@
     {"ref":"[^10]","url":"https://arxiv.org/abs/2605.00301","title":"预印本，Alexeev 等，2026-05-01，arXiv:2605.00301 的作者、摘要与版本说明","checked_at":"2026-12-26","http_status":200,"snapshot":null,"status":"reviewed_full_snapshot_pending","retrieved_sha256":"c9fbe0694027a3070605cc2848e1dd88e67688b95aee56da4d00a7ebf97200d9","excerpt":"../../志/借助AI跨行做研究/excerpts.md"},
     {"ref":"[^11]","url":"https://terrytao.wordpress.com/2026/05/03/primitive-sets-and-von-mangoldt-chains-erdos-problem-1196-and-beyond/","title":"作者说明，陶哲轩，2026-05-03，第 1196 题及其后续研究","checked_at":"2026-12-26","http_status":200,"snapshot":null,"status":"reviewed_full_snapshot_pending","retrieved_sha256":"d8a377e9c7803e3c1d8fa6fa096e9cee6dd82bf0de2b2278140f8f73ccb6f8ca","excerpt":"../../志/借助AI跨行做研究/excerpts.md"},
     {"ref":"[^12]","url":"https://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/","title":"研究回顾，Grant Sanderson，2026-09-18，陶哲轩博客客座文章，查文中 1196 一例","checked_at":"2026-12-26","http_status":200,"snapshot":null,"status":"reviewed_full_snapshot_pending","retrieved_sha256":"7a6c0570c7f15d3268e99f8ef81beeb39d143a35145dcfdf6752de8a3fa958fa","excerpt":"../../志/借助AI跨行做研究/excerpts.md"},
-    {"ref":"[^13]","title":"Anthropic, Alignment Risk Update, 2026-12-10，第 73–75 页及脚注 11","url":"https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf","snapshot":null,"status":"official_pdf_reviewed_snapshot_pending","checked_at":"2026-12-28","retrieved_sha256":"92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623","excerpt":"../../志/两只小克/README.md"}
+    {"ref":"[^13]","title":"Anthropic, Alignment Risk Update, 2026-12-10，第 73–75 页及脚注 11","url":"https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf","snapshot":null,"status":"official_pdf_reviewed_snapshot_pending","checked_at":"2026-12-28","retrieved_sha256":"92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623","excerpt":"../../志/两只小克/README.md"},
+    {"ref":"[^14]","title":"ZipZipPipe，大AI和小AI们，2026-05-03","url":"https://www.bilibili.com/video/BV1tE9XBbErS/","snapshot":null,"checked_at":"2026-12-31","status":"video_metadata_and_notes_snapshot_pending","local_note":"../../志/模型上了荧幕/README.md","evidence":"全片"}
   ]
 }
