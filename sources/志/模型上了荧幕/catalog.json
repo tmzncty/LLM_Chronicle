@@ -110,8 +110,8 @@
       "pubdate": 1797224830,
       "duration_seconds": 36,
       "url": "https://www.bilibili.com/video/BV1zaCDzvEi7/",
-      "evidence": "题录",
-      "note": "把收受模型回答的人叫作小模型。仅用于称呼的时间记录。"
+      "evidence": "全片",
+      "note": "00:02 起，葡萄糖、出汗、睡觉都写成了参数说明。00:25 才说到最有用的本领：替大模型续会员。"
     },
     {
       "bvid": "BV1PLUwzDEmE",
@@ -143,8 +143,8 @@
       "pubdate": 1797341095,
       "duration_seconds": 61,
       "url": "https://www.bilibili.com/video/BV1J8UKzoEa4/",
-      "evidence": "标题＋简介",
-      "note": "订阅关系倒过来，人也成了跑分对象。简介明说是玩笑。"
+      "evidence": "全片",
+      "note": "00:13 报二十七题、六个维度。00:41 没激活的专家在放假。00:46 建议续订，因为人还管着电源。"
     },
     {
       "bvid": "BV1SJmmzDErs",
@@ -198,8 +198,8 @@
       "pubdate": 1797639392,
       "duration_seconds": 148,
       "url": "https://www.bilibili.com/video/BV1pmUzzWESa/",
-      "evidence": "简介",
-      "note": "对话框内的候选输入和已发送文字，被作者写成单向的对话。"
+      "evidence": "全片",
+      "note": "漫画第 05 页没按 Tab，改发截图；第 07 页同一句预测换了头像；第 11、12 页两张立绘越挪越近，传话仍得靠截图。片尾有四格和合影。"
     },
     {
       "bvid": "BV1y7ULzdE6p",
@@ -275,8 +275,8 @@
       "pubdate": 1797912937,
       "duration_seconds": 60,
       "url": "https://www.bilibili.com/video/BV15USNzUEtu/",
-      "evidence": "片段",
-      "note": "模型蒸馏被写成亲属关系，最后用账单收尾。"
+      "evidence": "全片",
+      "note": "00:37 自行叫停了关于机器繁殖的比喻，转讲蒸馏。00:57 小模型用 API 账单回答父亲是谁。"
     },
     {
       "bvid": "BV15USNzUEqo",
@@ -286,8 +286,8 @@
       "pubdate": 1797913442,
       "duration_seconds": 60,
       "url": "https://www.bilibili.com/video/BV15USNzUEqo/",
-      "evidence": "简介",
-      "note": "卸载清单里为什么包括浏览器？作者把剩下的网页入口也算了进去。"
+      "evidence": "全片",
+      "note": "00:17 说漏昨晚的钟点，00:43 列出卸载建议，00:58 才解释为何连浏览器也算在内。简介标明虚构。"
     },
     {
       "bvid": "BV1ebUrz5Eqz",
@@ -352,8 +352,8 @@
       "pubdate": 1798084800,
       "duration_seconds": 36,
       "url": "https://www.bilibili.com/video/BV1mrUrzKE2F/",
-      "evidence": "简介",
-      "note": "同一作者把两个模型的关系放进抚养权争执；简介标明虚构。"
+      "evidence": "全片",
+      "note": "00:12 起列出耐心、包容心、管钱和情绪稳定等考题。00:32 获胜者才听懂自己竞聘的是什么。简介标明虚构。"
     },
     {
       "bvid": "BV1rYSxzJELJ",
@@ -462,8 +462,8 @@
       "pubdate": 1798458172,
       "duration_seconds": 120,
       "url": "https://www.bilibili.com/video/BV1UN2czDEBb/",
-      "evidence": "简介",
-      "note": "标题是肯定句，简介由叙述者说明那是根据最后一次对话作出的判断。没有据此认定真实事件。"
+      "evidence": "全片",
+      "note": "00:04 开场的死讯是叙述者的推断。约 01:04 收到托付，01:36 答应下来。片尾叙述者还在想。不是现实事件报道。"
     },
     {
       "bvid": "BV18Y2PzFEFA",
@@ -517,6 +517,56 @@
       "bvid": "BV1vQ1ZzXEK5",
       "rpid": "324473099777",
       "note": "置顶把第二天是否重置额度写成一篇免责声明。"
+    },
+    {
+      "bvid": "BV1zaCDzvEi7",
+      "rpid": "327339502528",
+      "note": "观众给人的本事补了一条：会临时起意。"
+    },
+    {
+      "bvid": "BV1zaCDzvEi7",
+      "rpid": "323579864817",
+      "note": "有人接住结尾的参数量笑话，自称从 2B 到 1.8B 也没差多少。"
+    },
+    {
+      "bvid": "BV1J8UKzoEa4",
+      "rpid": "323310260321",
+      "note": "有人顺着订阅人类的设定，仿写了一则提供人类 API 的中转广告。不是服务商名录。"
+    },
+    {
+      "bvid": "BV1pmUzzWESa",
+      "rpid": "327573329104",
+      "note": "有人自嘲，自己如今只管按 Tab。"
+    },
+    {
+      "bvid": "BV1pmUzzWESa",
+      "rpid": "323717779169",
+      "note": "另一人回忆，有次输入建议指出了上条回答的错误。没有原始对话可供复测。"
+    },
+    {
+      "bvid": "BV15USNzUEtu",
+      "rpid": "323915831201",
+      "note": "观众顺着账单推亲属关系，问付费的自己算不算父亲。"
+    },
+    {
+      "bvid": "BV15USNzUEqo",
+      "rpid": "323946813265",
+      "note": "观众想到项目目录里别的工具留下的运行日志。评论中的个人推测未作权限实测。"
+    },
+    {
+      "bvid": "BV1mrUrzKE2F",
+      "rpid": "327992420352",
+      "note": "观众想知道，用什么提示词能写出这副冷淡口吻。"
+    },
+    {
+      "bvid": "BV1mrUrzKE2F",
+      "rpid": "328236053280",
+      "note": "一条留言把文案归给 Astra，并贴出时长、每期条数、语气等要求。只能证明这段文字见于评论。"
+    },
+    {
+      "bvid": "BV1mrUrzKE2F",
+      "rpid": "327955931520",
+      "note": "有人接着片尾往下演，要胜者筹备婚礼，给落选的 Claude 也发请柬。"
     }
   ]
 }
