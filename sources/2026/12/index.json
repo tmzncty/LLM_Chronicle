@@ -2364,6 +2364,330 @@
       "status": "indexed_from_annals_review_pending"
     },
     {
+      "ref": "[^632]",
+      "title": "发现报告，《Google算力采购调研：2027年GB去留与Rubin接续规模》，页面署名“小烨”，2026-12-08，第 01、05 节。仅核读公开摘要，采购预测为单一来源，未获谷歌确认",
+      "url": "https://www.fxbaogao.com/detail/5944309",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "single_research_summary_forecast_unconfirmed_snapshot_pending"
+    },
+    {
+      "ref": "[^633]",
+      "title": "Google Cloud，GPU machines in accelerator-optimized machine family，机型对照表及 A5X 的 NVLink domains，2026-12-31 核读。按 1,100,000 ÷ 72 折算，非实际部署数",
+      "url": "https://docs.cloud.google.com/compute/docs/accelerator-optimized-machines?hl=en",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "official_spec_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^658]",
+      "title": "紫杉樹，【全网首发】我开源了真正的养鱼Agent，2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1BFCazyEUu/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "演示＋简介"
+    },
+    {
+      "ref": "[^659]",
+      "title": "WhaleLife：会话绑定与日记",
+      "url": "https://github.com/iinukami/whalelife/blob/36c0902fd47b1d55ebbbfff73816121fbbf733b0/README.md",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^660]",
+      "title": "互联网即现实，【AI娘在大学】9 至 12集合集篇【AI整活放映厅】，2026-12-12",
+      "url": "https://www.bilibili.com/video/BV1TZywz7EAK/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^661]",
+      "title": "松茶静，⚡ 赤石科技 ⚡：我修复了编程语言里没有GPT语言的bug，2026-12-12",
+      "url": "https://www.bilibili.com/video/BV18qyNzbEjf/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^662]",
+      "title": "GPT-slop_long：递归阶乘源文件",
+      "url": "https://github.com/67-Slop/GPT-slop_long/blob/c24e40c84b473c4ed6ed39ad7cbc48a38ebc6e97/examples/factorial.long",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^663]",
+      "title": "燒子玉，「喷嚏也蒸馏啊？」我把2026年国产AI圈的梗拍成了古装剧【AI MV大赛】，2026-12-15",
+      "url": "https://www.bilibili.com/video/BV19sUNz3EHn/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "片段＋简介"
+    },
+    {
+      "ref": "[^664]",
+      "title": "碧诗，HumanBench 测试你订阅的人类性能，2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1J8UKzoEa4/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "标题＋简介"
+    },
+    {
+      "ref": "[^665]",
+      "title": "明明没有肾结石，【Kimi的考研（上）】我为过去感到痛苦，又为未来感到迷茫。，2026-12-18",
+      "url": "https://www.bilibili.com/video/BV11rUtzZETU/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^666]",
+      "title": "Hakurei_Seija，gpt6.3astra无耳机无原文纯选项推理560分借过四级，2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1uMUizWENU/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^667]",
+      "title": "Balepur、Ravichander、Rudinger，ACL 2024，Artifacts or Abduction: How Do LLMs Answer Multiple-Choice Questions Without the Question?",
+      "url": "https://aclanthology.org/2024.acl-long.555/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^668]",
+      "title": "Ry_e，什么叫Tab和Astra聊起来了，2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1pmUzzWESa/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "简介"
+    },
+    {
+      "ref": "[^669]",
+      "title": "互联网即现实，【AI娘在大学】13 至 16集合集篇【AI整活放映厅】，2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1y7ULzdE6p/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^670]",
+      "title": "曳火鲤，《当大肥鱼发现你给GPT充了钱》，2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1EUU5z2EzR/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^671]",
+      "title": "寻源谜开，《闯荡异世界，外挂是吃货AI娘！》：所有AI，给我生成轮椅武器！，2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1qNUHzFE5N/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^672]",
+      "title": "芙ling痛恨数学分析，震惊瘫坐，一句话可以叫AI自己做PCB艺术画的软件？？？，2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1x7SczWEgK/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "演示＋简介"
+    },
+    {
+      "ref": "[^673]",
+      "title": "PCB_lightgraph：桌面工具与预览",
+      "url": "https://github.com/tomatorigid/PCB_lightgraph/blob/33d53fea70654ea42e61f961e6960eb418fead58/SKILL.md",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^674]",
+      "title": "林小野Lin1_9e97，【ai娘】GPT动画短片：未被计算的可能性，2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1DhSwzYE5H/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^675]",
+      "title": "即时制第一绵薄之力，突然有个小模型管我叫妈，2026-12-22",
+      "url": "https://www.bilibili.com/video/BV15USNzUEtu/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "片段"
+    },
+    {
+      "ref": "[^676]",
+      "title": "GPT使用中，别让我演傻子，2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1ebUrz5Eqz/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "片段＋简介"
+    },
+    {
+      "ref": "[^677]",
+      "title": "TheSmallHanCat，《当AI成为高中必修课，但采用衡水模式……【AI科幻短片】》，2026-12-23",
+      "url": "https://www.bilibili.com/video/BV15NUQzrEiB/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^678]",
+      "title": "教育部基础教育司答问，2026-11-30，评价机制",
+      "url": "https://hudong.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^679]",
+      "title": "吃貂の小鱼，关于龙娘不想被打扰这档子事~【AI整活放映厅】，2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1rYSxzJELJ/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^680]",
+      "title": "中分_背带裤，与霜绒龙的冬日约会（求币求币，求求大伙呜呜～）【AI整活放映厅】，2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1GpSpz8EoM/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^681]",
+      "title": "极其极其美丽的雪豹，我做了只 AI 龙娘，能打视频、陪我打游戏，还能一起出门玩?，2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1d1SjzJEY9/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^682]",
+      "title": "DragonBot：聊天记忆与通话记录",
+      "url": "https://github.com/Silverdragon003/dragonbot/blob/b1e8d5796bc3fbe7aef76a4d1ba323811244970b/README.md",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^683]",
+      "title": "Wwhds，Gemini猫，我要和GPT6.3Astra小姐结婚了，2026-12-16",
+      "url": "https://www.bilibili.com/video/BV1dBUKznEfU/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "片段＋简介"
+    },
+    {
+      "ref": "[^684]",
+      "title": "Wwhds，【故事的起点】GPT6.3Astra，我想和你结婚！，2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1vmStzmEQb/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^685]",
+      "title": "Wwhds，【第二季】当我告诉GPT，我要换一个更强的模型时……，2026-12-27",
+      "url": "https://www.bilibili.com/video/BV18j2EzTEFM/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^686]",
+      "title": "Wwhds，【第一季真结局】我和GPT的婚礼现场来了一万个AI娘，2026-12-28",
+      "url": "https://www.bilibili.com/video/BV15D2nzQEog/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^687]",
+      "title": "GPT使用中，Tibo 三次重置，五小时限额，极致享受。，2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1vQ1ZzXEK5/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^688]",
+      "title": "麻薯波比呀，换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026，2026-12-28",
+      "url": "https://www.bilibili.com/video/BV17y1ZztEJF/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^689]",
+      "title": "Gemini已到工位，这期真有点甜了喵，2026-12-29",
+      "url": "https://www.bilibili.com/video/BV18Y2PzFEFA/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
       "ref": "[^63]",
       "title": "OpenAI, Introducing GPT-6.3 Astra, 2026-12-11",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -4137,7 +4461,7 @@
       "status": "official_source_reviewed_snapshot_pending"
     }
   ],
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "previous_citations": [
     {
       "ref": "[^59]",
