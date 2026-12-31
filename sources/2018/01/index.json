@@ -1,0 +1,14 @@
+{
+  "month": "2018-01",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Universal Language Model Fine-tuning for Text Classification",
+      "url": "https://arxiv.org/abs/1801.06146",
+      "snapshot": "arxiv-1801-06146.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40704
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

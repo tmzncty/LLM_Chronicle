@@ -1,0 +1,46 @@
+{
+  "month": "2022-05",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning",
+      "url": "https://arxiv.org/abs/2205.00445",
+      "snapshot": "arxiv-2205-00445.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43925
+    },
+    {
+      "ref": "[^2]",
+      "title": "OPT: Open Pre-trained Transformer Language Models",
+      "url": "https://arxiv.org/abs/2205.01068",
+      "snapshot": "arxiv-2205-01068.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42779
+    },
+    {
+      "ref": "[^3]",
+      "title": "UL2: Unifying Language Learning Paradigms",
+      "url": "https://arxiv.org/abs/2205.05131",
+      "snapshot": "arxiv-2205-05131.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44407
+    },
+    {
+      "ref": "[^4]",
+      "title": "Large Language Models are Zero-Shot Reasoners",
+      "url": "https://arxiv.org/abs/2205.11916",
+      "snapshot": "arxiv-2205-11916.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44034
+    },
+    {
+      "ref": "[^5]",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "snapshot": "arxiv-2205-14135.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43416
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

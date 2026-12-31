@@ -2,7 +2,7 @@
   "month": "2024-06",
   "sources": [
     {
-      "ref": "^1",
+      "ref": "[^1]",
       "url": "https://github.com/QwenLM/Qwen2.5",
       "title": null,
       "snapshot": "github-com-QwenLM-Qwen2.html",
@@ -15,7 +15,7 @@
       "curl_status": 200
     },
     {
-      "ref": "^2",
+      "ref": "[^2]",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
       "title": null,
       "snapshot": "anthropic-com-news-claude-3-5-sonnet.html",
@@ -26,7 +26,35 @@
       "file_size": 130976,
       "file_size_human": "127.9 KB",
       "curl_status": 200
+    },
+    {
+      "ref": "[^5]",
+      "title": "DataComp-LM: In search of the next generation of training sets for language models",
+      "url": "https://arxiv.org/abs/2406.11794",
+      "snapshot": "arxiv-2406-11794.html",
+      "archived_at": "2026-12-31",
+      "file_size": 52164
+    },
+    {
+      "ref": "[^6]",
+      "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "url": "https://arxiv.org/abs/2406.12045",
+      "snapshot": "arxiv-2406-12045.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40127
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://klingai.com",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://en.wikipedia.org/wiki/Kling_AI",
+      "snapshot": null,
+      "status": "snapshot_pending"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

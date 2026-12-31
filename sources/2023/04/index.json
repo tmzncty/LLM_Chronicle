@@ -1,0 +1,60 @@
+{
+  "month": "2023-04",
+  "sources": [
+    {
+      "ref": "[^4]",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://arxiv.org/abs/2304.03442",
+      "snapshot": "arxiv-2304-03442.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43492
+    },
+    {
+      "ref": "[^5]",
+      "title": "Visual Instruction Tuning",
+      "url": "https://arxiv.org/abs/2304.08485",
+      "snapshot": "arxiv-2304-08485.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41193
+    },
+    {
+      "ref": "[^6]",
+      "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+      "url": "https://arxiv.org/abs/2304.15004",
+      "snapshot": "arxiv-2304-15004.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43386
+    },
+    {
+      "ref": "[^1]",
+      "url": "https://www.thepaper.cn/newsDetail_forward_22343209",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^1]",
+      "url": "https://yiyan.baidu.com/",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://www.thepaper.cn/newsDetail_forward_22651605",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://tongyi.aliyun.com/",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://github.com/THUDM/ChatGLM-6B",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

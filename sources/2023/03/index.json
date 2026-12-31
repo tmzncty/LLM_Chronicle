@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^1]"
     },
     {
       "url": "https://www.semianalysis.com/p/gpt-4-architecture-infrastructure",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 159237,
       "file_size_human": "155.5 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
     },
     {
       "url": "https://arxiv.org/abs/2303.08774",
@@ -35,19 +37,8 @@
       "wayback_url": null,
       "file_size": 92966,
       "file_size_human": "90.8 KB",
-      "curl_status": 200
-    },
-    {
-      "url": "https://www.theatlantic.com/",
-      "title": null,
-      "snapshot": "theatlantic-com.html",
-      "screenshot": null,
-      "screenshot_status": null,
-      "archived_at": "2026-05-25",
-      "wayback_url": null,
-      "file_size": 363143,
-      "file_size_human": "354.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^3]"
     },
     {
       "url": "https://arxiv.org/abs/2212.08073",
@@ -59,7 +50,8 @@
       "wayback_url": null,
       "file_size": 54000,
       "file_size_human": "52.7 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^5]"
     },
     {
       "url": "https://www.anthropic.com/news/introducing-claude",
@@ -71,8 +63,75 @@
       "wayback_url": null,
       "file_size": 140275,
       "file_size_human": "137.0 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^6]"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "snapshot": "arxiv-2303-11366.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43184
+    },
+    {
+      "ref": "[^13]",
+      "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+      "url": "https://arxiv.org/abs/2303.17760",
+      "snapshot": "arxiv-2303-17760.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43152
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://www.theatlantic.com/technology/archive/2023/11/sam-altman-open-ai-chatgpt-chaos/676050/",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://www.nytimes.com/2022/12/21/technology/google-ai.html",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://blog.google/technology/ai/bard-google-ai-search-updates/",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://www.theverge.com/2023/2/8/23590864/google-ai-chatbot-bard-mistake-error-exoplanet-demo",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://www.cnbc.com/2023/02/10/google-employees-slam-ceo-sundar-pichai-for-rushed-bard-announcement.html",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://blog.google/technology/ai/try-bard/",
+      "snapshot": null,
+      "status": "snapshot_pending"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
+    {
+      "url": "https://www.theatlantic.com/",
+      "title": null,
+      "snapshot": "theatlantic-com.html",
+      "screenshot": null,
+      "screenshot_status": null,
+      "archived_at": "2026-05-25",
+      "wayback_url": null,
+      "file_size": 363143,
+      "file_size_human": "354.6 KB",
+      "curl_status": 200
+    }
+  ]
 }

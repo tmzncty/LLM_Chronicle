@@ -1,0 +1,22 @@
+{
+  "month": "2021-09",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Finetuned Language Models Are Zero-Shot Learners",
+      "url": "https://arxiv.org/abs/2109.01652",
+      "snapshot": "arxiv-2109-01652.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42366
+    },
+    {
+      "ref": "[^2]",
+      "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+      "url": "https://arxiv.org/abs/2109.07958",
+      "snapshot": "arxiv-2109-07958.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42181
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

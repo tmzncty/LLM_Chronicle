@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 142980,
       "file_size_human": "139.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://www.theverge.com/2023/2/7/23587454/microsoft-bing-edge-chatgpt-ai",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 607836,
       "file_size_human": "593.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
     },
     {
       "url": "https://twitter.com/kliu128/status/1623472922374574080",
@@ -35,7 +37,8 @@
       "wayback_url": null,
       "file_size": 270037,
       "file_size_human": "263.7 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^3]"
     },
     {
       "url": "https://m.thepaper.cn/newsDetail_forward_21874026",
@@ -47,7 +50,8 @@
       "wayback_url": null,
       "file_size": 68477,
       "file_size_human": "66.9 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^4]"
     },
     {
       "url": "https://www.theverge.com/2023/2/15/23599072/microsoft-ai-bing-personality-conversations-spy-employees-webcams",
@@ -59,7 +63,8 @@
       "wayback_url": null,
       "file_size": 617806,
       "file_size_human": "603.3 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^5]"
     },
     {
       "url": "https://simonwillison.net/2023/Feb/15/bing/",
@@ -71,7 +76,8 @@
       "wayback_url": null,
       "file_size": 50930,
       "file_size_human": "49.7 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^6]"
     },
     {
       "url": "https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html",
@@ -83,7 +89,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^7]"
     },
     {
       "url": "https://m.huxiu.com/article/819130.html",
@@ -95,7 +102,8 @@
       "wayback_url": null,
       "file_size": 110064,
       "file_size_human": "107.5 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^8]"
     },
     {
       "url": "https://www.theverge.com/2023/2/17/23604906/microsoft-bing-ai-limit-chat-conversations-5-chat-sessions-50-per-day",
@@ -107,7 +115,8 @@
       "wayback_url": null,
       "file_size": 561448,
       "file_size_human": "548.3 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^9]"
     },
     {
       "url": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Learning-from-our-first-week",
@@ -119,7 +128,8 @@
       "wayback_url": null,
       "file_size": 37492,
       "file_size_human": "36.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^10]"
     },
     {
       "url": "https://36kr.com/p/2144282153716232",
@@ -131,7 +141,8 @@
       "wayback_url": null,
       "file_size": 134198,
       "file_size_human": "131.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^11]"
     },
     {
       "url": "https://arxiv.org/abs/2302.13971",
@@ -143,8 +154,26 @@
       "wayback_url": null,
       "file_size": 45321,
       "file_size_human": "44.3 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^12]"
     },
+    {
+      "ref": "[^14]",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "url": "https://arxiv.org/abs/2302.04761",
+      "snapshot": "arxiv-2302-04761.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40961
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://www.theverge.com/2023/3/8/23629362/meta-ai-language-model-llama-leak-online",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
     {
       "url": "https://www.theverge.com/2023/3/3/23622776/meta-llama-ai-model-leak-online",
       "title": null,
@@ -157,6 +186,5 @@
       "file_size_human": "N/A",
       "curl_status": "unknown"
     }
-  ],
-  "updated_at": "2026-05-25"
+  ]
 }

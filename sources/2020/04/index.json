@@ -1,0 +1,22 @@
+{
+  "month": "2020-04",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://arxiv.org/abs/2004.04906",
+      "snapshot": "arxiv-2004-04906.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41975
+    },
+    {
+      "ref": "[^2]",
+      "title": "Longformer: The Long-Document Transformer",
+      "url": "https://arxiv.org/abs/2004.05150",
+      "snapshot": "arxiv-2004-05150.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42035
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

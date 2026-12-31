@@ -1,0 +1,22 @@
+{
+  "month": "2020-01",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361",
+      "snapshot": "arxiv-2001-08361.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42476
+    },
+    {
+      "ref": "[^2]",
+      "title": "Towards a Human-like Open-Domain Chatbot",
+      "url": "https://arxiv.org/abs/2001.09977",
+      "snapshot": "arxiv-2001-09977.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42741
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

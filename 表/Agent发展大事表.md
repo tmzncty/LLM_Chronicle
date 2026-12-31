@@ -1,6 +1,6 @@
 # Agent 发展大事表
 
-> 本表记录 **LLM Agent** 从理论前史到 2026 年物理设备接口的关键节点。传统 AI 中的 agent 概念远早于大语言模型；本表聚焦 2022 年以后“语言模型获得观察—行动闭环”这一条历史线。
+> 本表记录 **LLM Agent** 从理论前史到 2026 年物理设备接口的关键节点。传统 AI 中的 agent 概念远早于大语言模型；本表从 2021 年的浏览实验写起，聚焦 2022 年以来“语言模型获得观察—行动闭环”这一条历史线。
 >
 > 本表不以“谁最强”排名，也不把每一个 Agent 产品都收进来。收录标准是：**是否改变了 Agent 的控制循环、行动接口、工作环境、状态机制、互操作协议、评测方式、安全边界、组织形态或大众产品范式。** 对 Agent 产品，厂商宣称能力不等于稳定可靠能力；详见《凡例 v2.2》。
 
@@ -10,6 +10,7 @@
 
 | 时间 | 层级 | 事件 | 历史意义 | 出处 |
 |---|---|---|---|---|
+| 2021-12-17 | 浏览器 | [WebGPT](../编年/2021/12.md) | 文字浏览器里的搜索和引用 | [^155] |
 | 2022-04 | 物理 Agent / grounding | **SayCan** | 把 LLM 高层计划与机器人技能可行性结合；“想做”必须经过“能做”约束 | [^1] |
 | 2022-05-01 | 模块化系统 | **MRKL Systems** | 把计算器、搜索、数据库等外部模块纳入语言模型调度；模型开始成为能力控制面 | [^2] |
 | 2022-10-06 | 控制循环 | **ReAct** | 明确 `Reason → Act → Observe` 交替闭环，成为大量 LLM Agent 的直接思想祖先 | [^3] |
@@ -25,11 +26,13 @@
 | 2023-08-01 | Multi-Agent / SOP | **MetaGPT** | 用角色与标准作业流程组织软件开发 Agent | [^13] |
 | 2023-08-07 | Agent Benchmark | **AgentBench** | 将“LLM 作为 Agent”放进多种交互环境统一评测 | [^14] |
 | 2023-09-25 | Multi-Agent Framework | **AutoGen** | 可组合 conversable agents 框架，多 Agent 编排进入通用开发阶段 | [^15] |
+| 2023-10-10 | 代码评测 | [SWE-bench](../编年/2023/10.md) | 从问题单恢复出题现场，用测试验收补丁 | [^156] |
 | 2023-11-06 | Hosted Runtime | **Assistants API** | 文件、Code Interpreter、Retrieval、Function Calling 与持久 thread 进入托管运行环境 | [^16] |
 | 2023-11-21 | General Assistant Benchmark | **GAIA** | 浏览、工具、多模态和推理组合的现实任务评测 | [^17] |
 | 2024-03-12 | Coding Agent | **Devin** | “给 Agent 一台独立电脑”成为大众产品形态 | [^18] |
 | 2024-04-11 | Desktop Benchmark | **OSWorld** | 在真实桌面应用中评测 GUI / OS Agent | [^19] |
 | 2024-05 | Agent Interface | **SWE-agent / ACI** | 环境接口设计本身成为 Agent 性能变量 | [^20] |
+| 2024-06-17 | 客服评测 | [τ-bench](../编年/2024/06.md) | 检查业务状态和多次办理的一致性 | [^157] |
 | 2024-07 | Open Coding Runtime | **OpenHands** | 开源 software-agent runtime 成为独立基础设施层 | [^21] |
 | 2024-09-12 | Enterprise Agent | **Salesforce Agentforce** | autonomous agents 进入 CRM、客服、销售和企业权限体系 | [^22] |
 | 2024-10-21 | Enterprise Agent | **Microsoft Copilot Studio autonomous agents** | 企业 Copilot 转向业务流程执行者 | [^23] |
@@ -44,12 +47,15 @@
 | 2025-02-24 | Terminal Coding Agent | **Claude Code** | terminal + repository 成为 Agent 自然执行环境 | [^31] |
 | 2025-03-10 | Managed Multi-Agent | **Amazon Bedrock multi-agent GA** | 多 Agent 编排进入正式企业云服务 | [^32] |
 | 2025-03-11 | Agent Platform | **Responses API / Agents SDK** | tools、handoff、guardrail、trace、agent loop 平台化 | [^33] |
+| 2025-03-18 | 任务时长 | [METR](../编年/2025/03.md) | 用人类工时度量任务长度 | [^158] |
 | 2025-04-09 | Agent Protocol | **A2A** | 开始标准化不同 Agent 的发现、委派、状态与产物交换 | [^34] |
 | 2025-04-09 | Multi-Agent Framework | **Google ADK** | 多 Agent 工作流进入通用开发框架 | [^35] |
 | 2025-05-16 | Async Coding Agent | **OpenAI Codex cloud agent** | cloud sandbox、异步委派、并行任务与 PR 交付成为标准形态 | [^36] |
 | 2025-05-19 | Agent Benchmark | **Terminal-Bench** | 终端成为通用 Agent 行动环境与评测接口 | [^37] |
 | 2025-05-21 | Long-running Runtime | **Remote MCP / Background Mode** | Agent task 与单次 HTTP response 生命周期解耦 | [^38] |
+| 2025-06-09 | 协作评测 | [τ²-bench](../编年/2025/06.md) | 用户和助手都能改变环境 | [^159] |
 | 2025-06-23 | Protocol Governance | **A2A 进入 Linux Foundation** | Agent-to-Agent 协议转向中立治理 | [^39] |
+| 2025-07-10 | 工作研究 | [开发者随机实验](../编年/2025/07.md) | 记录熟手用工具工作的实际耗时 | [^160] |
 | 2025-07-17 | General Consumer Agent | **ChatGPT Agent** | Operator 的行动、Deep Research 的研究与 ChatGPT 对话合流 | [^40] |
 | **2025-11-25** | **Local-first Personal Agent** | **Clawd（OpenClaw 前身）诞生** | 把本机、workspace、消息入口、Skills、模型/API Key 与长期 gateway 组合成个人 Agent harness；后来引爆中国大众“养龙虾”浪潮 | [^65] |
 | 2025-12-09 | Open Governance | **Agentic AI Foundation (AAIF)** | MCP、goose、AGENTS.md 等基础设施进入中立治理 | [^41] |
@@ -298,3 +304,9 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^152]: OpenAI Developer Community，2026-12-28。https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446
 [^153]: GitHub Changelog，2026-11-25公告，12月30日切换。https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/
 [^154]: OpenAI Help Center，Using Codex Cloud，2026-12-30 核读。https://help.openai.com/en/articles/20001545-using-codex-cloud
+[^155]: WebGPT: Browser-assisted question-answering with human feedback，2021-12-17（arXiv 初稿）。https://arxiv.org/abs/2112.09332
+[^156]: SWE-bench: Can Language Models Resolve Real-World GitHub Issues?，2023-10-10（arXiv 初稿）。https://arxiv.org/abs/2310.06770
+[^157]: τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains，2024-06-17（arXiv 初稿）。https://arxiv.org/abs/2406.12045
+[^158]: Measuring AI Ability to Complete Long Software Tasks，2025-03-18（arXiv 初稿）。https://arxiv.org/abs/2503.14499
+[^159]: τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment，2025-06-09（arXiv 初稿）。https://arxiv.org/abs/2506.07982
+[^160]: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity - METR，2025-07-10（机构公告）。https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/

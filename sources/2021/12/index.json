@@ -11,8 +11,25 @@
       "wayback_url": null,
       "file_size": 59677,
       "file_size_human": "58.3 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Improving language models by retrieving from trillions of tokens",
+      "url": "https://arxiv.org/abs/2112.04426",
+      "snapshot": "arxiv-2112-04426.html",
+      "archived_at": "2026-12-31",
+      "file_size": 45961
+    },
+    {
+      "ref": "[^3]",
+      "title": "WebGPT: Browser-assisted question-answering with human feedback",
+      "url": "https://arxiv.org/abs/2112.09332",
+      "snapshot": "arxiv-2112-09332.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43980
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

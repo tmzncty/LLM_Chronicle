@@ -69,6 +69,22 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Constitutional AI: Harmlessness from AI Feedback",
+      "url": "https://arxiv.org/abs/2212.08073",
+      "snapshot": "arxiv-2212-08073.html",
+      "archived_at": "2026-12-31",
+      "file_size": 49108
+    },
+    {
+      "ref": "[^9]",
+      "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+      "url": "https://arxiv.org/abs/2212.10560",
+      "snapshot": "arxiv-2212-10560.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43384
     }
   ],
   "updated_at": "2026-12-31"

@@ -82,8 +82,16 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^15]",
+      "title": "s1: Simple test-time scaling",
+      "url": "https://arxiv.org/abs/2501.19393",
+      "snapshot": "arxiv-2501-19393.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42313
     }
   ],
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-31",
   "archive_note": "2026-12-27 按当前脚注重新对齐。旧编号及快照元数据完整保存在同目录 index-2026-06-20.json，未改动快照文件。"
 }

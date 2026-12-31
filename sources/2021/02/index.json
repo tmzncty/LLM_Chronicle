@@ -1,0 +1,14 @@
+{
+  "month": "2021-02",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "url": "https://arxiv.org/abs/2103.00020",
+      "snapshot": "arxiv-2103-00020.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44839
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

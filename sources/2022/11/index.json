@@ -11,19 +11,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
-    },
-    {
-      "url": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01",
-      "title": null,
-      "snapshot": null,
-      "screenshot": null,
-      "screenshot_status": null,
-      "archived_at": "2026-05-25",
-      "wayback_url": null,
-      "file_size": 0,
-      "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^1]"
     },
     {
       "url": "https://arxiv.org/abs/2203.02155",
@@ -35,8 +24,45 @@
       "wayback_url": null,
       "file_size": 49182,
       "file_size_human": "48.0 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^3]"
+    },
+    {
+      "ref": "[^4]",
+      "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+      "url": "https://arxiv.org/abs/2211.05100",
+      "snapshot": "arxiv-2211-05100.html",
+      "archived_at": "2026-12-31",
+      "file_size": 107965
+    },
+    {
+      "ref": "[^5]",
+      "title": "Holistic Evaluation of Language Models",
+      "url": "https://arxiv.org/abs/2211.09110",
+      "snapshot": "arxiv-2211-09110.html",
+      "archived_at": "2026-12-31",
+      "file_size": 52002
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/",
+      "snapshot": null,
+      "status": "snapshot_pending"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
+    {
+      "url": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01",
+      "title": null,
+      "snapshot": null,
+      "screenshot": null,
+      "screenshot_status": null,
+      "archived_at": "2026-05-25",
+      "wayback_url": null,
+      "file_size": 0,
+      "file_size_human": "N/A",
+      "curl_status": "unknown"
+    }
+  ]
 }

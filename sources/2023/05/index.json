@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 611268,
       "file_size_human": "596.9 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://arxiv.org/abs/2106.06103",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 46213,
       "file_size_human": "45.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
     },
     {
       "url": "https://github.com/RVC-Boss/GPT-SoVITS",
@@ -35,8 +37,69 @@
       "wayback_url": null,
       "file_size": 489045,
       "file_size_human": "477.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^4]"
+    },
+    {
+      "ref": "[^5]",
+      "title": "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models",
+      "url": "https://arxiv.org/abs/2305.08322",
+      "snapshot": "arxiv-2305-08322.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43677
+    },
+    {
+      "ref": "[^6]",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "url": "https://arxiv.org/abs/2305.14314",
+      "snapshot": "arxiv-2305-14314.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43600
+    },
+    {
+      "ref": "[^7]",
+      "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+      "url": "https://arxiv.org/abs/2305.14325",
+      "snapshot": "arxiv-2305-14325.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42139
+    },
+    {
+      "ref": "[^8]",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "url": "https://arxiv.org/abs/2305.16291",
+      "snapshot": "arxiv-2305-16291.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42610
+    },
+    {
+      "ref": "[^9]",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "url": "https://arxiv.org/abs/2305.18290",
+      "snapshot": "arxiv-2305-18290.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44040
+    },
+    {
+      "ref": "[^10]",
+      "title": "Let's Verify Step by Step",
+      "url": "https://arxiv.org/abs/2305.20050",
+      "snapshot": "arxiv-2305-20050.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42019
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://www.jasonwei.net/blog/common-arguments-regarding-emergent-abilities",
+      "title": "Common arguments regarding emergent abilities — Jason Wei",
+      "snapshot": "../../志/涌现之争/wei-response.html",
+      "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "local_note": "原引腾讯云、品玩等媒体报道原文链接已失效",
+      "status": "旧注无网址，待考"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

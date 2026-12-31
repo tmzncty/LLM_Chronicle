@@ -1,0 +1,14 @@
+{
+  "month": "2019-01",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
+      "url": "https://arxiv.org/abs/1901.08746",
+      "snapshot": "arxiv-1901-08746.html",
+      "archived_at": "2026-12-31",
+      "file_size": 46950
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

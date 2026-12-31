@@ -1,0 +1,94 @@
+{
+  "topic": "涌现之争",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "url": "https://arxiv.org/abs/2206.04615v1",
+      "title": "[2206.04615v1] Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+      "snapshot": "arxiv-big-bench-v1.html",
+      "archived_at": "2026-12-31",
+      "file_size": 119563,
+      "sha256": "2ba1e42240db5ce23c72f385bfefafc57acda5ab82462fb695920c1404167604",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://arxiv.org/abs/2206.07682v1",
+      "title": "[2206.07682v1] Emergent Abilities of Large Language Models",
+      "snapshot": "arxiv-wei-v1.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40928,
+      "sha256": "c9a25f866b9522fbc085b4c47f3d4cabecaa7fe56eceabec52c8f8c4c814d911",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://arxiv.org/abs/2206.07682",
+      "title": "[2206.07682] Emergent Abilities of Large Language Models",
+      "snapshot": "arxiv-wei.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41247,
+      "sha256": "63c23e1fe41dacdc0e83a6467c719cc3b14ba5902cf5f44e593d2ab8e929c4c8",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://arxiv.org/abs/2304.15004",
+      "title": "[2304.15004] Are Emergent Abilities of Large Language Models a Mirage?",
+      "snapshot": "arxiv-mirage.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43386,
+      "sha256": "cbe103e1352bd823269d767c8f257efb42d19f38c9f17c7c1cd843f0700f1e5f",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/adc98a266f45005c403b8311ca7e8bd7-Abstract-Conference.html",
+      "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+      "snapshot": "neurips-mirage.html",
+      "archived_at": "2026-12-31",
+      "file_size": 10437,
+      "sha256": "901a0ab402acbb1f3ea1867b8421eba81ba13178c471518ae4af3efad0f83845",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://www.jasonwei.net/blog/common-arguments-regarding-emergent-abilities",
+      "title": "Common arguments regarding emergent abilities — Jason Wei",
+      "snapshot": "wei-response.html",
+      "archived_at": "2026-12-31",
+      "file_size": 147815,
+      "sha256": "ebc212afef335e6ff26e6b3951e3c8961997a0c40e2910016aa1c9c866f2d101",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://aclanthology.org/2024.acl-long.279/",
+      "title": "Are Emergent Abilities in Large Language Models just In-Context Learning? - ACL Anthology",
+      "snapshot": "acl-lu.html",
+      "archived_at": "2026-12-31",
+      "file_size": 45429,
+      "sha256": "986fa132429ae3808e0c60a6fa77890c4ddee32481cd67e87a65a2889209c46f",
+      "screenshot": null,
+      "wayback_url": null
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://aclanthology.org/2025.acl-long.1547/",
+      "title": "Emergent Abilities of Large Language Models under Continued Pre-training for Language Adaptation - ACL Anthology",
+      "snapshot": "acl-elhady.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44873,
+      "sha256": "caa926e0a744c87995f42c1c6de19b6d0b37d893421f44ef2fd536234a1d70f0",
+      "screenshot": null,
+      "wayback_url": null
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

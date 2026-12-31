@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 270992,
       "file_size_human": "264.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://zh.wikipedia.org/wiki/Stable_Diffusion",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 260567,
       "file_size_human": "254.5 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
     },
     {
       "url": "https://reddit.com/r/StableDiffusion",
@@ -35,19 +37,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
-    },
-    {
-      "url": "https://view.inews.qq.com",
-      "title": null,
-      "snapshot": "view-inews-qq-com.html",
-      "screenshot": null,
-      "screenshot_status": null,
-      "archived_at": "2026-05-25",
-      "wayback_url": null,
-      "file_size": 23822,
-      "file_size_human": "23.3 KB",
-      "curl_status": 200
+      "curl_status": "unknown",
+      "ref": "[^3]"
     },
     {
       "url": "https://www.thepaper.cn/newsDetail_forward/20240223",
@@ -59,8 +50,44 @@
       "wayback_url": null,
       "file_size": 56947,
       "file_size_human": "55.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^5]"
+    },
+    {
+      "ref": "[^6]",
+      "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+      "url": "https://arxiv.org/abs/2208.07339",
+      "snapshot": "arxiv-2208-07339.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43039
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://news.qq.com/rain/a/20230727A0A6J000",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://arxiv.org/abs/2208.12852",
+      "title": "[2208.12852] What Do NLP Researchers Believe? Results of the NLP Community Metasurvey",
+      "snapshot": "../../志/鹦鹉之争/arxiv-meta.html",
+      "archived_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
+    {
+      "url": "https://view.inews.qq.com",
+      "title": null,
+      "snapshot": "view-inews-qq-com.html",
+      "screenshot": null,
+      "screenshot_status": null,
+      "archived_at": "2026-05-25",
+      "wayback_url": null,
+      "file_size": 23822,
+      "file_size_human": "23.3 KB",
+      "curl_status": 200
+    }
+  ]
 }

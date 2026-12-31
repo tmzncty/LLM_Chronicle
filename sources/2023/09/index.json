@@ -37,6 +37,29 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "url": "https://arxiv.org/abs/2309.06180",
+      "snapshot": "arxiv-2309-06180.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43425
+    },
+    {
+      "ref": "[^6]",
+      "title": "Qwen Technical Report",
+      "url": "https://arxiv.org/abs/2309.16609",
+      "snapshot": "arxiv-2309-16609.html",
+      "archived_at": "2026-12-31",
+      "file_size": 47465
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://aclanthology.org/2023.alp-1.9/",
+      "title": "Can Large Language Model Comprehend Ancient Chinese? A Preliminary Test on ACLUE - ACL Anthology",
+      "snapshot": "../../志/中文考卷/acl-aclue.html",
+      "archived_at": "2026-12-31"
     }
   ],
   "updated_at": "2026-12-31"

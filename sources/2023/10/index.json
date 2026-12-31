@@ -1,0 +1,29 @@
+{
+  "month": "2023-10",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "url": "https://arxiv.org/abs/2310.06770",
+      "snapshot": "arxiv-2310-06770.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42606
+    },
+    {
+      "ref": "[^2]",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "url": "https://arxiv.org/abs/2310.08560",
+      "snapshot": "arxiv-2310-08560.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41967
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://arxiv.org/abs/2310.09550",
+      "title": "[2310.09550] Can Large Language Model Comprehend Ancient Chinese? A Preliminary Test on ACLUE",
+      "snapshot": "../../志/中文考卷/arxiv-2310-09550.html",
+      "archived_at": "2026-12-31"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

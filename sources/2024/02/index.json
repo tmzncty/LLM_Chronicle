@@ -2,7 +2,7 @@
   "month": "2024-02",
   "sources": [
     {
-      "ref": "^1",
+      "ref": "[^1]",
       "url": "https://openai.com/research/sora",
       "title": null,
       "snapshot": null,
@@ -15,7 +15,7 @@
       "curl_status": "unknown"
     },
     {
-      "ref": "^2",
+      "ref": "[^2]",
       "url": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/",
       "title": null,
       "snapshot": "blog-google-ai-google-gemini-next-generation-model-february-2024.html",
@@ -26,7 +26,23 @@
       "file_size": 396970,
       "file_size_human": "387.7 KB",
       "curl_status": 200
+    },
+    {
+      "ref": "[^3]",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "url": "https://arxiv.org/abs/2402.03300",
+      "snapshot": "arxiv-2402-03300.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41892
+    },
+    {
+      "ref": "[^4]",
+      "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits",
+      "url": "https://arxiv.org/abs/2402.17764",
+      "snapshot": "arxiv-2402-17764.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40484
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

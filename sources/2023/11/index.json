@@ -60,6 +60,14 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^8]",
+      "title": "GAIA: a benchmark for General AI Assistants",
+      "url": "https://arxiv.org/abs/2311.12983",
+      "snapshot": "arxiv-2311-12983.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40665
     }
   ],
   "updated_at": "2026-12-31"

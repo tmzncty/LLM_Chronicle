@@ -11,8 +11,25 @@
       "wayback_url": null,
       "file_size": 48775,
       "file_size_human": "47.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Fine-Tuning Language Models from Human Preferences",
+      "url": "https://arxiv.org/abs/1909.08593",
+      "snapshot": "arxiv-1909-08593.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42667
+    },
+    {
+      "ref": "[^3]",
+      "title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+      "url": "https://arxiv.org/abs/1909.11942",
+      "snapshot": "arxiv-1909-11942.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42512
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

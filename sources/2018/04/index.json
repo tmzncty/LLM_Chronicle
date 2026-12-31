@@ -1,0 +1,14 @@
+{
+  "month": "2018-04",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+      "url": "https://arxiv.org/abs/1804.07461",
+      "snapshot": "arxiv-1804-07461.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42415
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

@@ -1,0 +1,14 @@
+{
+  "month": "2017-07",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Proximal Policy Optimization Algorithms",
+      "url": "https://arxiv.org/abs/1707.06347",
+      "snapshot": "arxiv-1707-06347.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42489
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

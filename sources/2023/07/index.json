@@ -36,6 +36,22 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "url": "https://arxiv.org/abs/2307.03172",
+      "snapshot": "arxiv-2307-03172.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41931
+    },
+    {
+      "ref": "[^6]",
+      "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "url": "https://arxiv.org/abs/2307.13854",
+      "snapshot": "arxiv-2307-13854.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44064
     }
   ],
   "updated_at": "2026-12-31"

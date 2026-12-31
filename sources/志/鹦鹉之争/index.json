@@ -1,0 +1,122 @@
+{
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data - ACL Anthology",
+      "url": "https://aclanthology.org/2020.acl-main.463/",
+      "snapshot": "acl-2020.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "cef2debaffaf164e521c14732094d62cbf3c58feba7af582e3d7ff9b9d0c4176",
+      "status": "archived"
+    },
+    {
+      "ref": "[^1]",
+      "title": "章鱼实验 §4 及附录 A",
+      "url": "https://aclanthology.org/2020.acl-main.463.pdf",
+      "snapshot": null,
+      "archived_at": null,
+      "source_sha256": "48823a487ee233ff567aa3fdd3c3f20f8425f0182b6f213c4c7f1e929d2bff77",
+      "status": "pdf_verified_hash_only"
+    },
+    {
+      "ref": "[^2]",
+      "title": "A Prominent AI Ethics Researcher Says Google Fired Her",
+      "url": "https://www.wired.com/story/prominent-ai-ethics-researcher-says-google-fired-her/",
+      "snapshot": "wired.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "26e2b6dc4e4f885978938782b4a280698175c37d3cfc84234ad785bfa277cf1e",
+      "status": "archived"
+    },
+    {
+      "ref": "[^3]",
+      "title": "We read the paper that forced Timnit Gebru out of Google. Here’s what it says.",
+      "url": "https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/",
+      "snapshot": "mit.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "35ec90a8ec3c67bb710dd9b620e6d7e37e6e34bb9943b922c7f6fff6d6e3866f",
+      "status": "archived"
+    },
+    {
+      "ref": "[^4]",
+      "title": "ACM FAccT  - 2021 Accepted Papers",
+      "url": "https://facctconference.org/2021/acceptedpapers.html",
+      "snapshot": "facct.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "66d184a069fa5a7ae4ed6c33dcbc07d0c82ff9dca148e496e4c8bedaa80ddd42",
+      "status": "archived"
+    },
+    {
+      "ref": "[^5]",
+      "title": "On the Dangers of Stochastic Parrots",
+      "url": "https://api.crossref.org/works/10.1145/3442188.3445922",
+      "snapshot": "crossref.json",
+      "archived_at": "2026-12-31",
+      "source_sha256": "235bdc9f4ecd06b7b6a156aac77554b2cb6ffedd7e29b3ae0605d946da0d04fa",
+      "status": "archived"
+    },
+    {
+      "ref": "[^6]",
+      "title": "随机鹦鹉，首页、§3、§4、§6",
+      "url": "https://s10251.pcdn.co/pdf/2021-bender-parrots.pdf",
+      "snapshot": null,
+      "archived_at": null,
+      "source_sha256": "e283b37a14e894c105ca26003d8cf5447535e8a73423cd7f1001d7b46af6c1d6",
+      "status": "pdf_verified_hash_only"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2208.12852] What Do NLP Researchers Believe? Results of the NLP Community Metasurvey",
+      "url": "https://arxiv.org/abs/2208.12852",
+      "snapshot": "arxiv-meta.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "dc8675384ea1ba327c676b8a6486ae94c0eb0bde2853c8aac5b23930266c27e4",
+      "status": "archived"
+    },
+    {
+      "ref": "[^7]",
+      "title": "调查全文 §3、§4、图 6",
+      "url": "https://arxiv.org/pdf/2208.12852",
+      "snapshot": null,
+      "archived_at": null,
+      "source_sha256": "5c94a893ccf95d0dfb613d0893c8bd4a647caec827f87112a2cc9479c0987ea9",
+      "status": "pdf_verified_hash_only"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2210.13382] Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+      "url": "https://arxiv.org/abs/2210.13382",
+      "snapshot": "arxiv-othello.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "2bea7fa4cfe764f6c5553d1d942884c8d9b4a8cb462c0e1b9599752f915852ba",
+      "status": "archived"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2210.13966] The Debate Over Understanding in AI's Large Language Models",
+      "url": "https://arxiv.org/abs/2210.13966",
+      "snapshot": "arxiv-ml.html",
+      "archived_at": "2026-12-31",
+      "source_sha256": "ed0aa85100b7a379fb8ee62d03c1f8ca2ae133e49fa58367070f31c9d3b3b19e",
+      "status": "archived"
+    },
+    {
+      "ref": "[^9]",
+      "title": "争论综述第 2–3 页",
+      "url": "https://arxiv.org/pdf/2210.13966",
+      "snapshot": null,
+      "archived_at": null,
+      "source_sha256": "f47c16a46e9978d21c2b82efba8037ee0d445008e93bc4638d1fc19f347cd688",
+      "status": "pdf_verified_hash_only"
+    },
+    {
+      "ref": "[^9]",
+      "title": "The debate over understanding in AI’s large language models",
+      "url": "https://api.crossref.org/works/10.1073/pnas.2215907120",
+      "snapshot": "pnas.json",
+      "archived_at": "2026-12-31",
+      "source_sha256": "9f8f93d23f72a8f66116c7ddcc2f524ccf48f124bf2fad21185e9133a3892f88",
+      "status": "archived"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

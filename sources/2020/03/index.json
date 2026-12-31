@@ -1,0 +1,14 @@
+{
+  "month": "2020-03",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators",
+      "url": "https://arxiv.org/abs/2003.10555",
+      "snapshot": "arxiv-2003-10555.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43007
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

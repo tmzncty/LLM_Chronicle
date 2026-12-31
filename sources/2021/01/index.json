@@ -11,20 +11,17 @@
       "wayback_url": null,
       "file_size": 45835,
       "file_size_human": "44.8 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
+      "ref": "[^2]",
+      "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
       "url": "https://arxiv.org/abs/2101.03961",
-      "title": null,
-      "snapshot": "arxiv-org-abs-2101.html",
-      "screenshot": null,
-      "screenshot_status": null,
-      "archived_at": "2026-05-25",
-      "wayback_url": null,
-      "file_size": 48133,
-      "file_size_human": "47.0 KB",
-      "curl_status": 200
+      "snapshot": "arxiv-2101-03961.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44400
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }
