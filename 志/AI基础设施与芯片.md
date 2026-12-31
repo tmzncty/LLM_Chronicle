@@ -38,7 +38,11 @@ H100 的供需失衡是 2023 年科技行业最突出的硬件叙事。等待时
 
 真正的系统级创新是 **GB200 NVL72**：一个机架包含 72 块 B200 GPU 和 36 块 Grace CPU，通过第五代 NVLink 和 NVLink Switch 全互联，总 FP4 算力达到 1.44 EFLOPS。Grace CPU（基于 Arm 架构）与 B200 GPU 通过 NVLink-C2C 直连，CPU-GPU 间带宽达到 900 GB/s，远超传统 PCIe。
 
-B200 的良率问题在 2024 年下半年一度引发供应延迟。黄仁勋在财报电话会上承认"需求远超供应"。但 Blackwell 的规模化部署仍在推进：xAI 的 Colossus 二期据报将从 H100 转向 B200，Microsoft 和 Google 均已下单 GB200 NVL72。
+2024 年夏天，Blackwell 能不能如期交货，先要看等的是样品还是整套系统。NVIDIA 在 2025 财年第一季报中预计，第二财季给客户送样，财年下半年扩大出货。[^23] 8 月 7 日，TrendForce 仍预计 B100 和 B200 能在当年下半年推出，同时指出先进封装产能有限，云服务商的订单会优先安排。[^24]
+
+送样按计划进行，量产却碰到了困难。NVIDIA 在第二季报中确认已向客户送样，也披露为了提高良率修改了 GPU 光罩。低良率的 Blackwell 材料使公司计提了存货准备，压低了当季毛利率。公司当时预计第四财季才开始扩大生产。[^25] 10 月 8 日，TrendForce 将量产推迟到自然年第四季度中段归因于光罩设计调整。[^26] NVIDIA 随后在第三季报中称良率已经改善，量产出货仍定在第四财季。[^27]
+
+到年报发布时，NVIDIA 确认已在截至 2025 年 1 月 26 日的第四财季开始交付 Blackwell 量产系统。[^28] 这个财季跨了年，不能据此推定每家客户在 2024 年底前都收到了货，也不能算出各自等了多久。另一个能单独核实的日期是 **2025-03-18**：微软宣布，采用 GB200 NVL72 的 Azure ND GB200 V6 虚拟机正式商用（GA）。这是云服务开放的日期，不是芯片首次出货日。[^29]
 
 > *黄仁勋将 GB200 NVL72 定义为"AI 工厂"而不是"服务器"——这不只是营销话术。当一个机架的算力超过 1 EFLOPS 时，传统数据中心的供电、散热、网络架构全部需要重新设计。AI 基础设施不再是"把 GPU 插进服务器机柜"，而是"为 AI 训练专门建造一座工厂"。*
 
@@ -278,3 +282,10 @@ OpenAI 2026 年 11 月 18 日报告称，自 2025 年初用 o3-mini 辅助 Jalap
 [^20]: TrendForce, "CoWoS Capacity Becomes Bottleneck for AI Chip Shipments", 2024-03. https://www.trendforce.com/presscenter/news/20240301-12060.html
 [^21]: TechInsights, "Huawei Mate 60 Pro — Kirin 9000s Die Analysis", 2023-08. https://www.techinsights.com/blog/huawei-mate-60-pro-teardown
 [^22]: US Department of Commerce, BIS, "Implementation of Additional Export Controls", 2022-10-07. 87 FR 62186. https://www.federalregister.gov/documents/2022/10/13/2022-21658/
+[^23]: NVIDIA，FY2025 Q1 Form 10-Q，Demand and Supply。https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm
+[^24]: TrendForce，NVIDIA’s New B200A Targets OEM Customers，2024-08-07。https://www.trendforce.com/presscenter/news/20240807-12244.html
+[^25]: NVIDIA，FY2025 Q2 Form 10-Q，Demand and Supply、Product Transitions and New Product Introductions。https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm
+[^26]: TrendForce，ODMs Slow Stocking，2024-10-08，AI servers 段。https://www.trendforce.com/presscenter/news/20241008-12322.html
+[^27]: NVIDIA，FY2025 Q3 Form 10-Q，Demand and Supply。https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm
+[^28]: NVIDIA，FY2025 Form 10-K，Demand and Supply，财年截至 2025-01-26。https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm
+[^29]: Microsoft，Microsoft and NVIDIA accelerate AI development and performance，2025-03-18。https://azure.microsoft.com/en-us/blog/microsoft-and-nvidia-accelerate-ai-development-and-performance/
