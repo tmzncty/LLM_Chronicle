@@ -104,9 +104,11 @@ ChatGPT 也建立了 OpenAI 此后最重要的产品反馈回路：**模型训�
 1. 它把闭源前沿能力推到新的高度；
 2. 它把“技术报告不再报告关键训练技术”变成行业常态之一。
 
-### 6.1 2023 年 11 月的 104 小时危机
+### 6.1 2023 年 11 月，谁来签下一封信
 
-**2023-11-17**，董事会解除 Sam Altman CEO 职务；随后 Greg Brockman 离开相关职务，大量员工公开反对董事会决定；几天后 Altman 重新担任 CEO，董事会重组。
+**2023-11-17**，董事会宣布 Sam Altman 离任，首席技术官 Mira Murati 暂代首席执行官。此后 Emmett Shear 又接任临时首席执行官。微软提出另组研究团队，大批员工以辞职相争。[^11][^23]
+
+11 月 22 日，英国报纸登出 OpenAI 关于 Altman 回任的原则性协议。到 29 日，公司刊出两封给员工的信。一封由复任的 Altman 写，确认 Murati 回到技术主管岗位、Greg Brockman 复任总裁；另一封由新董事长 Bret Taylor 写，说微软将派无表决权的观察员。两次消息相隔一周，见[十一月编年](../../编年/2023/11.md#openai-board)。[^23][^24]
 
 关于危机深层原因，公开材料并不足以支持把它简单写成“安全派 vs 商业派”的确定冲突。安全、治理、领导信任、沟通方式和公司扩张都可能是背景，但董事会最初声明只明确提到 Altman 与董事会沟通“不够坦诚”。[^11]
 
@@ -330,7 +332,7 @@ GPT-3 把语言模型变成 API；ChatGPT 把对齐模型变成大众聊天产�
 [^8]: Brown et al., “Language Models are Few-Shot Learners”, 2020. https://arxiv.org/abs/2005.14165
 [^9]: Ouyang et al., “Training language models to follow instructions with human feedback”, 2022. https://arxiv.org/abs/2203.02155
 [^10]: OpenAI, “GPT-4 Technical Report”, 2023. https://arxiv.org/abs/2303.08774
-[^11]: OpenAI, “OpenAI announces leadership transition”, 2023-11-17, and subsequent company announcements. https://openai.com/
+[^11]: OpenAI，OpenAI announces leadership transition，2023-11-17。https://openai.com/index/openai-announces-leadership-transition/
 [^12]: OpenAI, “Hello GPT-4o”, 2024-05-13. https://openai.com/index/hello-gpt-4o/
 [^13]: OpenAI, “Learning to reason with LLMs”, 2024-09-12. https://openai.com/index/learning-to-reason-with-llms/
 [^14]: OpenAI, “Introducing GPT-5 for developers”, 2025-08-07. https://openai.com/index/introducing-gpt-5-for-developers/
@@ -342,3 +344,5 @@ GPT-3 把语言模型变成 API；ChatGPT 把对齐模型变成大众聊天产�
 [^20]: OpenAI, “GPT-5.5 System Card”, 2026-04-23. https://openai.com/index/gpt-5-5-system-card/
 [^21]: OpenAI, “GPT-5.6: Frontier intelligence that scales with your ambition”, 2026-07-09. https://openai.com/index/gpt-5-6/
 [^22]: OpenAI, “Improving GPT-5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users”, 2026-08-06; GPT-5.6 page update, 2026-08-21. https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/ ; https://openai.com/index/gpt-5-6/
+[^23]: The Guardian，Sam Altman to return as CEO of OpenAI，2023-11-22，英国报道日期，载原则性协议原文。https://www.theguardian.com/technology/2023/nov/22/sam-altman-openai-ceo-return-board-chatgpt
+[^24]: OpenAI，Sam Altman returns as CEO, OpenAI has a new initial board，2023-11-29，Altman、Taylor 分别致员工的信。https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/

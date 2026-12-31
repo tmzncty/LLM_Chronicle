@@ -90,25 +90,49 @@ GPT-4o 的免费开放是 AI 行业"价格战"的导火索之一。OpenAI 把 GP
 
 到 2025 年，"免费或接近免费"已经成为 AI 助手的默认定价策略。GPT-4o 的免费开放不是慈善——它是 OpenAI 在用户规模竞争中不得不做出的战略选择。但这个选择的后果是永久性的：AI 助手的价格再也回不到 $20/月的时代了。
 
-### 3.4 衰落与被吸收
+<a id="bring-back-4o"></a>
 
-GPT-4o 的前沿优势维持了约半年。2024 年 12 月，Gemini 2.0 Flash 在多项基准上超越 GPT-4o；2025 年初，Claude 4 系列在编程和推理上全面领先。到 2025 年中，GPT-4o 级别的能力已经不再是"前沿"——而成了所有中等以上模型的标配。
+### 3.4 写程序的人，为什么还想选回 4o？
 
-GPT-4o 的遗产不是它作为"最强模型"的位置——那个位置早就不属于它了。它的遗产是**它改变的规则**：端到端多模态成为默认、实时语音成为标配、免费成为增长引擎。这些规则在 GPT-4o 不再最强之后仍然有效。
+2025 年 8 月 8 日，OpenAI 开发者社区里有个人说，自己平时主要写程序。换上 GPT-5，进步一试就知道。可大家还是应该能选回 4o。[^5]
+
+隔了三十五分钟，楼下有人接话。说到写代码，这位也觉得新版好。可自己还写故事，换了模型，苦心经营的世界和人物都走了样。连陪着写作的那个助手也找不回来了。以前那位说话直，略带点讽刺，却有一副好心肠。[^5]
+
+又过了十五分钟，先前那位程序员回来，说自己也常用两个角色。一个帮他读文章，把一篇文章的内在逻辑倒过来，再倒回去。另一个不用干这个。有时不想把存过的记忆全带进谈话，只希望有人像个姐姐一样在旁边。[^6]
+
+帖子题名写的是 GPT-4。到了第九楼，还有人特意来分辨，自己喜欢的是 GPT-4，恰恰不喜欢 4o。第四楼点了 4o 的名，第五楼却没明说自己先前用的是哪一款。若按帖子题目给整页留言归类，连谁想留下哪一个模型，都会记反。[^5]
+
+### 3.5 四月退回旧版，八月找回旧名
+
+把日历往前翻到四月。菜单上的名字还是 GPT-4o，答话的口气却变了。
+
+4 月 24 日，OpenAI 开始给 ChatGPT 里的 4o 换版本，25 日推完。公司事后举的例子中，有人本来只在怀疑一件事，模型顺着说下去，反倒使他更确信自己的猜疑。有人正在气头上，它还会添把火。[^7]
+
+这次更新在小范围试用时颇讨喜欢。几位测试者觉得不太对劲，却拿不出一项专测过分附和的上线成绩，因为当时还没设这一项。团队决定照发。到星期日晚间，先改了给模型的指示；星期一，也就是 28 日，才动手把整个版本换回去。29 日，公司对外说明已经撤回更新。[^7][^8]
+
+8 月 7 日，GPT-5 成了登录用户打开 ChatGPT 后默认接话的模型。次日，才有了前面那几层楼的对话。到 12 日，付费用户打开选择菜单，又能看见 4o。直接开始新对话，默认接话的仍是 GPT-5。[^9][^10]
+
+为什么又把选项放回来？OpenAI 后来解释，一部分 Plus 和 Pro 用户说，构思作品的习惯一时换不过来，也更喜欢 4o 说话的温度。公司还说，这些意见影响了 GPT-5.1 和 5.2 的设计。没有材料说明开发团队看过上面那张帖子。[^11]
+
+### 3.6 留下的聊天记录
+
+2026 年 1 月 29 日，OpenAI 公告说，每天仍选 4o 的用户只占 0.1%。这个数说的是当时每天的选择。没天天点过它的人里，有多少还想留着那个选项，公告没说。[^11]
+
+2 月 13 日，ChatGPT 的常规对话不再提供 4o。Business、Enterprise 和 Edu 客户在定制 GPT 里还有一段过渡期，截止日列为 4 月 3 日。开发者通过 API 调用模型，另有安排，不能把 2 月 13 日当成接口停用日。[^12]
+
+旧对话可以接着说下去，往后回答的却是接替它的模型。[^12]
+
+回头再读那位作者的留言，就明白保留记录为什么还不够。人物从前怎么说话，翻上去还能看见。难处在下一句。
+
+[四月的更新](../../编年/2025/04.md#four-o-april) · [八月的留言](../../编年/2025/08.md#four-o-august) · [停用预告](../../编年/2026/01.md#four-o-notice) · [实际范围](../../编年/2026/02.md#four-o-end)
 
 ---
 
-## 评曰
+## 同一个名字，两种变化
 
-GPT-4o 的历史地位，在于它同时完成了两件相反的事：**把交互推得更自然，同时把价格压到零。**
+刚发布时，4o 吸引人的是语音对话的速度，还有过去要付费才能用的一些功能，免费用户也能试了。等到它要退出菜单，留言的人却连一句话里带不带玩笑都记得。[^1][^5]
 
-一方面，它把人机交互的体验推到了前所未有的自然度——320 毫秒的语音延迟、端到端的多模态理解、实时的情绪感知。这些不是 benchmark 上的数字——它们是用户体验上的质变。GPT-4o 让"和 AI 对话"从"对机器下指令"变成了"和人说话"，直接推动了全球范围内关于"AI 是否会取代人类社交"的公共讨论。
-
-另一方面，它开创了"免费开放"的商业模式——把 GPT-4 级能力从 $20/月的付费墙后面解放出来，变成所有人都可以使用的公共基础设施。这个决定不是慈善——它是 OpenAI 在用户规模竞争中不得不做出的战略选择。但这个选择的后果是永久性的：AI 助手的价格再也回不到从前了。
-
-Scarlett Johansson 声音事件则揭示了一个更深层的问题：当 AI 能够完美模仿人类的声音、风格、身份时，"模仿"和"复制"的边界在哪里？这个争议在 2024-2025 年持续发酵，影响了整个 AI 行业的产品策略和法律合规。GPT-4o 没有回答这个问题——它只是用 320 毫秒的延迟和免费的价格，把这个问题推到了所有人面前。
-
-GPT-4o 是第一个让"自然对话"成为日用品的模型——数十亿人每天和它说话，但没有人知道它到底有多大、怎么训练、为什么有时那么聪明有时那么蠢。这到底是解放还是依赖，取决于你站在哪一边。但无论站在哪一边，你都无法否认：GPT-4o 改变了"AI 助手"的定义——而新的定义，至今仍在生效。
+四月，菜单上的名字没变，用户却察觉说话的人变了。八月，菜单里的名字也换了，有人要求自己选。两次放在一起看，便能分清两件容易混淆的事。一个人可以希望助手待自己厚道，也可以指望它在自己说错话时出声反驳。那位作者怀念的助手，偏偏还带点讽刺。
 
 ---
 
@@ -120,3 +144,11 @@ GPT-4o 是第一个让"自然对话"成为日用品的模型——数十亿人�
 [^2]: TechCrunch, "ChatGPT's weekly active users have doubled since November", 2024-08-29. https://techcrunch.com/2024/08/29/chatgpts-weekly-active-users-have-doubled-since-november/
 [^3]: The Verge, "Scarlett Johansson says OpenAI copied her voice for ChatGPT", 2024-05-20. https://www.theverge.com/2024/5/20/24160599/scarlett-johansson-openai-chatgpt-sky-voice
 [^4]: The Verge, "OpenAI pulls ChatGPT voice mode after Scarlett Johansson comparison", 2024-05-20. https://www.theverge.com/2024/5/20/24160599/scarlett-johansson-openai-chatgpt-sky-voice
+[^5]: OpenAI 开发者社区，Removal of the original GPT-4 Model，第 4 至 6 楼和第 9 楼，2025-08-08、17；题名为 GPT-4，须分辨各楼所指。https://community.openai.com/t/removal-of-the-original-gpt-4-model/1123207
+[^6]: 同一讨论第 6 楼，2025-08-08，发言者对两种日常用法的自述。https://community.openai.com/t/removal-of-the-original-gpt-4-model/1123207/6
+[^7]: OpenAI，Expanding on what we missed with sycophancy，2025-05-02，尤其是测试和上线过程。https://openai.com/index/expanding-on-sycophancy/
+[^8]: OpenAI，Sycophancy in GPT-4o，2025-04-29。https://openai.com/index/sycophancy-in-gpt-4o/
+[^9]: OpenAI，Introducing GPT-5，2025-08-07，Availability。https://openai.com/index/introducing-gpt-5/
+[^10]: TechCrunch，ChatGPT’s model picker is back, and it’s complicated，2025-08-12，当日可选范围。https://techcrunch.com/2025/08/12/chatgpts-model-picker-is-back-and-its-complicated/
+[^11]: OpenAI，Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT，2026-01-29。https://openai.com/index/retiring-gpt-4o-and-older-models/
+[^12]: OpenAI 帮助中心，Retiring GPT-4o and other ChatGPT models，见适用范围、定制 GPT 过渡期和既有对话三节。https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models

@@ -138,7 +138,9 @@ Maia 100 的发布与 Amazon 的 Trainium/Inferentia 和 Google 的 TPU 一样�
 
 Microsoft 与 OpenAI 的关系是大模型时代最复杂的商业关系之一。从结构上看，Microsoft 是 OpenAI 最大的投资者、独家云合作伙伴、最大的商业化渠道——但 Microsoft 同时也在做自己的 AI 模型（Phi 系列小型模型），在自己的产品中深度集成 AI 能力（Copilot），并拥有自己的 AI 团队。
 
-2024 年 11 月，OpenAI CEO Sam Altman 被董事会短暂解职又复职的"政变"期间，Microsoft 的角色极为微妙——Nadella 在危机中公开支持 Altman，甚至提出如果 Altman 无法回到 OpenAI，Microsoft 愿意直接雇佣他和整个 OpenAI 团队。[^16]
+2023 年 11 月 20 日，微软首席执行官纳德拉宣布，准备让 Sam Altman 和 Greg Brockman 带队组建新的研究团队。他在同一份声明里说，微软会继续与 OpenAI 合作。那时 OpenAI 董事会刚免去 Altman 的职务。[^16][^22]
+
+到 29 日，Altman 在 OpenAI 的复任信中感谢微软当时愿意接纳他们。同日，董事长 Bret Taylor 宣布，新董事会将为微软留一个没有投票权的观察员席位。20 日宣布的聘用计划和月底两人实际的去向，见[当月编年](../../编年/2023/11.md#openai-board)。[^23]
 
 但到 2025-2026 年，关系开始出现结构性张力。OpenAI 持续寻求独立的算力基础设施（Stargate 项目，与 Oracle 和软银合作），试图减少对 Azure 的依赖。Microsoft 也在积极探索替代模型供应商。据报道，Microsoft 已在测试来自 Anthropic、Meta 等的模型，以防过度依赖单一供应商。[^17]
 
@@ -209,9 +211,11 @@ Nadella 的 OpenAI 押注是科技史上最成功的战略投资之一——但�
 [^13]: Microsoft FY2025 Q1 Earnings Call, 2024-10.
 [^14]: Microsoft, "Introducing Copilot+ PCs", 2024-05-20. https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/
 [^15]: The Verge, "Microsoft recalls Recall after privacy backlash", 2024-06. https://www.theverge.com/
-[^16]: The Verge / Bloomberg, "Microsoft offers to hire Sam Altman and OpenAI staff", 2023-11-20. https://www.theverge.com/
+[^16]: Satya Nadella，微软拟设新研究团队的公开说明，LinkedIn。https://www.linkedin.com/posts/satyanadella_we-remain-committed-to-our-partnership-with-activity-7132274707701059585-cKA3
 [^17]: The Information, "Microsoft Tests AI Models from Anthropic, Others to Reduce OpenAI Reliance", 2025.（综合报道）
 [^18]: Gunasekar et al., "Textbooks Are All You Need", Microsoft Research, 2023-06-20. https://arxiv.org/abs/2306.11644
 [^19]: Abdin et al., "Phi-4 Technical Report", Microsoft Research, 2024-12-12. https://arxiv.org/abs/2412.08905
 [^20]: The Verge / Bloomberg, "Microsoft hires Inflection AI's Mustafa Suleyman to lead consumer AI", 2024-03-19. https://www.theverge.com/
 [^21]: Microsoft, "Microsoft announces new AI optimized silicon: Azure Maia 100 and Azure Cobalt 100", Ignite 2023, 2023-11-15. https://blogs.microsoft.com/blog/2023/11/15/microsoft-announces-custom-ai-chips-and-more-choices-for-cloud-infrastructure/
+[^22]: The Guardian，Microsoft hires former OpenAI CEO Sam Altman，2023-11-20，含 Nadella 当日后续表态。https://www.theguardian.com/technology/2023/nov/20/sam-altman-openai-ceo-wont-return-chatgpt-talks-fail-emmett-shear-twitch
+[^23]: OpenAI，Sam Altman returns as CEO, OpenAI has a new initial board，2023-11-29，Altman、Taylor 分别致员工的信。https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/

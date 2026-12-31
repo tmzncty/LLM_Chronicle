@@ -20,7 +20,47 @@
       "file_size": 58958,
       "file_size_human": "57.6 KB",
       "curl_status": 200
+    },
+    {
+      "ref": "[^3]",
+      "title": "OpenAI，OpenAI announces leadership transition，2023-11-17",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Satya Nadella，微软拟设新研究团队的公开说明，LinkedIn",
+      "url": "https://www.linkedin.com/posts/satyanadella_we-remain-committed-to-our-partnership-with-activity-7132274707701059585-cKA3",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^5]",
+      "title": "The Guardian，Microsoft hires former OpenAI CEO Sam Altman，2023-11-20，含 Nadella 当日后续表态",
+      "url": "https://www.theguardian.com/technology/2023/nov/20/sam-altman-openai-ceo-wont-return-chatgpt-talks-fail-emmett-shear-twitch",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^6]",
+      "title": "The Guardian，Sam Altman to return as CEO of OpenAI，2023-11-22，英国报道日期，载原则性协议原文",
+      "url": "https://www.theguardian.com/technology/2023/nov/22/sam-altman-openai-ceo-return-board-chatgpt",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^7]",
+      "title": "OpenAI，Sam Altman returns as CEO, OpenAI has a new initial board，2023-11-29，Altman、Taylor 分别致员工的信",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-06-09"
+  "updated_at": "2026-12-31"
 }
