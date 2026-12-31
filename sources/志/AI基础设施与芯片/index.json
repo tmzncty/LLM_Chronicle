@@ -1,0 +1,70 @@
+{
+  "entry": "志/AI基础设施与芯片",
+  "updated_at": "2026-12-31",
+  "archive_note": "仅列 §2.3 本次补入的 [^23]–[^29]。已核读原网页，未生成存档快照（snapshot pending）。四份财报来自同一家公司，行业调查与云服务商公告的统计对象和日期另列。",
+  "sources": [
+    {
+      "ref": "[^23]",
+      "title": "NVIDIA，FY2025 Q1 Form 10-Q，Demand and Supply",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+      "kind": "公司季报",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "title": "TrendForce，NVIDIA’s New B200A Targets OEM Customers，2024-08-07",
+      "url": "https://www.trendforce.com/presscenter/news/20240807-12244.html",
+      "kind": "行业预测",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "title": "NVIDIA，FY2025 Q2 Form 10-Q，Demand and Supply、Product Transitions and New Product Introductions",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+      "kind": "公司季报",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^26]",
+      "title": "TrendForce，ODMs Slow Stocking，2024-10-08，AI servers 段",
+      "url": "https://www.trendforce.com/presscenter/news/20241008-12322.html",
+      "kind": "行业调查",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "title": "NVIDIA，FY2025 Q3 Form 10-Q，Demand and Supply",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+      "kind": "公司季报",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "title": "NVIDIA，FY2025 Form 10-K，Demand and Supply，财年截至 2025-01-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "kind": "公司年报",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Microsoft，Microsoft and NVIDIA accelerate AI development and performance，2025-03-18",
+      "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-nvidia-accelerate-ai-development-and-performance/",
+      "kind": "云服务商公告",
+      "checked_at": "2026-12-31",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ]
+}
