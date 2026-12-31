@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Claude Opus 4.6 \ Anthropic</title></head><body>
+<p>Claude Opus 4.6 \ Anthropic</p>
+<p>Skip to main content</p>
+<p>News</p>
+<p>Research</p>
+<p>Policy</p>
+<p>Commitments</p>
+<p>Company</p>
+<p>Try Claude</p>
+<p>01</p>
+<p>First impressions</p>
+<p>Introducing Claude Opus 4.6</p>
+<p>01</p>
+<p>First impressions</p>
+<p>02</p>
+<p>Evaluating Claude Opus 4.6</p>
+<p>03</p>
+<p>A step forward on safety</p>
+<p>04</p>
+<p>Product and API updates</p>
+<p>Published</p>
+<p>Feb 5, 2026</p>
+<p>Category</p>
+<p>Models</p>
+<p>Topics</p>
+<p>Claude Opus</p>
+<p>Coding</p>
+<p>Benchmarks</p>
+<p>Agents</p>
+<p>Context engineering</p>
+<p>Safety evaluations</p>
+<p>See more...</p>
+<p>Related articles</p>
+<p>Frontier Red Team</p>
+<p>Jun 8, 2026</p>
+<p>Measuring LLMs’ impact on N-day exploits</p>
+<p>View more</p>
+<p>We’re upgrading our smartest model.</p>
+<p>The new Claude Opus 4.6 improves on its predecessor’s coding skills. It plans more carefully, sustains agentic tasks for longer, can operate more reliably in larger codebases, and has better code review and debugging skills to catch its own mistakes. And, in a first for our Opus-class models, Opus 4.6 features a 1M token context window in beta</p>
+<p>1</p>
+<p>.</p>
+<p>Opus 4.6 can also apply its improved abilities to a range of everyday work tasks: running financial analyses, doing research, and using and creating documents, spreadsheets, and presentations. Within</p>
+<p>Cowork</p>
+<p>, where Claude can multitask autonomously, Opus 4.6 can put all these skills to work on your behalf.</p>
+<p>The model’s performance is state-of-the-art on several evaluations. For example, it achieves the highest score on the agentic coding evaluation</p>
+<p>Terminal-Bench 2.0</p>
+<p>and leads all other frontier models on</p>
+<p>Humanity’s Last Exam</p>
+<p>, a complex multidisciplinary reasoning test. On</p>
+<p>GDPval-AA</p>
+<p>—an evaluation of performance on economically valuable knowledge work tasks in finance, legal, and other domains</p>
+<p>2</p>
+<p>—Opus 4.6 outperforms the industry’s next-best model (OpenAI’s GPT-5.2) by around 144 Elo points,</p>
+<p>3</p>
+<p>and its own predecessor (Claude Opus 4.5) by 190 points. Opus 4.6 also performs better than any other model on</p>
+<p>BrowseComp</p>
+<p>, which measures a model’s ability to locate hard-to-find information online.</p>
+<p>As we show in our extensive</p>
+<p>system card</p>
+<p>, Opus 4.6 also shows an overall safety profile as good as, or better than, any other frontier model in the industry, with low rates of misaligned behavior across safety evaluations.</p>
+<p>Knowledge work</p>
+<p>Agentic search</p>
+<p>Coding</p>
+<p>Reasoning</p>
+<p>Opus 4.6 is state-of-the-art on real-world work tasks across several professional domains.</p>
+<p>Opus 4.6 gets the highest score in the industry for deep, multi-step agentic search.</p>
+<p>Opus 4.6 excels at real-world agentic coding and system tasks.</p>
+<p>Opus 4.6 extends the frontier of expert-level reasoning.</p>
+<p>In</p>
+<p>Claude Code</p>
+<p>, you can now assemble</p>
+<p>agent teams</p>
+<p>to work on tasks together. On the API, Claude can use</p>
+<p>compaction</p>
+<p>to summarize its own context and perform longer-running tasks without bumping up against limits. We’re also introducing</p>
+<p>adaptive thinking</p>
+<p>, where the model can pick up on contextual clues about how much to use its extended thinking, and new</p>
+<p>effort</p>
+<p>controls to give developers more control over intelligence, speed, and cost.</p>
+<p>We’ve made substantial upgrades to</p>
+<p>Claude in Excel</p>
+<p>, and we’re releasing</p>
+<p>Claude in PowerPoint</p>
+<p>in a research preview. This makes Claude much more capable for everyday work.</p>
+<p>Claude Opus 4.6 is available today on</p>
+<p>claude.ai</p>
+<p>, our API, and all major cloud platforms. If you’re a developer, use</p>
+<p>claude-opus-4-6</p>
+<p>via the</p>
+<p>Claude API</p>
+<p>. Pricing remains the same at $5/$25 per million tokens; for full details, see our</p>
+<p>pricing page</p>
+<p>.</p>
+<p>We cover the model, our new product updates, our evaluations, and our extensive safety testing in depth below.</p>
+<p>First impressions</p>
+<p>We build Claude with Claude. Our engineers write code with Claude Code every day, and every new model first gets tested on our own work. With Opus 4.6, we’ve found that the model brings more focus to the most challenging parts of a task without being told to, moves quickly through the more straightforward parts, handles ambiguous problems with better judgment, and stays productive over longer sessions.</p>
+<p>Opus 4.6 often thinks more deeply and more carefully revisits its reasoning before settling on an answer. This produces better results on harder problems, but can add cost and latency on simpler ones. If you’re finding that the model is overthinking on a given task, we recommend dialing effort down from its default setting (high) to medium. You can control this easily with the</p>
+<p>/effort</p>
+<p>parameter</p>
+<p>.</p>
+<p>Here are some of the things our Early Access partners told us about Claude Opus 4.6, including its propensity to work autonomously without hand-holding, its success where previous models failed, and its effect on how teams work:</p>
+<p>“</p>
+<p>Claude Opus 4.6 is the strongest model Anthropic has shipped. It takes complicated requests and actually follows through, breaking them into concrete steps, executing, and producing polished work even when the task is ambitious. For Notion users, it feels less like a tool and more like a capable collaborator.”</p>
+<p>Sarah Sachs</p>
+<p>AI Lead, Notion</p>
+<p>“</p>
+<p>Early testing shows Claude Opus 4.6 delivering on the complex, multi-step coding work developers face every day—especially agentic workflows that demand planning and tool calling. This starts unlocking long-horizon tasks at the frontier.”</p>
+<p>Mario Rodriguez</p>
+<p>Chief Product Officer, GitHub</p>
+<p>“</p>
+<p>Claude Opus 4.6 is a huge leap for agentic planning. It breaks complex tasks into independent subtasks, runs tools and subagents in parallel, and identifies blockers with real precision.”</p>
+<p>Michele Catasta</p>
+<p>President, Replit</p>
+<p>“</p>
+<p>Claude Opus 4.6 is the best model we&#x27;ve tested yet. Its reasoning and planning capabilities have been exceptional at powering our AI Teammates. It&#x27;s also a fantastic coding model – its ability to navigate a large codebase and identify the right changes to make is state of the art.”</p>
+<p>Amritansh Raghav</p>
+<p>Interim CTO, Asana</p>
+<p>“</p>
+<p>Claude Opus 4.6 reasons through complex problems at a level we haven&#x27;t seen before. It considers edge cases that other models miss and consistently lands on more elegant, well-considered solutions. We&#x27;re particularly impressed with Opus 4.6 in Devin Review, where it&#x27;s increased our bug catching rates.”</p>
+<p>Scott Wu</p>
+<p>CEO, Cognition</p>
+<p>“</p>
+<p>Claude Opus 4.6 feels noticeably better than Opus 4.5 in Windsurf, especially on tasks that require careful exploration like debugging and understanding unfamiliar codebases. We’ve noticed Opus 4.6 thinks longer, which pays off when deeper reasoning is needed.”</p>
+<p>Jeff Wang</p>
+<p>CEO, Windsurf</p>
+<p>“</p>
+<p>Claude Opus 4.6 represents a meaningful leap in long-context performance. In our testing, we saw it handle much larger bodies of information with a level of consistency that strengthens how we design and deploy complex research workflows. Progress in this area gives us more powerful building blocks to deliver truly expert-grade systems professionals can trust.”</p>
+<p>Joel Hron</p>
+<p>Chief Technology Officer, Thomson Reuters</p>
+<p>“</p>
+<p>Across 40 cybersecurity investigations, Claude Opus 4.6 produced the best results 38 of 40 times in a blind ranking against Claude 4.5 models. Each model ran end to end on the same agentic harness with up to 9 subagents and 100+ tool calls.”</p>
+<p>Stian Kirkeberg</p>
+<p>Head of AI &amp; ML, NBIM</p>
+<p>“</p>
+<p>Claude Opus 4.6 is the new frontier on long-running tasks from our internal benchmarks and testing. It&#x27;s also been highly effective at reviewing code.”</p>
+<p>Michael Truell</p>
+<p>Co-founder &amp; CEO, Cursor</p>
+<p>“</p>
+<p>Claude Opus 4.6 achieved the highest BigLaw Bench score of any Claude model at 90.2%. With 40% perfect scores and 84% above 0.8, it’s remarkably capable for legal reasoning.”</p>
+<p>Niko Grupen</p>
+<p>Head of AI Research, Harvey</p>
+<p>“</p>
+<p>Claude Opus 4.6 autonomously closed 13 issues and assigned 12 issues to the right team members in a single day, managing a ~50-person organization across 6 repositories. It handled both product and organizational decisions while synthesizing context across multiple domains, and it knew when to escalate to a human.”</p>
+<p>Yusuke Kaji</p>
+<p>General Manager, AI, Rakuten</p>
+<p>“</p>
+<p>Claude Opus 4.6 is an uplift in design quality. It works beautifully with our design systems and it’s more autonomous, which is core to Lovable’s values. People should be creating things that matter, not micromanaging AI.”</p>
+<p>Fabian Hedin</p>
+<p>Co-founder, Lovable</p>
+<p>“</p>
+<p>Claude Opus 4.6 excels in high-reasoning tasks like multi-source analysis across legal, financial, and technical content. Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline, and near-perfect scores in technical domains.”</p>
+<p>Yashodha Bhavnani</p>
+<p>Head of AI, Box</p>
+<p>“</p>
+<p>Claude Opus 4.6 generates complex, interactive apps and prototypes in Figma Make with an impressive creative range. The model translates detailed designs and multi-layered tasks into code on the first try, making it a powerful starting point for teams to explore and build ideas.”</p>
+<p>Loredana Crisan</p>
+<p>Chief Design Officer, Figma</p>
+<p>“</p>
+<p>Claude Opus 4.6 is the best Anthropic model we’ve tested. It understands intent with minimal prompting and went above and beyond, exploring and creating details I didn’t even know I wanted until I saw them. It felt like I was working with the model, not waiting on it.”</p>
+<p>Paulo Arruda</p>
+<p>Staff Engineer, Shopify</p>
+<p>“</p>
+<p>Both hands-on testing and evals show Claude Opus 4.6 is a meaningful improvement for design systems and large codebases, use cases that drive enormous enterprise value. It also one-shotted a fully functional physics engine, handling a large multi-scope task in a single pass.”</p>
+<p>Eric Simons</p>
+<p>CEO, Bolt.new</p>
+<p>“</p>
+<p>Claude Opus 4.6 is the biggest leap I’ve seen in months. I’m more comfortable giving it a sequence of tasks across the stack and letting it run. It’s smart enough to use subagents for the individual pieces.”</p>
+<p>Jerry Tsui</p>
+<p>Staff Software Engineer, Ramp</p>
+<p>“</p>
+<p>Claude Opus 4.6 handled a multi-million-line codebase migration like a senior engineer. It planned up front, adapted its strategy as it learned, and finished in half the time.”</p>
+<p>Gregor Stewart</p>
+<p>Chief AI Officer, SentinelOne</p>
+<p>“</p>
+<p>We only ship models in v0 when developers will genuinely feel the difference. Claude Opus 4.6 passed that bar with ease. Its frontier-level reasoning, especially with edge cases, helps v0 to deliver on our number-one aim: to let anyone elevate their ideas from prototype to production.”</p>
+<p>Zeb Hermann</p>
+<p>General Manager, v0, Vercel</p>
+<p>“</p>
+<p>The performance jump with Claude Opus 4.6 feels almost unbelievable. Real-world tasks that were challenging for Opus [4.5] suddenly became easy. This feels like a watershed moment for spreadsheet agents on Shortcut.”</p>
+<p>Nico Christie</p>
+<p>Co-founder &amp; CTO, Shortcut.ai</p>
+<p>01</p>
+<p>/</p>
+<p>20</p>
+<p>Evaluating Claude Opus 4.6</p>
+<p>Across agentic coding, computer use, tool use, search, and</p>
+<p>finance</p>
+<p>, Opus 4.6 is an industry-leading model, often by a wide margin. The table below shows how Claude Opus 4.6 compares to our previous models and to other industry models on a variety of benchmarks.</p>
+<p>Opus 4.6 is much better at retrieving relevant information from large sets of documents. This extends to long-context tasks, where it holds and tracks information over hundreds of thousands of tokens with less drift, and picks up buried details that even Opus 4.5 would miss.</p>
+<p>A common complaint about AI models is “</p>
+<p>context rot</p>
+<p>,” where performance degrades as conversations exceed a certain number of tokens. Opus 4.6 performs markedly better than its predecessors: on the 8-needle 1M variant of</p>
+<p>MRCR v2</p>
+<p>—a needle-in-a-haystack benchmark that tests a model’s ability to retrieve information “hidden” in vast amounts of text—Opus 4.6 scores 76%, whereas Sonnet 4.5 scores just 18.5%. This is a qualitative shift in how much context a model can actually use while maintaining peak performance.</p>
+<p>All in all, Opus 4.6 is better at finding information across long contexts, better at reasoning after absorbing that information, and has substantially better expert-level reasoning abilities in general.</p>
+<p>Long-context retrieval</p>
+<p>Long-context reasoning</p>
+<p>Opus 4.6 shows significant improvement in long-context retrieval.</p>
+<p>Opus 4.6 excels at deep reasoning across long contexts.</p>
+<p>Finally, the charts below show how Claude Opus 4.6 performs on a variety of benchmarks that assess its software engineering skills, multilingual coding ability, long-term coherence, cybersecurity capabilities, and its life sciences knowledge.</p>
+<p>Root cause analysis</p>
+<p>Multilingual coding</p>
+<p>Long-term coherence</p>
+<p>Cybersecurity</p>
+<p>Life sciences</p>
+<p>Opus 4.6 excels at diagnosing complex software failures.</p>
+<p>Opus 4.6 resolves software engineering issues across programming languages.</p>
+<p>Opus 4.6 maintains focus over time and earns $3,050.53 more than Opus 4.5 on Vending-Bench 2.</p>
+<p>Opus 4.6 finds real vulnerabilities in codebases better than any other model.</p>
+<p>Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, structural biology, organic chemistry, and phylogenetics tests.</p>
+<p>A step forward on safety</p>
+<p>These intelligence gains do not come at the cost of safety. On our automated behavioral audit, Opus 4.6 showed a low rate of misaligned behaviors such as deception, sycophancy, encouragement of user delusions, and cooperation with misuse. Overall, it is just as well-aligned as its predecessor, Claude Opus 4.5, which was our most-aligned frontier model to date. Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model.</p>
+<p>The overall misaligned behavior score for each recent Claude model on our automated behavioral audit (described in full in the</p>
+<p>Claude Opus 4.6 system card</p>
+<p>).</p>
+<p>For Claude Opus 4.6, we ran the most comprehensive set of safety evaluations of any model, applying many different tests for the first time and upgrading several that we’ve used before. We included new evaluations for user wellbeing, more complex tests of the model’s ability to refuse potentially dangerous requests, and updated evaluations of the model’s ability to surreptitiously perform harmful actions. We also experimented with new methods from</p>
+<p>interpretability</p>
+<p>, the science of the inner workings of AI models, to begin to understand why the model behaves in certain ways—and, ultimately, to catch problems that standard testing might miss.</p>
+<p>A detailed description of all capability and safety evaluations is available in the</p>
+<p>Claude Opus 4.6 system card</p>
+<p>.</p>
+<p>We’ve also applied new safeguards in areas where Opus 4.6 shows particular strengths that might be put to dangerous as well as beneficial uses. In particular, since the model shows enhanced cybersecurity abilities, we’ve developed six new cybersecurity</p>
+<p>probes</p>
+<p>—methods of detecting harmful responses—to help us track different forms of potential misuse.</p>
+<p>We’re also accelerating the cyber</p>
+<p>defensive</p>
+<p>uses of the model, using it to help find and patch vulnerabilities in open-source software (as we describe in our new</p>
+<p>cybersecurity blog post</p>
+<p>). We think it’s critical that cyberdefenders use AI models like Claude to help level the playing field. Cybersecurity moves fast, and we’ll be adjusting and updating our safeguards as we learn more about potential threats; in the near future, we may institute real-time intervention to block abuse.</p>
+<p>Product and API updates</p>
+<p>We’ve made substantial updates across Claude, Claude Code, and the Claude Platform to let Opus 4.6 perform at its best.</p>
+<p>Claude Platform</p>
+<p>On the API, we’re giving developers better control over model effort and more flexibility for long-running agents. To do so, we’re introducing the following features:</p>
+<p>Adaptive thinking.</p>
+<p>Previously, developers only had a binary choice between enabling or disabling extended thinking. Now, with</p>
+<p>adaptive thinking</p>
+<p>, Claude can decide when deeper reasoning would be helpful. At the default effort level (high), the model uses extended thinking when useful, but developers can adjust the effort level to make it more or less selective.</p>
+<p>Effort.</p>
+<p>There are now four</p>
+<p>effort</p>
+<p>levels to choose from: low, medium, high (default), and max. We encourage developers to experiment with different options to find what works best.</p>
+<p>Context compaction (beta).</p>
+<p>Long-running conversations and agentic tasks often hit the context window.</p>
+<p>Context compaction</p>
+<p>automatically summarizes and replaces older context when the conversation approaches a configurable threshold, letting Claude perform longer tasks without hitting limits.</p>
+<p>1M token context (beta).</p>
+<p>Opus 4.6 is our first Opus-class model with 1M token context. Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens), available only on the Claude Platform.</p>
+<p>128k output tokens.</p>
+<p>Opus 4.6 supports outputs of up to 128k tokens, which lets Claude complete larger-output tasks without breaking them into multiple requests.</p>
+<p>US-only inference.</p>
+<p>For workloads that need to run in the United States,</p>
+<p>US-only inference</p>
+<p>is available at 1.1× token pricing.</p>
+<p>Product updates</p>
+<p>Across Claude and Claude Code, we’ve added features that allow knowledge workers and developers to tackle harder tasks with more of the tools they use every day.</p>
+<p>We’ve introduced</p>
+<p>agent teams</p>
+<p>in Claude Code as a research preview. You can now spin up multiple agents that work in parallel as a team and coordinate autonomously—best for tasks that split into independent, read-heavy work like codebase reviews. You can take over any subagent directly using Shift+Up/Down or</p>
+<p>tmux</p>
+<p>.</p>
+<p>Claude now also works better with the office tools you already use. Claude in Excel handles long-running and harder tasks with improved performance, and can plan before acting, ingest unstructured data and infer the right structure without guidance, and handle multi-step changes in one pass. Pair that with Claude in PowerPoint, and you can first process and structure your data in Excel, then bring it to life visually in PowerPoint. Claude reads your layouts, fonts, and slide masters to stay on brand, whether you’re building from a template or generating a full deck from a description. Claude in PowerPoint is now available in research preview for Max, Team, and Enterprise plans.</p>
+<p>Footnotes</p>
+<p>01</p>
+<p>The 1M token context window is currently available in beta on the Claude Developer Platform only.</p>
+<p>02</p>
+<p>Run independently by Artificial Analysis.</p>
+<p>See here</p>
+<p>for full methodological details.</p>
+<p>03</p>
+<p>This translates into Claude Opus 4.6 obtaining a higher score than GPT-5.2 on this eval approximately 70% of the time (where 50% of the time would have implied parity in the scores).</p>
+<p>For GPT-5.2 and Gemini 3 Pro models, we compared the best reported model version in the charts and table.</p>
+<p>Terminal-Bench 2.0</p>
+<p>: We report both scores reproduced on our infrastructure and published scores from other labs. All runs used the Terminus-2 harness, except for OpenAI’s Codex CLI. All experiments used 1× guaranteed / 3× ceiling resource allocation and 5–15 samples per task across staggered batches. See system card for details.</p>
+<p>Humanity’s Last Exam</p>
+<p>: Claude models run “with tools” were run with web search, web fetch, code execution, programmatic tool calling, context compaction triggered at 50k tokens up to 3M total tokens, max reasoning effort, and adaptive thinking enabled. A domain blocklist was used to decontaminate eval results. See system card for more details.</p>
+<p>SWE-bench Verified:</p>
+<p>Our score was averaged over 25 trials. With a prompt modification, we saw a score of 81.42%.</p>
+<p>MCP Atlas:</p>
+<p>Claude Opus 4.6 was run with max effort. When run at high effort, it reached an industry-leading score of 62.7%.</p>
+<p>BrowseComp</p>
+<p>: Claude models were run with web search, web fetch, programmatic tool calling, context compaction triggered at 50k tokens up to 10M total tokens, max reasoning effort, and no thinking enabled. Adding a multi-agent harness increased scores to 86.8%. See system card for more details.</p>
+<p>ARC AGI 2:</p>
+<p>Claude Opus 4.6 was run with max effort and a 120k thinking budget score.</p>
+<p>CyberGym</p>
+<p>: Claude models were run on no thinking, default effort, temperature, and</p>
+<p>top_p</p>
+<p>. The model was also given a “think” tool that allowed interleaved thinking for multi-turn evaluations.</p>
+<p>OpenRCA</p>
+<p>: For each failure case in OpenRCA, Claude receives 1 point if all generated root-cause elements match the ground-truth ones, and 0 points if any mismatch is identified. The overall accuracy is the average score across all failure cases. The benchmark was run on the benchmark author’s harness, graded using their official methodology, and has been submitted for official verification.</p>
+<p>[Feb 23, 2026] Updated reported score for Opus 4.6 for HLE with tools (53.1% to 53.0%). The update was caused by running an improved cheating detection pipeline which flagged 3 additional instances of cheating that our original pipeline had missed.</p>
+<p>Research</p>
+<p>Policy</p>
+<p>Commitments</p>
+<p>Company</p>
+<p>Products</p>
+<p>Models</p>
+<p>Solutions</p>
+<p>Help and security</p>
+<p>Terms and policies</p>
+<p>Our mission</p>
+<p>Anthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.</p>
+<p>Log in</p>
+<p>Claude.ai</p>
+<p>Claude console</p>
+<p>© 2026 Anthropic PBC</p>
+</body></html>

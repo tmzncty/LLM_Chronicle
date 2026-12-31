@@ -14,6 +14,74 @@
       "url": "https://gitcode.csdn.net/69c880230a2f6a37c59b424c.html",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "title": "关于印发《人工智能生成合成内容标识办法》的通知_中央网络安全和信息化委员会办公室",
+      "snapshot": "audit-c.html",
+      "archived_at": "2026-12-31",
+      "file_size": 8362,
+      "sha256": "5ad2b9cf4c458277d3b2501bc16e2c3d7c8ceb839532d72fe72fcbd078eafde4",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://api-docs.deepseek.com/news/news250922",
+      "title": "DeepSeek-V3.1-Terminus | DeepSeek API Docs",
+      "snapshot": "audit-deep09.html",
+      "archived_at": "2026-12-31",
+      "file_size": 2175,
+      "sha256": "91fd2549fede86eaf41cabec67183363fbdd9a7966d010cc98f993624e832f80",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://api-docs.deepseek.com/news/news250929",
+      "title": "Introducing DeepSeek-V3.2-Exp | DeepSeek API Docs",
+      "snapshot": "audit-deep09x.html",
+      "archived_at": "2026-12-31",
+      "file_size": 2696,
+      "sha256": "a1c3716c22fbd3ccfe9a9fe839fe017535f18249deaa3e3a0e5553e557a60b33",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+      "title": "Introducing Claude Sonnet 4.5 \\ Anthropic",
+      "snapshot": "audit-sonnet.html",
+      "archived_at": "2026-12-31",
+      "file_size": 14831,
+      "sha256": "fdd6b4ca0c424ed147030334570d658b1f70cb8f37f0da2b527de98e2b645116",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://openai.com/index/introducing-parental-controls/",
+      "title": "Introducing parental controls",
+      "snapshot": "audit-parent.html",
+      "archived_at": "2026-12-31",
+      "file_size": 10435,
+      "sha256": "cbaf39ebdce0e9be864d13f5efde8dc67f9a294463eadb0f365c79883f70d48a",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://openai.com/index/sora-2/",
+      "title": "Sora 2 is here",
+      "snapshot": "audit-sora.html",
+      "archived_at": "2026-12-31",
+      "file_size": 20030,
+      "sha256": "affab4f223828f79757bb81e815e42c8ebf4fd3833c1038e5a39b57e78d5f61f",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Anthropic，Anthropic raises $13B Series F at $183B valuation，2025-09-02",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+      "snapshot": "audit-fund2-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "36b3d451588813e394c5158c89e808e7c501951d8bafe855d2faccf83c2da3bf"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="preload" href="/fonts/saans/SaansUprightsVF.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/saans/SaansMonoUprightsVF.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Aleph Alpha">
+    <link rel="manifest" href="/site.webmanifest">
+    <title>Aleph Alpha releases Bienenelfe 1.1 — Aleph Alpha</title>
+    
+    <meta name="description" content="Heidelberg, 23 November 2026 – Seven weeks after Bienenelfe 1.0, Aleph Alpha releases Bienenelfe 1.1: an open-weight model that needs 3.4 times less GPU time per task, cites its sources more reliably and resists prompt injection.">
+    <link rel="canonical" href="https://aleph-alpha.com/en/news/bienenelfe-1-1-release/">
+    
+    <link rel="alternate" hreflang="en" href="https://aleph-alpha.com/en/news/bienenelfe-1-1-release/">
+    <link rel="alternate" hreflang="x-default" href="https://aleph-alpha.com/en/news/bienenelfe-1-1-release/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aleph-alpha.com/en/news/bienenelfe-1-1-release/">
+    <meta property="og:title" content="Aleph Alpha releases Bienenelfe 1.1 — Aleph Alpha">
+    <meta property="og:description" content="Heidelberg, 23 November 2026 – Seven weeks after Bienenelfe 1.0, Aleph Alpha releases Bienenelfe 1.1: an open-weight model that needs 3.4 times less GPU time per task, cites its sources more reliably and resists prompt injection.">
+    <meta property="og:image" content="https://aleph-alpha.com/_astro/00-cover.Dtm7OtlX_Z2budDr.jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="413">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Aleph Alpha">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Aleph__Alpha">
+    <meta name="twitter:title" content="Aleph Alpha releases Bienenelfe 1.1 — Aleph Alpha">
+    <meta name="twitter:description" content="Heidelberg, 23 November 2026 – Seven weeks after Bienenelfe 1.0, Aleph Alpha releases Bienenelfe 1.1: an open-weight model that needs 3.4 times less GPU time per task, cites its sources more reliably and resists prompt injection.">
+    <meta name="twitter:image" content="https://aleph-alpha.com/_astro/00-cover.Dtm7OtlX_Z2budDr.jpeg">
+    <meta name="twitter:image:width" content="1200">
+    <meta name="twitter:image:height" content="413">
+  <link rel="stylesheet" href="/_astro/Layout.a8BvUZ1-.css"></head>
+  <body class="font-saans antialiased">
+    <div class="relative">
+      <header id="main-header" class="absolute top-0 right-0 left-0 z-50" data-header data-astro-cid-nen7h5rs>
+  
+  <div class="hidden xl:block" data-nav-scrim aria-hidden="true" data-astro-cid-nen7h5rs></div>
+
+  <div class="relative bg-white py-4 2xl:py-[22px]" data-nav-bar data-astro-cid-nen7h5rs>
+    <div class="grid-container" data-astro-cid-nen7h5rs>
+      <div class="col-span-12 flex items-center justify-between gap-2" data-astro-cid-nen7h5rs>
+        <div class="flex items-center gap-8 xl:gap-16 2xl:gap-[114px]" data-astro-cid-nen7h5rs>
+          <a href="/en/" class="block shrink-0 rounded-md focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" aria-label="Aleph Alpha, to the homepage" data-astro-cid-nen7h5rs>
+            
+<img src="/_astro/logo-wbm.BbZZsjJT_2eFLy7.svg" alt="Aleph Alpha" data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="1383" height="264" class="h-5 w-auto max-w-none xl:h-7 2xl:h-9">
+          </a>
+
+          <nav class="hidden xl:block" aria-label="Main navigation" data-astro-cid-nen7h5rs>
+            <ul class="flex items-center xl:gap-8 2xl:gap-[54px]" data-nav-list data-astro-cid-nen7h5rs>
+              <li data-nav-item="models" data-astro-cid-nen7h5rs>
+                    <button type="button" class="rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-dropdown-trigger="models" aria-expanded="false" aria-controls="dropdown-models" data-astro-cid-nen7h5rs>
+                      Models
+                    </button>
+                  </li><li data-nav-item="offering" data-astro-cid-nen7h5rs>
+                    <button type="button" class="rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-dropdown-trigger="offering" aria-expanded="false" aria-controls="dropdown-offering" data-astro-cid-nen7h5rs>
+                      Offering
+                    </button>
+                  </li><li data-nav-item="blog" data-astro-cid-nen7h5rs>
+                    <button type="button" class="rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-dropdown-trigger="blog" aria-expanded="false" aria-controls="dropdown-blog" data-astro-cid-nen7h5rs>
+                      Blog
+                    </button>
+                  </li><li data-nav-item="newsroom" data-astro-cid-nen7h5rs>
+                    <button type="button" class="rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-dropdown-trigger="newsroom" aria-expanded="false" aria-controls="dropdown-newsroom" data-astro-cid-nen7h5rs>
+                      Newsroom
+                    </button>
+                  </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-6" data-astro-cid-nen7h5rs>
+          <a href="/en/sales/" class="inline-flex items-center justify-center gap-2 rounded-md px-4 py-[13px] text-base leading-[18px] font-medium whitespace-nowrap 2xl:text-xl border border-brand-gray-900 text-brand-gray-900 transition-colors duration-300 hover:bg-brand-gray-900 hover:text-brand-gray-50 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500 hidden xl:inline-flex" data-astro-cid-nen7h5rs>Contact us</a>
+
+          <button type="button" id="header-menu-toggle" class="flex size-5 items-center justify-center xl:hidden focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" aria-controls="header-mobile-menu" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" data-astro-cid-nen7h5rs>
+            
+            
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="absolute top-full right-0 left-0 hidden xl:grid" data-dropdown-shell data-astro-cid-nen7h5rs>
+    <div class="overflow-hidden bg-white" data-astro-cid-nen7h5rs>
+      <div class="border-t border-black/10 bg-white py-9" data-astro-cid-nen7h5rs>
+        <div class="grid-container" data-astro-cid-nen7h5rs>
+          <div class="col-span-12 flex items-start" data-astro-cid-nen7h5rs>
+            
+            <a href="/en/bienenelfe/" class="group hidden w-[258px] shrink-0 flex-col gap-3 2xl:flex focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-surface-item data-fade-only data-surface-card inert style="--dd-i: 1; --dd-r: 0" data-astro-cid-nen7h5rs>
+              <span class="relative block aspect-[258/163] w-full overflow-hidden rounded-[7px]" data-astro-cid-nen7h5rs>
+                
+<img src="/_astro/bienenelfe-menu.BAr2FBL2_1r1lgD.webp" srcset="/_astro/bienenelfe-menu.BAr2FBL2_1MIVRV.webp 258w, /_astro/bienenelfe-menu.BAr2FBL2_Z1JbCBn.webp 516w" alt sizes="258px" data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="985" height="557" class="absolute inset-0 h-full w-full object-cover">
+                <span class="absolute inset-0 flex flex-col items-center justify-center gap-[7px]" data-astro-cid-nen7h5rs>
+                  <span class="text-[14px] leading-[17px] font-medium text-[#aefad7]" data-astro-cid-nen7h5rs>
+                    Meet our model
+                  </span>
+                  
+<img src="/_astro/bienenelfe-wordmark.BUoJK8Oc_Z1fczKf.svg" alt="Bienenelfe" data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="186" height="30" class="h-[30px] w-auto">
+                </span>
+              </span>
+              <span class="flex items-center justify-between gap-2" data-astro-cid-nen7h5rs>
+                <span class="text-brand-gray-500 text-base leading-5 font-medium" data-astro-cid-nen7h5rs>
+                  Go to page
+                </span>
+                <span class="border-brand-gray-400 group-hover:border-brand-gray-900 flex size-6 items-center justify-center rounded-[4.5px] border transition-colors duration-200" data-astro-cid-nen7h5rs>
+                  
+                </span>
+              </span>
+            </a>
+
+            <div class="relative flex-1" data-astro-cid-nen7h5rs>
+              <div id="dropdown-models" data-dropdown-group="models" aria-hidden="true" data-astro-cid-nen7h5rs>
+                    <div class="flex gap-0" data-dropdown-offset data-astro-cid-nen7h5rs>
+                      <div class="flex shrink-0 flex-col gap-3 w-[283px]" data-astro-cid-nen7h5rs>
+                        <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-menu-item data-fade-only style="--dd-i: 0; --dd-r: 1" data-astro-cid-nen7h5rs>
+                          Models overview
+                        </p>
+                        <ul class="flex flex-col gap-[18px]" data-astro-cid-nen7h5rs>
+                          <li data-menu-item style="--dd-i: 0; --dd-r: 1" data-astro-cid-nen7h5rs>
+                                <a href="/en/models-overview/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  Our models
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 1; --dd-r: 0" data-astro-cid-nen7h5rs>
+                                <a href="/en/bienenelfe/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  Bienenelfe
+                                </a>
+                              </li>
+                        </ul>
+                      </div>
+
+                      
+                    </div>
+                  </div><div id="dropdown-offering" data-dropdown-group="offering" aria-hidden="true" data-astro-cid-nen7h5rs>
+                    <div class="flex gap-0" data-dropdown-offset data-astro-cid-nen7h5rs>
+                      <div class="flex shrink-0 flex-col gap-3 w-[283px]" data-astro-cid-nen7h5rs>
+                        <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-menu-item data-fade-only style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                          Offering overview
+                        </p>
+                        <ul class="flex flex-col gap-[18px]" data-astro-cid-nen7h5rs>
+                          <li data-menu-item style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                                <a href="/en/solutions/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  Solutions
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                                <a href="/en/platform/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  Platform
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 2; --dd-r: 0" data-astro-cid-nen7h5rs>
+                                <a href="/en/forward-deployed-services/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  Services
+                                </a>
+                              </li>
+                        </ul>
+                      </div>
+
+                      
+                    </div>
+                  </div><div id="dropdown-blog" data-dropdown-group="blog" aria-hidden="true" data-astro-cid-nen7h5rs>
+                    <div class="flex gap-0" data-dropdown-offset data-astro-cid-nen7h5rs>
+                      <div class="flex shrink-0 flex-col gap-3 w-[335px]" data-astro-cid-nen7h5rs>
+                        <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-menu-item data-fade-only style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                          Recent blog posts
+                        </p>
+                        <ul class="flex flex-col gap-[14px]" data-astro-cid-nen7h5rs>
+                          <li data-menu-item style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                                <a href="/en/blog/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  All blog posts
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                                <a href="/en/blog/cohere-and-aleph-alpha-complete-business-combination/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500 text-brand-gray-900" data-post-link="blog-0" data-active data-astro-cid-nen7h5rs>
+                                  Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 2; --dd-r: 0" data-astro-cid-nen7h5rs>
+                                <a href="/en/blog/baked-in-how-we-train-for-safety/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500 text-brand-gray-900" data-post-link="blog-1" data-astro-cid-nen7h5rs>
+                                  Baked in: how we train for safety
+                                </a>
+                              </li>
+                        </ul>
+                      </div>
+
+                      <div class="relative ms-4 mt-[70px] hidden aspect-[292/169] w-[292px] shrink-0 self-start overflow-hidden rounded-[5px] 2xl:block" data-menu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                          
+<img src="/_astro/00-cover.BtHIi-F8_Z1zKzu7.webp" srcset="/_astro/00-cover.BtHIi-F8_Z11Iq8V.webp 292w, /_astro/00-cover.BtHIi-F8_ZOoI7j.webp 584w" alt="The Cohere and Aleph Alpha logos on frosted glass tiles, connected by a line, in front of green grass and foliage" sizes="292px" data-post-image="blog-0" data-active data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="2400" height="1350" class="absolute inset-0 h-full w-full object-cover">
+<img src="/_astro/00-cover.BuxzlcBp_ZA4jPl.webp" srcset="/_astro/00-cover.BuxzlcBp_Z29xN9w.webp 292w, /_astro/00-cover.BuxzlcBp_jIu7q.webp 584w" alt="Orange translucent diamonds with rounded corners, stacked in layers, on a pink background with soft wave shapes" sizes="292px" data-post-image="blog-1" data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="3488" height="1199" class="absolute inset-0 h-full w-full object-cover">
+                        </div>
+                    </div>
+                  </div><div id="dropdown-newsroom" data-dropdown-group="newsroom" aria-hidden="true" data-astro-cid-nen7h5rs>
+                    <div class="flex gap-0" data-dropdown-offset data-astro-cid-nen7h5rs>
+                      <div class="flex shrink-0 flex-col gap-3 w-[335px]" data-astro-cid-nen7h5rs>
+                        <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-menu-item data-fade-only style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                          Recent news
+                        </p>
+                        <ul class="flex flex-col gap-[14px]" data-astro-cid-nen7h5rs>
+                          <li data-menu-item style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                                <a href="/en/news/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                                  All news articles
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                                <a href="/en/news/aleph-alpha-x-opper/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500 text-brand-gray-900" data-post-link="newsroom-0" data-active data-astro-cid-nen7h5rs>
+                                  Aleph Alpha x Opper
+                                </a>
+                              </li><li data-menu-item style="--dd-i: 2; --dd-r: 0" data-astro-cid-nen7h5rs>
+                                <a href="/en/news/bienenelfe-1-1-release/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500 text-brand-gray-900" data-post-link="newsroom-1" data-astro-cid-nen7h5rs>
+                                  Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency
+                                </a>
+                              </li>
+                        </ul>
+                      </div>
+
+                      <div class="relative ms-4 mt-[70px] hidden aspect-[292/169] w-[292px] shrink-0 self-start overflow-hidden rounded-[5px] 2xl:block" data-menu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                          
+<img src="/_astro/aleph-alpha-x-opper.CORl7MbG_ZDuUi6.webp" srcset="/_astro/aleph-alpha-x-opper.CORl7MbG_Z28KkH0.webp 292w, /_astro/aleph-alpha-x-opper.CORl7MbG_Z1l7Vz6.webp 584w" alt="Aleph Alpha and Opper logos in two connected outlined boxes on a red gradient" sizes="292px" data-post-image="newsroom-0" data-active data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="1920" height="660" class="absolute inset-0 h-full w-full object-cover">
+<img src="/_astro/00-cover.Dtm7OtlX_2mdyxg.webp" srcset="/_astro/00-cover.Dtm7OtlX_Z5EkmS.webp 292w, /_astro/00-cover.Dtm7OtlX_2nBWT4.webp 584w" alt="Light grey background with the black Bienenelfe hummingbird logo and the wordmark “Bienenelfe 1.1” in the centre, framed by thin stepped outlines in the corners" sizes="292px" data-post-image="newsroom-1" data-astro-cid-nen7h5rs="true" loading="lazy" decoding="async" width="3488" height="1199" class="absolute inset-0 h-full w-full object-cover">
+                        </div>
+                    </div>
+                  </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="header-mobile-menu" class="fixed top-13 right-0 bottom-0 left-0 border-t border-black/10 bg-white xl:hidden" data-mobile-menu data-astro-cid-nen7h5rs>
+    <div class="mx-auto flex h-full max-w-page flex-col overflow-y-auto px-3 pt-[13px] pb-4 md:px-5" data-astro-cid-nen7h5rs>
+      <nav aria-label="Main navigation" data-astro-cid-nen7h5rs>
+        <ul class="flex flex-col gap-[22px]" data-astro-cid-nen7h5rs>
+          <li data-menu-item style="--dd-i: 0; --dd-r: 4" data-astro-cid-nen7h5rs>
+                <button type="button" class="flex w-full items-center justify-between gap-2 rounded-md text-left focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-submenu-toggle="models" aria-controls="submenu-models" aria-expanded="false" data-astro-cid-nen7h5rs>
+                  <span class="text-brand-gray-900 inline-block p-1 text-2xl leading-8 font-medium" data-astro-cid-nen7h5rs>
+                    Models
+                  </span>
+                  <span class="flex size-8 shrink-0 items-center justify-center" data-astro-cid-nen7h5rs>
+                    
+                  </span>
+                </button>
+
+                <div id="submenu-models" class="grid" data-submenu data-astro-cid-nen7h5rs>
+                  <div class="overflow-hidden" data-astro-cid-nen7h5rs>
+                    <div class="mt-3 flex flex-col gap-[14px] pl-1" data-astro-cid-nen7h5rs>
+                      <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-submenu-item data-fade-only style="--dd-i: 0; --dd-r: 1" data-astro-cid-nen7h5rs>
+                        Models overview
+                      </p>
+                      <ul class="flex flex-col gap-[18px]" data-astro-cid-nen7h5rs>
+                        <li data-submenu-item style="--dd-i: 0; --dd-r: 1" data-astro-cid-nen7h5rs>
+                            <a href="/en/models-overview/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Our models
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 1; --dd-r: 0" data-astro-cid-nen7h5rs>
+                            <a href="/en/bienenelfe/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Bienenelfe
+                            </a>
+                          </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li><li data-menu-item style="--dd-i: 1; --dd-r: 3" data-astro-cid-nen7h5rs>
+                <button type="button" class="flex w-full items-center justify-between gap-2 rounded-md text-left focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-submenu-toggle="offering" aria-controls="submenu-offering" aria-expanded="false" data-astro-cid-nen7h5rs>
+                  <span class="text-brand-gray-900 inline-block p-1 text-2xl leading-8 font-medium" data-astro-cid-nen7h5rs>
+                    Offering
+                  </span>
+                  <span class="flex size-8 shrink-0 items-center justify-center" data-astro-cid-nen7h5rs>
+                    
+                  </span>
+                </button>
+
+                <div id="submenu-offering" class="grid" data-submenu data-astro-cid-nen7h5rs>
+                  <div class="overflow-hidden" data-astro-cid-nen7h5rs>
+                    <div class="mt-3 flex flex-col gap-[14px] pl-1" data-astro-cid-nen7h5rs>
+                      <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-submenu-item data-fade-only style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                        Offering overview
+                      </p>
+                      <ul class="flex flex-col gap-[18px]" data-astro-cid-nen7h5rs>
+                        <li data-submenu-item style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                            <a href="/en/solutions/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Solutions
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                            <a href="/en/platform/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Platform
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 2; --dd-r: 0" data-astro-cid-nen7h5rs>
+                            <a href="/en/forward-deployed-services/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Services
+                            </a>
+                          </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li><li data-menu-item style="--dd-i: 2; --dd-r: 2" data-astro-cid-nen7h5rs>
+                <button type="button" class="flex w-full items-center justify-between gap-2 rounded-md text-left focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-submenu-toggle="blog" aria-controls="submenu-blog" aria-expanded="false" data-astro-cid-nen7h5rs>
+                  <span class="text-brand-gray-900 inline-block p-1 text-2xl leading-8 font-medium" data-astro-cid-nen7h5rs>
+                    Blog
+                  </span>
+                  <span class="flex size-8 shrink-0 items-center justify-center" data-astro-cid-nen7h5rs>
+                    
+                  </span>
+                </button>
+
+                <div id="submenu-blog" class="grid" data-submenu data-astro-cid-nen7h5rs>
+                  <div class="overflow-hidden" data-astro-cid-nen7h5rs>
+                    <div class="mt-3 flex flex-col gap-[14px] pl-1" data-astro-cid-nen7h5rs>
+                      <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-submenu-item data-fade-only style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                        Recent blog posts
+                      </p>
+                      <ul class="flex flex-col gap-[14px]" data-astro-cid-nen7h5rs>
+                        <li data-submenu-item style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                            <a href="/en/blog/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              All blog posts
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                            <a href="/en/blog/cohere-and-aleph-alpha-complete-business-combination/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 2; --dd-r: 0" data-astro-cid-nen7h5rs>
+                            <a href="/en/blog/baked-in-how-we-train-for-safety/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Baked in: how we train for safety
+                            </a>
+                          </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li><li data-menu-item style="--dd-i: 3; --dd-r: 1" data-astro-cid-nen7h5rs>
+                <button type="button" class="flex w-full items-center justify-between gap-2 rounded-md text-left focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-submenu-toggle="newsroom" aria-controls="submenu-newsroom" aria-expanded="false" data-astro-cid-nen7h5rs>
+                  <span class="text-brand-gray-900 inline-block p-1 text-2xl leading-8 font-medium" data-astro-cid-nen7h5rs>
+                    Newsroom
+                  </span>
+                  <span class="flex size-8 shrink-0 items-center justify-center" data-astro-cid-nen7h5rs>
+                    
+                  </span>
+                </button>
+
+                <div id="submenu-newsroom" class="grid" data-submenu data-astro-cid-nen7h5rs>
+                  <div class="overflow-hidden" data-astro-cid-nen7h5rs>
+                    <div class="mt-3 flex flex-col gap-[14px] pl-1" data-astro-cid-nen7h5rs>
+                      <p class="pl-1 text-[14px] leading-[14px] font-medium text-brand-gray-400" data-submenu-item data-fade-only style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                        Recent news
+                      </p>
+                      <ul class="flex flex-col gap-[14px]" data-astro-cid-nen7h5rs>
+                        <li data-submenu-item style="--dd-i: 0; --dd-r: 2" data-astro-cid-nen7h5rs>
+                            <a href="/en/news/" class="block rounded-md p-1 text-base leading-[18px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              All news articles
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 1; --dd-r: 1" data-astro-cid-nen7h5rs>
+                            <a href="/en/news/aleph-alpha-x-opper/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Aleph Alpha x Opper
+                            </a>
+                          </li><li data-submenu-item style="--dd-i: 2; --dd-r: 0" data-astro-cid-nen7h5rs>
+                            <a href="/en/news/bienenelfe-1-1-release/" class="block rounded-md p-1 text-base leading-[30px] font-medium 2xl:text-xl text-brand-gray-900/70 transition-colors duration-200 hover:text-brand-gray-900 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500" data-astro-cid-nen7h5rs>
+                              Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency
+                            </a>
+                          </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+        </ul>
+      </nav>
+      <a href="/en/sales/" class="inline-flex items-center justify-center gap-2 rounded-md px-4 py-[13px] text-base leading-[18px] font-medium whitespace-nowrap 2xl:text-xl border border-brand-gray-900 text-brand-gray-900 transition-colors duration-300 hover:bg-brand-gray-900 hover:text-brand-gray-50 focus-visible:outline-none focus-visible:rounded-[3px] focus-visible:ring-1 focus-visible:ring-brand-emerald-500 mt-auto w-full" data-menu-item style="--dd-i: 4; --dd-r: 0" data-astro-cid-nen7h5rs>
+        Contact us
+      </a>
+    </div>
+  </div>
+</header>
+
+
+
+
+      <main class="layout-main">
+        
+  <article class="pt-20 md:pt-32">
+    <div class="grid-container mb-20">
+  <div class="bg-brand-gray-700 text-white rounded-blog-lg col-span-12 overflow-hidden">
+    <div class="relative aspect-1856/638">
+      
+<img src="/_astro/00-cover.Dtm7OtlX_2gMwW1.webp" srcset="/_astro/00-cover.Dtm7OtlX_MPdCn.webp 640w, /_astro/00-cover.Dtm7OtlX_Z1u4zEk.webp 960w, /_astro/00-cover.Dtm7OtlX_1lSiz7.webp 1280w, /_astro/00-cover.Dtm7OtlX_2axM8b.webp 1600w, /_astro/00-cover.Dtm7OtlX_2gMwW1.webp 1920w" alt="Light grey background with the black Bienenelfe hummingbird logo and the wordmark “Bienenelfe 1.1” in the centre, framed by thin stepped outlines in the corners" sizes="(min-width: 1920px) 1744px, 100vw" loading="lazy" decoding="async" width="1920" height="660" class="absolute inset-0 h-full w-full object-cover">
+      
+    </div>
+    <div class="p-8 md:px-0 md:py-12 xl:py-16">
+      <div class="blog-grid gap-y-5">
+  
+        <div class="col-span-12 md:col-span-2 md:col-start-2">
+          <div class="flex flex-wrap gap-2">
+            <span class="font-saans-mono inline-flex items-center rounded-full border border-current px-4 py-3 text-sm leading-none whitespace-nowrap">
+                  Product
+                </span>
+          </div>
+          
+          <time datetime="2026-11-23" class="font-saans-mono block text-sm mt-5">
+            23/11/2026
+          </time>
+        </div>
+        <h1 class="font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[28px] md:text-[36px] xl:text-[44px] 2xl:text-[48px] text-white! col-span-12 mb-0 leading-[1.2] font-medium md:col-span-8 md:col-start-4">
+  Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency
+</h1>
+      
+</div>
+    </div>
+  </div>
+</div>
+
+    
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  Heidelberg, 23 November 2026 – Seven weeks after launching Bienenelfe 1.0, German AI company Aleph Alpha today released <strong>Bienenelfe 1.1</strong>, an upgraded version of its sovereign open-weight language model. Available immediately on Hugging Face under the Apache 2.0 license, the model is tailored for enterprises and public institutions requiring strict data sovereignty, legal compliance, and low operational costs.
+</p>
+    
+</section>
+
+    
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <h2 class="col-span-12 md:col-span-6 md:col-start-4 font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[24px] md:text-[28px] xl:text-[32px] 2xl:text-[36px] mb-6 md:mb-8">
+  Higher performance at a fraction of the compute cost
+</h2>
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  Built on a new sparse-attention architecture and improved reasoning capabilities, Bienenelfe 1.1 requires 3.4 times less GPU time per task than its predecessor while generating 41% fewer output tokens on average. Despite having only 3 billion active parameters (75 billion total), it achieves the highest overall score in its weight class across both English and German, outperforming significantly larger models such as GPT-OSS 120B, Mistral Small 4, and Nemotron 3 Super.
+</p>
+    
+</section>
+
+    
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <h2 class="col-span-12 md:col-span-6 md:col-start-4 font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[24px] md:text-[28px] xl:text-[32px] 2xl:text-[36px] mb-6 md:mb-8">
+  Built for enterprise security and local deployment
+</h2>
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  To meet the demands of regulated industries, Bienenelfe 1.1 features major advances in trustworthiness and deployment flexibility:
+</p>
+      <ul class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans leading-[1.6] text-base md:text-lg 2xl:text-xl mb-5 last:mb-0 pl-7 blog-list-item-gap list-disc blog-list-item-gap-last blog-list-links">
+  
+        <li>
+          <strong>Reduced hallucinations and verified citations:</strong> Trained to abstain when context is insufficient, the model leads all tested baselines in source grounding and accurately cites supporting passages in 89.1% of cases.
+        </li>
+        <li>
+          <strong>Enterprise-grade security:</strong> Bienenelfe 1.1 resists up to 99.1% of prompt-injection attacks hidden in external tools and 93.2% in user prompts.
+        </li>
+        <li>
+          <strong>Flexible on-premise execution:</strong> Supporting a 1-million-token context window, the model runs efficiently on local infrastructure and can operate on GPUs with 24 GB of VRAM.
+        </li>
+      
+</ul>
+    
+</section>
+
+    
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <h2 class="col-span-12 md:col-span-6 md:col-start-4 font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[24px] md:text-[28px] xl:text-[32px] 2xl:text-[36px] mb-6 md:mb-8">
+  European sovereignty by design
+</h2>
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  Developed in Germany and trained in Germany and Finland under European jurisdiction, Bienenelfe 1.1 is built in full alignment with the EU AI Act, GDPR, and European copyright law.
+</p>
+    
+</section>
+
+    
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <h2 class="col-span-12 md:col-span-6 md:col-start-4 font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[24px] md:text-[28px] xl:text-[32px] 2xl:text-[36px] mb-6 md:mb-8">
+  Further information
+</h2>
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  Detailed benchmark results, architectural specifications, and deployment instructions are available in our <a href="/en/blog/bienenelfe-1-1/">blog post</a> and on the <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1" target="_blank" rel="noopener noreferrer">Hugging Face model card</a>.
+</p>
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  Media contact: <a href="mailto:pr@aleph-alpha.com">pr@aleph-alpha.com</a>
+</p>
+    
+</section>
+
+    
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <h2 class="col-span-12 md:col-span-6 md:col-start-4 font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[24px] md:text-[28px] xl:text-[32px] 2xl:text-[36px] mb-6 md:mb-8">
+  About Aleph Alpha
+</h2>
+      <p class="col-span-12 md:col-span-6 md:col-start-4 text-brand-gray-800 font-saans text-base leading-[1.6] md:text-lg 2xl:text-xl mb-5 last:mb-0 blog-rich-text-links blog-inline-code">
+  Aleph Alpha develops sovereign, trustworthy AI solutions for enterprises and governments, maintaining full control over the entire AI pipeline from data to evaluation. For more information, visit <a href="https://aleph-alpha.com/" target="_blank" rel="noopener">aleph-alpha.com</a>.
+</p>
+    
+</section>
+  </article>
+
+  
+<section class="grid-container relative mb-15 md:mb-20 xl:mb-24">
+  
+      <h2 class="font-saans text-brand-gray-400 leading-[1.3] font-semibold text-[24px] md:text-[28px] xl:text-[32px] 2xl:text-[36px] mb-6 md:mb-8 col-span-12">
+  Related news
+</h2>
+      <div data-related-posts class="col-span-12 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3 md:gap-x-10">
+        <a href="/en/news/aleph-alpha-x-opper/" class="group/card flex h-full flex-col gap-7">
+  <div class="rounded-blog-lg relative overflow-hidden aspect-[555/374]">
+    
+<img src="/_astro/aleph-alpha-x-opper.CORl7MbG_Z28koLS.webp" srcset="/_astro/aleph-alpha-x-opper.CORl7MbG_hdAML.webp 480w, /_astro/aleph-alpha-x-opper.CORl7MbG_Ze2fqA.webp 768w, /_astro/aleph-alpha-x-opper.CORl7MbG_Z28koLS.webp 979w" alt="Aleph Alpha and Opper logos in two connected outlined boxes on a red gradient" sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw" loading="lazy" decoding="async" width="979" height="660" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover/card:scale-[1.02]">
+    
+    
+  </div>
+  <div class="flex items-start gap-6">
+    <h3 class="text-brand-gray-400 font-saans flex-1 text-xl leading-[1.3] font-medium md:text-2xl md:leading-8">
+      Aleph Alpha x Opper
+    </h3>
+    <span class="border-brand-gray-400 rounded-blog-lg flex size-12 shrink-0 items-center justify-center border shadow-aa-xs transition-colors duration-200 group-hover/card:bg-black/5 md:size-16" aria-hidden="true">
+      
+    </span>
+  </div>
+  <p class="text-brand-gray-400 flex items-center gap-[18px] text-base font-medium">
+    <span>Partnership</span>
+    <span class="bg-brand-gray-400 size-1 rounded-full" aria-hidden="true"></span>
+    <span>07/12/2026</span>
+  </p>
+</a><a href="/en/news/bienenelfe-sovereign-ai-made-in-germany/" class="group/card flex h-full flex-col gap-7">
+  <div class="rounded-blog-lg relative overflow-hidden aspect-[555/374]">
+    
+<img src="/_astro/bienenelfe-release.DZ9QkGIe_1FlupS.webp" srcset="/_astro/bienenelfe-release.DZ9QkGIe_ZvvnzO.webp 480w, /_astro/bienenelfe-release.DZ9QkGIe_u0u2c.webp 768w, /_astro/bienenelfe-release.DZ9QkGIe_1FlupS.webp 979w" alt="Green gradient with the white Bienenelfe hummingbird logo and wordmark in the centre, framed by thin stepped outlines on the left and right" sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw" loading="lazy" decoding="async" width="979" height="660" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover/card:scale-[1.02]">
+    
+    
+  </div>
+  <div class="flex items-start gap-6">
+    <h3 class="text-brand-gray-400 font-saans flex-1 text-xl leading-[1.3] font-medium md:text-2xl md:leading-8">
+      Aleph Alpha releases Bienenelfe
+    </h3>
+    <span class="border-brand-gray-400 rounded-blog-lg flex size-12 shrink-0 items-center justify-center border shadow-aa-xs transition-colors duration-200 group-hover/card:bg-black/5 md:size-16" aria-hidden="true">
+      
+    </span>
+  </div>
+  <p class="text-brand-gray-400 flex items-center gap-[18px] text-base font-medium">
+    <span>Product</span>
+    <span class="bg-brand-gray-400 size-1 rounded-full" aria-hidden="true"></span>
+    <span>05/10/2026</span>
+  </p>
+</a><a href="/en/news/reto-spoerri-leaves-ilhan-scheer-ceo/" class="group/card flex h-full flex-col gap-7">
+  <div class="rounded-blog-lg relative overflow-hidden aspect-[555/374]">
+    
+<img src="/_astro/reto-spoerri.DINZVTEN_Z2dtdmh.webp" srcset="/_astro/reto-spoerri.DINZVTEN_1ze6sy.webp 480w, /_astro/reto-spoerri.DINZVTEN_Z2oMvoN.webp 768w, /_astro/reto-spoerri.DINZVTEN_Z2dtdmh.webp 979w" alt="Portrait of Reto Spörri" sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw" loading="lazy" decoding="async" width="979" height="660" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover/card:scale-[1.02]">
+    
+    
+  </div>
+  <div class="flex items-start gap-6">
+    <h3 class="text-brand-gray-400 font-saans flex-1 text-xl leading-[1.3] font-medium md:text-2xl md:leading-8">
+      Reto Spörri leaves Aleph Alpha, Ilhan Scheer continues as CEO
+    </h3>
+    <span class="border-brand-gray-400 rounded-blog-lg flex size-12 shrink-0 items-center justify-center border shadow-aa-xs transition-colors duration-200 group-hover/card:bg-black/5 md:size-16" aria-hidden="true">
+      
+    </span>
+  </div>
+  <p class="text-brand-gray-400 flex items-center gap-[18px] text-base font-medium">
+    <span>Company</span>
+    <span class="bg-brand-gray-400 size-1 rounded-full" aria-hidden="true"></span>
+    <span>28/09/2026</span>
+  </p>
+</a>
+      </div>
+    
+</section>
+
+      </main>
+    </div>
+    <!-- Deliberately no divider (Figma has one). The footer owns the top spacing (Layout.astro). -->
+<footer class="pt-10 md:pt-12 2xl:pt-16">
+  <div class="grid-container">
+    <div class="col-span-12">
+      
+<img src="/_astro/logo-bm.C1UmWdTa_ZKMPHl.svg" alt="Aleph Alpha" loading="lazy" decoding="async" width="761" height="805" class="h-6 w-auto max-w-none xl:h-8 2xl:h-[35px]">
+    </div>
+  </div>
+  <nav class="grid-container mt-6 gap-y-10 md:gap-y-0 xl:mt-7 2xl:mt-[43px]" aria-label="Footer navigation">
+    <div class="col-span-6 md:col-span-3 xl:col-span-2">
+      <p class="mb-[10px] md:mb-5 2xl:mb-6 text-2xl 2xl:text-[32px] 2xl:leading-10 font-medium">Contact</p>
+      <div class="space-y-5 2xl:space-y-6">
+        <p class="text-sm md:text-base 2xl:text-xl leading-[1.5]">
+  
+              Speyerer Straße 14<br />69115 Heidelberg
+            
+</p><p class="text-sm md:text-base 2xl:text-xl leading-[1.5]">
+  
+              Wallstraße 16<br />10179 Berlin
+            
+</p><p class="text-sm md:text-base 2xl:text-xl leading-[1.5]">
+  
+              Weiherstraße 26<br />95448 Bayreuth
+            
+</p><p class="text-sm md:text-base 2xl:text-xl leading-[1.5]">
+  
+              Einsteinstraße 174<br />81677 München
+            
+</p>
+      </div>
+    </div>
+    <div class="col-span-6 md:col-span-3 xl:col-span-2">
+      <p class="mb-[10px] md:mb-5 2xl:mb-6 text-2xl 2xl:text-[32px] 2xl:leading-10 font-medium">Legal</p>
+      <ul class="flex flex-col gap-1 2xl:gap-2">
+        <li>
+              <a href="/en/privacy/" class="text-sm leading-[1.5] md:text-base 2xl:text-xl">
+                Privacy Policy
+              </a>
+            </li><li>
+              <a href="/en/imprint/" class="text-sm leading-[1.5] md:text-base 2xl:text-xl">
+                Imprint
+              </a>
+            </li><li>
+              <a href="/en/model-documentation/" class="text-sm leading-[1.5] md:text-base 2xl:text-xl">
+                Model Documentation
+              </a>
+            </li>
+      </ul>
+    </div>
+    <div class="col-span-6 md:col-span-3 xl:col-span-2">
+      <p class="mb-[10px] md:mb-5 2xl:mb-6 text-2xl 2xl:text-[32px] 2xl:leading-10 font-medium">Social</p>
+      <ul class="flex flex-col gap-1 2xl:gap-2">
+        <li>
+              <a href="https://de.linkedin.com/company/aleph-alpha" class="text-sm leading-[1.5] md:text-base 2xl:text-xl" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+                <span class="sr-only"> (opens in new window)</span>
+              </a>
+            </li><li>
+              <a href="https://x.com/Aleph__Alpha" class="text-sm leading-[1.5] md:text-base 2xl:text-xl" target="_blank" rel="noopener noreferrer">
+                X
+                <span class="sr-only"> (opens in new window)</span>
+              </a>
+            </li><li>
+              <a href="https://github.com/Aleph-Alpha" class="text-sm leading-[1.5] md:text-base 2xl:text-xl" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <span class="sr-only"> (opens in new window)</span>
+              </a>
+            </li>
+      </ul>
+    </div>
+    <div class="col-span-6 md:col-span-3 xl:col-span-2 xl:col-start-11">
+      <p class="mb-[10px] md:mb-5 2xl:mb-6 text-2xl 2xl:text-[32px] 2xl:leading-10 font-medium">Inquiries</p>
+      <ul class="flex flex-col gap-1 2xl:gap-2">
+        <li>
+              <a href="/en/sales/" class="text-sm leading-[1.5] md:text-base 2xl:text-xl">
+                Sales
+                
+              </a>
+            </li><li>
+              <a href="https://supportportal.aleph-alpha.com" class="text-sm leading-[1.5] md:text-base 2xl:text-xl" target="_blank" rel="noopener noreferrer">
+                Support
+                <span class="sr-only"> (opens in new window)</span>
+              </a>
+            </li><li>
+              <a href="/en/contact/" class="text-sm leading-[1.5] md:text-base 2xl:text-xl">
+                Press
+                
+              </a>
+            </li><li>
+              <a href="https://jobs.ashbyhq.com/AlephAlpha" class="text-sm leading-[1.5] md:text-base 2xl:text-xl" target="_blank" rel="noopener noreferrer">
+                Careers
+                <span class="sr-only"> (opens in new window)</span>
+              </a>
+            </li><li>
+              <a href="/en/contact/" class="text-sm leading-[1.5] md:text-base 2xl:text-xl">
+                General inquiry
+                
+              </a>
+            </li>
+      </ul>
+    </div>
+  </nav>
+  <div class="grid-container mt-10 pb-5 md:pb-10 xl:-mt-7 2xl:-mt-9 2xl:pb-[39px]">
+    <div class="col-span-12 flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-end">
+      <details class="language-switch group relative" data-language-switch><summary class="text-brand-gray-900 flex cursor-pointer list-none items-center gap-2.5 rounded-md py-2 text-base leading-6 font-medium 2xl:py-3 2xl:text-xl 2xl:leading-[30px] [&amp;::-webkit-details-marker]:hidden" aria-label="Choose language: English"> English </summary><ul class="absolute bottom-full left-0 mb-2 flex min-w-full flex-col gap-1 rounded-xl border border-black/10 bg-white p-2.5 shadow-[0_4px_6px_-2px_rgba(0,0,0,0.08),0_6px_14px_-2px_rgba(0,0,0,0.02)]"><!--[--><li><a href="/" hreflang="de" lang="de" class="text-brand-gray-900 flex items-center gap-2.5 rounded-[3px] px-2.5 py-2 text-base leading-5 whitespace-nowrap hover:bg-black/6"> Deutsch</a></li><li><a href="/en/news/bienenelfe-1-1-release/" hreflang="en" lang="en" aria-current="true" class="text-brand-gray-900 flex items-center gap-2.5 rounded-[3px] px-2.5 py-2 text-base leading-5 whitespace-nowrap hover:bg-black/6 bg-black/6 font-medium"> English</a></li><!--]--></ul></details>
+      <p class="text-sm md:text-base 2xl:text-xl leading-[1.5]">
+  Copyright © 2026 Aleph Alpha GmbH
+</p>
+    </div>
+  </div>
+</footer>
+
+
+  </body>
+</html>
+
+
+

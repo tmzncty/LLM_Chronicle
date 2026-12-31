@@ -47,6 +47,26 @@
       "snapshot": "arxiv-2502-14768.html",
       "archived_at": "2026-12-31",
       "file_size": 40611
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://blog.google/technology/google-deepmind/gemini-model-updates-february-2025/",
+      "title": "Gemini 2.0 model updates: 2.0 Flash, Flash-Lite, Pro Experimental",
+      "snapshot": "audit-g2.html",
+      "archived_at": "2026-12-31",
+      "file_size": 9782,
+      "sha256": "c5e4262e36c5642449d52b7cd1465266534f56c9d3cbe5ab0e2faa6720d79902",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://x.ai/news/grok-3",
+      "title": "Grok 3 Beta — The Age of Reasoning Agents | SpaceX Super Intelligence",
+      "snapshot": "audit-grok.html",
+      "archived_at": "2026-12-31",
+      "file_size": 18297,
+      "sha256": "8b0490f42dcd0397f3bd9eefd84e5a00586a8bcdd237db633d903b9e680ac87e",
+      "snapshot_type": "visible_text_html"
     }
   ]
 }

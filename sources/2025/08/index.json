@@ -54,6 +54,46 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://openai.com/index/introducing-gpt-oss/",
+      "title": "Introducing gpt-oss",
+      "snapshot": "audit-oss.html",
+      "archived_at": "2026-12-31",
+      "file_size": 23310,
+      "sha256": "2458ae09983f9ddd3321f65e4957247d64864cd40f336b9fb71ded245a5c2257",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://qwenlm.github.io/blog/qwen-image/",
+      "title": "Qwen-Image: Crafting with Native Text Rendering",
+      "snapshot": "audit-qd.html",
+      "archived_at": "2026-12-31",
+      "file_size": 12511,
+      "sha256": "98b90882ebe7dafcbf04a44fb8378fdf33a7fabd1ada8d48828bda56ef6a296f",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://arxiv.org/abs/2508.06471",
+      "title": "[2508.06471] GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+      "snapshot": "audit-glm.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6631,
+      "sha256": "68cb79c48c5fdc0f66e56bf9e7662b30932e2693222cef155449cb4b73523503",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://api-docs.deepseek.com/news/news250821",
+      "title": "DeepSeek-V3.1 Release | DeepSeek API Docs",
+      "snapshot": "audit-deep08.html",
+      "archived_at": "2026-12-31",
+      "file_size": 3157,
+      "sha256": "53a99a7eb5d7d9449cf0af92ea76151bf2e28cd12b6ad46f8e042efbb013819c",
+      "snapshot_type": "visible_text_html"
     }
   ],
   "updated_at": "2026-12-31"

@@ -84,6 +84,56 @@
       "title": "Emergent Abilities of Large Language Models under Continued Pre-training for Language Adaptation - ACL Anthology",
       "snapshot": "../../志/涌现之争/acl-elhady.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "title": "The General-Purpose AI Code of Practice | Shaping Europe’s digital future",
+      "snapshot": "audit-e.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6339,
+      "sha256": "9bddcb7d6d98cfd2f7b782d63816c530f942f3eae46af35d333620375a836965",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+      "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad — Google DeepMind",
+      "snapshot": "audit-math.html",
+      "archived_at": "2026-12-31",
+      "file_size": 13224,
+      "sha256": "abe2482166f3b38a3b462cc68026af9ea39d7e8eed0943b439a790b736f7be97",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://qwenlm.github.io/blog/qwen3-coder/",
+      "title": "Qwen3-Coder: Agentic Coding in the World",
+      "snapshot": "audit-coder.html",
+      "archived_at": "2026-12-31",
+      "file_size": 8347,
+      "sha256": "47141ad522b7d26dc168ba8e073121422954e5c5096beb93d59eb0c2b84d03f6",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://arxiv.org/abs/2507.20534",
+      "title": "[2507.20534] Kimi K2: Open Agentic Intelligence",
+      "snapshot": "audit-k2.html",
+      "archived_at": "2026-12-31",
+      "file_size": 7812,
+      "sha256": "fdb81eacb683a1abe502f8136a87252905204553424968272e4a80b4de57163c",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://openai.com/index/chatgpt-study-mode/",
+      "title": "Introducing study mode in ChatGPT",
+      "snapshot": "audit-gstudy.html",
+      "archived_at": "2026-12-31",
+      "file_size": 14813,
+      "sha256": "66b68536a7e5ddd181661144233652b90be6176aa5c63a27f9da9dcd9651002c",
+      "snapshot_type": "visible_text_html"
     }
   ]
 }

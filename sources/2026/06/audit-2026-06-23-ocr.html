@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Mistral OCR 4 : SOTA OCR for Document Intelligence</title></head><body>
+<p>Mistral OCR 4 : SOTA OCR for Document Intelligence</p>
+<p>Skip to content</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Cloud</p>
+<p>Customers</p>
+<p>Company</p>
+<p>Get in touch</p>
+<p>Try Vibe</p>
+<p>Sovereign AI</p>
+<p>Why Sovereign AI</p>
+<p>Products</p>
+<p>Method</p>
+<p>Sovereign AI in practice</p>
+<p>Products</p>
+<p>Vibe</p>
+<p>Studio</p>
+<p>Forge</p>
+<p>Cloud</p>
+<p>Inference</p>
+<p>Compute</p>
+<p>Customers</p>
+<p>Energy &amp; utilities</p>
+<p>Manufacturing</p>
+<p>Financial services</p>
+<p>Public sector</p>
+<p>Cybersecurity</p>
+<p>All customers</p>
+<p>Company</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>About us</p>
+<p>Careers</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Cloud</p>
+<p>Customers</p>
+<p>Company</p>
+<p>Why Sovereign AI</p>
+<p>Products</p>
+<p>Method</p>
+<p>Sovereign AI in practice</p>
+<p>Vibe</p>
+<p>Studio</p>
+<p>Forge</p>
+<p>Inference</p>
+<p>Compute</p>
+<p>Energy &amp; utilities</p>
+<p>Manufacturing</p>
+<p>Financial services</p>
+<p>Public sector</p>
+<p>Cybersecurity</p>
+<p>All customers</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>About us</p>
+<p>Careers</p>
+<p>Get in touch</p>
+<p>Start building</p>
+<p>Vibe</p>
+<p>Work</p>
+<p>Code</p>
+<p>Studio</p>
+<p>API</p>
+<p>Agents</p>
+<p>Audio</p>
+<p>Document AI</p>
+<p>Workflows</p>
+<p>Apps</p>
+<p>Pricing</p>
+<p>Search Mistral website</p>
+<p>Vibe</p>
+<p>Mistral Cloud</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Mistral Discovery: Frontier AI in the hands of scientists</p>
+<p>All</p>
+<p>0</p>
+<p>Pages</p>
+<p>0</p>
+<p>Models</p>
+<p>0</p>
+<p>Customers</p>
+<p>0</p>
+<p>News</p>
+<p>0</p>
+<p>Loading...</p>
+<p>Unable to load search results.</p>
+<p>Try again</p>
+<p>No results</p>
+<p>Try adjusting your search or filters to find what you are looking for.</p>
+<p>Research</p>
+<p>Introducing</p>
+<p>OCR 4</p>
+<p>June 23, 2026</p>
+<p>By Mistral</p>
+<p>Back to Blog</p>
+<p>12 min read</p>
+<p>Share this post</p>
+<p>Copy url to clipboard</p>
+<p>Copied</p>
+<p>Title</p>
+<p>Subtitle</p>
+<p>Text</p>
+<p>Image</p>
+<p>Table</p>
+<p>Thinking</p>
+<p>Summary</p>
+<p>Mistral OCR 4 introduces breakthrough document parsing with bounding boxes, block classification, and inline confidence scores, supporting 170 languages and running in a single container for self-hosted deployments. It outperforms leading OCR systems in human evaluations and benchmarks while offering cost-efficient, high-throughput processing for enterprise search, RAG, and agentic workflows. Available via API or Document AI, it provides structured outputs for custom pipelines or no-code applications, with self-hosting options for data privacy.</p>
+<p>Today, we&#x27;re releasing Mistral OCR 4, featuring bounding boxes, block classification, and inline confidence scores alongside extracted text. The model supports 170 languages across 10 language groups, runs in a single container for fully self-hosted deployments, and serves as an ingestion component for</p>
+<p>enterprise search, RAG, and domain-specific retrieval pipelines</p>
+<p>. OCR 4 is a small, focused model, and this post covers what&#x27;s new, how it performs on public and internal benchmarks, the known limitations of those benchmarks, and guidance on when to use the model API versus Document AI.</p>
+<p>Highlights</p>
+<p>Breakthrough performance.</p>
+<p>Independent annotators prefer OCR 4 over every leading OCR and document-AI system tested, with win rates averaging 72%, alongside the top overall score on OlmOCRBench (85.20). See Benchmarks below for methodology and known scoring limitations.</p>
+<p>Segmentation, not just text.</p>
+<p>Alongside the extracted text, OCR 4 returns bounding boxes, typed-block classification (titles, tables, equations, signatures, and more), and inline confidence scores. Bounding boxes, our most-requested capability, localize text for in-context highlighting and reliable data pipelines. At the same time, block types and confidence scores drive source-grounded citations, redactions, and human-in-the-loop verification.</p>
+<p>Integrated with Mistral Search Toolkit (public preview).</p>
+<p>OCR 4 is an ingestion component of</p>
+<p>Search Toolkit</p>
+<p>, Mistral&#x27;s open-source, composable search framework, announced at the AI Now Summit. Its structured output supplies citation-ready inputs to the toolkit&#x27;s ingestion, retrieval, and evaluation workflow for RAG and enterprise search.</p>
+<p>Multilingual coverage.</p>
+<p>Support for 170 languages across 10 language groups, with measurable gains on specialized and low-resource languages where several competing systems degrade.</p>
+<p>Run on your own infrastructure.</p>
+<p>OCR 4 is compact enough to deploy on a single container, keeping document data in your environment for residency, sovereignty, and compliance, while supporting cost-efficient, high-throughput batch processing. Self-managed deployment is available to enterprise customers.</p>
+<p>Overview</p>
+<p>Mistral OCR 4 extracts and structures content from a wide range of documents. Where previous generations focused on converting a page into clean text and tables, OCR 4 returns a structured representation of the document. Each block is localized with a bounding box, classified by type, and inline confidence scores are generated per-page and per-word. Downstream systems, therefore, have access not only to</p>
+<p>what</p>
+<p>the document says but also to</p>
+<p>where</p>
+<p>each element sits,</p>
+<p>what role</p>
+<p>it plays, and</p>
+<p>how confident</p>
+<p>the model is in each region.</p>
+<p>This structure supports several downstream workloads:</p>
+<p>Semantic chunking for RAG</p>
+<p>: clean, classified blocks become better retrieval units.</p>
+<p>Structural primitives for agents</p>
+<p>: agents move from reading documents to acting on them (form filling, invoice processing, compliance checks).</p>
+<p>Structured content for connectors</p>
+<p>: consistent, typed output for ingestion and indexing pipelines.</p>
+<p>OCR 4 accepts common enterprise formats, including PDF, DOC, PPT, and OpenDocument, and supports 170 languages across 10 language groups, including specialized and low-resource languages that many systems handle poorly. As a compact model deployable in a single container, it is suited to both cost-sensitive and high-volume deployments. It can run fully self-hosted, allowing organizations with data-sovereignty requirements to keep document data within their own infrastructure.</p>
+<p>Developers integrate the model via API, and teams can use</p>
+<p>Document AI</p>
+<p>in Mistral Studio for an application-level, no-code path to the same engine. Mistral OCR 4 through the API is priced at $4 per 1,000 pages, with a 50% Batch-API discount, reducing the cost to $2 per 1,000 pages. Document AI is priced at $5 per 1,000 pages.</p>
+<p>Benchmarks</p>
+<p>“We benchmarked Mistral OCR 4 against the leading agentic document parsers across a chart and figure dense financial QA dataset and reached equivalent accuracy at roughly 8x lower cost and 17x lower latency. For production use cases at scale, that delta compounds fast.&quot;</p>
+<p>- Aidan Donohue, AI Engineer, Rogo</p>
+<p>To evaluate OCR 4, we compared it against leading AI-native OCR models, frontier general-purpose models, enterprise document services, and our own Mistral OCR 3.</p>
+<p>Human Preference Evaluations</p>
+<p>Automated benchmarks carry the scoring artifacts described above, so we complemented them with a head-to-head human evaluation on documents chosen to reflect real usage. We assembled 600+ documents across 12+ languages, sourced from third-party vendors to represent real industry use cases, and asked independent annotators to blindly rank each competitor&#x27;s output against OCR 4&#x27;s, document by document.</p>
+<p>Annotators preferred OCR 4 in the majority of documents across all systems tested. Because these are human judgments on realistic documents rather than string comparisons against fixed references, they sidestep much of the annotation and formatting noise that affects automated scores.</p>
+<p>Overall Performance</p>
+<p>“Mistral OCR is roughly 4x faster per page than our incumbent provider, an impressive result for the high-volume docketing workflows where speed is critical to managing our customers&#x27; IP timelines.”</p>
+<p>- Ivan Mihailov, AI engineer, Anaqua</p>
+<p>In addition to placing first in our human preferences, OCR 4 achieves the top overall score amongst the models we tested on the public</p>
+<p>OlmOCRBench (85.20)</p>
+<p>and leads our internal</p>
+<p>Crawl Multilingual evaluation (.98)</p>
+<p>, ahead of both AI-native and enterprise solutions.</p>
+<p>On</p>
+<p>OmniDocBench</p>
+<p>, OCR 4 achieves a score of</p>
+<p>93.07</p>
+<p>. We report this figure with a caveat: both</p>
+<p>OlmOCRBench</p>
+<p>and</p>
+<p>OmniDocBench</p>
+<p>have known limitations in how they score certain outputs, and a single aggregate number can both understate and overstate real-world performance.</p>
+<p>When we audited the mismatches behind our scores, most were not model errors but artifacts of how the benchmarks compare output. The recurring categories:</p>
+<p>Ground-truth errors.</p>
+<p>Some reference annotations are themselves incorrect: missing or extra text, transcriptions of redacted regions, or typos (for example, a cited author&#x27;s name misspelled in the reference but read correctly by the model from the page). The output matches the source document, yet it is still marked wrong.</p>
+<p>Equivalent math notation.</p>
+<p>Different LaTeX that renders identically is counted as a mismatch, The rendered equation is correct; the string comparison is not.</p>
+<p>Equation segmentation.</p>
+<p>Whether an expression is emitted as a single equation or split into several inline fragments affects the match, even when the rendered content is identical, because the matcher cannot align the pieces.</p>
+<p>Multi-column reading order.</p>
+<p>Words split across a column boundary (for example, &quot;certifi-cates&quot;) and column-ordering assumptions cause correct extractions to be scored as reading-order failures.</p>
+<p>Block-type attribution.</p>
+<p>The benchmark does not expect headers/footers in the output. To resolve this we strip headers footers from our output before scoring. But the test then checks for a string that also happens to be the title of the page which should actually be present and flags it incorrectly.</p>
+<p>These artifacts concentrate in mathematical, scientific, and multi-column documents, and they more often penalize correct output than reward incorrect output. We therefore treat the aggregate score as directional rather than definitive.</p>
+<p>These benchmarks are directional. All competitor scores reflect internal reproductions. We recommend evaluating on your own documents.</p>
+<p>Performance Details</p>
+<p>Crawl Multilingual breakdown.</p>
+<p>On our internal multilingual evaluation, OCR 4 leads across all eight language groups — English, Western Europe, Eastern Europe, Middle Eastern, Chinese, East Asian, Southeast Asian, and specialized languages (Hindi, Japanese, Georgian, Bengali, Armenian, Hebrew, Greek, Gujarati, Tamil, Malayalam, Kannada, Telugu). The gap is widest for specialized and low-resource languages, where many competing systems degrade sharply, while OCR 4 maintains high accuracy.</p>
+<p>English</p>
+<p>Western Europe</p>
+<p>Eastern Europe</p>
+<p>Middle Eastern</p>
+<p>Chinese</p>
+<p>East Asian</p>
+<p>Southeast Asian</p>
+<p>Specialized Languages</p>
+<p>Recommended use cases</p>
+<p>OCR 4 supports both high-volume pipelines and interactive document workflows, including:</p>
+<p>Document parsing and extraction:</p>
+<p>complex, multilingual documents.</p>
+<p>Retrieval-Augmented Generation (RAG):</p>
+<p>structured, classified, citation-ready content for semantic chunking and source-grounded answers. With</p>
+<p>Search Toolkit</p>
+<p>, OCR 4 output can be fed directly into retrieval pipelines.</p>
+<p>Agentic workflows:</p>
+<p>providing agents with the structural primitives to complete tasks such as form filling, invoice processing, and compliance checks, especially in legal, financial services, and healthcare.</p>
+<p>Structured data pipelines using confidence scores to enable efficient use of human verifiers:</p>
+<p>form/invoice extraction, redactions, and compliance-driven processes.</p>
+<p>Enterprise search and knowledge bases:</p>
+<p>OCR as a data-source component for custom ingestion and entity extraction.</p>
+<p>Early users are applying OCR 4 to turn invoices into structured fields, digitize company archives, extract clean text from technical and scientific reports, and power enterprise search.</p>
+<p>A note on out-of-scope use.</p>
+<p>OCR 4 is a document-understanding model, not a decision-maker. It is</p>
+<p>not</p>
+<p>intended for medical diagnosis, legal advice or judgment, high-stakes financial decisions, safety-critical systems, real-time/latency-sensitive processing, or non-document inputs (raw audio, video, etc.).</p>
+<p>OCR 4 API: Understanding Your Options</p>
+<p>Mistral&#x27;s OCR 4 is available through a single API endpoint. Every request runs the same underlying OCR model and always returns extracted content, bounding boxes, block types, confidence scores, and markdown-structured text. What varies is how much you layer on top.</p>
+<p>Use OCR 4 in pure extraction mode when you want to:</p>
+<p>Embed fast, accurate document extraction directly into your application, agent, or data pipeline.</p>
+<p>Work directly with the raw response, bounding boxes, block types, and confidence scores to drive custom downstream logic.</p>
+<p>Run high-volume or batch ingestion with full control over throughput and cost via the Batch API.</p>
+<p>Self-host for strict data-privacy, sovereignty, or compliance requirements.</p>
+<p>Activate Document AI capabilities (same endpoint, additional parameters) when you want to:</p>
+<p>Return structured JSON in a schema you define — pass a JSON schema alongside your document, and the OCR output is fed to</p>
+<p>mistral-small-2603</p>
+<p>to generate content shaped to your spec.</p>
+<p>Annotate detected images with structured JSON by passing an image annotation schema, triggering an additional vision-language model call per image.</p>
+<p>Use a custom prompt alongside a JSON schema to guide how the extracted content of the full document is interpreted or summarized.</p>
+<p>Enable business users, solutions teams, or pilots to produce structured results without writing downstream parsing logic.</p>
+<p>The practical decision rule: if you need raw extracted content, use OCR 4 as-is. If you need the output reshaped into a structured format, annotated with domain-specific fields, or processed with a custom instruction, add the Document AI parameters to the same call. You always get the OCR result regardless; Document AI simply adds structured layers on top of it.</p>
+<p>Now available</p>
+<p>“The availability of Mistral Document AI with OCR 4 in Microsoft Foundry marks an important milestone in our partnership. Together, we’re enabling customers to bring advanced, structured document understanding directly into their AI workflows, combining Mistral’s innovation with Microsoft’s enterprise platform to deliver scalable, trusted solutions for real-world business needs.”</p>
+<p>-Kimmi Grewal, VP, AI Ecosystem Partnerships, Microsoft</p>
+<p>Both Mistral OCRv4 and Document AI (powered by OCRv4) are available</p>
+<p>via API</p>
+<p>through</p>
+<p>Mistral Studio</p>
+<p>, Amazon SageMaker,</p>
+<p>Microsoft Foundry</p>
+<p>, and coming soon Snowflake Parse Document. For organizations with stringent data-privacy requirements, OCR 4 also offers a self-hosting option so sensitive information stays within your own infrastructure. To explore self-deployment,</p>
+<p>let us know</p>
+<p>.</p>
+<p>Get started</p>
+<p>We offer a few ways to get started and learn more quickly.</p>
+<p>Try OCR 4. The new</p>
+<p>Getting Started with OCR 4 Cookbook</p>
+<p>walks through a first extraction, working with bounding boxes, and block classification.</p>
+<p>OCR 4 webinar. We&#x27;ll cover what&#x27;s new in OCR 4 with demos and Q&amp;A on July 7th at 6:00 PM CET.</p>
+<p>Register for the OCR4 in Production webinar</p>
+<p>.</p>
+<p>Contact Sales</p>
+<p>for more information.</p>
+<p>OCR 4.1</p>
+<p>OCR</p>
+<p>Multimodal</p>
+<p>Text-to-text</p>
+<p>The world’s best document extraction and understanding model.</p>
+<p>Licence</p>
+<p>Premier</p>
+<p>Input</p>
+<p>$4</p>
+<p>/1000 Pages</p>
+<p>Input</p>
+<p>$5</p>
+<p>/1000 Annotated Pages</p>
+<p>See model</p>
+<p>mistral-ocr-4-1</p>
+<p>Copy to clipboard</p>
+<p>Copied</p>
+<p>0%</p>
+<p>Build with us</p>
+<p>Customers</p>
+<p>Partners</p>
+<p>Brand</p>
+<p>Pricing</p>
+<p>Dive deeper</p>
+<p>Coding</p>
+<p>Document intelligence</p>
+<p>Speech</p>
+<p>Applied AI services</p>
+<p>All use cases</p>
+<p>Company</p>
+<p>Terms of Service</p>
+<p>Privacy Policy</p>
+<p>Privacy choices</p>
+<p>Data processing agreement</p>
+<p>Trust Center</p>
+<p>Legal notice</p>
+<p>Get Mistral Vibe</p>
+<p>Download for macOS</p>
+<p>Download for Windows</p>
+<p>Download for Linux</p>
+<p>Download for iOS</p>
+<p>Download for Android</p>
+<p>macOS</p>
+<p>Windows</p>
+<p>Linux (AppImage)</p>
+<p>Linux (Debian, Ubuntu)</p>
+<p>iOS</p>
+<p>Android</p>
+<p>All platforms</p>
+<p>Mistral AI © 2026</p>
+<p>English</p>
+<p>English</p>
+<p>Français</p>
+<p>Italiano</p>
+</body></html>

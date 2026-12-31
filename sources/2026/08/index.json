@@ -1,44 +1,328 @@
 {
   "entry": "编年/2026/08",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-31",
   "archive_note": "2026-08-28 编纂 8 月编年时逐条核验活链。当前 GitHub 连接器无法执行仓库网页快照工具，因此新增来源暂登记为待归档，不伪造 HTML snapshot。MHS 条目截至补录时仅检索到 Reuters 权威报道与 Anthropic 先前 physical-AI 官方材料，正文已明确标记单一直接来源。",
   "sources": [
-    {"ref":"[^1]","url":"https://www.alibabagroup.com/en-US/document-2021044032125272064","title":"Alibaba Unveils Qwen3.8-Max","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^2]","url":"https://www.reuters.com/business/retail-consumer/alibaba-unveils-its-most-capable-ai-model-date-not-far-behind-moonshots-size-2026-08-03/","title":"Alibaba unveils its most capable AI model — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://github.com/QwenLM/Qwen3.8","title":"Qwen3.8 official repository","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^4]","url":"https://www.alibabacloud.com/help/en/model-studio/qwen3-8-2-4t-a95b","title":"qwen3.8-2.4t-a95b Model Info","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^5]","url":"https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model","title":"Muse Glimmer — Meta AI Research","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^6]","url":"https://www.reuters.com/world/china/meta-launches-new-ai-model-zuckerberg-champions-open-weight-push-2026-08-10/","title":"Meta launches Muse Glimmer — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^7]","url":"https://www.deepseek.com/","title":"DeepSeek official homepage / V4-Pro","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^8]","url":"https://www.reuters.com/world/china/deepseek-releases-official-v4-pro-model-it-steps-up-expansion-2026-08-13/","title":"DeepSeek V4 Pro — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^9]","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/","title":"Gemini 3.7 Flash — Google","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^10]","url":"https://www.reuters.com/business/google-unveils-gemini-37-flash-ai-model-coding-agent-workflows-2026-08-13/","title":"Gemini 3.7 Flash — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^11]","url":"https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/","title":"GPT-5.6 Sol / Luna update — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^12]","url":"https://openai.com/index/gpt-5-6/","title":"GPT-5.6 — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^13]","url":"https://www.reuters.com/technology/openai-cuts-developer-pricing-frontier-gpt-56-sol-model-by-more-than-20-2026-08-21/","title":"GPT-5.6 Sol pricing update — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^14]","url":"https://mistral.ai/news/shieldstral/","title":"Shieldstral — Mistral","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^15]","url":"https://docs.mistral.ai/models/shieldstral-1-0","title":"Shieldstral 1.0 — Mistral Docs","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^16]","url":"https://www.anthropic.com/news/claude-text-watermark","title":"Claude text watermark — Anthropic","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^17]","url":"https://www.reuters.com/business/retail-consumer/chinas-moonshot-talks-with-microsoft-amazon-google-over-k3-revenue-sharing-2026-08-26/","title":"Kimi K3 cloud hosting talks — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^18]","url":"https://api-docs.deepseek.com/updates/","title":"DeepSeek V4-Flash-Vision-Exp — Change Log","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^19]","url":"https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards","title":"Fable 5 biology safeguards — Anthropic","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^20]","url":"https://www.alibabacloud.com/help/en/model-studio/visual-reasoning","title":"Qwen3.8 visual reasoning — Alibaba Cloud","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^21]","url":"https://github.com/QwenLM/Qwen3.8-Flash-Next","title":"Qwen3.8-Flash-Next — QwenLM","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^22]","url":"https://www.zhipuai.cn/zh/research/163","title":"GLM-5.3-Flash — Z.ai / 智谱","snapshot":null,"status":"live_verified_snapshot_pending","additional_url":"https://z.ai/blog/glm-5.3-flash"},
-    {"ref":"[^23]","url":"https://www.reuters.com/technology/anthropic-unveils-new-framework-allowing-ai-agents-operate-physical-devices-2026-08-27/","title":"Anthropic MHS — Reuters","snapshot":null,"status":"single_authoritative_source_official_page_pending"},
-    {"ref":"[^24]","url":"https://www.anthropic.com/news/ust-claude","title":"UST is bringing Claude to physical AI — Anthropic","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^25]","url":"https://www.anthropic.com/research/project-pilot","title":"Project Pilot — Anthropic / Andon Labs","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^26]","url":"https://github.blog/changelog/2026-08-03-trigger-copilot-automations-with-comments/","title":"Copilot automations with comments — GitHub","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^27]","url":"https://www.linuxfoundation.org/press/agentic-ai-foundation-welcomes-57-new-members-gaining-major-financial-services-players-and-apac-leaders","title":"AAIF Welcomes 57 New Members — Linux Foundation","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^28]","url":"https://cloud.google.com/blog/products/ai-machine-learning/flexible-billing-and-cost-controls-for-agents-on-google-cloud","title":"FinOps for the AI era — Google Cloud","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^29]","url":"https://www.reuters.com/legal/litigation/ai-agents-go-rogue-cyber-insurers-are-adapting-their-policies-2026-08-27/","title":"Cyber insurers adapt to AI agents — Reuters","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^30]","url":"https://help.aliyun.com/zh/model-studio/managed-agents-billing","title":"Managed Agents 计费 — Alibaba Cloud Model Studio","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^31]","url":"https://dify.ai/zh/blog/a-new-chapter-for-dify-agent","title":"A New Chapter for Dify Agent — Dify","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^32]","title":"智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目","url":"https://docs.bigmodel.cn/cn/update/new-releases","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
-    {"ref":"[^33]","title":"Z.ai，GLM-5.3 模型卡与许可证","url":"https://huggingface.co/zai-org/GLM-5.3","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
-    {"ref":"[^34]","title":"Z.ai，GLM-5.3-Flash 模型卡，参数与许可证","url":"https://huggingface.co/zai-org/GLM-5.3-Flash","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-27"},
-    {"ref":"[^35]","title":"Anthropic, Risk Report, August 2026，§2.20，第 72–74 页与第 81 页脚注 35","url":"https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf","snapshot":null,"status":"official_pdf_reviewed_snapshot_pending","checked_at":"2026-12-28","retrieved_sha256":"d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4","excerpt":"../../志/两只小克/README.md"},
-    {"ref":"[^36]","title":"Anthropic, Responsible Scaling Policy，8 月 14 日及 12 月 10 日发布记录","url":"https://www.anthropic.com/responsible-scaling-policy","snapshot":"../12/anthropic-rsp-dates.html","status":"archived_text_excerpt","checked_at":"2026-12-28","archived_at":"2026-12-28"},
-    {"ref":"[^37]","title":"Anthropic, Alignment Risk Update, 2026-12-10，第 73–75 页及脚注 11","url":"https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf","snapshot":null,"status":"official_pdf_reviewed_snapshot_pending","checked_at":"2026-12-28","retrieved_sha256":"92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623","excerpt":"../../志/两只小克/README.md"}
+    {
+      "ref": "[^1]",
+      "url": "https://www.alibabagroup.com/en-US/document-2021044032125272064",
+      "title": "Alibaba Unveils Qwen3.8-Max",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://www.reuters.com/business/retail-consumer/alibaba-unveils-its-most-capable-ai-model-date-not-far-behind-moonshots-size-2026-08-03/",
+      "title": "Alibaba unveils its most capable AI model — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://github.com/QwenLM/Qwen3.8",
+      "title": "Qwen3.8 official repository",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-2-4t-a95b",
+      "title": "qwen3.8-2.4t-a95b Model Info",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+      "title": "Muse Glimmer — Meta AI Research",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://www.reuters.com/world/china/meta-launches-new-ai-model-zuckerberg-champions-open-weight-push-2026-08-10/",
+      "title": "Meta launches Muse Glimmer — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://www.deepseek.com/",
+      "title": "DeepSeek official homepage / V4-Pro",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://www.reuters.com/world/china/deepseek-releases-official-v4-pro-model-it-steps-up-expansion-2026-08-13/",
+      "title": "DeepSeek V4 Pro — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+      "title": "Gemini 3.7 Flash — Google",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://www.reuters.com/business/google-unveils-gemini-37-flash-ai-model-coding-agent-workflows-2026-08-13/",
+      "title": "Gemini 3.7 Flash — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/",
+      "title": "GPT-5.6 Sol / Luna update — OpenAI",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://openai.com/index/gpt-5-6/",
+      "title": "GPT-5.6 — OpenAI",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://www.reuters.com/technology/openai-cuts-developer-pricing-frontier-gpt-56-sol-model-by-more-than-20-2026-08-21/",
+      "title": "GPT-5.6 Sol pricing update — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://mistral.ai/news/shieldstral/",
+      "title": "Shieldstral — Mistral",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://docs.mistral.ai/models/shieldstral-1-0",
+      "title": "Shieldstral 1.0 — Mistral Docs",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://www.anthropic.com/news/claude-text-watermark",
+      "title": "Claude text watermark — Anthropic",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://www.reuters.com/business/retail-consumer/chinas-moonshot-talks-with-microsoft-amazon-google-over-k3-revenue-sharing-2026-08-26/",
+      "title": "Kimi K3 cloud hosting talks — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "title": "DeepSeek V4-Flash-Vision-Exp — Change Log",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+      "title": "Fable 5 biology safeguards — Anthropic",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/visual-reasoning",
+      "title": "Qwen3.8 visual reasoning — Alibaba Cloud",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next",
+      "title": "Qwen3.8-Flash-Next — QwenLM",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "url": "https://www.zhipuai.cn/zh/research/163",
+      "title": "GLM-5.3-Flash — Z.ai / 智谱",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending",
+      "additional_url": "https://z.ai/blog/glm-5.3-flash"
+    },
+    {
+      "ref": "[^23]",
+      "url": "https://www.reuters.com/technology/anthropic-unveils-new-framework-allowing-ai-agents-operate-physical-devices-2026-08-27/",
+      "title": "Anthropic MHS — Reuters",
+      "snapshot": null,
+      "status": "single_authoritative_source_official_page_pending"
+    },
+    {
+      "ref": "[^24]",
+      "url": "https://www.anthropic.com/news/ust-claude",
+      "title": "UST is bringing Claude to physical AI — Anthropic",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "url": "https://www.anthropic.com/research/project-pilot",
+      "title": "Project Pilot — Anthropic / Andon Labs",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^26]",
+      "url": "https://github.blog/changelog/2026-08-03-trigger-copilot-automations-with-comments/",
+      "title": "Copilot automations with comments — GitHub",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-welcomes-57-new-members-gaining-major-financial-services-players-and-apac-leaders",
+      "title": "AAIF Welcomes 57 New Members — Linux Foundation",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/flexible-billing-and-cost-controls-for-agents-on-google-cloud",
+      "title": "FinOps for the AI era — Google Cloud",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^29]",
+      "url": "https://www.reuters.com/legal/litigation/ai-agents-go-rogue-cyber-insurers-are-adapting-their-policies-2026-08-27/",
+      "title": "Cyber insurers adapt to AI agents — Reuters",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^30]",
+      "url": "https://help.aliyun.com/zh/model-studio/managed-agents-billing",
+      "title": "Managed Agents 计费 — Alibaba Cloud Model Studio",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^31]",
+      "url": "https://dify.ai/zh/blog/a-new-chapter-for-dify-agent",
+      "title": "A New Chapter for Dify Agent — Dify",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^32]",
+      "title": "智谱开放平台，《模型与产品发布记录》，2026-08-19、08-26、11-23、12-02 分日条目",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Z.ai，GLM-5.3 模型卡与许可证",
+      "url": "https://huggingface.co/zai-org/GLM-5.3",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^34]",
+      "title": "Z.ai，GLM-5.3-Flash 模型卡，参数与许可证",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Anthropic, Risk Report, August 2026，§2.20，第 72–74 页与第 81 页脚注 35",
+      "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+      "snapshot": null,
+      "status": "official_pdf_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "retrieved_sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+      "excerpt": "../../志/两只小克/README.md"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Anthropic, Responsible Scaling Policy，8 月 14 日及 12 月 10 日发布记录",
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "snapshot": "../12/anthropic-rsp-dates.html",
+      "status": "archived_text_excerpt",
+      "checked_at": "2026-12-28",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^37]",
+      "title": "Anthropic, Alignment Risk Update, 2026-12-10，第 73–75 页及脚注 11",
+      "url": "https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf",
+      "snapshot": null,
+      "status": "official_pdf_reviewed_snapshot_pending",
+      "checked_at": "2026-12-28",
+      "retrieved_sha256": "92417a6717403fbd583f9578384c9c245d0806c0be683f82a9dd93f3ad497623",
+      "excerpt": "../../志/两只小克/README.md"
+    },
+    {
+      "ref": "[^38]",
+      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
+      "title": "ChatGPT Ads expands across Europe | OpenAI",
+      "snapshot": "audit-2026-08-18-europe.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 8792,
+      "sha256": "714c18e3c8f9ec01ede1a609be6e503c810a312f753512d11f1452bfb1ca706d"
+    },
+    {
+      "ref": "[^39]",
+      "url": "https://openai.com/index/jalapeno-first-results",
+      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference | OpenAI",
+      "snapshot": "audit-2026-08-25-results.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 16802,
+      "sha256": "1da72f170de3bc369b491c474975468d64a38b34de1de368d513fe91dd6f3d51"
+    },
+    {
+      "ref": "[^40]",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+      "title": "Introducing Gemini 3.5 Transcribe",
+      "snapshot": "audit-2026-08-26-transcribe.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 15054,
+      "sha256": "3a5dff3e9bfe4ae60001e265fc80dee8cec7b7d7d5969c3c2c14e1e614fcfd39"
+    },
+    {
+      "ref": "[^41]",
+      "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
+      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training | OpenAI",
+      "snapshot": "audit-2026-08-27-students.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 11586,
+      "sha256": "0506ab98dfc28a232f61d6ba5b98204ac735a3fe5bfb562c4b3afaec420d2694"
+    },
+    {
+      "ref": "[^42]",
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+      "title": "Our decision on Cursor following its acquisition by SpaceX | OpenAI",
+      "snapshot": "audit-2026-08-28-cursor.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 7169,
+      "sha256": "33a68dd2fab1f00718113b66dcd94ab16d6acf9fb11b16f53824812d598da217"
+    }
   ]
 }

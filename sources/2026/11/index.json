@@ -417,6 +417,278 @@
       "status": "primary_record_reviewed_snapshot_pending",
       "local_note": "../../志/半格高的铁锭/README.md",
       "evidence": "项目自测。查 Setup、Results，另核原始汇总文件，详下。"
+    },
+    {
+      "ref": "[^53]",
+      "title": "Axion 1.0: Open Agent Foundation Models, Simplified（arXiv 初稿 2026-11-02）",
+      "url": "https://arxiv.org/abs/2611.03233",
+      "snapshot": "audit-scholar15-53.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b8d5fcfd27b846fa735a19c8ee4f472e89fef835546d400f3c99dd26f32225bf"
+    },
+    {
+      "ref": "[^54]",
+      "title": "OpenAI，OpenAI to acquire Pierre Computer Company, Inc.，2026-11-04",
+      "url": "https://openai.com/index/openai-to-acquire-pierre",
+      "snapshot": "audit-o133-54.html",
+      "archived_at": "2026-12-31",
+      "sha256": "20a54e53d772fd27d6941253f76bf1cb14c2d6b5058c469bdf89ead1f0f5b038"
+    },
+    {
+      "ref": "[^55]",
+      "title": "OpenAI，Introducing Images 2.6，2026-11-04",
+      "url": "https://openai.com/index/introducing-images-2-6",
+      "snapshot": "audit-o136-55.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ecf6d82451d023b4409427d5ad6d216403f4191ee934f8c66dd87c041940238"
+    },
+    {
+      "ref": "[^56]",
+      "title": "OpenSenseNova/SenseNova-U1 项目说明与日志",
+      "url": "https://github.com/OpenSenseNova/SenseNova-U1",
+      "snapshot": "audit-scholar16-56.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "56309b5ceeede3d89d30e258da89e1be8d2e82776ea7ce36265250d1acf677c8"
+    },
+    {
+      "ref": "[^57]",
+      "title": "GitHub，github copilot in slack and teams is generally available，2026-11-06",
+      "url": "https://blog.github.com/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available/",
+      "snapshot": "audit-g147-57.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6f9876bc539cff6a561e6f8a88fa6ec08f90adb0c7f35c847b23f6150a4ef8fc"
+    },
+    {
+      "ref": "[^58]",
+      "title": "Anthropic，Anthropic launches roadshow for proposed initial public offering，2026-11-10",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "snapshot": "audit-a19-58.html",
+      "archived_at": "2026-12-31",
+      "sha256": "edd9d7f83972cdccaea167f2b2985ba24f6c0825c97491504e0f0367d572f3ac"
+    },
+    {
+      "ref": "[^59]",
+      "title": "OpenAI，Introducing Businesses in ChatGPT，2026-11-10",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "snapshot": "audit-o114-59.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cc844cceff13050ef735e297e44dd359430067e1fd327c8a6adadcf67f856239"
+    },
+    {
+      "ref": "[^60]",
+      "title": "OpenAI，Work at the Frontier: AI’s effect on freelance work，2026-11-10",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "snapshot": "audit-o117-60.html",
+      "archived_at": "2026-12-31",
+      "sha256": "467bbb73f9c1f4b13ea8b1d5e5ebdea6d5b68d99ca022983e6d85cdbd3f86f91"
+    },
+    {
+      "ref": "[^61]",
+      "title": "Open Vision Banana: A Fully Open Recipe for Generative Visual Perception（arXiv 初稿 2026-11-11）",
+      "url": "https://arxiv.org/abs/2611.15844",
+      "snapshot": "audit-scholar17-61.html",
+      "archived_at": "2026-12-31",
+      "sha256": "394062ddbf9fdfec5a9e1dd270ab654a2cc7f2eaa57235281338f3da56fdfd5d"
+    },
+    {
+      "ref": "[^62]",
+      "title": "OpenAI，ChatGPT Ads increases its market presence in 44 countries，2026-11-12",
+      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "snapshot": "audit-o109-62.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3297461593433f72fff548995722335e267aec96a3a98ae0c0be15a7df643541"
+    },
+    {
+      "ref": "[^63]",
+      "title": "OpenAI，Introducing ChatGPT Wallet，2026-11-13",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "snapshot": "audit-o103-63.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbc1614410401427d260a33e50a8ab311455425e41a3677ae44311b01e5feac8"
+    },
+    {
+      "ref": "[^64]",
+      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent（arXiv 初稿 2026-11-13）",
+      "url": "https://arxiv.org/abs/2611.18397",
+      "snapshot": "audit-scholar18-64.html",
+      "archived_at": "2026-12-31",
+      "sha256": "52ed20588cabca021057644800143f19713e27e02d6b6a4d19822f5d658dec0b"
+    },
+    {
+      "ref": "[^65]",
+      "title": "OpenAI，Broadening access to AI for scientists，2026-11-16",
+      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "snapshot": "audit-o91-65.html",
+      "archived_at": "2026-12-31",
+      "sha256": "63252366e11c183c692e72539a7e9d534ef162fe4f49dede457c41b031462fc6"
+    },
+    {
+      "ref": "[^66]",
+      "title": "OpenAI，Our first phase of embedded assessments，2026-11-16",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "snapshot": "audit-o96-66.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d5418fa346a96b05e5a8278cb78cfff796eb68ef08e28c2097d4bda0b05a0962"
+    },
+    {
+      "ref": "[^67]",
+      "title": "OpenAI，Advancing computer-use agents for healthcare teams，2026-11-16",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "snapshot": "audit-o97-67.html",
+      "archived_at": "2026-12-31",
+      "sha256": "32bb98f89dd0a28158858950f304bdd9002e1342e2b58cdd6b98961abfc6c007"
+    },
+    {
+      "ref": "[^68]",
+      "title": "GitHub，github copilot evals is now in public preview，2026-11-17",
+      "url": "https://blog.github.com/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/",
+      "snapshot": "audit-g115-68.html",
+      "archived_at": "2026-12-31",
+      "sha256": "45a9fab7b28678aaaaa3770d56d62e8166b045fcbe797043ec0b8f5554b80ed0"
+    },
+    {
+      "ref": "[^69]",
+      "title": "GitHub，track copilot code review outcomes in repository insights，2026-11-17",
+      "url": "https://blog.github.com/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights/",
+      "snapshot": "audit-g115-69.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0515bfd58c661bd85782fc6f3e361ffd4713ee9d2c0c20b456281328812a2548"
+    },
+    {
+      "ref": "[^70]",
+      "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks（arXiv 初稿 2026-11-17）",
+      "url": "https://arxiv.org/abs/2611.22115",
+      "snapshot": "audit-scholar19-70.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0f6a9ce1788ec432670e17a834a63a34d7dfa252b69078a05b284c3cd7ff46f0"
+    },
+    {
+      "ref": "[^71]",
+      "title": "Anthropic，Anthropic prices initial public offering ，2026-11-18",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "snapshot": "audit-a18-71.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c1478babf5513576ad296c8217793a29e3777cd7a426bef46e008193be12bd55"
+    },
+    {
+      "ref": "[^72]",
+      "title": "OpenAI，Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT，2026-11-18",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "snapshot": "audit-o85-72.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a5d5cf5d547d70501d2ba3066e7605efd6346dc7dc5aec3ce88990e601dc529"
+    },
+    {
+      "ref": "[^73]",
+      "title": "Clover-35B-A3B-Preview Technical Report（arXiv 初稿 2026-11-18）",
+      "url": "https://arxiv.org/abs/2611.24636",
+      "snapshot": "audit-scholar20-73.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e7c399fb735ff980a96d92fc1a5bd8a0348dc11fba36ca330fa64f9549d2709f"
+    },
+    {
+      "ref": "[^74]",
+      "title": "Diffuspace/Clover-35B-A3B-Preview 模型卡",
+      "url": "https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview",
+      "snapshot": "audit-scholar20-74.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "8511725d9b6a2232f0360c01602164be2fc56b4a6f0ed00358df6217b68e1b1b"
+    },
+    {
+      "ref": "[^75]",
+      "title": "Jeveration: System One Models Now Generate（arXiv 初稿 2026-11-18）",
+      "url": "https://arxiv.org/abs/2611.24738",
+      "snapshot": "audit-scholar21-75.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2cbdac4d1ecda6a74c4457e1d912de5ea68810339eb7784e257145589779f412"
+    },
+    {
+      "ref": "[^76]",
+      "title": "Carol-lyh/Jeveration 项目说明与日志",
+      "url": "https://github.com/Carol-lyh/Jeveration",
+      "snapshot": "audit-scholar21-76.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "40de8ca4f7016e3c526d64ee0523d8aa12ca128d7e18b460724cb1c2f684beed"
+    },
+    {
+      "ref": "[^77]",
+      "title": "Anthropic，Anthropic announces closing of initial public offering，2026-11-20",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "snapshot": "audit-a17-77.html",
+      "archived_at": "2026-12-31",
+      "sha256": "01f4167275015242199bde65e5673b2b05d45215a6181ef8bdd5e06174bba0cd"
+    },
+    {
+      "ref": "[^78]",
+      "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding（arXiv 初稿 2026-11-19）",
+      "url": "https://arxiv.org/abs/2611.26409",
+      "snapshot": "audit-scholar22-78.html",
+      "archived_at": "2026-12-31",
+      "sha256": "09f7e797172fb186884074a8ea21862aacbca3048e4ed814cef0460646721e4a"
+    },
+    {
+      "ref": "[^79]",
+      "title": "Anthropic, PBC, Form 8-K, Items 3.02 and 8.01，2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+      "snapshot": "audit-a17-79.htm",
+      "archived_at": "2026-12-31",
+      "sha256": "dba017f6b8f8cf87458ab02f3715633936b75c3a3224545d86ef01554a0a8771"
+    },
+    {
+      "ref": "[^80]",
+      "title": "Google，Gemini API 更新日志",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "snapshot": "audit-other19-80.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c478b6a1883ef5cab6a67318b1fd4f269dce8b114ff9a919774153019ad3129"
+    },
+    {
+      "ref": "[^81]",
+      "title": "模型发布 - MiniMax 开放平台文档中心",
+      "url": "https://platform.minimaxi.com/docs/release-notes",
+      "snapshot": "audit-china4-81.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4f232f5dd8a1926c5e8f82e054068eb1fe02eed015118fe01c335439f77643e4"
+    },
+    {
+      "ref": "[^82]",
+      "title": "更新日志 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "snapshot": "audit-china5-82.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6ca726db033d5034564f28f2202aec01306cee7e4eb660be2c6871a3a2dd7c69"
+    },
+    {
+      "ref": "[^83]",
+      "title": "ElevenLabs Acquires Kotoba To Advance Japanese Voice AI",
+      "url": "https://elevenlabs.io/blog/kotoba",
+      "snapshot": "audit-other22-83.html",
+      "archived_at": "2026-12-31",
+      "sha256": "00444ceb5c479f046c63257a36d2182dfb562ce90eae21521631d94392c20965"
+    },
+    {
+      "ref": "[^84]",
+      "title": "‎Gemini Apps’ release updates & improvements",
+      "url": "https://gemini.google/release-notes/",
+      "snapshot": "audit-other24-84.html",
+      "archived_at": "2026-12-31",
+      "sha256": "868143baf4f34250de7fef57005cbd78d3d2f2b0f8c8d28a657e9fb903f6b935"
+    },
+    {
+      "ref": "[^85]",
+      "title": "Aleph Alpha releases Bienenelfe 1.1 — Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/news/bienenelfe-1-1-release/",
+      "snapshot": "audit-other25-85.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e0be2d49cd24a570344647f7280160643d3043e864d35382feac5638f4cb5ee0"
+    },
+    {
+      "ref": "[^86]",
+      "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "snapshot": "audit-other26-86.html",
+      "archived_at": "2026-12-31",
+      "sha256": "54a7da2927257a6bcf83e38364549ed41a331c9e6105d4aa8178f7535d364e12"
     }
   ]
 }

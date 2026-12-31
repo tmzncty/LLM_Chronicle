@@ -52,6 +52,36 @@
       "snapshot": "openai-why.html",
       "archived_at": "2026-12-31",
       "file_size": 374633
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms — Google DeepMind",
+      "snapshot": "audit-al.html",
+      "archived_at": "2026-12-31",
+      "file_size": 15775,
+      "sha256": "6f40db51a1d45aa448386058127ee2da1b6686ad06603ecf6371646661fb2cc1",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://blog.google/technology/ai/generative-media-models-io-2025/",
+      "title": "Fuel your creativity with new generative media models and tools",
+      "snapshot": "audit-veo.html",
+      "archived_at": "2026-12-31",
+      "file_size": 11767,
+      "sha256": "2872c280513be17eb467cc3339d84f34d16f60a969939ad58ef5144625d39fd5",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://api-docs.deepseek.com/news/news250528",
+      "title": "DeepSeek-R1-0528 Release | DeepSeek API Docs",
+      "snapshot": "audit-deep05.html",
+      "archived_at": "2026-12-31",
+      "file_size": 1890,
+      "sha256": "610e1b7bbf4e146f52c430f515f0339f388e7ed644f2bb4742e492f4ea1e4430",
+      "snapshot_type": "visible_text_html"
     }
   ]
 }

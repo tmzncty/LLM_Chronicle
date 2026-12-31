@@ -68,6 +68,106 @@
       "snapshot": "metr-follow.html",
       "archived_at": "2026-12-31",
       "file_size": 72796
+    },
+    {
+      "ref": "[^10]",
+      "url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
+      "title": "Claude is a space to think \\ Anthropic",
+      "snapshot": "audit-2026-02-04-noads.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 8757,
+      "sha256": "1466141487064e855c85b046dcb5802bd6efb12dcb29655a62ccf420f3287f75"
+    },
+    {
+      "ref": "[^11]",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "title": "Claude Opus 4.6 \\ Anthropic",
+      "snapshot": "audit-2026-02-05-opus.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 23112,
+      "sha256": "f3a4735c5b3b84994378676a7aabd814a7b630db39d53cce2490f126a590c5c5"
+    },
+    {
+      "ref": "[^12]",
+      "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+      "title": "Anthropic raises $30B Series G at $380B valuation \\ Anthropic",
+      "snapshot": "audit-2026-02-12-seriesg.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 7275,
+      "sha256": "7a508ad7067698c78f722facc70805976df36c9ca17d3ece3a802b27577a7ec3"
+    },
+    {
+      "ref": "[^13]",
+      "url": "https://github.com/QwenLM/Qwen3.5",
+      "title": "GitHub - QwenLM/Qwen3.8: Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group. · GitHub",
+      "snapshot": "audit-2026-02-16-qwen35.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 18175,
+      "sha256": "4f790c4a2ed9eb11340f44064faae99db150ccadc21073bd78d9aaf6c9ad4a63"
+    },
+    {
+      "ref": "[^14]",
+      "url": "https://arxiv.org/abs/2602.15763",
+      "title": "[2602.15763] GLM-5: from Vibe Coding to Agentic Engineering",
+      "snapshot": "audit-2026-02-17-glm.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 11171,
+      "sha256": "6567684a43f31427d8e6e9b147e520cdfadc401076c90227ffb2f872fcac23ff"
+    },
+    {
+      "ref": "[^15]",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+      "title": "Gemini 3.1 Pro: Announcing our latest Gemini AI model",
+      "snapshot": "audit-2026-02-19-gemini.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 12160,
+      "sha256": "56317520fd4a142c6e2422455323093b33e388254a7daf40ec4f4fdbc02d3051"
+    },
+    {
+      "ref": "[^16]",
+      "url": "https://openai.com/index/first-proof-submissions",
+      "title": "Our First Proof submissions | OpenAI",
+      "snapshot": "audit-2026-02-20-proof.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 9485,
+      "sha256": "3298a331e94685c59c5af1ab67eb776530647a824b292644be54e361d7ac82b9"
+    },
+    {
+      "ref": "[^17]",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
+      "title": "Why we no longer evaluate SWE-bench Verified | OpenAI",
+      "snapshot": "audit-2026-02-23-swe.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 32187,
+      "sha256": "650862c2136fc32a05f1f936ee4c102e560c4b15e8b15a271c0987af39091612"
+    },
+    {
+      "ref": "[^18]",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
+      "title": "Nano Banana 2: Google’s latest AI image generation model",
+      "snapshot": "audit-2026-02-26-banana.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 21593,
+      "sha256": "943953747773f9947191d8eae389848b5c4bbb9308b5945d10edc000b5a8c8ee"
+    },
+    {
+      "ref": "[^19]",
+      "url": "https://openai.com/index/scaling-ai-for-everyone",
+      "title": "Scaling AI for everyone | OpenAI",
+      "snapshot": "audit-2026-02-27-capital.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 8585,
+      "sha256": "296ac0fe337dfebfd2d4e97239caec4c2c781b7fb330422200bd8e7ff869f43f"
     }
   ]
 }

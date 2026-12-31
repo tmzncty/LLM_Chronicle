@@ -142,6 +142,27 @@
       "url": "https://ir.amd.com/news-events/press-releases/detail/1293/amd-and-cerebras-announce-industry-leading-ultra-low-latency-and-high-throughput-ai-inference-solution",
       "snapshot": null,
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "url": "https://openai.com/index/introducing-gpt-live",
+      "title": "Introducing GPT-Live | OpenAI",
+      "snapshot": "audit-2026-07-08-live.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 17447,
+      "sha256": "5fc40fb5173494e4739de24e0ebb44adb762dd71608395c754a0fdf6596e07d7"
+    },
+    {
+      "ref": "[^22]",
+      "url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
+      "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark | OpenAI",
+      "snapshot": "audit-2026-07-29-arc.html",
+      "archived_at": "2026-12-31",
+      "status": "archived_text_only",
+      "file_size": 13093,
+      "sha256": "1501e6b4d0b5cfd202d53c996fdf847e44a939b20bd07b0d281a8bbd4cd3a94f"
     }
-  ]
+  ],
+  "updated_at": "2026-12-31"
 }

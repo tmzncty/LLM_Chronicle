@@ -1,11 +1,95 @@
 {
   "month": "2025-11",
-  "updated_at": "2026-08-28",
-  "archive_note": "Agent 主线补订时新增 OpenClaw 前身 Clawd 来源。旧 Grok / Claude Code 条目仍需后续用一手来源重新归档；当前连接器不能执行 HTML snapshot 抓取，不伪造快照。",
+  "updated_at": "2026-12-31",
+  "archive_note": "补齐 Grok 与 Anthropic 两项原缺来源。原登记信息见 prior_entry。",
   "sources": [
-    {"ref":"[^1]","url":null,"title":"Grok 4.1 Fast — 旧稿来源待一手重归档","snapshot":null,"status":"source_upgrade_pending"},
-    {"ref":"[^2]","url":null,"title":"Anthropic GTG-2002 / Claude Code cyber-espionage disclosure — 旧稿来源待一手重归档","snapshot":null,"status":"source_upgrade_pending"},
-    {"ref":"[^3]","url":"https://docs.openclaw.ai/lore","title":"OpenClaw lore — Clawd Nov 25, 2025 - Jan 27, 2026","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^4]","url":"https://github.com/openclaw/openclaw.ai/blob/main/src/content/blog/introducing-openclaw.md","title":"Introducing OpenClaw — Peter Steinberger, 2026-01-29","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {
+      "ref": "[^1]",
+      "url": "https://x.ai/news/grok-4-1-fast",
+      "title": "xAI，Grok 4.1 Fast and Agent Tools API",
+      "snapshot": "audit-grokfast.html",
+      "archived_at": "2026-12-31",
+      "file_size": 8393,
+      "sha256": "79d4054985a29c699c9ec2542543b5d44c1428d03c6dc8c2f5769946ee185308",
+      "snapshot_type": "visible_text_html",
+      "prior_entry": {
+        "ref": "[^1]",
+        "url": null,
+        "title": "Grok 4.1 Fast — 旧稿来源待一手重归档",
+        "snapshot": null,
+        "status": "source_upgrade_pending"
+      }
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+      "title": "Anthropic，Disrupting an AI-orchestrated cyber espionage campaign",
+      "snapshot": "audit-eventnotice.html",
+      "archived_at": "2026-12-31",
+      "file_size": 421,
+      "sha256": "1a8d3dd8e695161d87ac0f8518b08f5d3ddbf5eb41bae4ff7cc8eeac731f88f8",
+      "snapshot_type": "publication_header_only",
+      "prior_entry": {
+        "ref": "[^2]",
+        "url": null,
+        "title": "Anthropic GTG-2002 / Claude Code cyber-espionage disclosure — 旧稿来源待一手重归档",
+        "snapshot": null,
+        "status": "source_upgrade_pending"
+      }
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://docs.openclaw.ai/lore",
+      "title": "OpenClaw lore — Clawd Nov 25, 2025 - Jan 27, 2026",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://github.com/openclaw/openclaw.ai/blob/main/src/content/blog/introducing-openclaw.md",
+      "title": "Introducing OpenClaw — Peter Steinberger, 2026-01-29",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://openai.com/index/gpt-5-1/",
+      "title": "GPT-5.1: A smarter, more conversational ChatGPT",
+      "snapshot": "audit-g51.html",
+      "archived_at": "2026-12-31",
+      "file_size": 21631,
+      "sha256": "172554eeed4f6558e6fe639c2ac7f67e07266908e9205911abcadbbf76a1325f",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://blog.google/products/gemini/gemini-3/",
+      "title": "Gemini 3: Introducing the latest Gemini AI model from Google",
+      "snapshot": "audit-g3.html",
+      "archived_at": "2026-12-31",
+      "file_size": 19805,
+      "sha256": "a5d5b4e37cf461823f7a69fdfc9083bb5a5131eb71245b7390f7a77584a7b88a",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "title": "Introducing Claude Opus 4.5 \\ Anthropic",
+      "snapshot": "audit-opus.html",
+      "archived_at": "2026-12-31",
+      "file_size": 17591,
+      "sha256": "4583648bb8bdda41a150a29da9e8967ee21f8b75b670cab5d903df874a48df4b",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://arxiv.org/abs/2511.21631",
+      "title": "[2511.21631] Qwen3-VL Technical Report",
+      "snapshot": "audit-cn11.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6058,
+      "sha256": "8cb250c5dedb50451b6dff4d100a76c49b835626640f95c4925b64ce9d102d13",
+      "snapshot_type": "visible_text_html"
+    }
   ]
 }

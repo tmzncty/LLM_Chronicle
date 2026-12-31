@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Introducing GPT-5.4 mini and nano | OpenAI</title></head><body>
+<p>Introducing GPT-5.4 mini and nano | OpenAI</p>
+<p>Skip to main content</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Log in</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Login</p>
+<p>OpenAI</p>
+<p>March 17, 2026</p>
+<p>Company</p>
+<p>Product</p>
+<p>Introducing GPT‑5.4 mini and nano</p>
+<p>Fast and efficient models optimized for coding and subagents</p>
+<p>Share</p>
+<p>Coding</p>
+<p>Coding</p>
+<p>Subagents</p>
+<p>Computer use</p>
+<p>Availability &amp; pricing</p>
+<p>Today we’re releasing GPT‑5.4 mini and nano, our most capable small models yet. They bring many of the strengths of GPT‑5.4 to faster, more efficient models designed for high-volume workloads.</p>
+<p>GPT‑5.4 mini significantly improves over GPT‑5 mini across coding, reasoning, multimodal understanding, and tool use, while running more than 2x faster. It also approaches the performance of the larger GPT‑5.4 model on several evaluations, including SWE-Bench Pro and OSWorld-Verified.</p>
+<p>GPT‑5.4 nano is the smallest, cheapest version of GPT‑5.4 for tasks where speed and cost matter most. It is also a significant upgrade over GPT‑5 nano. We recommend it for classification, data extraction, ranking, and coding subagents that handle simpler supporting tasks.</p>
+<p>These models are built for the kinds of workloads where latency directly shapes the product experience: coding assistants that need to feel responsive, subagents that quickly complete supporting tasks, computer-using systems that capture and interpret screenshots, and multimodal applications that can reason over images in real-time. In these settings, the best model is often not the largest one—it’s the one that can respond quickly, use tools reliably, and still perform well on complex professional tasks.</p>
+<p>GPT-5.4 (xhigh)</p>
+<p>GPT-5.4 mini (xhigh)</p>
+<p>GPT-5.4 nano (xhigh)</p>
+<p>GPT-5 mini (high¹)</p>
+<p>SWE-Bench Pro (Public)</p>
+<p>57.7%</p>
+<p>54.4%</p>
+<p>52.4%</p>
+<p>45.7%</p>
+<p>Terminal-Bench 2.0</p>
+<p>75.1%</p>
+<p>60.0%</p>
+<p>46.3%</p>
+<p>38.2%</p>
+<p>Toolathlon</p>
+<p>54.6%</p>
+<p>42.9%</p>
+<p>35.5%</p>
+<p>26.9%</p>
+<p>GPQA Diamond</p>
+<p>93.0%</p>
+<p>88.0%</p>
+<p>82.8%</p>
+<p>81.6%</p>
+<p>OSWorld-Verified</p>
+<p>75.0%</p>
+<p>72.1%</p>
+<p>39.0%</p>
+<p>42.0%</p>
+<p>1 The highest reasoning_effort available for GPT‑5 mini is &#x27;high&#x27;.</p>
+<p>Here’s what our customers think after testing GPT‑5.4 mini and nano in their workflows:</p>
+<p>Hebbia</p>
+<p>CodeRabbit</p>
+<p>Mercor</p>
+<p>GitHub</p>
+<p>Rox</p>
+<p>Notion</p>
+<p>Whoop</p>
+<p>Perplexity</p>
+<p>Coding</p>
+<p>GPT‑5.4 mini and nano are especially effective in coding workflows that benefit from fast iteration. The models handle targeted edits, codebase navigation, front-end generation, and debugging loops with low latency, making them a strong fit for coding tasks that need to be completed at faster speeds and lower costs.</p>
+<p>In benchmarks, GPT‑5.4 mini consistently outperforms GPT‑5‑mini at similar latencies and approaches GPT‑5.4‑level pass rates while running much faster, delivering one of the strongest performance-per-latency tradeoffs for coding workflows.</p>
+<p>We estimate latency by looking at the production behavior of our models, and simulating this offline. The latency estimate accounts for tool call duration (code execution time), sampled tokens, and input tokens. Real-world latency may vary substantially, and depends on many factors not captured in our simulation. Similarly, costs are estimated based on API pricing of these models at the time of writing. Costs may change in the future. Reasoning efforts were swept from low to xhigh.</p>
+<p>Subagents</p>
+<p>GPT‑5.4 mini is also a strong fit for systems that combine models of different sizes. In Codex, for example, a larger model like GPT‑5.4 can handle planning, coordination, and final judgment, while delegating to GPT‑5.4 mini subagents that handle narrower subtasks in parallel—like searching a codebase, reviewing a large file, or processing supporting documents. Learn how subagents work in Codex in the</p>
+<p>docs</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>.</p>
+<p>This pattern becomes more useful as smaller models get faster and more capable. Instead of using one model for everything, developers can compose systems where larger models decide what to do and smaller models execute quickly at scale. GPT‑5.4 mini is our strongest mini model yet for that style of workflow.</p>
+<p>Computer use</p>
+<p>GPT‑5.4 mini is also strong on multimodal tasks, particularly those related to computer use. The model can quickly interpret screenshots of dense user interfaces to complete computer use tasks with speed. On OSWorld-Verified, GPT‑5.4 mini approaches GPT‑5.4 while substantially outperforming GPT‑5 mini.</p>
+<p>Availability &amp; pricing</p>
+<p>GPT‑5.4 mini is available today in the API, Codex, and ChatGPT.</p>
+<p>In the API, GPT‑5.4 mini supports text and image inputs, tool use, function calling, web search, file search, computer use, and skills. It has a 400k context window and costs $0.75 per 1M input tokens and $4.50 per 1M output tokens.</p>
+<p>In Codex, GPT‑5.4 mini is available across the Codex app, CLI, IDE extension and web. It uses only 30% of the GPT‑5.4 quota, letting developers quickly handle simpler coding tasks in Codex for about one-third the cost. Codex can also delegate to GPT‑5.4 mini subagents so that less reasoning-intensive work runs on the cheaper model.</p>
+<p>In ChatGPT, GPT‑5.4 mini is available to Free and Go users via the “Thinking” feature in the + menu. For all other users, GPT‑5.4 mini is available as a rate limit fallback for GPT‑5.4 Thinking.</p>
+<p>GPT‑5.4 nano is only available in the API and costs $0.20 per 1M input tokens and $1.25 per 1M output tokens.</p>
+<p>For more information on the models’ safeguards, please check out the System Card addendum on our</p>
+<p>Deployment Safety Hub</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>.</p>
+<p>Coding</p>
+<p>GPT-5.4 (xhigh)</p>
+<p>GPT-5.4 mini (xhigh)</p>
+<p>GPT-5.4 nano (xhigh)</p>
+<p>GPT-5 mini (high¹)</p>
+<p>SWE-bench Pro (Public)</p>
+<p>57.7%</p>
+<p>54.4%</p>
+<p>52.4%</p>
+<p>45.7%</p>
+<p>Terminal-Bench 2.0</p>
+<p>75.1%</p>
+<p>60.0%</p>
+<p>46.3%</p>
+<p>38.2%</p>
+<p>Tool-calling</p>
+<p>GPT-5.4 (xhigh)</p>
+<p>GPT-5.4 mini (xhigh)</p>
+<p>GPT-5.4 nano (xhigh)</p>
+<p>GPT-5 mini (high¹)</p>
+<p>MCP Atlas</p>
+<p>67.2%</p>
+<p>57.7%</p>
+<p>56.1%</p>
+<p>47.6%</p>
+<p>Toolathlon</p>
+<p>54.6%</p>
+<p>42.9%</p>
+<p>35.5%</p>
+<p>26.9%</p>
+<p>τ2-bench (telecom)</p>
+<p>98.9%</p>
+<p>93.4%</p>
+<p>92.5%</p>
+<p>74.1%</p>
+<p>Intelligence</p>
+<p>GPT-5.4 (xhigh)</p>
+<p>GPT-5.4 mini (xhigh)</p>
+<p>GPT-5.4 nano (xhigh)</p>
+<p>GPT-5 mini (high¹)</p>
+<p>GPQA Diamond</p>
+<p>93.0%</p>
+<p>88.0%</p>
+<p>82.8%</p>
+<p>81.6%</p>
+<p>HLE w/ tool</p>
+<p>52.1%</p>
+<p>41.5%</p>
+<p>37.7%</p>
+<p>31.6%</p>
+<p>HLE w/o tools</p>
+<p>39.8%</p>
+<p>28.2%</p>
+<p>24.3%</p>
+<p>18.3%</p>
+<p>MM / Vision / CUA</p>
+<p>GPT-5.4 (xhigh)</p>
+<p>GPT-5.4 mini (xhigh)</p>
+<p>GPT-5.4 nano (xhigh)</p>
+<p>GPT-5 mini (high¹)</p>
+<p>OSWorld-Verified</p>
+<p>75.0%</p>
+<p>72.1%</p>
+<p>39.0%</p>
+<p>42.0%</p>
+<p>MMMUPro w/ Python</p>
+<p>81.5%</p>
+<p>78.0%</p>
+<p>69.5%</p>
+<p>74.1%</p>
+<p>MMMUPro</p>
+<p>81.2%</p>
+<p>76.6%</p>
+<p>66.1%</p>
+<p>67.5%</p>
+<p>OmniDocBench 1.5 (no tools)² — lower is better</p>
+<p>0.109</p>
+<p>0.1263</p>
+<p>0.2419</p>
+<p>0.1791</p>
+<p>Long context</p>
+<p>GPT-5.4 (xhigh)</p>
+<p>GPT-5.4 mini (xhigh)</p>
+<p>GPT-5.4 nano (xhigh)</p>
+<p>GPT-5 mini (high¹)</p>
+<p>OpenAI MRCR v2 8-needle 64K–128K</p>
+<p>86.0%</p>
+<p>47.7%</p>
+<p>44.2%</p>
+<p>35.1%</p>
+<p>OpenAI MRCR v2 8-needle 128K–256K</p>
+<p>79.3%</p>
+<p>33.6%</p>
+<p>33.1%</p>
+<p>19.4%</p>
+<p>Graphwalks BFS 0K–128K</p>
+<p>93.1%</p>
+<p>76.3%</p>
+<p>73.4%</p>
+<p>73.4%</p>
+<p>Graphwalks parents 0–128K (accuracy)</p>
+<p>89.8%</p>
+<p>71.5%</p>
+<p>50.8%</p>
+<p>64.3%</p>
+<p>1 The highest reasoning_effort available for GPT‑5 mini is &#x27;high&#x27;.</p>
+<p>2 Overall Edit Distance. OmniDocBench was run with reasoning_effort set to &#x27;none&#x27; to reflect low-cost, low-latency performance.</p>
+<p>2026</p>
+<p>Author</p>
+<p>OpenAI</p>
+<p>Keep reading</p>
+<p>View all</p>
+<p>ChatGPT for Financial Services</p>
+<p>Dec 22, 2026</p>
+<p>Opening an OpenAI Office in Canada</p>
+<p>Dec 22, 2026</p>
+<p>Introducing OpenAI Voyager</p>
+<p>Dec 21, 2026</p>
+<p>Research</p>
+<p>Research</p>
+<p>Research Index</p>
+<p>Research Overview</p>
+<p>Economic Research</p>
+<p>Latest Advancements</p>
+<p>Latest Advancements</p>
+<p>GPT-6.3 Astra</p>
+<p>GPT-6.2</p>
+<p>GPT-6.1 Sol</p>
+<p>GPT-6 Astra</p>
+<p>Safety</p>
+<p>Safety</p>
+<p>Deployment Safety</p>
+<p>(opens in a new window)</p>
+<p>Security &amp; Privacy</p>
+<p>Trust &amp; Transparency</p>
+<p>Products</p>
+<p>Products</p>
+<p>ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Business</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Enterprise</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT for Education</p>
+<p>(opens in a new window)</p>
+<p>Codex</p>
+<p>Dots</p>
+<p>(opens in a new window)</p>
+<p>Release Notes</p>
+<p>API Platform</p>
+<p>API Platform</p>
+<p>Overview</p>
+<p>API Log In</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Business</p>
+<p>Business</p>
+<p>Overview</p>
+<p>Solutions</p>
+<p>Resources</p>
+<p>Plugins</p>
+<p>Customer Stories</p>
+<p>Partner Network</p>
+<p>Contact Sales</p>
+<p>Developers</p>
+<p>Developers</p>
+<p>Plugins</p>
+<p>(opens in a new window)</p>
+<p>Models</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Resources</p>
+<p>(opens in a new window)</p>
+<p>Developer Forum</p>
+<p>(opens in a new window)</p>
+<p>Company</p>
+<p>Company</p>
+<p>About Us</p>
+<p>Our Charter</p>
+<p>Careers</p>
+<p>News</p>
+<p>Support</p>
+<p>Support</p>
+<p>Help Center</p>
+<p>(opens in a new window)</p>
+<p>OpenAI Status</p>
+<p>(opens in a new window)</p>
+<p>More</p>
+<p>More</p>
+<p>Stories</p>
+<p>Academy</p>
+<p>Supply Co.</p>
+<p>Livestreams</p>
+<p>Podcast</p>
+<p>RSS</p>
+<p>Terms &amp; Policies</p>
+<p>Terms &amp; Policies</p>
+<p>Terms of Use</p>
+<p>Privacy Policy</p>
+<p>Other Policies</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>OpenAI © 2015–2026</p>
+<p>Your privacy choices</p>
+<p>shqip</p>
+<p>አማርኛ</p>
+<p>العربية</p>
+<p>հայերեն</p>
+<p>বাংলা</p>
+<p>bosanski</p>
+<p>български</p>
+<p>မြန်မာ</p>
+<p>català</p>
+<p>中文 中国</p>
+<p>中文 中國香港特別行政區</p>
+<p>中文 台灣</p>
+<p>hrvatski</p>
+<p>čeština</p>
+<p>dansk</p>
+<p>Nederlands</p>
+<p>English United States</p>
+<p>eesti</p>
+<p>Filipino</p>
+<p>suomi</p>
+<p>français Canada</p>
+<p>français France</p>
+<p>ქართული</p>
+<p>Deutsch</p>
+<p>Ελληνικά</p>
+<p>ગુજરાતી</p>
+<p>עברית</p>
+<p>हिन्दी</p>
+<p>magyar</p>
+<p>íslenska</p>
+<p>Indonesia</p>
+<p>Gaeilge</p>
+<p>italiano</p>
+<p>日本語</p>
+<p>Jawa</p>
+<p>ಕನ್ನಡ</p>
+<p>қазақ тілі</p>
+<p>한국어</p>
+<p>latviešu</p>
+<p>lietuvių</p>
+<p>македонски</p>
+<p>Melayu</p>
+<p>മലയാളം</p>
+<p>Malti</p>
+<p>मराठी</p>
+<p>монгол</p>
+<p>norsk bokmål</p>
+<p>فارسی</p>
+<p>polski</p>
+<p>português Brasil</p>
+<p>português Portugal</p>
+<p>ਪੰਜਾਬੀ</p>
+<p>română</p>
+<p>русский</p>
+<p>српски</p>
+<p>slovenčina</p>
+<p>slovenščina</p>
+<p>Soomaali</p>
+<p>español España</p>
+<p>español Latinoamérica</p>
+<p>Kiswahili</p>
+<p>svenska</p>
+<p>தமிழ்</p>
+<p>తెలుగు</p>
+<p>ไทย</p>
+<p>Türkçe</p>
+<p>українська</p>
+<p>اردو</p>
+<p>Tiếng Việt</p>
+<p>English</p>
+<p>United States</p>
+<p>&quot;GPT-5.4 mini delivers strong end-to-end performance for a model in this class. In our evaluations it matched or exceeded competitive models on several output tasks and citation recall at a much lower cost. It also achieved higher end-to-end pass rates and stronger source attribution than the larger GPT-5.4 model.&quot;</p>
+<p>— Aabhas Sharma, CTO at Hebbia</p>
+</body></html>

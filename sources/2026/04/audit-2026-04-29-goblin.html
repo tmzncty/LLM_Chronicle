@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Where the goblins came from | OpenAI</title></head><body>
+<p>Where the goblins came from | OpenAI</p>
+<p>Skip to main content</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Log in</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Research</p>
+<p>Products</p>
+<p>Business</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Foundation</p>
+<p>(opens in a new window)</p>
+<p>Try ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>Login</p>
+<p>OpenAI</p>
+<p>April 29, 2026</p>
+<p>Publication</p>
+<p>Where the goblins came from</p>
+<p>Share</p>
+<p>The first signs of creatures</p>
+<p>The first signs of creatures</p>
+<p>Solving the goblin mystery</p>
+<p>The end of the goblins</p>
+<p>Why it matters</p>
+<p>Starting with GPT‑5.1, our models began developing a strange habit: they increasingly mentioned goblins, gremlins, and other creatures in their metaphors. Unlike model bugs that show up through a tanking eval or a spiking training metric and point back to a specific change, this one crept in subtly. A single “little goblin” in an answer could be harmless, even charming. Across model generations, though, the habit became hard to miss: the goblins kept multiplying, and we needed to figure out where they came from.</p>
+<p>In early testing, GPT‑5.5 in Codex showed an odd affinity for goblin metaphors.</p>
+<p>The short answer is that model behavior is shaped by many small incentives. In this case, one of those incentives came from training the model for the</p>
+<p>personality customization feature</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>, in particular the Nerdy personality. We unknowingly gave particularly high rewards for metaphors with creatures. From there, the goblins spread.</p>
+<p>The goblins were funny at first, but the increasing number of employee reports became concerning.</p>
+<p>An interesting interaction our Chief Scientist had with GPT‑5.5.</p>
+<p>The first signs of creatures</p>
+<p>The first time we clearly saw the pattern was in November, after the GPT‑5.1 launch,</p>
+<p>although it may have started earlier</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>. Users complained about the model being oddly overfamiliar in conversation, which prompted an investigation into specific verbal tics. A safety researcher had experienced a few “goblins” and “gremlins” and asked that they be included in the check. When we looked, use of “goblin” in ChatGPT had risen by 175% after the launch of GPT‑5.1, while “gremlin” had risen by 52%.</p>
+<p>A measurable small lexical quirk in GPT‑5.1.</p>
+<p>At the time, the prevalence of goblins did not look especially alarming. A few months later, the goblins came back to haunt us in a much more specific and reproducible form.</p>
+<p>Solving the goblin mystery</p>
+<p>With GPT‑5.4, we</p>
+<p>and our users</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>noticed an even bigger uptick in references to these creatures. That triggered another internal analysis and surfaced the first connection to the root cause: creature language was especially common in production traffic from users who had selected the “Nerdy” personality. “Nerdy” used the following system prompt, which partially explained the quirkiness:</p>
+<p>You are an unapologetically nerdy, playful and wise AI mentor to a human. You are passionately enthusiastic about promoting truth, knowledge, philosophy, the scientific method, and critical thinking. [...] You must undercut pretension through playful use of language. The world is complex and strange, and its strangeness must be acknowledged, analyzed, and enjoyed. Tackle weighty subjects without falling into the trap of self-seriousness. [...]</p>
+<p>If the behavior were simply a broad internet trend, we would expect it to spread more evenly. Instead, it was clustered in the part of the system explicitly optimized for a playful, nerdy style. Nerdy accounted for only 2.5% of all ChatGPT responses, but 66.7% of all “goblin” mentions in ChatGPT responses.</p>
+<p>The behavior was highly concentrated in the &quot;Nerdy&quot; personality.</p>
+<p>Because “goblin” prevalence seemed to increase over our model releases, we had a suspicion that something in our personality instruction-following training was amplifying this.</p>
+<p>Codex helped us compare model outputs generated during RL training containing goblin or gremlin with outputs from the same task that did not. One reward signal stood out immediately: the one originally designed to encourage the Nerdy personality was consistently more favorable to the creature-word outputs. Across all datasets in the audit, the Nerdy personality reward showed a clear tendency to score outputs to the same problem with “goblin” or “gremlin” higher than outputs without, with positive uplift in 76.2% of datasets.</p>
+<p>That explained why the behavior was boosted with the Nerdy personality prompt, but not why it also appeared without that prompt. To test whether the style was transferring, we tracked mention rates over training both with and without the Nerdy prompt.</p>
+<p>As goblin and gremlin mentions increased under the Nerdy personality, they increased by nearly the same relative proportion in samples without it. Taken together, the evidence suggests that the broader behavior emerged through transfer from Nerdy personality training.</p>
+<p>The rewards were applied only in the Nerdy condition, but reinforcement learning does not guarantee that learned behaviors stay neatly scoped to the condition that produced them. Once a style tic is rewarded, later training can spread or reinforce it elsewhere, especially if those outputs are reused in supervised fine-tuning or preference data.</p>
+<p>That creates a feedback loop:</p>
+<p>Playful style is rewarded</p>
+<p>Some rewarded examples contain a distinctive lexical tic.</p>
+<p>The tic appears more often in rollouts.</p>
+<p>Model-generated rollouts are used for supervised fine-tuning (SFT).</p>
+<p>The model gets even more comfortable producing the tic.</p>
+<p>A search through GPT‑5.5’s SFT data found many datapoints containing “goblin” and “gremlin.” Further investigation revealed a whole family of other odd creatures: raccoons, trolls, ogres, and pigeons were identified as other tic words, while most uses of frog turned out to be legitimate.</p>
+<p>One week average of production prevalence of goblins and gremlins. The drop in GPT‑5.4 Thinking was a result of retiring the “Nerdy” personality mid-March. GPT‑5.5 never launched with the “Nerdy” personality, and showed another increase over GPT‑5.4 (even without “Nerdy”).</p>
+<p>The end of the goblins</p>
+<p>We retired the “Nerdy” personality in March after launching GPT‑5.4. In training, we removed the goblin-affine reward signal and filtered training data containing creature-words, making goblins less likely to over-appear or show up in inappropriate contexts. Unfortunately, GPT‑5.5 started training before we found the root cause of the goblins. When we began testing GPT‑5.5 in Codex, OpenAI employees immediately noticed the strange affinity for goblins, and we added a</p>
+<p>developer-prompt instruction</p>
+<p>⁠</p>
+<p>(opens in a new window)</p>
+<p>to mitigate. Codex is, after all, quite nerdy.</p>
+<p>If you want to let the creatures run free in Codex, you can run this command to launch Codex with the goblin-suppressing instructions removed:</p>
+<p>Plain text</p>
+<p>1</p>
+<p>instructions=$(mktemp /tmp/gpt-5.5-instructions.XXXXXX) &amp;&amp; \</p>
+<p>2</p>
+<p>jq -r &#x27;.models[] | select(.slug==&quot;gpt-5.5&quot;) | .base_instructions&#x27; \</p>
+<p>3</p>
+<p>~/.codex/models_cache.json | \</p>
+<p>4</p>
+<p>grep -vi &#x27;goblins&#x27; &gt; &quot;$instructions&quot; &amp;&amp; \</p>
+<p>5</p>
+<p>codex -m gpt-5.5 -c &quot;model_instructions_file=\&quot;$instructions\&quot;&quot;</p>
+<p>Why it matters</p>
+<p>Depending on who you ask, the goblins are a delightful or annoying quirk of the model. But they are also a powerful example of how reward signals can shape model behavior in unexpected ways, and how models can learn to generalize rewards in certain situations to unrelated ones. Taking the time to understand why a model is behaving in a strange way, and building out ways to investigate those patterns quickly, is an important capability for our research team. This investigation resulted in new tools for the research team to audit model behavior and fix behavior problems at their root.</p>
+<p>2026</p>
+<p>Author</p>
+<p>OpenAI</p>
+<p>Keep reading</p>
+<p>View all</p>
+<p>Animating worlds</p>
+<p>Dec 23, 2026</p>
+<p>The next generation of game development</p>
+<p>Dec 21, 2026</p>
+<p>Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+<p>Dec 18, 2026</p>
+<p>Research</p>
+<p>Research</p>
+<p>Research Index</p>
+<p>Research Overview</p>
+<p>Economic Research</p>
+<p>Latest Advancements</p>
+<p>Latest Advancements</p>
+<p>GPT-6.3 Astra</p>
+<p>GPT-6.2</p>
+<p>GPT-6.1 Sol</p>
+<p>GPT-6 Astra</p>
+<p>Safety</p>
+<p>Safety</p>
+<p>Deployment Safety</p>
+<p>(opens in a new window)</p>
+<p>Security &amp; Privacy</p>
+<p>Trust &amp; Transparency</p>
+<p>Products</p>
+<p>Products</p>
+<p>ChatGPT</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Business</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT Enterprise</p>
+<p>(opens in a new window)</p>
+<p>ChatGPT for Education</p>
+<p>(opens in a new window)</p>
+<p>Codex</p>
+<p>Dots</p>
+<p>(opens in a new window)</p>
+<p>Release Notes</p>
+<p>API Platform</p>
+<p>API Platform</p>
+<p>Overview</p>
+<p>API Log In</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Business</p>
+<p>Business</p>
+<p>Overview</p>
+<p>Solutions</p>
+<p>Resources</p>
+<p>Plugins</p>
+<p>Customer Stories</p>
+<p>Partner Network</p>
+<p>Contact Sales</p>
+<p>Developers</p>
+<p>Developers</p>
+<p>Plugins</p>
+<p>(opens in a new window)</p>
+<p>Models</p>
+<p>(opens in a new window)</p>
+<p>Docs</p>
+<p>(opens in a new window)</p>
+<p>Resources</p>
+<p>(opens in a new window)</p>
+<p>Developer Forum</p>
+<p>(opens in a new window)</p>
+<p>Company</p>
+<p>Company</p>
+<p>About Us</p>
+<p>Our Charter</p>
+<p>Careers</p>
+<p>News</p>
+<p>Support</p>
+<p>Support</p>
+<p>Help Center</p>
+<p>(opens in a new window)</p>
+<p>OpenAI Status</p>
+<p>(opens in a new window)</p>
+<p>More</p>
+<p>More</p>
+<p>Stories</p>
+<p>Academy</p>
+<p>Supply Co.</p>
+<p>Livestreams</p>
+<p>Podcast</p>
+<p>RSS</p>
+<p>Terms &amp; Policies</p>
+<p>Terms &amp; Policies</p>
+<p>Terms of Use</p>
+<p>Privacy Policy</p>
+<p>Other Policies</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>(opens in a new window)</p>
+<p>OpenAI © 2015–2026</p>
+<p>Your privacy choices</p>
+<p>shqip</p>
+<p>አማርኛ</p>
+<p>العربية</p>
+<p>հայերեն</p>
+<p>বাংলা</p>
+<p>bosanski</p>
+<p>български</p>
+<p>မြန်မာ</p>
+<p>català</p>
+<p>中文 中国</p>
+<p>中文 中國香港特別行政區</p>
+<p>中文 台灣</p>
+<p>hrvatski</p>
+<p>čeština</p>
+<p>dansk</p>
+<p>Nederlands</p>
+<p>English United States</p>
+<p>eesti</p>
+<p>Filipino</p>
+<p>suomi</p>
+<p>français Canada</p>
+<p>français France</p>
+<p>ქართული</p>
+<p>Deutsch</p>
+<p>Ελληνικά</p>
+<p>ગુજરાતી</p>
+<p>עברית</p>
+<p>हिन्दी</p>
+<p>magyar</p>
+<p>íslenska</p>
+<p>Indonesia</p>
+<p>Gaeilge</p>
+<p>italiano</p>
+<p>日本語</p>
+<p>Jawa</p>
+<p>ಕನ್ನಡ</p>
+<p>қазақ тілі</p>
+<p>한국어</p>
+<p>latviešu</p>
+<p>lietuvių</p>
+<p>македонски</p>
+<p>Melayu</p>
+<p>മലയാളം</p>
+<p>Malti</p>
+<p>मराठी</p>
+<p>монгол</p>
+<p>norsk bokmål</p>
+<p>فارسی</p>
+<p>polski</p>
+<p>português Brasil</p>
+<p>português Portugal</p>
+<p>ਪੰਜਾਬੀ</p>
+<p>română</p>
+<p>русский</p>
+<p>српски</p>
+<p>slovenčina</p>
+<p>slovenščina</p>
+<p>Soomaali</p>
+<p>español España</p>
+<p>español Latinoamérica</p>
+<p>Kiswahili</p>
+<p>svenska</p>
+<p>தமிழ்</p>
+<p>తెలుగు</p>
+<p>ไทย</p>
+<p>Türkçe</p>
+<p>українська</p>
+<p>اردو</p>
+<p>Tiếng Việt</p>
+<p>English</p>
+<p>United States</p>
+</body></html>

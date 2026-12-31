@@ -1,0 +1,92 @@
+{
+  "month": "2025-10",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "url": "https://en.wikipedia.org/wiki/Claude_(language_model)",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://www.anthropic.com/news/claude-4",
+      "title": "Introducing Claude 4 \\ Anthropic",
+      "snapshot": "audit-claude.html",
+      "archived_at": "2026-12-31",
+      "file_size": 11162,
+      "sha256": "4d2f001befe7eb367ae8a00638135197be90b7e0bfc014b6aa3c18ce02d68b0a",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+      "title": "Introducing Claude Haiku 4.5 \\ Anthropic",
+      "snapshot": "audit-haiku.html",
+      "archived_at": "2026-12-31",
+      "file_size": 8373,
+      "sha256": "aecdf37d2c427010b3a663d895e366d510be28f99411926b2c221a03b4bc7b28",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://www.anthropic.com/news/claude-code-on-the-web",
+      "title": "Claude Code on the web | Claude by Anthropic",
+      "snapshot": "audit-web.html",
+      "archived_at": "2026-12-31",
+      "file_size": 9232,
+      "sha256": "5fea93dd26afacd9b53c6a110f38222923740081061625cbd6e2a92aa95e86bd",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://www.anthropic.com/news/skills",
+      "title": "Introducing Agent Skills | Claude by Anthropic",
+      "snapshot": "audit-skills.html",
+      "archived_at": "2026-12-31",
+      "file_size": 13256,
+      "sha256": "596e9dcda783bd5376980fc4595e3e8bc15b240f30b0af813aede91702c6c4a6",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://arxiv.org/abs/2510.18234",
+      "title": "[2510.18234] DeepSeek-OCR: Contexts Optical Compression",
+      "snapshot": "audit-cn10.html",
+      "archived_at": "2026-12-31",
+      "file_size": 4755,
+      "sha256": "7a1b4bde563f9c6dc020f8617a9f0ce48b0f4257d127c33e1c1b480833230d34",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://openai.com/index/introducing-chatgpt-atlas/",
+      "title": "Introducing ChatGPT Atlas",
+      "snapshot": "audit-atlas.html",
+      "archived_at": "2026-12-31",
+      "file_size": 11861,
+      "sha256": "17302673978586a66f59ca0587d728cd07d2cff36882632882f52ab144d4427b",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://openai.com/index/built-to-benefit-everyone/",
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure",
+      "snapshot": "audit-org.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6630,
+      "sha256": "808d49c352bd315ac2c476bdef234a32eeea196c6ffdff389964f0de6fa07f1a",
+      "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^9]",
+      "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+      "title": "The next chapter of the Microsoft–OpenAI partnership - The Official Microsoft Blog",
+      "snapshot": "audit-ms.html",
+      "archived_at": "2026-12-31",
+      "file_size": 6021,
+      "sha256": "8630404f745b2cdd22e50600eaa427df2283e7c6dc251084862ef0d58ef5460d",
+      "snapshot_type": "visible_text_html"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}
