@@ -1,8 +1,9 @@
 {
   "directory": "志",
   "description": "志类专题存档索引——跨越年份的主题梳理",
-  "updated_at": "2026-08-29",
+  "updated_at": "2026-12-31",
   "topic_indexes": [
+    {"topic": "AI基础设施与芯片", "index": "sources/志/AI基础设施与芯片/index.json"},
     {"topic": "AI Agent 生态", "index": "sources/志/AI Agent 生态/index.json"},
     {"topic": "Agent产品与商业化", "index": "sources/志/Agent产品与商业化/index.json"},
     {"topic": "Agent宣传、实测与可靠性", "index": "sources/志/Agent宣传、实测与可靠性/index.json"},
