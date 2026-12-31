@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-30。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2026-12-31。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -45,6 +45,10 @@
 | DeepSeek 原厂（12月29日） | 官方状态均已恢复 | [历史页](https://status.deepseek.com/history?month=2026-12) 三次性能下降34、28、40分钟 | [用户报告](https://downforeveryoneorjustme.com/deepseek) 有迟缓、错误及API异常，前两次归并为较长时段 | 原因、失败比例、各托管商状态未核；状态时长非全站连续停机 | **同模型不同端点的可用性须分别观察** |
 | Codex Cloud（12月28日 UTC / 29日北京时间） | Plus / Pro / Business 公告 | [官方社区](https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446) iPhone/iPad 浏览器交互预览 | 用户回帖预期省去个人 MacBook 远程常驻，非独立任务实测 | [官方帮助](https://help.openai.com/en/articles/20001545-using-codex-cloud) 说明原生构建、签名及安装仍需 Mac/Xcode；不支持 Android/Watch 预览；真机、发布、配额及可靠性未核 | **预览能力不等于生产发布完成** |
 | Copilot code review（12月30日） | Business / Enterprise 默认计费切换 | [公告](https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/) 未保存选择的合格组织承担成员审查AI credits | [官方文档](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) 列出新默认与Actions成本 | 未实查账单；已选设置及不合格账户例外；不改变访问权限 | **计费主体与访问、单位价格及成功率分开** |
+| Qwen-Audio-4-Live | 12月30日目录、31日文档 | [双工语音和后台委托](https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live)；按正常/待机计价 | 官方API文档；未实际调用 | 静音不等于待机；后台另计；独立打断/任务恢复数据缺 | **功能文档不等于生产可靠** |
+| Claude Code 网页 / Cowork（12月27日） | [事故已解决](https://status.claude.com/history) | 上游云服务故障；部分工作文件可能缺失或损坏 | [状态镜像](https://onlineornot.com/status/anthropic/incidents/rrhmx2s43kph)；非独立取证 | 恢复后需检查产物；勿删除旧会话；损坏比例未披露 | **服务可用性与持久化完整性分开** |
+| Xiaomi-Robotics-2 | 研究公布 | [团队报告](https://robotics.xiaomi.com/xiaomi-robotics-2.html)工厂折盒20小时 | 无独立复现；[首页](https://robotics.xiaomi.com/index.html)部分数字不同 | 人工介入、故障率、成本未知；权重可下载待核 | **现场报告不等于生产可靠性** |
+| Copilot Fusion / Adaptive 审查 | 12月31日仍处优惠期 | [优惠条款](https://docs.github.com/en/site-policy/promotional-discount-terms/copilot-code-review-holiday-promotion-2026)明确 Adaptive 截止 PT 23:59:59 | 未核次日账单 | 续期与实际扣费待验证；非永久单价变化 | **促销有效期与计费执行分开** |
 
 ---
 
