@@ -1,0 +1,30 @@
+{
+  "month": "2021-06",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Hu 等，LoRA: Low-Rank Adaptation of Large Language Models，2021-06-17 初稿，第 4 页的 GPT-3 算例",
+      "url": "https://arxiv.org/pdf/2106.09685v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Hu 等，arXiv:2106.09685，初稿提交记录",
+      "url": "https://arxiv.org/abs/2106.09685v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "title": "GitHub，Introducing GitHub Copilot: your AI pair programmer，2021-06-29，页面于 2022-02-23 更新",
+      "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

@@ -3,7 +3,7 @@
   "sources": [
     {
       "url": "https://openai.com/research/hello-gpt-4o",
-      "title": null,
+      "title": "OpenAI Blog, \"Hello GPT-4o\", 2024-05-13.",
       "snapshot": null,
       "screenshot": null,
       "screenshot_status": null,
@@ -12,12 +12,12 @@
       "file_size": 0,
       "file_size_human": "N/A",
       "curl_status": "unknown",
-      "ref": "^1"
+      "ref": "[^1]"
     },
     {
-      "ref": "^2",
+      "ref": "[^2]",
       "url": "https://api-docs.deepseek.com/news/news240506",
-      "title": null,
+      "title": "DeepSeek-V2 旧公告链接（本次未能打开）",
       "snapshot": null,
       "screenshot": null,
       "screenshot_status": null,
@@ -25,8 +25,41 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "status": "legacy_link_unavailable"
+    },
+    {
+      "ref": "[^3]",
+      "title": "福州大学教务处，《亮相央视！福州大学特色工作受关注！》，2024-05-17，校方对该届本科毕业设计及论文检测用途的说明",
+      "url": "https://jwch.fzu.edu.cn/info/1086/13521.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "华北电力大学研究生院，《关于对我校2024届毕业研究生学位论文进行AI检测的通知》，2024-01-02",
+      "url": "https://yjsy.ncepu.edu.cn/tzgg/9f64c23df5914e53b821a413943280db.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^5]",
+      "title": "《中国青年报》，《AI辅助或代写论文 拷问大学的容忍边界》，华北电力大学新闻网 2024-07-09 转载，研究生院副院长访谈",
+      "url": "https://news.ncepu.edu.cn/mthd/feb935b755b3427998594e15a6450e17.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^2]",
+      "title": "DeepSeek-V2 技术报告，2024-05-07 初稿",
+      "url": "https://arxiv.org/abs/2405.04434",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

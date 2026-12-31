@@ -1,0 +1,22 @@
+{
+  "month": "2022-06",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "GitHub，GitHub Copilot is generally available to all developers，2022-06-21，页面于 2024-05-21 更新",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^2]",
+      "title": "GitHub，Introducing GitHub Copilot: your AI pair programmer，2021-06-29，页面于 2022-02-23 更新",
+      "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

@@ -10,9 +10,9 @@ GPT-3 发布后，人们很快发现一个副作用：一个主要在自然语�
 
 但“偶尔能写代码”和“稳定完成编程任务”不是一回事。OpenAI 随后把这项副能力独立出来，专门用代码数据继续训练 GPT-3 系模型，得到 **Codex**。
 
-**2021-08-10** — OpenAI 对外发布 Codex。配套论文《Evaluating Large Language Models Trained on Code》系统研究了代码生成，并提出后来广为使用的 **HumanEval**：164 道带函数签名、自然语言说明和单元测试的 Python 题，以 pass@k 衡量生成程序通过测试的概率。[^1]
+[2021 年 7 月 7 日](../../编年/2021/07.md#humaneval)，研究者向 arXiv 提交论文初稿，14 日修订。[8 月 10 日](../../编年/2021/08.md)，OpenAI 才开始邀请开发者测试改进版 Codex 接口。[^1][^20] 这篇论文《Evaluating Large Language Models Trained on Code》系统研究了代码生成，并提出后来广为使用的 **HumanEval**：164 道带函数签名、自然语言说明和单元测试的 Python 题，以 pass@k 衡量生成程序通过测试的概率。[^1]
 
-论文中的最大 Codex 模型为 12B 参数，在 HumanEval 上取得 28.8% pass@1。今天看这个数字并不起眼，但它在当时证明了一个关键事实：**代码生成可以成为一个独立、可测量、可产品化的大模型能力。**
+论文评测的 120 亿参数 Codex 与 Copilot 的生产版本有别。前者在 HumanEval 上取得 28.8% pass@1。今天看这个数字并不起眼，但它在当时证明了一个关键事实：**代码生成可以成为一个独立、可测量、可产品化的大模型能力。**
 
 HumanEval 此后几乎成为代码模型的“入学考试”。更重要的是，它把代码模型评测从“看起来像代码”推进到“能不能通过测试”。软件工程后来所有关于执行验证、测试反馈和 Agent loop 的发展，都可以在这里看到早期影子。
 
@@ -201,8 +201,8 @@ Codex 与 Copilot 最重要的遗产，可能正是这套制度的开端。
 （相关条目：《AI Agent 生态》《AI 编程助手》。）
 
 [^1]: Chen et al., "Evaluating Large Language Models Trained on Code", arXiv:2107.03374, 2021. https://arxiv.org/abs/2107.03374
-[^2]: GitHub Blog, "Introducing GitHub Copilot: your AI pair programmer", 2021-06-29. https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/
-[^3]: GitHub Blog, "GitHub Copilot is generally available to all developers", 2022-06-21. https://github.blog/2022-06-21-github-copilot-is-generally-available-to-all-developers/
+[^2]: GitHub，Introducing GitHub Copilot: your AI pair programmer，2021-06-29，页面于 2022-02-23 更新。https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/
+[^3]: GitHub，GitHub Copilot is generally available to all developers，2022-06-21，页面于 2024-05-21 更新。https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/
 [^4]: GitHub Blog, "GitHub Copilot: The AI-powered developer tool", 2023-06-20. https://github.blog/2023-06-20-github-copilot-the-ai-powered-developer-tool/
 [^5]: GitHub Blog, "GitHub Copilot X: The AI-powered developer experience", 2023-03-22. https://github.blog/2023-03-22-github-copilot-x-the-ai-powered-developer-experience/
 [^6]: GitHub Blog, "GitHub Copilot: The agent awakens", 2025-02-06. https://github.blog/news-insights/product-news/github-copilot-the-agent-awakens/
@@ -219,3 +219,4 @@ Codex 与 Copilot 最重要的遗产，可能正是这套制度的开端。
 [^17]: Austin et al., "Program Synthesis with Large Language Models", arXiv:2108.07732, 2021. https://arxiv.org/abs/2108.07732
 [^18]: Li et al., "Competition-Level Code Generation with AlphaCode", Science / arXiv:2203.07814, 2022. https://arxiv.org/abs/2203.07814
 [^19]: Jimenez et al., "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?", arXiv:2310.06770, 2023. https://arxiv.org/abs/2310.06770
+[^20]: OpenAI，OpenAI Codex，2021-08-10，改进版 API 开始邀请测试。https://openai.com/index/openai-codex/

@@ -1,62 +1,15 @@
 {
   "month": "2023-08",
   "sources": [
-    {
-      "ref": "[^1]",
-      "title": "Rozière et al., \"Code Llama: Open Foundation Models for Code\", arXiv:2308.12950v1，2023-08-24，第 6 页表 2。",
-      "url": "https://arxiv.org/pdf/2308.12950v1",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    },
-    {
-      "ref": "[^2]",
-      "title": "Meta AI Blog，Introducing Code Llama，2023-08-24，含 2024-01-29 更新。",
-      "url": "https://ai.meta.com/blog/code-llama-large-language-model-coding/",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    },
-    {
-      "ref": "[^3]",
-      "title": "Meta Stack Exchange，Moderation strike: Results of negotiations，2023-08-02，见 AI 生成内容的临时判定标准",
-      "url": "https://meta.stackexchange.com/questions/391847/moderation-strike-results-of-negotiations",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    },
-    {
-      "ref": "[^4]",
-      "title": "国家网信办等七部门，《生成式人工智能服务管理暂行办法》，2023-07-13 网页公布，第二条、第二十四条",
-      "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    },
-    {
-      "ref": "[^5]",
-      "title": "百度，Baidu Unveils ERNIE Bot，2023-03-16，邀测码及企业接口申请说明，PR Newswire 刊载",
-      "url": "https://www.prnewswire.com/news-releases/baidu-unveils-ernie-bot-the-latest-generative-ai-mastering-chinese-language-and-multi-modal-generation-301774240.html",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    },
-    {
-      "ref": "[^6]",
-      "title": "《北京日报》，《首批AI大模型面向公众开放》，2023-09-01，北京国际科技创新中心转载",
-      "url": "https://www.ncsti.gov.cn/kjdt/ztbd/rgzndyyyqs/202309/t20230901_132676.html",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    },
-    {
-      "ref": "[^7]",
-      "title": "中关村科学城，《国内11家备案AI大模型产品将陆续上线！海淀有5家→》，2023-09-07，文心一言、百川、智谱清言各节",
-      "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202309/t20230907_133126.html",
-      "snapshot": null,
-      "status": "reviewed_snapshot_pending",
-      "checked_at": "2026-12-31"
-    }
+    {"ref":"[^1]","title":"Rozière et al., \"Code Llama: Open Foundation Models for Code\", arXiv:2308.12950v1，2023-08-24，第 6 页表 2。","url":"https://arxiv.org/pdf/2308.12950v1","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^2]","title":"Meta AI Blog，Introducing Code Llama，2023-08-24，含 2024-01-29 更新。","url":"https://ai.meta.com/blog/code-llama-large-language-model-coding/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^3]","title":"Meta Stack Exchange，Moderation strike: Results of negotiations，2023-08-02，见 AI 生成内容的临时判定标准","url":"https://meta.stackexchange.com/questions/391847/moderation-strike-results-of-negotiations","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^4]","title":"国家网信办等七部门，《生成式人工智能服务管理暂行办法》，2023-07-13 网页公布，第二条、第二十四条","url":"https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^5]","title":"百度，Baidu Unveils ERNIE Bot，2023-03-16，邀测码及企业接口申请说明，PR Newswire 刊载","url":"https://www.prnewswire.com/news-releases/baidu-unveils-ernie-bot-the-latest-generative-ai-mastering-chinese-language-and-multi-modal-generation-301774240.html","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^6]","title":"《北京日报》，《首批AI大模型面向公众开放》，2023-09-01，北京国际科技创新中心转载","url":"https://www.ncsti.gov.cn/kjdt/ztbd/rgzndyyyqs/202309/t20230901_132676.html","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^7]","title":"中关村科学城，《国内11家备案AI大模型产品将陆续上线！海淀有5家→》，2023-09-07，文心一言、百川、智谱清言各节","url":"https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202309/t20230907_133126.html","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^8]","title":"范德堡大学，Turnitin’s New AI Writing Detection (and what it means for your teaching)，2023-04-04，后加停用说明","url":"https://www.vanderbilt.edu/brightspace/2023/04/04/turnitins-new-ai-writing-detection-and-what-it-means-for-your-teaching/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^9]","title":"范德堡大学，Guidance on AI Detection and Why We’re Disabling Turnitin’s AI Detector，2023-08-16","url":"https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"}
   ],
   "updated_at": "2026-12-31"
 }

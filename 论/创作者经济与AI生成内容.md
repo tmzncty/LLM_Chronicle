@@ -60,7 +60,11 @@ AI 对创作者经济的冲击不是从某一款产品发布开始的，而是�
 
 最直接的抵抗方式是诉讼。Authors Guild、Getty Images、环球音乐集团等机构通过法律手段要求 AI 公司为使用版权内容训练付出代价。2023 年初，超过 10,000 名艺术家签署公开信，要求 AI 图像生成公司停止使用其作品进行训练。[^13]
 
-行业游说也在同步推进。美国演员工会（SAG-AFTRA）在 2023 年的好莱坞罢工中，将 AI 对演员肖像和声音的使用列为谈判核心议题之一，最终在合同中获得了关于 AI 使用的限制条款。[^14] 这是创意行业第一次通过集体行动将 AI 问题写入行业协议。
+<a id="wga-sag"></a>
+
+好莱坞在 2023 年谈了两份不同的合同。美国编剧工会先在九月结束罢工，十月公布表决结果。工会拿稿费举例：公司递来一份从未发表或使用过的 AI 剧本，不能因此把接手的第一位编剧当成只领改稿费的人。公司交给编剧的材料中用过 AI，也得事先说明。[^15][^16] 详见[九月编年](../编年/2023/09.md#wga)。
+
+演员谈的是另一件事。制片方如果想用演员的数字替身，要取得什么样的同意，怎样付报酬？12 月 5 日，美国演员工会 SAG-AFTRA 公布会员批准电影电视合同的消息。这两次表决不能合并成一次。[^14][^17]
 
 ### 适应：拥抱工具、提升不可替代性
 
@@ -120,4 +124,7 @@ AI 对创作者经济的冲击是一条不可逆的河流。技术不会倒退�
 [^11]: OpenAI, "Copyright Shield", 2023-11. OpenAI 承诺为企业用户承担版权索赔。详见《版权与法律诉讼》第七节。
 [^12]: Adobe, "Adobe Firefly: Generative AI for Creative Professionals", 2023-03. Adobe 声明 Firefly 仅在 Adobe Stock 授权内容和公共领域内容上训练。详见《版权与法律诉讼》第七节。
 [^13]: "Stop AI Art" 公开信于 2022 年 12 月在 Change.org 上发起，至 2023 年初已有超过 10,000 名艺术家签名。
-[^14]: SAG-AFTRA, 2023 年演员罢工协议中关于 AI 使用的条款。综合多家媒体报道。
+[^14]: SAG-AFTRA，2023 年电影电视合同会员表决结果，2023-12-05。https://www.sagaftra.org/sag-aftra-members-approve-2023-tvtheatrical-contracts-tentative-agreement
+[^15]: 美国编剧工会，2023 MBA Contract Changes FAQ，人工智能一节，含按初稿或改稿付费的例子。https://www.wgacontract2023.org/the-campaign/2023-mba-contract-changes-faq
+[^16]: 美国编剧工会，2023 MBA Ratified，2023-10-09。https://www.wgacontract2023.org/announcements/2023-mba-ratified
+[^17]: SAG-AFTRA，Artificial Intelligence Resources，2023 年电影电视合同有关数字替身、同意与报酬的说明。https://www.sagaftra.org/contracts-industry-resources/contracts/2023-tvtheatrical-contracts/artificial-intelligence-resources

@@ -11,6 +11,7 @@
     {"ref":"[^6]","url":"https://openai.com/index/introducing-o3-and-o4-mini/","title":"OpenAI o3 and o4-mini","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^7]","url":"https://github.com/QwenLM/Qwen3","title":"Qwen3 — GitHub","snapshot":null,"status":"live_verified_snapshot_pending"},
     {"ref":"[^8]","title":"OpenAI，Expanding on what we missed with sycophancy，2025-05-02，尤其是测试和上线过程","url":"https://openai.com/index/expanding-on-sycophancy/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
-    {"ref":"[^9]","title":"OpenAI，Sycophancy in GPT-4o，2025-04-29","url":"https://openai.com/index/sycophancy-in-gpt-4o/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"}
+    {"ref":"[^9]","title":"OpenAI，Sycophancy in GPT-4o，2025-04-29","url":"https://openai.com/index/sycophancy-in-gpt-4o/","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"},
+    {"ref":"[^10]","title":"大庆师范学院教务处，《关于2025届毕业论文（设计）检测的通知》，2025-04-01，第二、四、五节","url":"https://jwc.dqnu.edu.cn/info/1934/8571.htm","snapshot":null,"status":"reviewed_snapshot_pending","checked_at":"2026-12-31"}
   ]
 }

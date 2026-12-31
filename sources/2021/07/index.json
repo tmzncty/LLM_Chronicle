@@ -3,7 +3,7 @@
   "sources": [
     {
       "url": "https://arxiv.org/abs/2107.02137",
-      "title": null,
+      "title": "Sun et al., \"ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training for Language Understanding and Generation\", arXiv:2107.02137, 2021-07.",
       "snapshot": "arxiv-org-abs-2107.html",
       "screenshot": null,
       "screenshot_status": null,
@@ -11,8 +11,25 @@
       "wayback_url": null,
       "file_size": 49553,
       "file_size_human": "48.4 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Chen 等，Evaluating Large Language Models Trained on Code，2021-07-07 初稿，7 月 14 日修订。见摘要及版本记录",
+      "url": "https://arxiv.org/abs/2107.03374",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Chen 等，同文初稿，第 2 至 4 页，HumanEval 的题目与评测办法",
+      "url": "https://arxiv.org/pdf/2107.03374v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

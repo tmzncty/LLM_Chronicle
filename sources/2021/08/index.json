@@ -3,7 +3,7 @@
   "sources": [
     {
       "url": "https://arxiv.org/abs/2107.03374",
-      "title": null,
+      "title": "Chen 等，Evaluating Large Language Models Trained on Code，2021-07-07 初稿，7 月 14 日修订。见摘要及版本记录",
       "snapshot": "arxiv-org-abs-2107.html",
       "screenshot": null,
       "screenshot_status": null,
@@ -11,11 +11,12 @@
       "wayback_url": null,
       "file_size": 56012,
       "file_size_human": "54.7 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/",
-      "title": null,
+      "title": "GitHub，GitHub Copilot is generally available to all developers，2022-06-21，页面于 2024-05-21 更新",
       "snapshot": "github-blog-product-news-github-copilot-is-generally-available-to-all-developers.html",
       "screenshot": null,
       "screenshot_status": null,
@@ -23,8 +24,25 @@
       "wayback_url": null,
       "file_size": 171708,
       "file_size_human": "167.7 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
+    },
+    {
+      "ref": "[^3]",
+      "title": "GitHub，Introducing GitHub Copilot: your AI pair programmer，2021-06-29，页面于 2022-02-23 更新",
+      "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，OpenAI Codex，2021-08-10，改进版 API 开始邀请测试",
+      "url": "https://openai.com/index/openai-codex/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }
