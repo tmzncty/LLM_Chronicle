@@ -90,6 +90,14 @@
       "file_size": 6058,
       "sha256": "8cb250c5dedb50451b6dff4d100a76c49b835626640f95c4925b64ce9d102d13",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^9]",
+      "title": "AMD Powers Frontier AI Training for Zyphra",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1268/amd-powers-frontier-ai-training-for-zyphra",
+      "snapshot": "hw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b301d67e7cce8d055609f054773dae509b9ef5a521b90a31975ef0336eae443f"
     }
   ]
 }

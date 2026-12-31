@@ -5223,6 +5223,38 @@
       "snapshot": "audit-late8-781.html",
       "archived_at": "2026-12-31",
       "sha256": "c3b7fdc2881f784e4a56cdf7779d7701224de1571005df7e53de8db6bea11adb"
+    },
+    {
+      "ref": "[^782]",
+      "title": "DeepInfer 提交记录 7008148",
+      "url": "https://api.github.com/repos/deepseek-ai/DeepInfer/commits?per_page=100",
+      "snapshot": "hw-782.html",
+      "archived_at": "2026-12-31",
+      "sha256": "35506cfe3e979e0b99f39cf9aefe050d6bbec11e61b0b7aca49c8bd6a432f9aa"
+    },
+    {
+      "ref": "[^783]",
+      "title": "DeepInfer README",
+      "url": "https://raw.githubusercontent.com/deepseek-ai/DeepInfer/main/README.md",
+      "snapshot": "hw-783.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2cf854c1d0369fdef9ca2ab3f2fa7f711bb1a05f5f63da65a5bedf1599e431f3"
+    },
+    {
+      "ref": "[^784]",
+      "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "snapshot": "hw-784.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1b2b9e4cc864e154993a635a970ebea8f0068123ee25eda46c8a1b47959fc50f"
+    },
+    {
+      "ref": "[^785]",
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution | vLLM Blog",
+      "url": "https://blog.vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "snapshot": "hw-785.html",
+      "archived_at": "2026-12-31",
+      "sha256": "413794ad82604135ddf1b80a198d2c8cf6bf1a6fbadc48cd3b5c87d74122d76a"
     }
   ],
   "updated_at": "2026-12-31",

@@ -34,6 +34,14 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "e516fb8646dc27f6cda9ad6daba2b42ed058f8fa6657868811c0d92a0925732f"
+    },
+    {
+      "ref": "[^5]",
+      "title": "ORNL Launches Summit Supercomputer – Oak Ridge National Lab",
+      "url": "https://www.ornl.gov/news/ornl-launches-summit-supercomputer",
+      "snapshot": "hw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "96f93c25e93b7f144d6bd5939695ae5166c84773ba80eaacafcb5a16197dcbda"
     }
   ],
   "updated_at": "2026-12-31"

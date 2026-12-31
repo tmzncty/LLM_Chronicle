@@ -148,6 +148,38 @@
       "snapshot": "hist-20.html",
       "archived_at": "2026-12-31",
       "sha256": "5cd85e318a7ca67f0f371eccc2d4c17ec488b6692bac0e5d238b89e8e7bcd1cb"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Azure Maia for the era of AI: From silicon to software to systems | Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "109d19cbc3236d71c0e768b1c1a25af22820ba0f7a357c666dca993ab4be893a"
+    },
+    {
+      "ref": "[^22]",
+      "title": "SK hynix Signs Investment Agreement of Advanced Chip Packaging with Indiana – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-signs-investment-agreement-of-advanced-chip-packaging-with-indiana/",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fe781a2610a91165a8facffe3464c84b34560efc7fd5fd0831b38004345a1d53"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Our next generation Meta Training and Inference Accelerator",
+      "url": "https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/",
+      "snapshot": "hw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "df8362e992e84b60e00f2c709aaae9b1140637f276606866f73bc61b3b82caa9"
+    },
+    {
+      "ref": "[^24]",
+      "title": "SK hynix Partners with TSMC to Strengthen HBM Technological Leadership – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/",
+      "snapshot": "hw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2711ef6cce9e1cbcaea6a703ffaed883f124c17e006e64871cdc20177d070b54"
     }
   ],
   "updated_at": "2026-12-31"

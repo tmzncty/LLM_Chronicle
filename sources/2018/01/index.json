@@ -24,6 +24,14 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "8d801c65e64d2fe3206ca3f2c7f49702ea7871e0b4a3a989f4f43c1c9c210315"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Samsung Starts Producing 8-Gigabyte High Bandwidth Memory-2 with Highest Data Transmission Speed – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-starts-producing-8-gigabyte-high-bandwidth-memory-2-with-highest-data-transmission-speed",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5fef011c6ce7b8ef961c5497238bb95c71803fb37a0d54384de49c9dbf0fe0bd"
     }
   ],
   "updated_at": "2026-12-31"

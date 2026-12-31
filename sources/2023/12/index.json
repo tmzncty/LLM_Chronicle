@@ -131,6 +131,38 @@
       "snapshot": "hist-16.html",
       "archived_at": "2026-12-31",
       "sha256": "e4479f0145276a8134d33124c574dc89519b895792d63f9d272ee955864e6a06"
+    },
+    {
+      "ref": "[^17]",
+      "title": "AMD Delivers Leadership Portfolio of Data Center AI Solutions with AMD Instinct MI300 Series",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1173/amd-delivers-leadership-portfolio-of-data-center-ai-solutions-with-amd-instinct-mi300-series",
+      "snapshot": "hw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "80550e09445951a389f29659cbb52cd13090a6d61d0f9ee61dcd705e65eea1f6"
+    },
+    {
+      "ref": "[^18]",
+      "title": "AMD Expands Leadership Data Center Portfolio with New EPYC CPUs and Shares Details on Next-Generation AMD Instinct Accelerator and Software Enablement for Generative AI",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1136/amd-expands-leadership-data-center-portfolio-with-new-epyc-cpus-and-shares-details-on-next-generation-amd-instinct-accelerator-and-software-enablement-for-generative-ai",
+      "snapshot": "hw-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "563f2395672a6b09485df6c1312328e9f78851856c4496638352479fa0c43142"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Introducing Cloud TPU v5p and AI Hypercomputer | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-cloud-tpu-v5p-and-ai-hypercomputer",
+      "snapshot": "hw-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1afa70cf3eb2fe974c3486144ae62f74e18e9135420f2fb7d0e4cab377f0bb38"
+    },
+    {
+      "ref": "[^20]",
+      "title": "[2312.11514] LLM in a flash: Efficient Large Language Model Inference with Limited Memory",
+      "url": "https://arxiv.org/abs/2312.11514",
+      "snapshot": "hw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8c43c6690bc9524457e2f34e61b5d7a23f61bd76e0488ced789b738ae5faee38"
     }
   ],
   "updated_at": "2026-12-31",

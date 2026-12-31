@@ -80,6 +80,14 @@
       "file_size": 9367,
       "sha256": "c7fec833497ade76fb9473b8ac93b645f3ccfe206fc2b828d81ca8fcdaf227e3",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Announcing Amazon EC2 Trn3 UltraServers for faster, lower-cost generative AI training - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers/",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3119c9e18c28abe358a3616b214254879196fa832e8fe146a63bd6fc0f29c2ea"
     }
   ]
 }

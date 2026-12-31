@@ -82,6 +82,22 @@
       "file_size": 1890,
       "sha256": "610e1b7bbf4e146f52c430f515f0339f388e7ed644f2bb4742e492f4ea1e4430",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Release v0.7.3 · vllm-project/vllm-ascend · GitHub",
+      "url": "https://github.com/vllm-project/vllm-ascend/releases/tag/v0.7.3",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0a1e6c5d149ab259fb3492adb2e04c36c660f2763910573f3247c2337391b029"
+    },
+    {
+      "ref": "[^12]",
+      "title": "NVIDIA Unveils NVLink Fusion for Industry to Build Semi-Custom AI Infrastructure With NVIDIA Partner Ecosystem",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f82b338c325cdaee75d9034cf4e18ea40d1f154c2ca23238b125382d4e1e1c52"
     }
   ]
 }

@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<head>
+	<meta charset="UTF-8" />
+	
+
+
+		<link rel="dns-prefetch" href="//target.microsoft.com">
+		<link rel="dns-prefetch" href="//microsoftmscompoc.tt.omtrdc.net">
+		<link rel="preload" href="https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js" as="script">
+		<link rel="preload" href="https://azure.microsoft.com/en-us/blog/wp-content/plugins/ms-metrics/assets/js/at.2.9.0.js" as="script">
+					<meta name="awa-pageType" content="Post">
+						<meta name="awa-market" content="en-us">
+						<meta name="awa-env" content="Production">
+						<meta name="awa‐asst" content="32949">
+						<meta name="awa-pgauth" content="Rani Borkar, Andrew Wall, Prasanth Pulavarthi, Yuan Yu">
+						<meta name="awa-publishedDate" content="20240403">
+						<meta name="awa-xaudience" content="Data professionals,Developers,IT implementors">
+						<meta name="awa-xcategory" content="AI + machine learning">
+						<meta name="awa-xproduct" content="Azure AI">
+						<meta name="awa-xtype" content="Thought leadership">
+			<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<meta name="description" content="Dive deeper into the technology and journey of developing Azure Maia 100, optimized for Microsoft Azure AI infrastructure. Read here." />
+	<link rel="canonical" href="https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Azure Maia for the era of AI: From silicon to software to systems | Microsoft Azure Blog" />
+	<meta property="og:description" content="Dive deeper into the technology and journey of developing Azure Maia 100, optimized for Microsoft Azure AI infrastructure. Read here." />
+	<meta property="og:url" content="https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/" />
+	<meta property="og:site_name" content="Microsoft Azure Blog" />
+	<meta property="article:publisher" content="https://www.facebook.com/microsoftazure" />
+	<meta property="article:published_time" content="2024-04-03T16:00:00+00:00" />
+	<meta property="article:modified_time" content="2024-04-16T22:50:19+00:00" />
+	<meta property="og:image" content="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402.png" />
+	<meta property="og:image:width" content="1260" />
+	<meta property="og:image:height" content="708" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="author" content="Rani Borkar, Andrew Wall, Prasanth Pulavarthi, Yuan Yu" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:image" content="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402.png" />
+	<meta name="twitter:creator" content="@azure" />
+	<meta name="twitter:site" content="@azure" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Rani Borkar, Andrew Wall, Prasanth Pulavarthi, Yuan Yu" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="5 minutes" />
+	
+	<!-- / Yoast SEO plugin. -->
+
+
+	
+	
+	<!-- Adobe Target -->
+
+
+	<title>Azure Maia for the era of AI: From silicon to software to systems | Microsoft Azure Blog</title>
+<link rel='dns-prefetch' href='//azure.microsoft.com' />
+<link rel='dns-prefetch' href='//js.monitor.azure.com' />
+<link rel="alternate" type="application/rss+xml" title="Microsoft Azure Blog &raquo; Feed" href="https://azure.microsoft.com/en-us/blog/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Microsoft Azure Blog &raquo; Comments Feed" href="https://azure.microsoft.com/en-us/blog/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://azure.microsoft.com/en-us/blog/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fblog%2Fazure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://azure.microsoft.com/en-us/blog/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fblog%2Fazure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems%2F&#038;format=xml" />
+
+<link rel='stylesheet' id='bloginabox-theme-uhf-header-style-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/uhf-header/style.css?ver=a9fe344f6b6326f51ccbc64fccb6479b0a6e26fa44568e53bf7da409ac26d626-255926' media='all' />
+
+
+
+<link rel='stylesheet' id='bloginabox-theme-core/columns-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/autoenqueue/core/columns.css?ver=83935ed708075eb642e8-255926' media='all' />
+
+<link rel='stylesheet' id='bloginabox-theme-card-style-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/card/style.css?ver=08aa35b81f1439498a100c22f4289736de7a60ebf97e951b83acd74ab9930e1a-255926' media='all' />
+
+
+<link rel='stylesheet' id='bloginabox-theme-core/group-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/autoenqueue/core/group.css?ver=f7408a4085e3dc659d34-255926' media='all' />
+
+
+
+<link rel='stylesheet' id='bloginabox-theme-post-taxonomy-list-style-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/post-taxonomy-list/style.css?ver=37274c13c38b749273174e0b2f602a5deb3f6a4cae49ffcc6a2379b71fcbed2a-255926' media='all' />
+
+
+
+<link rel='stylesheet' id='wp-block-image-css' href='https://azure.microsoft.com/en-us/blog/wp-includes/blocks/image/style.min.css?ver=7.1.4' media='all' />
+
+
+
+
+
+
+
+<link rel='stylesheet' id='bloginabox-theme-author-overview-style-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/author-overview/style.css?ver=b1e225655e1168face0b4a6a1720baf56fdda2c6d16cf0ac0d0067ca2251188a-255926' media='all' />
+
+
+
+
+
+
+<link rel='stylesheet' id='bloginabox-theme-core/button-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/autoenqueue/core/button.css?ver=863b5850aabbc44807d8-255926' media='all' />
+
+
+<link rel='stylesheet' id='bloginabox-theme-promotional-style-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/promotional/style.css?ver=acce2212ebaec35f47befc70354d899b2ba99b40303c91306af903b3d428fa9f-255926' media='all' />
+<link rel='stylesheet' id='azure-bloginabox-theme/promotional-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/azure/dist/blocks/autoenqueue/bloginabox-theme/promotional.css?ver=3931bb60c34e1ce682eb-255926' media='all' />
+
+
+<link rel='stylesheet' id='wp-block-social-links-css' href='https://azure.microsoft.com/en-us/blog/wp-includes/blocks/social-links/style.min.css?ver=7.1.4' media='all' />
+
+
+
+<link rel='stylesheet' id='tenup-inline-icon-css' href='https://azure.microsoft.com/en-us/blog/wp-content/plugins/ui-kit-icons//dist/css/inline-icon-css.css?ver=255926' media='all' />
+
+
+
+<link rel='stylesheet' id='bloginabox-theme-styles-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/css/frontend.css?ver=1797446084-255926' media='all' />
+<link rel='stylesheet' id='bloginabox-theme-uhf-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/css/uhf.css?ver=85bb901543c413199e27-255926' media='all' />
+<link rel='stylesheet' id='bloginabox-theme-elasticpress-facet-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/blog-in-a-box/dist/blocks/autoenqueue/elasticpress/facet.css?ver=1797446084-255926' media='all' />
+<link rel='stylesheet' id='azure-styles-css' href='https://azure.microsoft.com/en-us/blog/wp-content/themes/azure/dist/css/frontend.css?ver=1797446128-255926' media='all' />
+
+
+
+
+
+
+
+
+<link rel="https://api.w.org/" href="https://azure.microsoft.com/en-us/blog/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://azure.microsoft.com/en-us/blog/wp-json/wp/v2/posts/32949" /><link rel='shortlink' href='https://azure.microsoft.com/en-us/blog/?p=32949' />
+<!-- Stream WordPress user activity plugin v4.1.2 -->
+	
+	
+<link rel="stylesheet" href="https://uhf.microsoft.com/statics/20261207.17.35/css/style-BvGnQp1X.css" />
+
+<link rel="modulepreload" href="https://azure.microsoft.com/en-us/blog/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9" id="@wordpress/interactivity-js-modulepreload" fetchpriority="low">
+<link rel="preload" as="image" href="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402_V2-FI-1024x575.webp" imagesrcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402_V2-FI-1024x575.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402_V2-FI-300x169.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402_V2-FI-768x432.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402_V2-FI.webp 1260w" imagesizes="(max-width: 1024px) 100vw, 1024px" />
+	<!-- Facebook Pixel Code -->
+	
+	<!-- End Facebook Pixel Code -->
+
+	
+	<!-- LinkedIn Code -->
+	
+	<!-- End LinkedIn Code -->
+
+	
+	<!-- Google DoubleClick Code -->
+	
+	<!-- End Google DoubleClick Code -->
+
+	
+	<!-- Microsoft Advertising UET Code -->
+	
+	<!-- End Microsoft Advertising UET Code -->
+
+	
+	<!-- Clarity Code -->
+	
+	<!-- End Clarity Code -->
+
+	
+	<!-- Marketo Code -->
+	
+	<!-- End Marketo Code -->
+	
+<link rel="icon" href="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/06/microsoft_logo-150x150.webp" sizes="32x32" />
+<link rel="icon" href="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/06/microsoft_logo-300x300.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/06/microsoft_logo-300x300.webp" />
+<meta name="msapplication-TileImage" content="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/06/microsoft_logo-300x300.webp" />
+
+    </head>
+
+<body class="wp-singular post-template-default single single-post postid-32949 single-format-standard wp-embed-responsive wp-theme-blog-in-a-box wp-child-theme-azure microsoft-uhf">
+<a class="skip-link screen-reader-text" href="#wp--skip-link--target">Skip to content</a>
+<a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Skip to content</a><div class="wp-site-blocks"><div class="wp-block-template-part wp-block-template-part--header"><uhf-header locale="en-us" partnerId="Azure" headerId="AzureHeader" theme="light">
+        <a slot="skip-link" class="uhf-skip-link" href="#mainContent" data-m='{"compnm": "UHF", "view": "UHF", "pa": "UniversalHeader", "hn": "SkipToMain", "cN": "Skip to content_nonnav", "ecn": "Skip to content_nonnav", "ehn": "SkipToMain"}'>Skip to main content</a>
+    
+<uhf-brand slot="brand">
+        <a href="https://www.microsoft.com" class="uhf-microsoft-logo" slot="microsoft-logo" aria-label="Microsoft" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Anchor&quot;, &quot;cN&quot;: &quot;GlobalNav_Logo_cont&quot;, &quot;ecn&quot;: &quot;GlobalNav_Logo_cont&quot;, &quot;ehn&quot;: &quot;Anchor&quot;}">
+            <img decoding="async" src="https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png" alt="Microsoft" />
+        </a>
+            <a href="https://azure.microsoft.com/en-us" class="uhf-site-logo" slot="brand-logo" aria-label="Azure" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Anchor&quot;, &quot;cN&quot;: &quot;CatNav_Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Azure_nav&quot;, &quot;ehn&quot;: &quot;Anchor&quot;}">
+ <span>Azure</span>             </a>
+</uhf-brand>
+
+
+<uhf-contextual-nav 
+    slot="contextual-nav" 
+    overflowText="More" 
+    brand="Azure" 
+    homeUrl="https://azure.microsoft.com/en-us" 
+    homeText="Home"
+    data-nav-label="Contextual menu"
+    
+    >
+
+
+
+<uhf-dropdown 
+    text="Explore" 
+        id=""
+    data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Explore&quot;, &quot;cN&quot;: &quot;CatNav_Explore_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Explore_nav&quot;, &quot;ehn&quot;: &quot;Explore&quot;}"
+>
+    
+
+            <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/explore/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Explore&quot;, &quot;cN&quot;: &quot;CatNav_Explore_Get to know Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Explore_Get to know Azure_nav&quot;, &quot;ehn&quot;: &quot;Explore&quot;}">Get to know Azure</a>
+            <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/explore/customer-zero" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Explore&quot;, &quot;cN&quot;: &quot;CatNav_Explore_Microsoft as Customer Zero_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Explore_Microsoft as Customer Zero_nav&quot;, &quot;ehn&quot;: &quot;Explore&quot;}">Microsoft as Customer Zero</a>
+
+
+</uhf-dropdown>
+
+
+<uhf-dropdown 
+    text="Products" 
+        id=""
+    data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}"
+>
+    
+
+        <uhf-dropdown-column title="Popular" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products" id="c-shellmenu_categoryall" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_View all products (200&#x2B;)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_View all products (200&#x2B;)_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">View all products (200&#x2B;)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Microsoft Foundry_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Microsoft Foundry_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Microsoft Foundry</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/copilot" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Azure Copilot_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Azure Copilot_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Copilot</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/github/copilot" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_GitHub Copilot_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_GitHub Copilot_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">GitHub Copilot</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/kubernetes-service/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Azure Kubernetes Service (AKS)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Azure Kubernetes Service (AKS)_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Kubernetes Service (AKS)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/cosmos-db/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Azure Cosmos DB_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Azure Cosmos DB_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Cosmos DB</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/postgresql/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Azure Database for PostgreSQL_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Azure Database for PostgreSQL_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Database for PostgreSQL</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/azure-arc/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Azure Arc_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Azure Arc_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Arc</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/microsoft-fabric" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Microsoft Fabric_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Microsoft Fabric_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Microsoft Fabric</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/virtual-machines/linux/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Popular_Linux virtual machines in Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Popular_Linux virtual machines in Azure_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Linux virtual machines in Azure</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="AI &#x2B; Machine learning" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/models/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Models_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Models_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Foundry Models</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/agent-service/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Agent Service_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Agent Service_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Foundry Agent Service</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/foundry/iq" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry IQ_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry IQ_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Foundry IQ</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/tools/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Tools_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Tools_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Foundry Tools</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Safety_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Foundry Safety_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Foundry Safety</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/observability" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Continuous improvement in Microsoft Foundry_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Continuous improvement in Microsoft Foundry_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Continuous improvement in Microsoft Foundry</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/models/openai/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Azure OpenAI in Foundry Models_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Azure OpenAI in Foundry Models_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure OpenAI in Foundry Models</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/ai-foundry/tools/speech/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Azure Speech in Foundry Tools_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Azure Speech in Foundry Tools_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Speech in Foundry Tools</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/machine-learning/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Azure Machine Learning_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_AI &#x2B; Machine learning_Azure Machine Learning_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Machine Learning</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Databases &#x2B; analytics" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/category/databases" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_View all databases_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_View all databases_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">View all databases</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/cosmos-db/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Cosmos DB_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Cosmos DB_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Cosmos DB</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/documentdb" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure DocumentDB_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure DocumentDB_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure DocumentDB</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/azure-sql/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure SQL_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure SQL_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure SQL</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/postgresql/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Database for PostgreSQL_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Database for PostgreSQL_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Database for PostgreSQL</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/managed-redis/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Managed Redis_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Managed Redis_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Managed Redis</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/microsoft-fabric" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Microsoft Fabric_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Microsoft Fabric_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Microsoft Fabric</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/databricks/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Databricks_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Databases &#x2B; analytics_Azure Databricks_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Databricks</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Compute" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/virtual-machines/linux/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Compute_Linux virtual machines in Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Compute_Linux virtual machines in Azure_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Linux virtual machines in Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/windows-server/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Compute_Windows Server on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Compute_Windows Server on Azure_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Windows Server on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/functions/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Compute_Azure Functions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Compute_Azure Functions_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Functions</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/virtual-machine-scale-sets/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Compute_Azure Virtual Machine Scale Sets_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Compute_Azure Virtual Machine Scale Sets_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Virtual Machine Scale Sets</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/api-management" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Compute_Azure API Management_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Compute_Azure API Management_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure API Management</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Containers" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/container-apps/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Container Apps_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Container Apps_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Container Apps</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/kubernetes-service/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Kubernetes Service (AKS)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Kubernetes Service (AKS)_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Kubernetes Service (AKS)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/kubernetes-fleet-manager/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Kubernetes Fleet Manager_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Kubernetes Fleet Manager_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Kubernetes Fleet Manager</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/container-registry/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Container Registry_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Container Registry_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Container Registry</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/openshift/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Red Hat OpenShift_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Red Hat OpenShift_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Red Hat OpenShift</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/container-instances/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Container Instances_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Container Instances_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Container Instances</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/container-storage" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Containers_Azure Container Storage_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Containers_Azure Container Storage_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Container Storage</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Hybrid &#x2B; multicloud" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/azure-arc/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Arc_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Arc_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Arc</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/local/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Local_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Local_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Local</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/defender-for-cloud/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Microsoft Defender for Cloud_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Microsoft Defender for Cloud_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Microsoft Defender for Cloud</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/monitor/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Monitor_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Monitor_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Monitor</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Microsoft Sentinel_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Microsoft Sentinel_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Microsoft Sentinel</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/catalyst" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Products&quot;, &quot;cN&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Catalyst_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Products_Hybrid &#x2B; multicloud_Azure Catalyst_nav&quot;, &quot;ehn&quot;: &quot;Products&quot;}">Azure Catalyst</a>
+        </uhf-dropdown-column>
+
+
+</uhf-dropdown>
+
+
+<uhf-dropdown 
+    text="Solutions" 
+        id=""
+    data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}"
+>
+    
+
+        <uhf-dropdown-column title="Featured" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/" id="c-shellmenu_categoryall" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_View all solutions (40&#x2B;)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_View all solutions (40&#x2B;)_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">View all solutions (40&#x2B;)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/medium-small-business-cloud-computing/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_Cloud solutions for small and medium businesses_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_Cloud solutions for small and medium businesses_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Cloud solutions for small and medium businesses</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/migration/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_Cloud migration and modernization center_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_Cloud migration and modernization center_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Cloud migration and modernization center</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/data-analytics-ai/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_Data analytics for AI_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_Data analytics for AI_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Data analytics for AI</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/category/databases/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_Azure Databases_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_Azure Databases_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Azure Databases</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/ai/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_AI apps and agents_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_AI apps and agents_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">AI apps and agents</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://marketplace.microsoft.com/en-us?ocid=cmmlfmswr62" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_Microsoft Marketplace_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_Microsoft Marketplace_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Microsoft Marketplace</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/sovereignty" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Featured_Microsoft Sovereign Cloud_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Featured_Microsoft Sovereign Cloud_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Microsoft Sovereign Cloud</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="AI" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/ai/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_AI_AI apps and agents_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_AI_AI apps and agents_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">AI apps and agents</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/ai/responsible-ai-with-azure" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_AI_Responsible AI with Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_AI_Responsible AI with Azure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Responsible AI with Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/high-performance-computing/ai-infrastructure/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_AI_AI Infrastructure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_AI_AI Infrastructure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">AI Infrastructure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/data-analytics-ai/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_AI_Data analytics for AI_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_AI_Data analytics for AI_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Data analytics for AI</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/machine-learning-ops/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_AI_Machine learning operations (MLOps)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_AI_Machine learning operations (MLOps)_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Machine learning operations (MLOps)</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Application development" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/power-platform/products/power-apps/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Application development_Low-code application development on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Application development_Low-code application development on Azure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Low-code application development on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/integration-services/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Application development_Integration Services_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Application development_Integration Services_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Integration Services</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/serverless/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Application development_Serverless computing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Application development_Serverless computing_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Serverless computing</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/devops/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Application development_DevOps_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Application development_DevOps_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">DevOps</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Cloud migration and modernization" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/migration/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Migration and modernization center_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Migration and modernization center_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Migration and modernization center</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/migration/web-applications/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_.NET apps migration_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_.NET apps migration_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">.NET apps migration</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/products/category/databases/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Databases on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Databases on Azure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Databases on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/linux-on-azure/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Linux on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Linux on Azure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Linux on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/oracle/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Oracle on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_Migration and modernization center_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Oracle on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/sap/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_SAP on the Microsoft Cloud_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Cloud migration and modernization_SAP on the Microsoft Cloud_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">SAP on the Microsoft Cloud</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Hybrid Cloud and infrastructure" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/adaptive-cloud/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_Adaptive cloud_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_Adaptive cloud_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Adaptive cloud</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/high-performance-computing/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_High-performance computing (HPC)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_High-performance computing (HPC)_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">High-performance computing (HPC)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/azure-iaas" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_Infrastructure as a service (IaaS)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_Infrastructure as a service (IaaS)_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Infrastructure as a service (IaaS)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/resiliency" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_Resiliency_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Hybrid Cloud and infrastructure_Resiliency_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Resiliency</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Resources" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/azure-essentials" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Resources_Azure Essentials_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Resources_Azure Essentials_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Azure Essentials</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/azure-accelerate/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Resources_Frontier Accelerate for Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Resources_Frontier Accelerate for Azure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Frontier Accelerate for Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/finops/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Resources_FinOps on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Resources_FinOps on Azure_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">FinOps on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://marketplace.microsoft.com/en-us?ocid=cmmlfmswr62" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Solutions&quot;, &quot;cN&quot;: &quot;CatNav_Solutions_Resources_Microsoft Marketplace_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Solutions_Resources_Microsoft Marketplace_nav&quot;, &quot;ehn&quot;: &quot;Solutions&quot;}">Microsoft Marketplace</a>
+        </uhf-dropdown-column>
+
+
+</uhf-dropdown>
+
+
+<uhf-dropdown 
+    text="Pricing" 
+        id=""
+    data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}"
+>
+    
+
+        <uhf-dropdown-column title="Explore" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Explore_Azure pricing overview_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Explore_Azure pricing overview_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Azure pricing overview</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Explore_Create an Azure account_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Explore_Create an Azure account_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Create an Azure account</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/free-services/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Explore_Free Azure services_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Explore_Free Azure services_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Free Azure services</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/purchase-options/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Explore_Flexible purchase options_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Explore_Flexible purchase options_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Flexible purchase options</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Evaluate" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/calculator/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Evaluate_Pricing calculator_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Evaluate_Pricing calculator_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Pricing calculator</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/finops/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Evaluate_FinOps on Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Evaluate_FinOps on Azure_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">FinOps on Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/solutions/maximize-roi-from-ai" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Evaluate_Maximize ROI from AI_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Evaluate_Maximize ROI from AI_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Maximize ROI from AI</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Optimize" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/offers/savings-plans/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Optimize_Azure savings plans_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Optimize_Azure savings plans_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Azure savings plans</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/offers/reservations" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Optimize_Azure reservations_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Optimize_Azure reservations_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Azure reservations</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/offers/hybrid-benefit/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_Optimize_Azure Hybrid Benefit_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_Optimize_Azure Hybrid Benefit_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Azure Hybrid Benefit</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="By Product" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_Virtual Machines_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_Virtual Machines_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Virtual Machines</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/details/azure-sql-managed-instance/single/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_Azure SQL_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_Azure SQL_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Azure SQL</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_Microsoft Foundry_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_Microsoft Foundry_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Microsoft Foundry</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_Microsoft Fabric_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_Microsoft Fabric_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Microsoft Fabric</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/details/kubernetes-service/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_Azure Kubernetes Service (AKS)_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_Azure Kubernetes Service (AKS)_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Azure Kubernetes Service (AKS)</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/details/defender-for-cloud/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_Microsoft Defender for Cloud_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_Microsoft Defender for Cloud_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">Microsoft Defender for Cloud</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/pricing/#Pricing-by-product" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Pricing&quot;, &quot;cN&quot;: &quot;CatNav_Pricing_By Product_View more_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Pricing_By Product_View more_nav&quot;, &quot;ehn&quot;: &quot;Pricing&quot;}">View more</a>
+        </uhf-dropdown-column>
+
+
+</uhf-dropdown>
+
+
+<uhf-dropdown 
+    text="Partners" 
+        id=""
+    data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Partners&quot;, &quot;cN&quot;: &quot;CatNav_Partners_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Partners_nav&quot;, &quot;ehn&quot;: &quot;Partners&quot;}"
+>
+    
+
+            <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/software-development-companies/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Partners&quot;, &quot;cN&quot;: &quot;CatNav_Partners_Software Development Companies_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Partners_Software Development Companies_nav&quot;, &quot;ehn&quot;: &quot;Partners&quot;}">Software Development Companies</a>
+            <a class="uhf-nav-item uhf-dropdown-link" href="https://marketplace.microsoft.com/en-us/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Partners&quot;, &quot;cN&quot;: &quot;CatNav_Partners_Microsoft Marketplace_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Partners_Microsoft Marketplace_nav&quot;, &quot;ehn&quot;: &quot;Partners&quot;}">Microsoft Marketplace</a>
+            <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/partners/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Partners&quot;, &quot;cN&quot;: &quot;CatNav_Partners_Find a partner_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Partners_Find a partner_nav&quot;, &quot;ehn&quot;: &quot;Partners&quot;}">Find a partner</a>
+            <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/partners/resources-for-partners" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Partners&quot;, &quot;cN&quot;: &quot;CatNav_Partners_Resources for Azure partners_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Partners_Resources for Azure partners_nav&quot;, &quot;ehn&quot;: &quot;Partners&quot;}">Resources for Azure partners</a>
+
+
+</uhf-dropdown>
+
+
+<uhf-dropdown 
+    text="Resources" 
+        id=""
+    data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}"
+>
+    
+
+        <uhf-dropdown-column title="Learning" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/get-started/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Learning_Get started with Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Learning_Get started with Azure_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Get started with Azure</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/customer-stories" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Learning_Customer stories_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Learning_Customer stories_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Customer stories</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/research/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Learning_Analyst reports, white papers, and e-books_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Learning_Analyst reports, white papers, and e-books_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Analyst reports, white papers, and e-books</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/videos" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Learning_Videos_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Learning_Videos_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Videos</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Learning_Learn more about cloud computing_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Learning_Learn more about cloud computing_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Learn more about cloud computing</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Technical resources" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://learn.microsoft.com/en-us/azure/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Technical resources_Documentation_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Technical resources_Documentation_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Documentation</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/get-started/azure-portal" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Technical resources_Explore Azure portal_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Technical resources_Explore Azure portal_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Explore Azure portal</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/developers/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Technical resources_Developer resources_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Technical resources_Developer resources_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Developer resources</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://go.microsoft.com/fwlink/p/?linkid=2236542" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Technical resources_Quickstart templates_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Technical resources_Quickstart templates_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Quickstart templates</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://www.microsoft.com/en-us/startups" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Technical resources_Resources for startups_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Technical resources_Resources for startups_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Resources for startups</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="Community" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://developer.microsoft.com/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Community_Developer community_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Community_Developer community_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Developer community</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/students/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Community_Students_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Community_Students_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Students</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/partners/resources-for-partners" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_Community_Azure for partners_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_Community_Azure for partners_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Azure for partners</a>
+        </uhf-dropdown-column>
+        <uhf-dropdown-column title="What&#x27;s new" show-tooltip="false" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/blog/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_What&#x27;s new_Blog_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_What&#x27;s new_Blog_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Blog</a>
+                    <a class="uhf-nav-item uhf-dropdown-link" href="https://azure.microsoft.com/en-us/resources/events/" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Resources&quot;, &quot;cN&quot;: &quot;CatNav_Resources_What&#x27;s new_Events and Webinars_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_What&#x27;s new_Events and Webinars_nav&quot;, &quot;ehn&quot;: &quot;Resources&quot;}">Events and Webinars</a>
+        </uhf-dropdown-column>
+
+
+</uhf-dropdown>
+
+    <a class="uhf-nav-item uhf-nav-link" href="https://learn.microsoft.com/azure" id="c-shellmenu_custom_newtab_learn_bhvr231" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Learn&quot;, &quot;cN&quot;: &quot;CatNav_Learn_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Learn_nav&quot;, &quot;ehn&quot;: &quot;Learn&quot;}">Learn</a>
+
+
+    <a class="uhf-nav-item uhf-nav-link" href="https://azure.microsoft.com/en-us/support/" id="c-shellmenu_custom_newtab_support" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Support&quot;, &quot;cN&quot;: &quot;CatNav_Support_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Support_nav&quot;, &quot;ehn&quot;: &quot;Support&quot;}">Support</a>
+
+
+    <a class="uhf-nav-item uhf-nav-link" href="https://azure.microsoft.com/en-us/contact" id="c-shellmenu_custom_contactsales_bhvr124" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Contact Sales&quot;, &quot;cN&quot;: &quot;CatNav_Contact Sales_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Resources_ContactSales_nav&quot;, &quot;ehn&quot;: &quot;Resources_ContactSales&quot;}">Contact Sales</a>
+
+
+    <a class="uhf-nav-item uhf-nav-link" href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" id="c-shellmenu_custom_button_solid_tryforfree_bhvr210_themed" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Get started with Azure&quot;, &quot;cN&quot;: &quot;CatNav_Get started with Azure_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Get started with Azure_nav&quot;, &quot;ehn&quot;: &quot;Get started with Azure&quot;}">Get started with Azure</a>
+
+
+    <a class="uhf-nav-item uhf-nav-link" href="https://portal.azure.com/" id="c-shellmenu_custom_button_outline_newtab_signin_bhvr100" data-m="{&quot;compnm&quot;: &quot;UHF&quot;, &quot;view&quot;: &quot;UHF&quot;, &quot;pa&quot;: &quot;UniversalHeader&quot;, &quot;hn&quot;: &quot;Sign in&quot;, &quot;cN&quot;: &quot;CatNav_Sign in_nav&quot;, &quot;ecn&quot;: &quot;CatNav_Sign in_nav&quot;, &quot;ehn&quot;: &quot;Sign in&quot;}">Sign in</a>
+</uhf-contextual-nav>    <uhf-actions slot="actions">
+        
+
+            <uhf-search 
+                slot="search" 
+                placeholder="Search Azure"
+                search-label="Search"
+                cancel-label="Cancel"
+                suggestions-available-text="{0} suggestions available"
+                searchUrl="https://azure.microsoft.com/en-us/search/"
+                autoSuggestUrl=""
+                queryParameterName="q"
+                            >
+            </uhf-search>
+    </uhf-actions>
+</uhf-header>
+
+</div>
+
+
+<main id="wp--skip-link--target" class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained wp-block-pattern" style="padding-top:var(--wp--preset--spacing--md);padding-bottom:var(--wp--preset--spacing--4-xl)">
+<div class="wp-block-group alignfull is-style-rounded-md has-acom-energy-blue-600-background-color has-background has-global-padding is-layout-constrained wp-container-core-group-is-layout-1917be83 wp-block-group-is-layout-constrained" style="margin-top:var(--wp--preset--spacing--lg);padding-top:var(--wp--preset--spacing--md);padding-bottom:var(--wp--preset--spacing--md);background-image:url(&apos;https://azure.microsoft.com/en-us/blog/wp-content/themes/azure/dist/images/textured-background.png&apos;);background-size:cover;">
+<div class="wp-block-group alignwide has-white-color has-text-color has-link-color wp-elements-1 has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="padding-bottom:var(--wp--preset--spacing--2-xl)">
+<div class="wp-block-columns alignwide are-vertically-aligned-center is-style-breadcrumbs is-layout-flex wp-container-core-columns-is-layout-5d2f3228 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
+<div class="wp-block-bloginabox-theme-breadcrumbs">
+	
+<nav class="breadcrumbs" aria-label="breadcrumbs" data-bi-an="Breadcrumb">
+	<ol class="breadcrumbs__list">
+					<li class="breadcrumbs__item">
+									<a
+						href="https://azure.microsoft.com/en-us/blog/"
+						class="breadcrumbs__link"
+						data-bi-an="Breadcrumb"
+						data-bi-cn="Blog home"
+						data-bi-ct="breadcrumb link"
+					>
+						Blog home					</a>
+							</li>
+					<li class="breadcrumbs__item">
+									<span
+						class="breadcrumbs__link"
+						data-bi-an="Breadcrumb"
+						data-bi-cn="Azure Maia for the era of AI: From silicon to software to systems"
+						data-bi-ct="breadcrumb link"
+						aria-current="location"
+					>
+						Azure Maia for the era of AI: From silicon to software to systems					</span>
+							</li>
+			</ol>
+</nav>
+</div>
+</div>
+
+
+
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%"></div>
+</div>
+
+
+
+<div class="wp-block-bloginabox-theme-card--hero alignwide wp-block-bloginabox-theme-card">
+	
+<article
+	class="card-block card-block--hero  card-block--has-media not-visible"
+			 data-bi-an="Single Header"	data-bi-id="32949"
+	data-bi-cn="Azure Maia for the era of AI: From silicon to software to systems"
+	data-bi-ct="card link"
+		data-wp-interactive="bloginabox-theme/card"
+	data-wp-init="actions.init"
+	data-wp-class--not-visible="!context.isVisible"
+	data-wp-context='{"id": "32949"}'
+>
+			<div class="card-block__media">
+			<div class="card-block__media-container">
+								<img width="1260" height="708" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/MSFT_Azure_MAR28_315148_Blog_BlogHeader_240402_V2-FI.webp" class="attachment-full size-full" alt="computer chips against an abstract background" />			</div>
+		</div>
+	
+	<div class="card-block__content-wrapper">
+		<div class="card-block__content">
+			<div class="card-block__meta">
+			
+			<span class="card-block__meta-item card-block__meta-item--date">
+				<time datetime="2024-04-03T09:00:00-07:00">
+					April 3, 2024				</time>
+			</span>
+
+			<span class="card-block__meta-item card-block__meta-item--read-time">
+				3 min read			</span>
+		</div>
+
+			<h1 class="card-block__title">
+									Azure Maia for the era of AI: From silicon to software to systems							</h1>
+
+							<div class="card-block__byline">
+					By&nbsp;<a href="https://azure.microsoft.com/en-us/blog/author/rani-borkar/" rel="author" class="author url fn">Rani Borkar<span class="visually-hidden">, view all posts by this author</span></a>, <a href="https://azure.microsoft.com/en-us/blog/author/andrew-wall/" rel="author" class="author url fn">Andrew Wall<span class="visually-hidden">, view all posts by this author</span></a>, <a href="https://azure.microsoft.com/en-us/blog/author/prasanth-pulavarthi/" rel="author" class="author url fn">Prasanth Pulavarthi<span class="visually-hidden">, view all posts by this author</span></a> and <a href="https://azure.microsoft.com/en-us/blog/author/yuan-yu/" rel="author" class="author url fn">Yuan Yu<span class="visually-hidden">, view all posts by this author</span></a>				</div>
+			
+			
+			
+					</div>
+	</div>
+</article>
+</div>
+</div>
+</div>
+
+
+
+<div class="wp-block-columns alignfull is-style-sidebar is-layout-flex wp-container-core-columns-is-layout-6359c5ef wp-block-columns-is-layout-flex" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--3-xl);padding-right:0;padding-bottom:var(--wp--preset--spacing--2-xl);padding-left:0">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"><aside class="wp-block-template-part wp-block-template-part--post-sidebar">
+<div class="social-share wp-block-bloginabox-theme-social-share">
+
+			<h2 class="social-share__headline">Share</h2>
+	
+	<ul class="social-share__list" data-bi-an="Rail">
+					<li class="social-share__item">
+				<a
+					href="https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/"
+					data-bi-bhvr="120"
+					data-bi-tn="Social share"
+					data-bi-ct="share link"
+					data-bi-cn="Copy share link"
+					aria-label="Copy share link"
+											data-copy-url="https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/"
+						class="social-share__link social-share--share-link copy-link"
+									>
+					<span  aria-hidden="true" class="bloginabox-theme-svg"></span>											<span class="social-share__copy-notice" id="copy-notice">
+							Link copied to clipboard!						</span>
+									</a>
+			</li>
+					<li class="social-share__item">
+				<a
+					href="https://www.facebook.com/sharer/sharer.php?u=https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/"
+					data-bi-bhvr="120"
+					data-bi-tn="Social share"
+					data-bi-ct="share link"
+					data-bi-cn="Share on Facebook"
+					aria-label="Share on Facebook"
+											target="_blank"
+						rel="noreferrer noopener"
+						class="social-share__link social-share--facebook"
+									>
+					<span  aria-hidden="true" class="bloginabox-theme-svg"></span>									</a>
+			</li>
+					<li class="social-share__item">
+				<a
+					href="https://twitter.com/intent/tweet?url=https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/&#038;text=Azure+Maia+for+the+era+of+AI%3A+From+silicon+to+software%E2%80%AFto+systems"
+					data-bi-bhvr="120"
+					data-bi-tn="Social share"
+					data-bi-ct="share link"
+					data-bi-cn="Share on X"
+					aria-label="Share on X"
+											target="_blank"
+						rel="noreferrer noopener"
+						class="social-share__link social-share--x"
+									>
+					<span  aria-hidden="true" class="bloginabox-theme-svg"></span>									</a>
+			</li>
+					<li class="social-share__item">
+				<a
+					href="https://www.linkedin.com/sharing/share-offsite/?url=https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/"
+					data-bi-bhvr="120"
+					data-bi-tn="Social share"
+					data-bi-ct="share link"
+					data-bi-cn="Share on LinkedIn"
+					aria-label="Share on LinkedIn"
+											target="_blank"
+						rel="noreferrer noopener"
+						class="social-share__link social-share--linkedin"
+									>
+					<span  aria-hidden="true" class="bloginabox-theme-svg"></span>									</a>
+			</li>
+			</ul>
+</div>
+
+
+
+<div style="height:var(--wp--preset--spacing--lg)" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+<div class="taxonomy-list wp-block-bloginabox-theme-post-taxonomy-list" data-bi-an="Rail" data-initial-visible-tags="5" data-expand-text-more="Show more" data-expand-text-less="Show less">
+	<div class="taxonomy-terms" data-taxonomy="category"><h2 id="post-taxonomy-list-1-category-32949-heading" class="taxonomy-terms__heading">Categories</h2><ul class="taxonomy-terms__list" id="post-taxonomy-list-1-category-32949" aria-labelledby="post-taxonomy-list-1-category-32949-heading"><li class="taxonomy-terms__term"><a href="https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/" class="taxonomy-terms__link" data-bi-id="1454" data-bi-name="category" data-bi-cn="AI + machine learning" data-bi-ct="Post Categories">AI + machine learning</a></li></ul></div><div class="taxonomy-terms" data-taxonomy="audience"><h2 id="post-taxonomy-list-1-audience-32949-heading" class="taxonomy-terms__heading">Audience</h2><ul class="taxonomy-terms__list" id="post-taxonomy-list-1-audience-32949" aria-labelledby="post-taxonomy-list-1-audience-32949-heading"><li class="taxonomy-terms__term"><a href="https://azure.microsoft.com/en-us/blog/audience/data-professionals/" class="taxonomy-terms__link" data-bi-id="3057" data-bi-name="audience" data-bi-cn="Data professionals" data-bi-ct="Post Categories">Data professionals</a></li><li class="taxonomy-terms__term"><a href="https://azure.microsoft.com/en-us/blog/audience/developers/" class="taxonomy-terms__link" data-bi-id="3055" data-bi-name="audience" data-bi-cn="Developers" data-bi-ct="Post Categories">Developers</a></li><li class="taxonomy-terms__term"><a href="https://azure.microsoft.com/en-us/blog/audience/it-implementors/" class="taxonomy-terms__link" data-bi-id="3056" data-bi-name="audience" data-bi-cn="IT implementors" data-bi-ct="Post Categories">IT implementors</a></li></ul></div><div class="taxonomy-terms" data-taxonomy="content-type"><h2 id="post-taxonomy-list-1-content-type-32949-heading" class="taxonomy-terms__heading">Content types</h2><ul class="taxonomy-terms__list" id="post-taxonomy-list-1-content-type-32949" aria-labelledby="post-taxonomy-list-1-content-type-32949-heading"><li class="taxonomy-terms__term"><a href="https://azure.microsoft.com/en-us/blog/content-type/thought-leadership/" class="taxonomy-terms__link" data-bi-id="1481" data-bi-name="content-type" data-bi-cn="Thought leadership" data-bi-ct="Post Categories">Thought leadership</a></li></ul></div><div class="taxonomy-terms taxonomy-terms--all-hidden" data-taxonomy="product"><h2 id="post-taxonomy-list-1-product-32949-heading" class="taxonomy-terms__heading">Products</h2><ul class="taxonomy-terms__list" id="post-taxonomy-list-1-product-32949" aria-labelledby="post-taxonomy-list-1-product-32949-heading"><li class="taxonomy-terms__term taxonomy-terms__hidden"><a href="https://azure.microsoft.com/en-us/blog/product/azure-ai/" class="taxonomy-terms__link" data-bi-id="1803" data-bi-name="product" data-bi-cn="Azure AI" data-bi-ct="Post Categories">Azure AI</a></li></ul></div></div>
+
+
+
+
+<div style="height:var(--wp--preset--spacing--lg)" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+</aside></div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"><div class="entry-content wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
+<p class="wp-block-paragraph">As the pace of AI and the transformation it enables across industries continues to accelerate, Microsoft is committed to building and enhancing our global cloud infrastructure to meet the needs from customers and developers with faster, more performant, and more efficient compute and AI solutions. Azure AI infrastructure comprises technology from industry leaders as well as Microsoft’s own innovations, including Azure Maia 100, Microsoft’s first in-house AI accelerator, <a href="http://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/">announced in November</a>. In this blog, we will dive deeper into the technology and journey of developing Azure Maia 100, the co-design of hardware and software from the ground up, built to run cloud-based AI workloads and optimized for Azure AI infrastructure.</p>
+
+
+
+<h2 class="wp-block-heading" id="azure-maia-100-pushing-the-boundaries-of-semiconductor-innovation"><strong>Azure Maia 100, pushing the boundaries of semiconductor innovation</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Maia 100 was designed to run cloud-based AI workloads, and the design of the chip was informed by Microsoft’s experience in running complex and large-scale AI workloads such as Microsoft Copilot. Maia 100 is one of the largest processors made on 5nm node using advanced packaging technology from TSMC.&nbsp;&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Through collaboration with Azure customers and leaders in the semiconductor ecosystem, such as foundry and EDA partners, we will continue to apply real-world workload requirements to our silicon design, optimizing the entire stack from silicon to service, and delivering the best technology to our customers to empower them to achieve more.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="900" height="600" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Maia-100-in-hand.jpg" alt="Azure Maia 100, Microsoft’s first in-house AI accelerator" class="wp-image-32978" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Maia-100-in-hand.jpg 900w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Maia-100-in-hand-300x200.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Maia-100-in-hand-768x512.jpg 768w" sizes="(max-width: 900px) 100vw, 900px" /></figure>
+
+
+
+<h2 class="wp-block-heading" id="end-to-end-systems-optimization-designed-for-scalability-and-sustainability"><strong>End-to-end systems optimization, designed for scalability and sustainability</strong>&nbsp;</h2>
+
+
+
+<p class="wp-block-paragraph">When developing the architecture for the Azure Maia AI accelerator series, Microsoft reimagined the end-to-end stack so that our systems could handle frontier models more efficiently and in less time. AI workloads demand infrastructure that is dramatically different from other cloud compute workloads, requiring increased power, cooling, and networking capability. Maia 100&#8217;s custom rack-level power distribution and management integrates with Azure infrastructure to achieve dynamic power optimization.&nbsp;Maia 100 servers are designed with a fully-custom, Ethernet-based network protocol with aggregate bandwidth of 4.8 terabits per accelerator to enable better scaling and end-to-end workload performance.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">When we developed Maia 100, we also built a dedicated “sidekick” to match the thermal profile of the chip and added rack-level, closed-loop liquid cooling to Maia 100 accelerators and their host CPUs to achieve higher efficiency. This architecture allows us to bring Maia 100 systems into our existing datacenter infrastructure, and to fit more servers into these facilities, all within our existing footprint. The Maia 100 sidekicks are also built and manufactured to meet our zero waste commitment.&nbsp;</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="900" height="600" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/5D4_8642.jpg" alt="The server rack and cooling “sidekick” for Azure Maia 100" class="wp-image-32979" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/5D4_8642.jpg 900w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/5D4_8642-300x200.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/5D4_8642-768x512.jpg 768w" sizes="(max-width: 900px) 100vw, 900px" /></figure>
+
+
+
+<h2 class="wp-block-heading" id="co-optimizing-hardware-and-software-from-the-ground-up-with-the-open-source-ecosystem">Co-optimizing hardware and software from the ground up with the open-source ecosystem&nbsp;</h2>
+
+
+
+<p class="wp-block-paragraph">From the start, transparency and collaborative advancement have been core tenets in our design philosophy as we build and develop Microsoft’s cloud infrastructure for compute and AI. Collaboration enables faster iterative development across the industry—and on the Maia 100 platform, we’ve cultivated an open community mindset from algorithmic data types to software to hardware.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">To make it easy to develop AI models on Azure AI infrastructure, Microsoft is creating the software for Maia 100 that integrates with popular open-source frameworks like PyTorch and ONNX Runtime. The software stack provides rich and comprehensive libraries, compilers, and tools to equip data scientists and developers to successfully run their models on Maia 100.&nbsp;</p>
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Maia-software.webp" alt="Diagram showing the software stack of Azure Maia 100" class="wp-image-32980 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Maia-software.webp"></figure>
+
+
+
+<p class="wp-block-paragraph">To optimize workload performance, AI hardware typically requires development of custom kernels that are silicon-specific. We envision seamless interoperability among AI accelerators in Azure, so we have integrated Triton from OpenAI. Triton is an open-source programming language that simplifies kernel authoring by abstracting the underlying hardware. This will empower developers with complete portability and flexibility without sacrificing efficiency and the ability to target AI workloads.&nbsp;</p>
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/AI-infra-software.webp" alt="Diagram showing the seamless development experience on Azure AI infrastructure" class="wp-image-32981 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/AI-infra-software.webp"></figure>
+
+
+
+<p class="wp-block-paragraph">Maia 100 is also the first implementation of the <a href="http://azure.microsoft.com/en-us/blog/fostering-ai-infrastructure-advancements-through-standardization/" target="_blank" rel="noreferrer noopener">Microscaling (MX) data format</a>, an industry-standardized data format that leads to faster model training and inferencing times. Microsoft has partnered with AMD, ARM, Intel, Meta, NVIDIA, and Qualcomm to release the v1.0 MX specification through the Open Compute Project community so that the entire AI ecosystem can benefit from these algorithmic improvements.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Azure Maia 100 is a unique innovation combining state-of-the-art silicon packaging techniques, ultra-high-bandwidth networking design, modern cooling and power management, and algorithmic co-design of hardware with software. We look forward to continuing to advance our goal of making AI real by introducing more silicon, systems, and software innovations into our datacenters globally.</p>
+
+
+
+<h2 class="wp-block-heading" id="learn-more">Learn more&nbsp;</h2>
+
+
+
+<ul class="wp-block-list">
+<li class="wp-block-list-item">Read the announcement: <a href="https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/">With a systems approach to chips, Microsoft aims to tailor everything ‘from silicon to service’ to meet AI demand</a>.</li>
+
+
+
+<li class="wp-block-list-item">Watch Satya Nadella&#8217;s keynote at Ignite 2023: <a href="https://www.youtube.com/watch?v=AHSboyXhjyw" target="_blank" rel="noreferrer noopener">AI Infrastructure: Satya Nadella at Microsoft Ignite 2023</a>.</li>
+
+
+
+<li class="wp-block-list-item">Watch a demo of GitHub Copilot running on Azure Maia 100: <a href="https://www.youtube.com/watch?v=c4SUhWBybXo" target="_blank" rel="noreferrer noopener">Inside Microsoft AI innovations with Mark Russinovich</a>.</li>
+
+
+
+<li class="wp-block-list-item">Learn more about <a href="https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fsolutions%2Fhigh-performance-computing%2Fai-infrastructure%2F&amp;data=05%7C02%7Cv-agiamalis%40microsoft.com%7Cb98f1d06c7df48e94b6308dc52764809%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638475915199828257%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=vHG%2Bu082dI7KOCQzlZm7jzO7lmvkJSJk7wDkrCBAOSk%3D&amp;reserved=0">Azure AI Infrastructure</a>.</li>
+
+
+
+<li class="wp-block-list-item">Learn more about <a href="https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fsolutions%2Fai%2F&amp;data=05%7C02%7Cv-agiamalis%40microsoft.com%7Cb98f1d06c7df48e94b6308dc52764809%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638475915199840560%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=hOyKG395evdb%2FKsTZr1i3nc03tgKXtieJ8uCYQxljKo%3D&amp;reserved=0">Azure AI</a>.</li>
+</ul>
+</div></div>
+</div>
+
+
+
+
+<div class="alignwide wp-block-bloginabox-theme-carousel is-layout-flow wp-block-bloginabox-theme-carousel-is-layout-flow wp-block-pattern has-peek" data-wp-interactive="bloginabox-theme/carousel" data-wp-class--has-peek="context.hasPeek" data-wp-context='{"isFirst":true,"isLast":false,"slides":[],"hasPeek":true}'>
+	<div
+		class="wp-block-bloginabox-theme-carousel__track"
+		data-wp-init="callbacks.init"
+		data-wp-on-window--resize="actions.onScroll"
+		data-wp-on--scroll="actions.onScroll"
+		style="--slides-per-view:3"
+	>
+		
+	
+<div class="wp-block-group is-layout-grid wp-block-group-is-layout-grid wp-block-bloginabox-theme-authors-loop is-layout-flow wp-block-bloginabox-theme-authors-loop-is-layout-flow">
+	
+		
+<div class="wp-block-bloginabox-theme-carousel-item is-layout-flow wp-block-bloginabox-theme-authors-loop-is-layout-flow">
+	
+			<div class="wp-block-bloginabox-theme-author-overview">
+	
+<header class="author-overview author-overview--card">
+	<div class="author-overview__media">
+					<div class="author-overview__avatar">
+									<img width="212" height="141" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2022/02/thumbnail_image002.png" class="avatar avatar-212 photo author-overview__avatar-img wp-post-image" alt="Rani Borkar&apos;s headshot." loading="lazy" />							</div>
+		
+			</div>
+
+	<div class="author-overview__content">
+					<h1 class="author-overview__title">
+			Rani Borkar			</h1>
+		
+					<p class="author-overview__byline">
+				President, Azure Hardware Systems and Infrastructure			</p>
+		
+													<a href="https://azure.microsoft.com/en-us/blog/author/rani-borkar/" class="author-overview__link" data-bi-bhvr="0" data-bi-cn="See posts by this author" data-bi-an="Get to know more about Rani Borkar">
+				See posts by this author			</a>
+			</div>
+</header>
+</div>
+
+		</div>
+
+	
+		
+<div class="wp-block-bloginabox-theme-carousel-item is-layout-flow wp-block-bloginabox-theme-authors-loop-is-layout-flow">
+	
+			<div class="wp-block-bloginabox-theme-author-overview">
+	
+<header class="author-overview author-overview--card">
+	<div class="author-overview__media">
+					<div class="author-overview__avatar">
+									<img width="212" height="165" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/03/andrew-18-scaled.jpg" class="avatar avatar-212 photo author-overview__avatar-img wp-post-image" alt="Headshot of Andrew Wall" loading="lazy" />							</div>
+		
+			</div>
+
+	<div class="author-overview__content">
+					<h1 class="author-overview__title">
+			Andrew Wall			</h1>
+		
+					<p class="author-overview__byline">
+				Partner Program Manager, Azure Maia			</p>
+		
+													<a href="https://azure.microsoft.com/en-us/blog/author/andrew-wall/" class="author-overview__link" data-bi-bhvr="0" data-bi-cn="See posts by this author" data-bi-an="Get to know more about Andrew Wall">
+				See posts by this author			</a>
+			</div>
+</header>
+</div>
+
+		</div>
+
+	
+		
+<div class="wp-block-bloginabox-theme-carousel-item is-layout-flow wp-block-bloginabox-theme-authors-loop-is-layout-flow">
+	
+			<div class="wp-block-bloginabox-theme-author-overview">
+	
+<header class="author-overview author-overview--card">
+	<div class="author-overview__media">
+					<div class="author-overview__avatar">
+									<img width="212" height="212" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2022/02/Prasanth-Pulavarthi-300x300.jpg" class="avatar avatar-212 photo author-overview__avatar-img wp-post-image" alt="Prasanth Pulavarthi" loading="lazy" />							</div>
+		
+			</div>
+
+	<div class="author-overview__content">
+					<h1 class="author-overview__title">
+			Prasanth Pulavarthi			</h1>
+		
+					<p class="author-overview__byline">
+				Partner Group Product Manager, AI Frameworks			</p>
+		
+													<a href="https://azure.microsoft.com/en-us/blog/author/prasanth-pulavarthi/" class="author-overview__link" data-bi-bhvr="0" data-bi-cn="See posts by this author" data-bi-an="Get to know more about Prasanth Pulavarthi">
+				See posts by this author			</a>
+			</div>
+</header>
+</div>
+
+		</div>
+
+	
+		
+<div class="wp-block-bloginabox-theme-carousel-item is-layout-flow wp-block-bloginabox-theme-authors-loop-is-layout-flow">
+	
+			<div class="wp-block-bloginabox-theme-author-overview">
+	
+<header class="author-overview author-overview--card">
+	<div class="author-overview__media">
+					<div class="author-overview__avatar">
+									<img width="212" height="212" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/04/Yuan-Yu-2-002-300x300.jpg" class="avatar avatar-212 photo author-overview__avatar-img wp-post-image" alt="a man wearing glasses and smiling at the camera" loading="lazy" />							</div>
+		
+			</div>
+
+	<div class="author-overview__content">
+					<h1 class="author-overview__title">
+			Yuan Yu			</h1>
+		
+					<p class="author-overview__byline">
+				Technical Fellow, Azure AI			</p>
+		
+													<a href="https://azure.microsoft.com/en-us/blog/author/yuan-yu/" class="author-overview__link" data-bi-bhvr="0" data-bi-cn="See posts by this author" data-bi-an="Get to know more about Yuan Yu">
+				See posts by this author			</a>
+			</div>
+</header>
+</div>
+
+		</div>
+
+	</div>
+
+	</div>
+	<div
+		class="wp-block-bloginabox-theme-carousel__navigation"
+		data-wp-class--is-disabled="context.isDisabled"
+	>
+		<button aria-disabled="true"
+			aria-label="Scroll to previous post"
+			class="wp-block-bloginabox-theme-carousel__arrow"
+			data-wp-bind--aria-disabled="context.isFirst"
+			data-wp-on--click="actions.onPrevious"
+			type="button"
+		>
+					</button>
+		<button aria-disabled="false"
+			aria-label="Scroll to next post"
+			class="wp-block-bloginabox-theme-carousel__arrow"
+			data-wp-bind--aria-disabled="context.isLast"
+			data-wp-on--click="actions.onNext"
+			type="button"
+		>
+					</button>
+	</div>
+</div>
+
+</main>
+
+
+
+<div style="padding-top:var(--wp--preset--spacing--4-xl);padding-bottom:var(--wp--preset--spacing--4-xl);padding-left:var(--wp--preset--spacing--4-xl);padding-right:var(--wp--preset--spacing--4-xl)" class="section alignfull has-navy-blue-300-background-color wp-block-bloginabox-theme-section has-global-padding is-layout-constrained wp-container-bloginabox-theme-section-is-layout-0b8b7ce1 wp-block-bloginabox-theme-section-is-layout-constrained wp-block-pattern">
+	
+<div
+	class="section__background alignfull is-layout-constrained"
+	>
+
+				<div class="section-background-image-wrapper section-background-image-wrapper--light section-background-image-wrapper--desktop alignfull" style="opacity: 100%">
+							<img src="https://azure.microsoft.com/en-us/blog/wp-content/themes/azure/dist/images/section-footer-bg-day.png" alt="" class="section-background__image" />					</div>
+	
+				<div class="section-background-image-wrapper section-background-image-wrapper--dark section-background-image-wrapper--desktop alignfull" style="opacity: 100%">
+							<img src="https://azure.microsoft.com/en-us/blog/wp-content/themes/azure/dist/images/section-footer-bg-night.png" alt="" class="section-background__image" />					</div>
+	
+		
+		</div>
+<div class="section__content alignfull is-layout-constrained">
+	
+
+
+<div class="wp-block-group alignwide recent-posts-grid has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-bottom:var(--wp--preset--spacing--2-xl);padding-top:var(--wp--preset--spacing--2-xl);padding-bottom:var(--wp--preset--spacing--2-xl)">
+<h2 class="wp-block-heading alignwide has-white-color has-text-color has-link-color wp-elements-2" id="related-posts" style="margin-bottom:var(--wp--preset--spacing--lg)">Related posts</h2>
+
+
+
+<div data-bi-an="Related Articles" data-query-id="3" class="wp-block-query alignwide is-layout-flow wp-block-query-is-layout-flow"><ul role="list" class="columns-3 wp-block-post-template is-layout-grid wp-container-core-post-template-is-layout-857727da wp-block-post-template-is-layout-grid"><li role="listitem" class="wp-block-post post-55905 post type-post status-publish format-standard has-post-thumbnail hentry category-ai-machine-learning tag-microsoft-iq audience-business-decision-makers audience-it-decision-makers content-type-announcements product-microsoft-foundry review-flag-3-1680286581-173 review-flag-6-1680286581-909 review-flag-priva-1680286584-258">
+
+<div class="wp-block-bloginabox-theme-card--default wp-block-bloginabox-theme-card wp-block-null">
+	
+<article data-bi-an="Related Articles"
+	class="card-block card-block--default is-clickable card-block--has-media not-visible"
+				data-bi-id="55905"
+	data-bi-cn="GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust"
+	data-bi-ct="card link"
+		data-wp-interactive="bloginabox-theme/card"
+	data-wp-init="actions.init"
+	data-wp-class--not-visible="!context.isVisible"
+	data-wp-context='{"id": "55905"}'
+>
+			<div class="card-block__media">
+			<div class="card-block__media-container">
+								<img width="2560" height="1440" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/GPT-Ada_GPT-6.3_Astra_Blog_Header_3840x2160-scaled.webp" class="attachment-full size-full" alt="The Microsoft Foundry logo" loading="lazy" />			</div>
+		</div>
+	
+	<div class="card-block__content-wrapper">
+		<div class="card-block__content">
+			<div class="card-block__meta">
+			
+			<span class="card-block__meta-item card-block__meta-item--date">
+				<time datetime="2026-12-21T06:00:00-08:00">
+					December 21				</time>
+			</span>
+
+			<span class="card-block__meta-item card-block__meta-item--read-time">
+				5 min read			</span>
+		</div>
+
+			<h3 class="card-block__title">
+									<a
+						href="https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+																		data-bi-cn="GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust"
+						data-bi-id="55905"
+						data-bi-ct="title link"
+						data-bi-tn="content-card"
+					>
+						GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust						<span class="card-block__title-glyph card-block__title-chevron-right" aria-hidden="true"></span>					</a>
+							</h3>
+
+			
+			
+			
+					</div>
+	</div>
+</article>
+</div>
+
+</li><li role="listitem" class="wp-block-post post-55735 post type-post status-publish format-standard has-post-thumbnail hentry category-ai-machine-learning category-devops category-management-and-governance tag-ai tag-datacenter tag-generative-ai audience-business-decision-makers audience-it-decision-makers content-type-partnerships product-github-copilot product-microsoft-copilot-for-azure product-microsoft-foundry review-flag-1680286581-364 review-flag-4-1680286581-250 review-flag-microsofts">
+
+<div class="wp-block-bloginabox-theme-card--default wp-block-bloginabox-theme-card wp-block-null">
+	
+<article data-bi-an="Related Articles"
+	class="card-block card-block--default is-clickable card-block--has-media not-visible"
+				data-bi-id="55735"
+	data-bi-cn="Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale"
+	data-bi-ct="card link"
+		data-wp-interactive="bloginabox-theme/card"
+	data-wp-init="actions.init"
+	data-wp-class--not-visible="!context.isVisible"
+	data-wp-context='{"id": "55735"}'
+>
+			<div class="card-block__media">
+			<div class="card-block__media-container">
+								<img width="1920" height="1080" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Microsoft-Azure-NVIDIA-4.jpg" class="attachment-full size-full" alt="Three people look at a datacenter" loading="lazy" />			</div>
+		</div>
+	
+	<div class="card-block__content-wrapper">
+		<div class="card-block__content">
+			<div class="card-block__meta">
+			
+			<span class="card-block__meta-item card-block__meta-item--date">
+				<time datetime="2026-12-17T09:00:00-08:00">
+					December 17				</time>
+			</span>
+
+			<span class="card-block__meta-item card-block__meta-item--read-time">
+				4 min read			</span>
+		</div>
+
+			<h3 class="card-block__title">
+									<a
+						href="https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/"
+																		data-bi-cn="Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale"
+						data-bi-id="55735"
+						data-bi-ct="title link"
+						data-bi-tn="content-card"
+					>
+						Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale						<span class="card-block__title-glyph card-block__title-chevron-right" aria-hidden="true"></span>					</a>
+							</h3>
+
+			
+			
+			
+					</div>
+	</div>
+</article>
+</div>
+
+</li><li role="listitem" class="wp-block-post post-55762 post type-post status-publish format-standard has-post-thumbnail hentry category-ai-machine-learning category-devops category-management-and-governance category-migration tag-copilot tag-finops audience-it-decision-makers content-type-thought-leadership product-azure-resource-manager product-github-copilot product-microsoft-copilot-for-azure product-cost-management product-microsoft-foundry review-flag-1680286584-658 review-flag-1-1680286581-825 review-flag-fall-1680286584-980 review-flag-forre-1680286585-445 review-flag-infor-1680286585-108 review-flag-new-1680286579-546 review-flag-vm-1680286585-143">
+
+<div class="wp-block-bloginabox-theme-card--default wp-block-bloginabox-theme-card wp-block-null">
+	
+<article data-bi-an="Related Articles"
+	class="card-block card-block--default is-clickable card-block--has-media not-visible"
+				data-bi-id="55762"
+	data-bi-cn="The path from AI spend to AI value runs through your infrastructure"
+	data-bi-ct="card link"
+		data-wp-interactive="bloginabox-theme/card"
+	data-wp-init="actions.init"
+	data-wp-class--not-visible="!context.isVisible"
+	data-wp-context='{"id": "55762"}'
+>
+			<div class="card-block__media">
+			<div class="card-block__media-container">
+								<img width="2560" height="1440" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Azure-AIPlatform-Dark-2-copy1-scaled.jpg" class="attachment-full size-full" alt="" loading="lazy" role="presentation" />			</div>
+		</div>
+	
+	<div class="card-block__content-wrapper">
+		<div class="card-block__content">
+			<div class="card-block__meta">
+			
+			<span class="card-block__meta-item card-block__meta-item--date">
+				<time datetime="2026-12-14T09:00:00-08:00">
+					December 14				</time>
+			</span>
+
+			<span class="card-block__meta-item card-block__meta-item--read-time">
+				5 min read			</span>
+		</div>
+
+			<h3 class="card-block__title">
+									<a
+						href="https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"
+																		data-bi-cn="The path from AI spend to AI value runs through your infrastructure"
+						data-bi-id="55762"
+						data-bi-ct="title link"
+						data-bi-tn="content-card"
+					>
+						The path from AI spend to AI value runs through your infrastructure						<span class="card-block__title-glyph card-block__title-chevron-right" aria-hidden="true"></span>					</a>
+							</h3>
+
+			
+			
+			
+					</div>
+	</div>
+</article>
+</div>
+
+</li></ul></div>
+</div>
+
+
+
+
+<div class="alignwide is-style-default wp-block-bloginabox-theme-promotional wp-block-pattern">
+	
+<div class="promotional promotional--has-media promotional--media-right">
+	<div class="promotional__wrapper">
+		<div class="promotional__content-wrapper">
+			<div class="promotional__content">
+				
+
+<p class="has-eyebrow-small-font-size wp-block-paragraph" style="font-style:normal;font-weight:600">WE ARE MICROSOFT</p>
+
+
+
+<h2 class="wp-block-heading" id="explore-microsoft-foundry">Explore Microsoft Foundry</h2>
+
+
+
+<p class="wp-block-paragraph">The future of AI starts here. Envision your next great AI app with the latest technologies. Get started with Azure.</p>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a aria-label="Learn more about Microsoft Foundry: Explore Microsoft Foundry" data-bi-an="Global CTA" data-bi-ct="cta link" data-bi-id="cta-block" class="wp-block-button__link wp-element-button" href="https://azure.microsoft.com/en-us/products/ai-foundry/" target="_blank" rel="noopener noreferrer">Learn more about Microsoft Foundry</a></div>
+</div>
+
+			</div>
+		</div>
+					<div class="promotional__media-wrapper">
+				<div class="promotional__media">
+											<img src="https://azure.microsoft.com/en-us/blog/wp-content/themes/azure/dist/images/promotional-cta.png" alt="" loading="lazy" />
+									</div>
+			</div>
+			</div>
+</div>
+</div>
+
+
+</div>
+</div>
+
+
+
+<div class="wp-block-template-part wp-block-template-part--footer">
+
+
+<div class="wp-block-group has-vapor-gray-50-background-color has-background is-content-justification-center is-nowrap is-layout-flex wp-container-core-group-is-layout-a1aeb641 wp-block-group-is-layout-flex wp-block-pattern" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--md);padding-bottom:var(--wp--preset--spacing--md)">
+<p class="has-body-medium-font-size wp-block-paragraph">Connect with us on social</p>
+
+
+
+<ul class="wp-block-social-links has-normal-icon-size is-layout-flex wp-block-social-links-is-layout-flex" aria-label="Connect with us on social"><li class="wp-social-link wp-social-link-x wp-block-social-link"><a data-bi-an="Global CTA social" data-bi-bhvr="126" data-bi-cn="Follow on x" data-bi-ct="follow link" data-bi-id="social-link-x" rel="noopener nofollow" target="_blank" href="https://x.com/azure" class="wp-block-social-link-anchor"><span class="wp-block-social-link-label screen-reader-text">X</span></a></li>
+
+<li class="wp-social-link wp-social-link-youtube wp-block-social-link"><a data-bi-an="Global CTA social" data-bi-bhvr="126" data-bi-cn="Follow on youtube" data-bi-ct="follow link" data-bi-id="social-link-youtube" rel="noopener nofollow" target="_blank" href="https://www.youtube.com/channel/UC0m-80FnNY2Qb7obvTL_2fA" class="wp-block-social-link-anchor"><span class="wp-block-social-link-label screen-reader-text">YouTube</span></a></li>
+
+<li class="wp-social-link wp-social-link-linkedin wp-block-social-link"><a data-bi-an="Global CTA social" data-bi-bhvr="126" data-bi-cn="Follow on linkedin" data-bi-ct="follow link" data-bi-id="social-link-linkedin" rel="noopener nofollow" target="_blank" href="https://www.linkedin.com/showcase/microsoft-azure/" class="wp-block-social-link-anchor"><span class="wp-block-social-link-label screen-reader-text">LinkedIn</span></a></li>
+
+<li class="wp-social-link wp-social-link-instagram wp-block-social-link"><a data-bi-an="Global CTA social" data-bi-bhvr="126" data-bi-cn="Follow on instagram" data-bi-ct="follow link" data-bi-id="social-link-instagram" rel="noopener nofollow" target="_blank" href="https://www.instagram.com/microsoftazure/" class="wp-block-social-link-anchor"><span class="wp-block-social-link-label screen-reader-text">Instagram</span></a></li></ul>
+</div>
+
+
+
+<uhf-footer locale="en-us" partnerId="Azure" footerId="AzureFooter" theme="light">
+    
+    
+<uhf-footer-nav slot="uhf-footer-nav">
+            <div class="uhf-footer-nav-row">
+                    <uhf-footer-nav-group class="uhf-footer-nav-group" heading="Explore Azure" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_What is Azure?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_What is Azure?_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is Azure?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/get-started/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_Get started with Azure_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_Get started with Azure_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Get started with Azure</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/explore/global-infrastructure/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_Global infrastructure_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_Global infrastructure_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Global infrastructure</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_Datacenter regions_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_Datacenter regions_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Datacenter regions</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/explore/trusted-cloud/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_Trust your cloud_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_Trust your cloud_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Trust your cloud</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/solutions/azure-essentials" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_Azure Essentials_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_Azure Essentials_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Azure Essentials</a>                            
+                                <a class="uhf-footer-link" href="https://www.microsoft.com/en-us/customers/search?filters=product%3Aazure" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Explore Azure_Customer stories_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Explore Azure_Customer stories_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Customer stories</a>                            
+                    </uhf-footer-nav-group>
+                    <uhf-footer-nav-group class="uhf-footer-nav-group" heading="Products and pricing" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/products/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_Products_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_Products_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Products</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/pricing/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_Azure pricing_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_Azure pricing_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Azure pricing</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/pricing/free-services/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_Free Azure services_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_Free Azure services_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Free Azure services</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/pricing/purchase-options/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_Flexible purchase options_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_Flexible purchase options_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Flexible purchase options</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/solutions/finops/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_FinOps on Azure_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_FinOps on Azure_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">FinOps on Azure</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/solutions/maximize-roi-from-ai" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Products and pricing_Maximize ROI from AI_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Products and pricing_Maximize ROI from AI_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Maximize ROI from AI</a>                            
+                    </uhf-footer-nav-group>
+                    <uhf-footer-nav-group class="uhf-footer-nav-group" heading="Solutions and support" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Solutions and support_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Solutions and support_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/solutions/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Solutions and support_Solutions_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Solutions and support_Solutions_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Solutions</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/solutions/turn-your-vision-into-impact-with-azure/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Solutions and support_Resources for accelerating growth_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Solutions and support_Resources for accelerating growth_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Resources for accelerating growth</a>                            
+                                <a class="uhf-footer-link" href="https://learn.microsoft.com/azure/architecture/browse/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Solutions and support_Solution architectures_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Solutions and support_Solution architectures_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Solution architectures</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/support/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Solutions and support_Support_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Solutions and support_Support_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Support</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/get-started/welcome-to-azure/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Solutions and support_Azure demo and live Q&amp;A_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Solutions and support_Azure demo and live Q&amp;A_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Azure demo and live Q&amp;A</a>                            
+                    </uhf-footer-nav-group>
+            </div>
+            <div class="uhf-footer-nav-row">
+                    <uhf-footer-nav-group class="uhf-footer-nav-group" heading="Partners" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Partners_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Partners_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">
+                                <a class="uhf-footer-link" href="https://www.microsoft.com/en-us/software-development-companies" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Partners_Software Development Companies_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Partners_Software Development Companies_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Software Development Companies</a>                            
+                                <a class="uhf-footer-link" href="https://marketplace.microsoft.com/en-us/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Partners_Microsoft Marketplace_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Partners_Microsoft Marketplace_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Microsoft Marketplace</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/partners/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Partners_Find a partner_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Partners_Find a partner_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Find a partner</a>                            
+                    </uhf-footer-nav-group>
+                    <uhf-footer-nav-group class="uhf-footer-nav-group" heading="Resources" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">
+                                <a class="uhf-footer-link" href="https://learn.microsoft.com/en-us/azure/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Documentation_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Documentation_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Documentation</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/blog/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Blog_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Blog_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Blog</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/developers/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Developer resources_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Developer resources_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Developer resources</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/students/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Students_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Students_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Students</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/events/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Events and Webinars_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Events and Webinars_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Events and Webinars</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/research/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Analyst reports, white papers, and e-books_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Analyst reports, white papers, and e-books_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Analyst reports, white papers, and e-books</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/videos" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Resources_Videos_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Resources_Videos_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">Videos</a>                            
+                    </uhf-footer-nav-group>
+                    <uhf-footer-nav-group class="uhf-footer-nav-group" heading="Cloud computing" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What is cloud computing?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What is cloud computing?_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is cloud computing?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-storage" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What is cloud storage?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What is cloud storage_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is cloud storage?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-databases" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What are databases?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What are databases_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What are databases?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-enterprise-ai" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What is enterprise AI?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What is enterprise AI_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is enterprise AI?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-iaas/" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What is IaaS?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What is IaaS?_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is IaaS?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What are LLMs?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What are LLMs?_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What are LLMs?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-serverless-computing" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What is serverless computing?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What is serverless computing_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is serverless computing?</a>                            
+                                <a class="uhf-footer-link" href="https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-sql-database" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;FooterNav&quot;,&quot;cN&quot;:&quot;FooterNav_Cloud computing_What is SQL database?_nav&quot;,&quot;ecn&quot;:&quot;FooterNav_Cloud computing_What is SQL database_nav&quot;,&quot;ehn&quot;:&quot;FooterNav&quot;}">What is SQL database?</a>                            
+                    </uhf-footer-nav-group>
+            </div>
+</uhf-footer-nav>
+        <a slot="uhf-footer-locale-picker" class="uhf-footer-link" href="https://azure.microsoft.com/en-us/locale" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_English (United States)_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_LocalePicker_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}" aria-label="Content Language Selector. Currently set to English (United States)">English (United States)</a>
+    <div slot="uhf-footer-california-privacy-link">
+        
+<a class="uhf-footer-link" href="https://aka.ms/yourcaliforniaprivacychoices" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_California Privacy_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_CaliforniaPrivacy_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">
+    
+    <span>Your Privacy Choices</span>
+</a>
+        
+    </div>
+    <a slot="uhf-footer-consumer-health-privacy-link" class="uhf-footer-link" href="https://go.microsoft.com/fwlink/?linkid=2259814" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Consumer Health Privacy_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_ConsumerHealthPrivacy_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Consumer Health Privacy</a>
+    
+<uhf-footer-menu slot="uhf-footer-menu" data-nav-label="Microsoft corporate links">
+            <a class="uhf-footer-link" href="https://www.microsoft.com/en-us/sitemap1.aspx" id="uhf-Footer_Sitemap" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Sitemap_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_Sitemap_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Sitemap</a>
+            <a class="uhf-footer-link" href="https://support.microsoft.com/contactus" id="uhf-Footer_ContactUs" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Contact Microsoft_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_ContactUs_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Contact Microsoft</a>
+            <a class="uhf-footer-link" href="https://go.microsoft.com/fwlink/?LinkId=521839" id="uhf-Footer_PrivacyandCookies" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Privacy _nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_PrivacyandCookies_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Privacy </a>
+            <a class="uhf-footer-link" href="#" id="uhf-Footer_ManageCookies" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Manage cookies_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_ManageCookies_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Manage cookies</a>
+            <a class="uhf-footer-link" href="https://go.microsoft.com/fwlink/?LinkID=206977" id="uhf-Footer_TermsOfUse" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Terms of use_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_TermsOfUse_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Terms of use</a>
+            <a class="uhf-footer-link" href="https://go.microsoft.com/fwlink/?linkid=2196228" id="uhf-Footer_Trademarks" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Trademarks_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_Trademarks_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Trademarks</a>
+            <a class="uhf-footer-link" href="https://go.microsoft.com/fwlink/?linkid=2196227" id="uhf-Footer_SafetyAndEco" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Safety &amp; eco_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_SafetyAndEco_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Safety &amp; eco</a>
+            <a class="uhf-footer-link" href="https://www.microsoft.com/en-us/legal/compliance/recycling" id="uhf-Recycling" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_Recycling_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Recycling_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">Recycling</a>
+            <a class="uhf-footer-link" href="https://choice.microsoft.com" id="uhf-Footer_AboutourAds" data-m="{&quot;compnm&quot;:&quot;UHF&quot;,&quot;view&quot;:&quot;UHF&quot;,&quot;pa&quot;:&quot;UniversalFooter&quot;,&quot;hn&quot;:&quot;LegalNav&quot;,&quot;cN&quot;:&quot;LegalNav_About our ads_nav&quot;,&quot;ecn&quot;:&quot;LegalNav_Footer_AboutourAds_nav&quot;,&quot;ehn&quot;:&quot;LegalNav&quot;}">About our ads</a>
+</uhf-footer-menu>
+</uhf-footer>
+
+</div>
+</div>
+
+	
+	
+
+
+
+
+
+
+
+	<!-- JSLL tracking -->
+	
+	</body>
+</html>
+<!--
+Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com
+
+Retrieved 3603 objects (751 KB) from Redis using PhpRedis (v6.3.0).
+-->

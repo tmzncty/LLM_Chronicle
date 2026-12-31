@@ -48,6 +48,14 @@
       "snapshot": "hist-6.html",
       "archived_at": "2026-12-31",
       "sha256": "80edf0b8c1fa5bc964e17cd0ddce0823f05a261503da1c8e4f1dc4ca73180233"
+    },
+    {
+      "ref": "[^7]",
+      "title": "寒武纪推出边缘AI芯片「思元220」 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=11",
+      "snapshot": "hw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b6e252690fbf22cdf5bfd46a1deef13915a6de218d0ddf5f6de8aa710bd250bb"
     }
   ],
   "updated_at": "2026-12-31"

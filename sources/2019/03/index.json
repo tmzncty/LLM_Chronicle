@@ -21,6 +21,14 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "82e507154b6368949af5a31a6b8b4f344ff443e3b0dcae30f3efd54525830ed3"
+    },
+    {
+      "ref": "[^3]",
+      "title": "NVIDIA to Acquire Mellanox for $6.9 Billion",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion",
+      "snapshot": "hw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d559c09639bacf0c921936a1694e1c5e9f25093a7b3026e3b6c0a1b50694ea92"
     }
   ],
   "updated_at": "2026-12-31"

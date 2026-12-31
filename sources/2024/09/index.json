@@ -149,6 +149,30 @@
       "snapshot": "hist-19.html",
       "archived_at": "2026-12-31",
       "sha256": "b75cd15b969839a407bfa759bed223c550d99a869e542ce0dd1e891937865217"
+    },
+    {
+      "ref": "[^20]",
+      "title": "TeleChat2 项目说明",
+      "url": "https://raw.githubusercontent.com/Tele-AI/Telechat2/master/README.md",
+      "snapshot": "hw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3525a62aad5d3169f11cf65834153f3cb992d243ab00e41408ac63600a5c0df9"
+    },
+    {
+      "ref": "[^21]",
+      "title": "TeleChat2-115B 模型卡",
+      "url": "https://huggingface.co/Tele-AI/TeleChat2-115B/raw/main/README.md",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8fa3d1f7b71d589a29923216b99fb1aaba65e8d67932dd8404fbb8b6f6d13bd2"
+    },
+    {
+      "ref": "[^22]",
+      "title": "SK hynix Begins Volume Production of the World’s First 12-Layer HBM3E – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db7b27dc3258829f6b2efee147149d223276f19c97458f73b8e76db72b77fc63"
     }
   ],
   "updated_at": "2026-12-31",

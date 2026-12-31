@@ -45,6 +45,14 @@
       "snapshot": "hist-6.html",
       "archived_at": "2026-12-31",
       "sha256": "9e64baaf180ce78e6641948da8ecafb05db64e716e91abda1a5bd5bde55d66c0"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Samsung Electronics Announces Availability of Its Next Generation 2.5D Integration Solution ‘I-Cube4’ for High-Performance Applications – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-availability-of-its-next-generation-2-5d-integration-solution-i-cube4-for-high-performance-applications",
+      "snapshot": "hw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5116d3314db2037c2dfccf736a8ca2c6cd716102af03bbaa77ae745b3a34ec70"
     }
   ]
 }

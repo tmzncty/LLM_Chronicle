@@ -40,6 +40,22 @@
       "snapshot": "hist-5.html",
       "archived_at": "2026-12-31",
       "sha256": "4cb57241153a1c70e30dbc59c730b18401fadaceb59df15bdf916298c7594bb6"
+    },
+    {
+      "ref": "[^6]",
+      "title": "寒武纪与百度飞桨Paddle Lite完成适配 加速AI多场景落地 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=33",
+      "snapshot": "hw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a9970f162060c2fc1862546d73cc82a20d7582384640071f3a43a86a79f8dcca"
+    },
+    {
+      "ref": "[^7]",
+      "title": "NVIDIA’s New Ampere Data Center GPU in Full Production",
+      "url": "https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+      "snapshot": "hw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8d4e818cbc289ca67aca8152b7cf98731f81ba86b45399e0490a635cee042f09"
     }
   ],
   "updated_at": "2026-12-31"

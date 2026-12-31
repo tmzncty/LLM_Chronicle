@@ -48,6 +48,14 @@
       "snapshot": "hist-6.html",
       "archived_at": "2026-12-31",
       "sha256": "0ad574ae1d414ad0cf723e26bd6ece4715aec1c3a05fcbc7a2d48fe6ee2c6c92"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Cloud TPU release notes | Google Cloud Documentation",
+      "url": "https://cloud.google.com/tpu/docs/release-notes",
+      "snapshot": "hw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
     }
   ],
   "updated_at": "2026-12-31"

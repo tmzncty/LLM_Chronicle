@@ -33,6 +33,14 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "2808123954046da2c8a66beb5453b8547685568784e50c57090ccae9d7cd56a6"
+    },
+    {
+      "ref": "[^5]",
+      "title": "New AMD Instinct™ MI200 Series Accelerators Bring Leadership HPC and AI Performance to Power Exascale Systems and More",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1032/new-amd-instinct-mi200-series-accelerators-bring-leadership-hpc-and-ai-performance-to-power-exascale-systems-and-more",
+      "snapshot": "hw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ccf678b7f8e6b500d095245e397e26cfa126d7e9354ee21b31bbdd634468d63c"
     }
   ]
 }

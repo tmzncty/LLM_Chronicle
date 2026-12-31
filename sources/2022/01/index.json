@@ -66,6 +66,22 @@
       "snapshot": "hist-7.html",
       "archived_at": "2026-12-31",
       "sha256": "338797172827c7a822c3261d17c39aba29465b87c0f85a1c365341b63fa9c214"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2201.11990] Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model",
+      "url": "https://arxiv.org/abs/2201.11990",
+      "snapshot": "hw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d39d03d4c4cfcb5317f4eaaa1576085fdbbee1307fc9b7b21dff09f36c23594b"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2104.04473] Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
+      "url": "https://arxiv.org/abs/2104.04473",
+      "snapshot": "hw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "67777657dd2b467ebe96e4a6fc141af4ce102607ada7dc07a9e710c69b0c08a9"
     }
   ],
   "updated_at": "2026-12-31"

@@ -24,6 +24,14 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "c4d8f562ad6a96ca24156c96de75b9cd39c1751849d4a196067d7491dd2b414a"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Samsung Develops Industry’s First High Bandwidth Memory with AI Processing Power – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-develops-industrys-first-high-bandwidth-memory-with-ai-processing-power",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5fe07060ac7ad995729d497cdb8ec919068173b59d8f1f8b86f1a150ac089736"
     }
   ],
   "updated_at": "2026-12-31"

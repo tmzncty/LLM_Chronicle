@@ -1,6 +1,6 @@
 # 《AI 基础设施与芯片》
 
-> 大模型的每一次能力涌现，最终都要落实到晶体管上。软件可以迭代，算法可以优化，数据可以清洗——但这一切的前提是一块能跑得动矩阵乘法的硅片。2020 年以前，AI 芯片几乎等同于 NVIDIA GPU；2020 年以后，Google、Amazon、华为、Microsoft 相继下场自研，芯片成为算力竞争与地缘博弈的物理战场。本篇记录 AI 芯片从 NVIDIA 一家独大到多极竞争的技术演进、制程竞赛与自研趋势。
+> 一套机器何时问世，至少有设计公开、整机交付和用户实际开跑三个可查的日子。本篇按产品家族叙述，逐日的公告、论文和部署记录见[《大模型硬件史料表》](../表/大模型硬件史料表.md)。
 
 ---
 
@@ -8,7 +8,7 @@
 
 AI 基础设施的物理层由三个核心要素构成：计算芯片、互连网络和存储系统。其中计算芯片是最核心、最受关注、也最稀缺的环节——它直接决定了训练一个前沿模型需要多少天、花多少钱、消耗多少电。
 
-2017—2020 年间，AI 训练硬件的事实标准是 NVIDIA V100 和 A100，绝大多数前沿模型的训练都在这两种 GPU 上完成。Google 从 2016 年开始自研 TPU（Tensor Processing Unit），但主要内部使用，对外影响有限。这一时期可以称为"单一供应商时代"——整个 AI 行业的算力供应链高度依赖 NVIDIA。
+2017 年，开发者已可在亚马逊云上租用[V100](../编年/2017/10.md#hw-2017-10-25-g1052)。同年，谷歌团队交代了[两代 TPU 怎样分担 AlphaZero 的工作](../编年/2017/12.md#hw-2017-12-05-cloud0)。次年二月，外部用户也有了[申请云端 TPU 配额](../编年/2018/02.md#hw-2018-02-12-cloud1)的渠道。把这些时间放在一起，便能看出通用 GPU 和专用芯片很早就在并行发展。
 
 2020 年之后，三股力量打破了这种单一依赖：**缩放定律带来的算力需求爆炸**让 NVIDIA GPU 供不应求，倒逼云厂商自研替代方案；**美国对华芯片出口管制**（详见《地缘与封锁》）重新划定了全球 AI 芯片的流通边界；**制程工艺逼近物理极限**让每一代芯片的升级变得更加昂贵和困难。三股力量交织，共同塑造了 2025 年的 AI 芯片格局：不再是 NVIDIA 一家独大，而是"NVIDIA 仍然主导，但每一层都出现了替代者"。
 
@@ -16,13 +16,13 @@ AI 基础设施的物理层由三个核心要素构成：计算芯片、互连�
 
 ## 二、NVIDIA GPU：从 A100 到 GB200 的三代跃迁
 
-> *NVIDIA 的 GPU 迭代节奏在 2020 年之后显著加快——从"两年一代"压缩到"一年一代"，每一代的算力提升幅度从 2—3 倍跃升到 5—10 倍。这种加速既是技术驱动（制程进步、封装创新），也是竞争压力驱动（客户不能等，替代者在逼近）。*
+> 同一年发布的两块卡，可能一块在增加计算单元，一块在扩大显存。比较时要把架构、内存规格、数值精度和交付日期分开。
 
 ### 2.1 A100：大模型训练的"基础设施之母"
 
-NVIDIA A100 基于 Ampere 架构，2020 年 5 月发布。FP16 算力 312 TFLOPS，引入多实例 GPU（MIG）技术，允许将单块 GPU 分割为最多 7 个独立实例以提高利用率。[^1] A100 的真正突破不只是峰值算力——它首次将 **Tensor Core** 的矩阵运算能力与大规模分布式训练的互连需求（NVLink 2.0，600 GB/s）整合到一个产品中。
+NVIDIA A100 基于 Ampere 架构，2020 年 5 月发布。FP16 算力 312 TFLOPS，引入多实例 GPU（MIG）技术，允许将单块 GPU 分割为最多 7 个独立实例以提高利用率。[^1] A100 采用第三代 NVLink。早在 2017 年，V100 已经配备 Tensor Core，次年亮相的 [Summit](../编年/2018/06.md#hw-2018-06-08-g4326) 也用 NVLink 连接同一服务器内的处理器。[^30]
 
-A100 成为 2020—2023 年间 AI 训练的事实标准。GPT-4 据估算使用了约 25,000 块 A100 训练，Meta 的 OPT-175B 使用了 992 块 A100，Google 的 PaLM 540B 使用了 6,144 块 TPUv4——但外部团队几乎只能选择 A100。[^2] A100 的 80GB HBM2e 版本（2021 年推出）尤其受大模型训练欢迎：高带宽内存意味着更大的 batch size 和更高的吞吐量。
+2020 年 5 月，英伟达宣布 A100 已量产出货。11 月 16 日公布的 80GB 版把显存容量翻倍，厂商预告部分合作伙伴的整机将在 2021 年上半年供应。[^30][^31] 后来披露的[萤火二号](../编年/2024/08.md#hw-2024-08-26-g4349)用了约一万块 PCIe 版 A100。仅凭卡数还算不出整机表现，团队还要处理网络拥塞和通信等待。与此相对，OpenAI 的 GPT-4 技术报告没有披露训练硬件的具体配置。[^2]
 
 ### 2.2 H100：Transformer Engine 与 FP8 的硬件突破
 
@@ -50,7 +50,7 @@ H100 的供需失衡是 2023 年科技行业最突出的硬件叙事。等待时
 
 | GPU | 架构 | 发布年份 | FP16 算力 | FP4 算力 | 关键特性 |
 |-----|------|----------|-----------|----------|----------|
-| A100 | Ampere | 2020 | 312 TFLOPS | — | MIG、NVLink 2.0 |
+| A100 | Ampere | 2020 | 312 TFLOPS | — | MIG、NVLink 3.0 |
 | H100 | Hopper | 2022 | 990 TFLOPS | — | Transformer Engine、FP8、NVLink 4.0 |
 | B200 | Blackwell | 2024 | — | 20 PFLOPS | 双 Die 封装、NVLink 5.0 |
 
@@ -60,41 +60,43 @@ H100 的供需失衡是 2023 年科技行业最突出的硬件叙事。等待时
 
 ## 三、Google TPU：自研芯片的先行者
 
-> *Google 是唯一一家在自研 AI 芯片上与 NVIDIA 有十年以上积累的公司。TPU 从 2016 年的"内部实验"发展到 2025 年的"第六代"，是云厂商自研芯片最成熟的范本——但也证明了这条路走通有多难。*
+> 第一代 TPU 何时投入使用，谷歌研究人员在 2017 年的论文里追溯到 2015 年。到 2026 年，[第八代 TPU](../编年/2026/04.md#hw-2026-04-22-cloud24) 已分出训练和推理两种设计。[^6]
 
 ### 3.1 TPU 的起源：为 TensorFlow 而生
 
-TPU（Tensor Processing Unit）是 Google 自主设计的 AI 加速器 ASIC，专门针对张量运算优化。第一代 TPU 于 2016 年部署于 Google 数据中心，用于 AlphaGo 对弈李世石的推理环节。[^6] TPUv1 是推理专用芯片，不支持训练。
+TPU（Tensor Processing Unit）是 Google 为张量运算设计的专用芯片。第一代 TPU 自 2015 年起在数据中心承担神经网络推理，核心是一组可以进行 65,536 路八位乘加的矩阵运算单元。[^6]
 
-**TPUv2**（2017 年）和 **TPUv3**（2018 年）增加了训练支持。BERT-Large 在 64 块 TPUv3 上训练了 4 天，GPT-2 使用 32 块 TPUv3 训练。[^7] 但这一时期，TPU 主要服务于 Google 内部研究（Google Brain、DeepMind）和 Google Cloud 客户，外部渗透率有限。
+**TPUv2** 已经能承担训练任务。2017 年的 AlphaZero 论文同时列出两代 TPU 的用途。次年，[云端 TPU 开放测试](../编年/2018/02.md#hw-2018-02-12-cloud1)，BERT 团队也在论文中列出了 TPU 训练配置。[^7]
 
 ### 3.2 TPUv4 与 TPUv5：规模化与竞争力跃升
 
-**TPUv4**（2022 年部署）是 Google 第一次在大规模训练中证明 TPU 竞争力的产品。PaLM 540B 在 6,144 块 TPUv4 上训练，计算量约 2.5×10²⁴ FLOPs。[^8] TPUv4 Pod 的互连架构采用 3D Torus 拓扑，单 Pod 最多 4,096 个芯片，理论峰值性能约 1.1 EFLOPS（BF16）。
+**TPUv4** 自 2020 年起部署。2022 年，PaLM 论文披露了 6,144 颗 TPUv4 的训练规模。[^8] 一组 TPUv4 Pod 有 4,096 颗芯片。次年，团队发表[光路交换论文](../编年/2023/04.md#hw-2023-04-04-cloud9)，说明怎样按作业需要重新编排连接。
 
-**TPUv5e**（2023 年 8 月发布）和 **TPUv5p**（2023 年 12 月发布）进一步拉开了差异化路线：v5e 面向推理和中等规模训练（成本效率优先），v5p 面向大规模训练（性能优先）。Gemini Ultra 据报道在 TPUv5p 集群上训练。[^9]
+**TPUv5e** 和 **TPUv5p** 在 2023 年相继公布。前者兼顾训练和推理，后者面向更大规模的训练。谷歌还把[两款芯片的单位成本和性能](../编年/2023/12.md#hw-2023-12-06-cloud14)放在同一篇文章里比较。[^9]
 
 ### 3.3 TPUv6（Trillium）：对标 Blackwell
 
-**2024-05-14**，Google 在 I/O 2024 上宣布 **TPUv6e（代号 Trillium）**，声称单芯片推理性能是 TPUv5e 的 4.7 倍，训练性能提升约 3.8 倍。[^10] TPUv6 采用 SparseCore 架构优化稀疏计算，并改进了 HBM 带宽以支持更大规模模型的训练。
+**2024-05-14**，Google 介绍第六代 TPU Trillium。与 v5e 相比，厂商给出的 4.7 倍指每颗芯片的峰值计算能力。两代芯片运行同一个模型时能相差多少，还要看程序本身。高带宽内存容量、内存带宽和芯片间互连带宽各翻一倍。[^10] 后来的[Ironwood](../编年/2025/04.md#hw-2025-04-09-cloud20)和[第八代 TPU](../编年/2026/04.md#hw-2026-04-22-cloud24)又分别留下了公告、预览或供货计划。
 
 Google TPU 与 NVIDIA GPU 的竞争逻辑不同：NVIDIA 卖芯片给所有人，Google 用 TPU 训练自己的模型并作为云服务出租。TPU 的竞争力不在于"能不能打败 H100"，而在于"能不能让 Google Cloud 客户不再依赖 NVIDIA"——这是一个生态系统问题，不是一个硬件 benchmark 问题。
 
 ### 关键数据
 
-| 版本 | 发布年份 | 关键特性 | 代表模型 |
-|------|----------|----------|----------|
-| TPUv1 | 2016 | 推理专用 ASIC | AlphaGo 推理 |
-| TPUv3 | 2018 | 训练+推理 | BERT、GPT-2 |
-| TPUv4 | 2022 | 3D Torus 互连，4096 芯片 Pod | PaLM 540B |
-| TPUv5p | 2023 | 大规模训练优化 | Gemini Ultra |
-| TPUv6e | 2024 | SparseCore，4.7× 推理提升 | Gemini 2.0 |
+| 版本 | 时间 | 可查的记录 |
+|---|---|---|
+| TPUv1 | 2015 年起 | 数据中心推理 [^6] |
+| TPUv3 | 2019 年 | [按不同规模租用](../编年/2019/05.md#hw-2019-05-07-cloud3) |
+| TPUv4 | 2020 年起部署 | [光路交换与 4,096 颗芯片的机群](../编年/2023/04.md#hw-2023-04-04-cloud9) |
+| TPUv5p | 2023 年 | 大规模训练 [^9] |
+| TPUv6e | 2024 年 | 单芯片峰值算力为 v5e 的 4.7 倍 [^10] |
+| TPU7x | 2025 年预览 | [2026 年 3 月正式可用](../编年/2025/04.md#hw-2025-04-09-cloud20) |
+| TPU 8t 与 8i | 2026 年公布 | [训练与推理分成两款](../编年/2026/04.md#hw-2026-04-22-cloud24) |
 
 ---
 
 ## 四、华为昇腾：封锁下的国产替代
 
-> *华为昇腾是中国 AI 芯片国产替代的核心叙事。它不是在商业竞争中脱颖而出的，而是在出口管制的压力下被推到了"没有选择"的位置。这意味着昇腾的技术指标必须在两个维度上同时对标——既要追赶 NVIDIA 的性能，又要填补禁运造成的供给缺口。*
+> 2021 年，[盘古论文](../编年/2021/04.md#record-2021-04-26-1)记下了使用 2,048 颗昇腾 910 的训练集群。2025 年，[CloudMatrix384 论文](../编年/2025/06.md#hw-2025-06-15-g4352)披露超节点上的模型推理。两份论文所列任务、机器和计数单位都有区别。
 
 ### 4.1 昇腾 910 系列
 
@@ -114,7 +116,7 @@ Google TPU 与 NVIDIA GPU 的竞争逻辑不同：NVIDIA 卖芯片给所有人�
 
 华为之外，中国 AI 芯片市场还有一批追赶者：
 
-- **寒武纪（Cambricon）**：MLU 系列，思元 590（2024 年）标称 FP16 算力约 512 TFLOPS，但实际部署规模有限。[^13]
+- **寒武纪（Cambricon）**：从[思元命名](../编年/2019/06.md#hw-2019-06-20-china0)到[双芯片板卡训练](../编年/2022/03.md#hw-2022-03-21-china6)，再到 2022 年 9 月公开披露在研的思元 590。披露研发进度与按批供货分开记。[^13]
 - **壁仞科技（Biren）**：BR100 系列曾标称"中国最强"，但受美国制裁（2022 年被列入实体清单）影响，出货受阻。[^14]
 - **海光信息（Hygon）**：DCU 系列基于 AMD CDNA 架构授权，技术路线与 AMD MI250 接近，但制程和软件生态同样受限。
 
@@ -132,7 +134,7 @@ Amazon（AWS）是云厂商自研 AI 芯片最早、最积极的玩家。
 
 **Inferentia**（2019 年，第一代）：推理专用芯片，面向成本敏感的推理场景。[^15]
 
-**Trainium**（2022 年，第一代）和 **Trainium2**（2024 年 re:Invent 发布）：面向大模型训练。Trainium2 单芯片 BF16 算力标称约 200 TFLOPS，集群规模支持最多 100,000 个芯片通过 UltraCluster 互连。[^16] Anthropic 是 Trainium2 的最大客户之一——2024 年 AWS 与 Anthropic 签署了数十亿美元的 Trainium 训练合同。
+**Trainium** 的第一代云实例于[2022 年开放按需租用](../编年/2022/10.md#hw-2022-10-10-cloud8)。2024 年 12 月，AWS 推出[装有十六颗 Trainium2 的 Trn2 实例](../编年/2024/12.md#hw-2024-12-03-cloud19)，另有六十四颗芯片的 UltraServer 尚在预览。到 2025 年 12 月，[Trainium3 超级服务器](../编年/2025/12.md#hw-2025-12-02-cloud21)的规模扩到一百四十四颗。[^16]
 
 AWS 的自研芯片策略不追求在单卡性能上超越 NVIDIA，而是追求**集群级别的成本效率**——通过定制互连（EFA，Elastic Fabric Adapter）和优化软件栈（AWS Neuron SDK），在大集群上实现接近 NVIDIA 的训练效率，但价格更低。
 
@@ -178,7 +180,7 @@ Apple 的存在提示了一个容易被忽略的趋势：**AI 芯片不只有数
 
 ## 七、自研芯片趋势：为什么每个云厂商都要造芯片
 
-自研 AI 芯片的浪潮始于 2016 年（Google TPU），在 2023—2024 年间全面加速。驱动力不只是技术——更深层的原因是供应链安全和定价权。
+从 Google 数据中心里的第一代 TPU 到微软特地为 Maia 100 添置的[液冷柜](../编年/2024/04.md#hw-2024-04-03-cloud15)，云厂商自研硬件的范围逐步从芯片延伸到整座机房。[^6]
 
 **供应链安全**：NVIDIA GPU 的供需失衡（2023 年）让所有云厂商意识到"依赖单一供应商"的风险。H100 的等待时间让客户的模型训练计划被迫推迟，也让云厂商的扩张节奏被 NVIDIA 的供货排期绑架。自研芯片是一种"不把鸡蛋放在一个篮子里"的对冲。
 
@@ -198,17 +200,17 @@ Apple 的存在提示了一个容易被忽略的趋势：**AI 芯片不只有数
 
 | 时间 | 事件 | 意义 |
 |------|------|------|
-| 2016-05 | Google TPUv1 部署 | 首款 AI 专用 ASIC，推理专用 [^6] |
+| 2015 | Google 开始部署第一代 TPU | 用于神经网络推理，见 2017 年论文回溯 [^6] |
 | 2020-05 | NVIDIA A100 发布 | 成为 2020—2023 AI 训练事实标准 [^1] |
+| 2022-04 | PaLM 论文发表 | 训练使用 6,144 颗 TPUv4 [^8] |
+| 2022-09 | [H100 进入量产](../编年/2022/09.md#hw-2022-09-20-g680) | 合作伙伴计划十月起推出产品和服务 |
 | 2022-10 | BIS 对华 AI 芯片禁运 | A100/H100 断供，全球芯片供应链重构 [^22] |
-| 2022 | TPUv4 大规模部署 | PaLM 540B 在 6144 块 TPUv4 上训练 [^8] |
-| 2022-10 | NVIDIA H100 出货 | Transformer Engine、FP8，2—4× A100 [^3] |
 | 2023-08 | Google TPUv5e 发布 | 推理成本优化路线 [^9] |
 | 2023-11 | Microsoft Maia 100 发布 | 首款微软自研 AI 加速器 [^17] |
 | 2024-03 | NVIDIA B200 / GB200 NVL72 发布 | 双 Die 封装，单机架 1.44 EFLOPS [^5] |
-| 2024-05 | Google TPUv6e (Trillium) 发布 | 4.7× 推理提升，SparseCore [^10] |
-| 2024-12 | AWS Trainium2 发布 | 集群规模 100K 芯片 [^16] |
-| 2024 | 华为昇腾 910C 消息 | 中芯国际 N+2 工艺，7nm 天花板 [^12] |
+| 2024-05 | Google TPUv6e (Trillium) 发布 | 单芯片峰值算力为 v5e 的 4.7 倍，SparseCore [^10] |
+| 2024-09 | [中国电信开放 TeleChat2-115B](../编年/2024/09.md#hw-2024-09-20-china8) | 模型卡称全程使用国产算力，未细列卡型 |
+| 2024-12 | AWS Trainium2 发布 | Trn2 实例配十六颗芯片，六十四颗配置尚在预览 [^16] |
 
 ---
 
@@ -265,14 +267,14 @@ OpenAI 2026 年 11 月 18 日报告称，自 2025 年初用 o3-mini 辅助 Jalap
 [^3]: NVIDIA, "NVIDIA H100 Tensor Core GPU Architecture", 2022. https://resources.nvidia.com/en-us-tensor-core/gtc22-whitepaper-hopper
 [^4]: NVIDIA, "FY2024 Earnings Report", 2024-02-21. https://investor.nvidia.com/financial-info/quarterly-results
 [^5]: NVIDIA, "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing", GTC 2024, 2024-03-18. https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing
-[^6]: Jouppi et al., "In-Datacenter Performance Analysis of a Tensor Processing Unit", ISCA 2017. https://arxiv.org/abs/1704.04760
+[^6]: Jouppi 等，In-Datacenter Performance Analysis of a Tensor Processing Unit。https://arxiv.org/abs/1704.04760
 [^7]: Devlin et al., "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", arXiv:1810.04805, 2018-10. https://arxiv.org/abs/1810.04805
 [^8]: Chowdhery et al., "PaLM: Scaling Language Modeling with Pathways", arXiv:2204.02311, 2022-04. https://arxiv.org/abs/2204.02311
 [^9]: Google Cloud Blog, "Cloud TPU v5e and AI Hypercomputer", 2023-08-29. https://cloud.google.com/blog/products/ai-machine-learning/introducing-cloud-tpu-v5e-and-a3-hypercomputer
-[^10]: Google Cloud Blog, "Google Axion Processors and TPU v6e (Trillium)", 2024-05-14. https://cloud.google.com/blog/products/compute/introducing-googles-new-ai-chips-tpu-v5p-and-axion
+[^10]: Introducing Trillium, sixth-generation TPUs | Google Cloud Blog（页面署 5 月 14 日，结构化元数据记 15 日）。https://cloud.google.com/blog/products/compute/introducing-trillium-6th-gen-tpus
 [^11]: MLPerf Inference v4.0 Results, 2024. https://mlcommons.org/benchmarks/inference-datacenter/
 [^12]: SCMP, "Huawei's next-gen Ascend 910C AI chip reportedly in testing", 2024-08. https://www.scmp.com/tech/big-tech/article/3275000/huaweis-next-gen-ascend-910c-ai-chip-reportedly-testing
-[^13]: Cambricon, "SiYuan 590 Product Page", 2024. https://www.cambricon.com/
+[^13]: 2022 WAIC：寒武纪展现全算力产品实力 用“芯”助力行业快速升级 - 公司新闻 - 寒武纪。https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=51
 [^14]: Reuters, "U.S. adds China's Biren, Moore Threads to export control list", 2022-10. https://www.reuters.com/technology/us-adds-chinas-biren-moore-threads-export-control-list-2022-10-07/
 [^15]: AWS, "Amazon EC2 Inf1 Instances", 2019. https://aws.amazon.com/ec2/instance-types/inf1/
 [^16]: AWS, "AWS Trainium2 and UltraServer", re:Invent 2024. https://aws.amazon.com/blogs/aws/new-amazon-ec2-trn2-instances-for-high-performance-gen-ai-model-training/
@@ -289,3 +291,5 @@ OpenAI 2026 年 11 月 18 日报告称，自 2025 年初用 o3-mini 辅助 Jalap
 [^27]: NVIDIA，FY2025 Q3 Form 10-Q，Demand and Supply。https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm
 [^28]: NVIDIA，FY2025 Form 10-K，Demand and Supply，财年截至 2025-01-26。https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm
 [^29]: Microsoft，Microsoft and NVIDIA accelerate AI development and performance，2025-03-18。https://azure.microsoft.com/en-us/blog/microsoft-and-nvidia-accelerate-ai-development-and-performance/
+[^30]: NVIDIA’s New Ampere Data Center GPU in Full Production。https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production
+[^31]: NVIDIA Doubles Down: Announces A100 80GB GPU, Supercharging World’s Most Powerful GPU for AI Supercomputing。https://nvidianews.nvidia.com/news/nvidia-doubles-down-announces-a100-80gb-gpu-supercharging-worlds-most-powerful-gpu-for-ai-supercomputing

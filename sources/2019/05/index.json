@@ -25,6 +25,22 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "48686221c6f52f8c69876f3588c56e3cc2cf969279bdf541015c7cc02f8daed3"
+    },
+    {
+      "ref": "[^4]",
+      "title": "AMD EPYC CPUs, AMD Radeon Instinct GPUs and ROCm Open Source Software to Power World’s Fastest Supercomputer at Oak Ridge National Laboratory",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/887/amd-epyc-cpus-amd-radeon-instinct-gpus-and-rocm-open-source-software-to-power-worlds-fastest-supercomputer-at-oak-ridge-national-laboratory",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "37b5c3b925bbbcb9d15dc2b128ea8227a2cacad63cdf023ac4b06a43bcc0b8f2"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Cloud TPU release notes | Google Cloud Documentation",
+      "url": "https://cloud.google.com/tpu/docs/release-notes",
+      "snapshot": "hw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
     }
   ]
 }

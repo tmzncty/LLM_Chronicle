@@ -168,6 +168,14 @@
       "status": "archived_text_only",
       "file_size": 8585,
       "sha256": "296ac0fe337dfebfd2d4e97239caec4c2c781b7fb330422200bd8e7ff869f43f"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Samsung Ships Industry-First Commercial HBM4 With Ultimate Performance for AI Computing – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
+      "snapshot": "hw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "df88b2025df4773e99525bb1db1533344ead8f6d1b01302cdef6e9a6cf65ab4c"
     }
   ]
 }

@@ -72,6 +72,30 @@
       "snapshot": "hist-8.html",
       "archived_at": "2026-12-31",
       "sha256": "fd84914145125a8edce47a35da7dbaaa8aa63797d863edf9d2463c07e682d573"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Apple unveils M1 Ultra, the world’s most powerful chip for a personal computer - Apple",
+      "url": "https://www.apple.com/newsroom/2022/03/apple-unveils-m1-ultra-the-worlds-most-powerful-chip-for-a-personal-computer/",
+      "snapshot": "hw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e1dbcd755d689406ce3dabd6a11477896e52e75c8532ebe0b551e5c8d0d63d10"
+    },
+    {
+      "ref": "[^10]",
+      "title": "寒武纪发布新款AI训练卡MLU370-X8 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=48",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0a48b3966f30488a60d3bcd5c91183bba6e8be266e82c863dd52210ebb9d6b99"
+    },
+    {
+      "ref": "[^11]",
+      "title": "NVIDIA Announces Hopper Architecture, the Next Generation of Accelerated Computing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "05274299622c7ca81fbdd9fce3ebc680c3bd7b46187a296c153b45128399e74a"
     }
   ],
   "updated_at": "2026-12-31"

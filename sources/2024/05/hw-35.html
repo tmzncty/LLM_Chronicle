@@ -1,0 +1,5525 @@
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html 
+      lang="en"
+      dir="ltr">
+  <head>
+    <meta name="google-signin-client-id" content="721724668570-nbkv1cfusk7kk4eni4pjvepaus73b13t.apps.googleusercontent.com"><meta name="google-signin-scope"
+          content="profile email https://www.googleapis.com/auth/developerprofiles https://www.googleapis.com/auth/developerprofiles.award https://www.googleapis.com/auth/devprofiles.full_control.firstparty"><meta property="og:site_name" content="Google Cloud Documentation">
+    <meta property="og:type" content="website"><meta name="theme-color" content="#1a73e8"><meta charset="utf-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+
+    <link rel="manifest" href="/_pwa/clouddocs/manifest.json"
+          crossorigin="use-credentials">
+    <link rel="preconnect" href="//www.gstatic.com" crossorigin>
+    <link rel="preconnect" href="//fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="//www.google-analytics.com" crossorigin><link rel="stylesheet" href="//fonts.googleapis.com/css?family=Google+Sans+Flex:400,500|Roboto:400,400italic,500,500italic,700,700italic|Roboto+Mono:400,500,700&display=swap">
+      <link rel="stylesheet"
+            href="//fonts.googleapis.com/css2?family=Material+Icons&family=Material+Symbols+Outlined&display=block"><link rel="stylesheet" href="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/css/app.css">
+      
+        <link rel="stylesheet" href="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/css/dark-theme.css" disabled>
+      <link rel="shortcut icon" href="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/favicons/onecloud/favicon.ico">
+    <link rel="apple-touch-icon" href="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/favicons/onecloud/super_cloud.png"><link rel="canonical" href="https://docs.cloud.google.com/tpu/docs/release-notes"><link rel="search" type="application/opensearchdescription+xml"
+            title="Google Cloud Documentation" href="https://docs.cloud.google.com/s/opensearch.xml">
+      <link rel="alternate" hreflang="en"
+          href="https://docs.cloud.google.com/tpu/docs/release-notes" /><link rel="alternate" hreflang="x-default" href="https://docs.cloud.google.com/tpu/docs/release-notes" /><link rel="alternate" hreflang="en-cn"
+          href="https://docs.cloud.google.cn/tpu/docs/release-notes" /><link rel="alternate" hreflang="x-default" href="https://docs.cloud.google.cn/tpu/docs/release-notes" /><link rel="alternate" type="text/markdown" href="https://docs.cloud.google.com/tpu/docs/release-notes.md"><title>Cloud TPU release notes &nbsp;|&nbsp; Google Cloud Documentation</title>
+
+<meta property="og:title" content="Cloud TPU release notes &nbsp;|&nbsp; Google Cloud Documentation"><meta property="og:url" content="https://docs.cloud.google.com/tpu/docs/release-notes"><meta property="og:image" content="https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630"><meta property="og:locale" content="en"><meta name="twitter:card" content="summary_large_image">
+  
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</p>
+
+
+
+<p>
+    
+      <link rel="alternate" type="application/atom+xml" href="/static/feeds/tpu-release-notes.xml"/>
+    
+    <meta name="gtm_var" data-key="docType" data-value="release-notes">
+    
+    
+    
+    
+  
+
+    </head>
+  <body class="color-scheme--light"
+        template="page"
+        theme="clouddocs-theme"
+        type="article"
+        
+        appearance
+        
+        layout="docs"
+        
+        
+        free-trial
+        
+        
+        display-toc
+        pending>
+  
+    <devsite-progress type="indeterminate" id="app-progress"></devsite-progress>
+  
+  
+    <a href="#main-content" class="skip-link button">
+      
+      Skip to main content
+    </a>
+    <section class="devsite-wrapper">
+      <devsite-cookie-notification-bar></devsite-cookie-notification-bar>
+        <cloudx-track userCountry="US"></cloudx-track>
+
+<devsite-header role="banner" keep-tabs-visible>
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="devsite-header--inner" data-nosnippet>
+  <div class="devsite-top-logo-row-wrapper-wrapper">
+    <div class="devsite-top-logo-row-wrapper">
+      <div class="devsite-top-logo-row">
+        <button type="button" id="devsite-hamburger-menu"
+          class="devsite-header-icon-button button-flat material-icons gc-analytics-event"
+          data-category="Site-Wide Custom Events"
+          data-label="Navigation menu button"
+          visually-hidden
+          aria-label="Open menu">
+        </button>
+        
+<div class="devsite-product-name-wrapper">
+
+  <a href="/" class="devsite-site-logo-link gc-analytics-event"
+   data-category="Site-Wide Custom Events" data-label="Site logo" track-type="globalNav"
+   track-name="googleCloudDocumentation" track-metadata-position="nav"
+   track-metadata-eventDetail="nav">
+  
+  <picture>
+    
+    <source srcset="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/lockup_dark_theme.svg"
+            media="(prefers-color-scheme: dark)"
+            class="devsite-dark-theme">
+    
+    <img src="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/lockup_full_color.svg" class="devsite-site-logo" alt="Google Cloud Documentation">
+  </picture>
+  
+</a>
+
+
+
+</div>
+        <div class="devsite-top-logo-row-middle">
+          <div class="devsite-header-upper-tabs">
+            
+              
+              
+  <devsite-tabs class="upper-tabs">
+
+    <nav class="devsite-tabs-wrapper" aria-label="Upper tabs">
+      
+        
+          <tab class="devsite-dropdown
+    devsite-dropdown-full
+    devsite-active
+    devsite-clickable
+    ">
+  
+    <a href="https://docs.cloud.google.com/docs"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/docs"
+    
+       track-type="nav"
+       track-metadata-position="nav - docs-home"
+       track-metadata-module="primary nav"
+       aria-label="Documentation, selected" 
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Documentation"
+         
+           track-name="docs-home"
+         
+           track-link-column-type="single-column"
+         
+       >
+    Documentation
+  
+    </a>
+    
+      <button
+         aria-haspopup="menu"
+         aria-expanded="false"
+         aria-label="Dropdown menu for Documentation"
+         track-type="nav"
+         track-metadata-eventdetail="https://docs.cloud.google.com/docs"
+         track-metadata-position="nav - docs-home"
+         track-metadata-module="primary nav"
+         
+          
+            data-category="Site-Wide Custom Events"
+          
+            data-label="Tab: Documentation"
+          
+            track-name="docs-home"
+          
+            track-link-column-type="single-column"
+          
+        
+         class="devsite-tabs-dropdown-toggle devsite-icon devsite-icon-arrow-drop-down"></button>
+    
+  
+  <div class="devsite-tabs-dropdown" role="menu" aria-label="submenu" hidden>
+    <div class="devsite-tabs-dropdown-content">
+      
+        <button class="devsite-tabs-close-button material-icons button-flat gc-analytics-event"
+                data-category="Site-Wide Custom Events"
+                data-label="Close dropdown menu"
+                aria-label="Close dropdown menu"
+                track-type="nav"
+                track-name="close"
+                track-metadata-eventdetail="#"
+                track-metadata-position="nav - docs-home"
+                track-metadata-module="tertiary nav">close</button>
+      
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+                <li class="devsite-nav-title" role="heading" tooltip>Get Started</li>
+              
+              
+              
+            </ul>
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/get-started"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/get-started"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="get started"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Get Started with Google Cloud
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/product-list"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/product-list"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="get started"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Product List
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/support/docs"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/support/docs"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="get started"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Cloud Customer Care
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+                <li class="devsite-nav-title" role="heading" tooltip>Featured Products</li>
+              
+              
+              
+            </ul>
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/products/gemini-enterprise-agent-platform"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/products/gemini-enterprise-agent-platform"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Agent Platform
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/apigee"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/apigee"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Apigee API Management
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/bigquery"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/bigquery"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      BigQuery
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/products/compute"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/products/compute"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Compute Engine
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/cdn"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/cdn"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Cloud CDN
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/run"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/run"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Cloud Run
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/storage"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/storage"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Cloud Storage
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/sql"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/sql"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Cloud SQL
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/gemini/enterprise/docs"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/gemini/enterprise/docs"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Gemini Enterprise
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/kubernetes-engine"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/kubernetes-engine"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Google Kubernetes Engine
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/looker"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/looker"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="featured products"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Looker
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+                <li class="devsite-nav-title" role="heading" tooltip>Cross-product Tools</li>
+              
+              
+              
+            </ul>
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/access-resources"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/access-resources"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="cross-product tools"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Access and resources management
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/costs-usage"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/costs-usage"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="cross-product tools"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Costs and usage management
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/iac"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/iac"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="cross-product tools"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Infrastructure as code
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/devtools"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/devtools"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="cross-product tools"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      SDK, languages, frameworks, and tools
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+        <div class="devsite-tabs-dropdown-column
+                    ">
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+                <li class="devsite-nav-title" role="heading" tooltip>Technology Areas</li>
+              
+              
+              
+            </ul>
+          
+            <ul class="devsite-tabs-dropdown-section
+                       ">
+              
+              
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/ai-ml"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/ai-ml"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      AI and ML
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/application-development"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/application-development"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Application development
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/application-hosting"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/application-hosting"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Application hosting
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/compute-area"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/compute-area"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Compute
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/data"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/data"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Data analytics and pipelines
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/databases"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/databases"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Databases
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/dhm-cloud"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/dhm-cloud"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Distributed, hybrid, and multicloud
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/industry"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/industry"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Industry solutions
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/migration"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/migration"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Migration
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/networking"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/networking"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Networking
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/observability"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/observability"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Observability and monitoring
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/security"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/security"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Security
+                    </div>
+                    
+                  </a>
+                </li>
+              
+                <li class="devsite-nav-item">
+                  <a href="https://docs.cloud.google.com/docs/storage"
+                    
+                     track-type="nav"
+                     track-metadata-eventdetail="https://docs.cloud.google.com/docs/storage"
+                     track-metadata-position="nav - docs-home"
+                     track-metadata-module="tertiary nav"
+                     
+                       track-metadata-module_headline="technology areas"
+                     
+                     tooltip
+                  >
+                    
+                    <div class="devsite-nav-item-title">
+                      Storage
+                    </div>
+                    
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+</tab>
+        
+      
+    </nav>
+
+  </devsite-tabs>
+
+            
+           </div>
+          
+<devsite-search
+    enable-signin
+    enable-search
+    enable-suggestions
+      
+    
+    enable-search-summaries
+    project-name="Cloud TPU"
+    tenant-name="Google Cloud Documentation"
+    project-scope="/tpu/docs"
+    url-scoped="https://docs.cloud.google.com/s/results/tpu/docs"
+    
+    
+    
+    >
+  <form class="devsite-search-form" action="https://docs.cloud.google.com/s/results" method="GET">
+    <div class="devsite-search-container">
+      <button type="button"
+              search-open
+              class="devsite-search-button devsite-header-icon-button button-flat material-icons"
+              
+              aria-label="Open search"></button>
+      <div class="devsite-searchbox">
+        <input
+          aria-activedescendant=""
+          aria-autocomplete="list"
+          
+          aria-label="Search"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          autocomplete="off"
+          class="devsite-search-field devsite-search-query"
+          name="q"
+          
+          placeholder="Search"
+          role="combobox"
+          type="text"
+          value=""
+          >
+          <div class="devsite-search-image material-icons" aria-hidden="true">
+            
+              
+            
+          </div>
+          <div class="devsite-search-shortcut-icon-container" aria-hidden="true">
+            <kbd class="devsite-search-shortcut-icon">/</kbd>
+          </div>
+      </div>
+    </div>
+  </form>
+  <button type="button"
+          search-close
+          class="devsite-search-button devsite-header-icon-button button-flat material-icons"
+          
+          aria-label="Close search"></button>
+</devsite-search>
+
+        </div>
+
+        
+
+  
+
+  
+    <a class="devsite-header-link devsite-top-button button gc-analytics-event button-with-icon"
+    href="//console.cloud.google.com/"
+    data-category="Site-Wide Custom Events"
+    data-label="Site header link: Console"
+    
+      
+        track-metadata-position="nav"
+      
+        track-name="console"
+      
+        track-type="globalNav"
+      
+        referrerpolicy="no-referrer-when-downgrade"
+      
+        track-metadata-eventDetail="nav"
+      
+    >
+  Console
+</a>
+  
+
+  
+
+  <devsite-appearance-selector></devsite-appearance-selector>
+
+  
+<devsite-language-selector>
+  <ul role="presentation">
+    
+    
+    <li role="presentation">
+      <a role="menuitem" lang="en"
+        >English</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="de"
+        >Deutsch</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es_419"
+        >Español – América Latina</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fr"
+        >Français</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pt_br"
+        >Português – Brasil</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_cn"
+        >中文 – 简体</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ja"
+        >日本語</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ko"
+        >한국어</a>
+    </li>
+    
+  </ul>
+</devsite-language-selector>
+
+
+
+
+        
+          <devsite-user 
+                        
+                        
+                          enable-profiles
+                        
+                        
+                          fp-auth
+                        
+                        id="devsite-user">
+            
+              
+              <span class="button devsite-top-button" aria-hidden="true" visually-hidden>Sign in</span>
+            
+          </devsite-user>
+        
+        
+        
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="devsite-collapsible-section
+    ">
+    <div class="devsite-header-background">
+      
+        
+          <div class="devsite-product-id-row"
+           >
+            <div class="devsite-product-description-row">
+              
+                
+                <div class="devsite-product-id">
+                  
+                    
+  
+  <a href="https://docs.cloud.google.com/tpu/docs">
+    
+  <div class="devsite-product-logo-container"
+       
+       
+       
+    size="medium"
+  >
+  
+    <picture>
+      
+      <source class="devsite-dark-theme"
+              media="(prefers-color-scheme: dark)"
+              srcset=" /_static/clouddocs/images/icons/categories/ai-and-machine-learning-white.svg"
+              sizes="64px">
+      
+      <img class="devsite-product-logo"
+           alt=""
+           src="https://docs.cloud.google.com/_static/clouddocs/images/icons/categories/ai-and-machine-learning-color.svg"
+           srcset=" /_static/clouddocs/images/icons/categories/ai-and-machine-learning-color.svg"
+           sizes="64px"
+           loading="lazy"
+           >
+    </picture>
+  
+  </div>
+  
+  </a>
+  
+
+                  
+                  
+                  
+                    <ul class="devsite-breadcrumb-list"
+  >
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+        
+  <a href="https://docs.cloud.google.com/tpu/docs"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Lower Header"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="Cloud TPU"
+      
+    >
+    
+          Cloud TPU
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+                </div>
+                
+              
+              
+            </div>
+            
+              <div class="devsite-product-button-row">
+  
+
+  
+  <a href="//console.cloud.google.com/freetrial"
+  
+    class="cloud-free-trial-button button button-primary
+      "
+    
+    
+      
+        track-type="freeTrial"
+      
+        referrerpolicy="no-referrer-when-downgrade"
+      
+        track-metadata-position="nav"
+      
+        track-name="gcpCta"
+      
+        track-metadata-eventDetail="nav"
+      
+    
+    >Start free</a>
+
+</div>
+            
+          </div>
+          
+        
+      
+      
+        <div class="devsite-doc-set-nav-row">
+          
+          
+            
+            
+  <devsite-tabs class="lower-tabs">
+
+    <nav class="devsite-tabs-wrapper" aria-label="Lower tabs">
+      
+        
+          <tab  >
+            
+    <a href="https://docs.cloud.google.com/tpu/docs"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/tpu/docs"
+    
+       track-type="nav"
+       track-metadata-position="nav - overview"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Overview"
+         
+           track-name="overview"
+         
+       >
+    Overview
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
+    
+       track-type="nav"
+       track-metadata-position="nav - guides"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Guides"
+         
+           track-name="guides"
+         
+       >
+    Guides
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://docs.cloud.google.com/tpu/docs/reference"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/tpu/docs/reference"
+    
+       track-type="nav"
+       track-metadata-position="nav - reference"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Reference"
+         
+           track-name="reference"
+         
+       >
+    Reference
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://docs.cloud.google.com/tpu/docs/samples"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/tpu/docs/samples"
+    
+       track-type="nav"
+       track-metadata-position="nav - samples"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Samples"
+         
+           track-name="samples"
+         
+       >
+    Samples
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  >
+            
+    <a href="https://docs.cloud.google.com/tpu/docs/support"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/tpu/docs/support"
+    
+       track-type="nav"
+       track-metadata-position="nav - support"
+       track-metadata-module="primary nav"
+       
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Support"
+         
+           track-name="support"
+         
+       >
+    Support
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+        
+          <tab  class="devsite-active">
+            
+    <a href="https://docs.cloud.google.com/tpu/docs/resources"
+    class="devsite-tabs-content gc-analytics-event "
+      track-metadata-eventdetail="https://docs.cloud.google.com/tpu/docs/resources"
+    
+       track-type="nav"
+       track-metadata-position="nav - resources"
+       track-metadata-module="primary nav"
+       aria-label="Resources, selected" 
+       
+         
+           data-category="Site-Wide Custom Events"
+         
+           data-label="Tab: Resources"
+         
+           track-name="resources"
+         
+       >
+    Resources
+  
+    </a>
+    
+  
+          </tab>
+        
+      
+    </nav>
+
+  </devsite-tabs>
+
+          
+          
+        </div>
+      
+    </div>
+  </div>
+
+</div>
+
+
+
+  
+
+  
+</devsite-header>
+        <devsite-book-nav scrollbars >
+          
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="devsite-book-nav-filter"
+     >
+  <span class="filter-list-icon material-icons" aria-hidden="true"></span>
+  <input type="text"
+         placeholder="Filter"
+         
+         aria-label="Type to filter"
+         role="searchbox">
+  
+  <span class="filter-clear-button hidden"
+        data-title="Clear filter"
+        aria-label="Clear filter"
+        role="button"
+        tabindex="0"></span>
+</div>
+
+<nav class="devsite-book-nav devsite-nav nocontent"
+     aria-label="Side menu">
+  <div class="devsite-mobile-header" data-nosnippet>
+    <button type="button"
+            id="devsite-close-nav"
+            class="devsite-header-icon-button button-flat material-icons gc-analytics-event"
+            data-category="Site-Wide Custom Events"
+            data-label="Close navigation"
+            aria-label="Close navigation">
+    </button>
+    <div class="devsite-product-name-wrapper">
+
+  <a href="/" class="devsite-site-logo-link gc-analytics-event"
+   data-category="Site-Wide Custom Events" data-label="Site logo" track-type="globalNav"
+   track-name="googleCloudDocumentation" track-metadata-position="nav"
+   track-metadata-eventDetail="nav">
+  
+  <picture>
+    
+    <source srcset="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/lockup_dark_theme.svg"
+            media="(prefers-color-scheme: dark)"
+            class="devsite-dark-theme">
+    
+    <img src="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/lockup_full_color.svg" class="devsite-site-logo" alt="Google Cloud Documentation">
+  </picture>
+  
+</a>
+
+
+</div>
+  </div>
+
+  <div class="devsite-book-nav-wrapper" data-nosnippet>
+    <div class="devsite-mobile-nav-top">
+      
+        <ul class="devsite-nav-list">
+          
+            <li class="devsite-nav-item">
+              
+  
+  <a href="/docs"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              devsite-nav-active"
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Documentation"
+      
+        track-name="docs-home"
+      
+        track-link-column-type="single-column"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Documentation"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Documentation
+   </span>
+    
+  
+  </a>
+  
+
+  
+    <ul class="devsite-nav-responsive-tabs devsite-nav-has-menu
+               ">
+      
+<li class="devsite-nav-item">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Documentation"
+      
+        track-name="docs-home"
+      
+        track-link-column-type="single-column"
+      
+    >
+  
+    <span class="devsite-nav-text" tooltip menu="Documentation">
+      More
+   </span>
+    
+    <span class="devsite-nav-icon material-icons" data-icon="forward"
+          menu="Documentation">
+    </span>
+    
+  
+  </span>
+  
+
+</li>
+
+    </ul>
+  
+              
+                <ul class="devsite-nav-responsive-tabs">
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/tpu/docs"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Overview"
+      
+        track-name="overview"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Overview"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Overview
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/tpu/docs/intro-to-tpu"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Guides"
+      
+        track-name="guides"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Guides"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Guides
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/tpu/docs/reference"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Reference"
+      
+        track-name="reference"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Reference"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Reference
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/tpu/docs/samples"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Samples"
+      
+        track-name="samples"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Samples"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Samples
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/tpu/docs/support"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Support"
+      
+        track-name="support"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Support"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Support
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                    
+                    
+                    
+                    <li class="devsite-nav-item">
+                      
+  
+  <a href="/tpu/docs/resources"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              devsite-nav-active"
+    
+
+    
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Tab: Resources"
+      
+        track-name="resources"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Resources"
+     track-type="globalNav"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip menu="_book">
+      Resources
+   </span>
+    
+  
+  </a>
+  
+
+  
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+          
+    
+    
+<li class="devsite-nav-item">
+
+  
+  <a href="//console.cloud.google.com/"
+    
+       class="devsite-nav-title gc-analytics-event button-with-icon"
+    
+
+    
+      
+        track-metadata-position="nav"
+      
+        track-name="console"
+      
+        track-type="globalNav"
+      
+        referrerpolicy="no-referrer-when-downgrade"
+      
+        track-metadata-eventDetail="nav"
+      
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Console"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Console
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+  
+          
+        </ul>
+      
+    </div>
+    
+      <div class="devsite-mobile-nav-bottom">
+        
+          
+          <ul class="devsite-nav-list" menu="_book">
+            <li class="devsite-nav-item
+           devsite-nav-heading"><div class="devsite-nav-title devsite-nav-title-no-path">
+        <span class="devsite-nav-text" tooltip>Cloud TPU</span>
+      </div></li>
+
+  <li class="devsite-nav-item"><a href="/tpu/docs/resources"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>All resources</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/tpu/docs/faq"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>FAQ</span></a></li>
+
+  <li class="devsite-nav-item"><a href="https://cloud.google.com/tpu/pricing"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Pricing</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/tpu/docs/quota"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Quotas</span></a></li>
+
+  <li class="devsite-nav-item"><a href="/tpu/docs/release-notes"
+        class="devsite-nav-title"
+      ><span class="devsite-nav-text" tooltip>Release notes</span></a></li>
+          </ul>
+        
+        
+          
+    
+      
+      <ul class="devsite-nav-list" menu="Documentation"
+          aria-label="Side menu" hidden>
+        
+          
+            
+              
+<li class="devsite-nav-item devsite-nav-heading">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    >
+  
+    <span class="devsite-nav-text" tooltip >
+      Get Started
+   </span>
+    
+  
+  </span>
+  
+
+</li>
+
+            
+            
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/get-started"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Get Started with Google Cloud"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Get Started with Google Cloud
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/product-list"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Product List"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Product List
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/support/docs"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cloud Customer Care"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cloud Customer Care
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+          
+            
+              
+<li class="devsite-nav-item devsite-nav-heading">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    >
+  
+    <span class="devsite-nav-text" tooltip >
+      Featured Products
+   </span>
+    
+  
+  </span>
+  
+
+</li>
+
+            
+            
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/products/gemini-enterprise-agent-platform"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Agent Platform"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Agent Platform
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/apigee"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Apigee API Management"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Apigee API Management
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/bigquery"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: BigQuery"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      BigQuery
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/products/compute"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Compute Engine"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Compute Engine
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/cdn"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cloud CDN"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cloud CDN
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/run"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cloud Run"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cloud Run
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/storage"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cloud Storage"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cloud Storage
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/sql"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Cloud SQL"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Cloud SQL
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/gemini/enterprise/docs"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Gemini Enterprise"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Gemini Enterprise
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/kubernetes-engine"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Google Kubernetes Engine"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Google Kubernetes Engine
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/looker"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Looker"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Looker
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+          
+            
+              
+<li class="devsite-nav-item devsite-nav-heading">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    >
+  
+    <span class="devsite-nav-text" tooltip >
+      Cross-product Tools
+   </span>
+    
+  
+  </span>
+  
+
+</li>
+
+            
+            
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/access-resources"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Access and resources management"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Access and resources management
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/costs-usage"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Costs and usage management"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Costs and usage management
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/iac"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Infrastructure as code"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Infrastructure as code
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/devtools"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: SDK, languages, frameworks, and tools"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      SDK, languages, frameworks, and tools
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+          
+            
+              
+<li class="devsite-nav-item devsite-nav-heading">
+
+  
+  <span
+    
+       class="devsite-nav-title"
+       tooltip
+    
+    >
+  
+    <span class="devsite-nav-text" tooltip >
+      Technology Areas
+   </span>
+    
+  
+  </span>
+  
+
+</li>
+
+            
+            
+          
+            
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/ai-ml"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: AI and ML"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      AI and ML
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/application-development"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Application development"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Application development
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/application-hosting"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Application hosting"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Application hosting
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/compute-area"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Compute"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Compute
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/data"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Data analytics and pipelines"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Data analytics and pipelines
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/databases"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Databases"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Databases
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/dhm-cloud"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Distributed, hybrid, and multicloud"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Distributed, hybrid, and multicloud
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/industry"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Industry solutions"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Industry solutions
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/migration"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Migration"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Migration
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/networking"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Networking"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Networking
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/observability"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Observability and monitoring"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Observability and monitoring
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/security"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Security"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Security
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+              
+<li class="devsite-nav-item">
+
+  
+  <a href="/docs/storage"
+    
+       class="devsite-nav-title gc-analytics-event
+              
+              "
+    
+
+    
+     data-category="Site-Wide Custom Events"
+     data-label="Responsive Tab: Storage"
+     track-type="navMenu"
+     track-metadata-eventDetail="globalMenu"
+     track-metadata-position="nav">
+  
+    <span class="devsite-nav-text" tooltip >
+      Storage
+   </span>
+    
+  
+  </a>
+  
+
+</li>
+
+            
+          
+        
+      </ul>
+    
+  
+        
+        
+          
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+        
+      </div>
+    
+  </div>
+</nav>
+          
+        </devsite-book-nav>
+      
+      <section id="gc-wrapper">
+        <main role="main" id="main-content" class="devsite-main-content"
+            
+              has-book-nav
+              has-sidebar
+            >
+          <div class="devsite-sidebar">
+            <div class="devsite-sidebar-content" data-nosnippet>
+                
+                <devsite-toc class="devsite-nav"
+                            role="navigation"
+                            aria-label="On this page"
+                            depth="2"
+                            scrollbars
+                  ></devsite-toc>
+                <devsite-recommendations-sidebar class="nocontent devsite-nav">
+                </devsite-recommendations-sidebar>
+            </div>
+          </div>
+          <devsite-content>
+            
+              
+
+
+
+
+
+
+
+
+
+
+<article class="devsite-article">
+  
+  
+  
+  
+  
+
+  <div class="devsite-article-meta nocontent" role="navigation" data-nosnippet>
+    
+    
+    <ul class="devsite-breadcrumb-list"
+  
+    aria-label="Breadcrumb">
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+    
+    
+      
+        
+  <a href="https://docs.cloud.google.com/"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="1"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="1"
+      
+        track-metadata-eventdetail="Google Cloud Documentation"
+      
+    >
+    
+          Home
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://docs.cloud.google.com/docs"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="2"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="2"
+      
+        track-metadata-eventdetail="Documentation"
+      
+    >
+    
+          Documentation
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://docs.cloud.google.com/docs/ai-ml"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="3"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="3"
+      
+        track-metadata-eventdetail="AI and ML"
+      
+    >
+    
+          AI and ML
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://docs.cloud.google.com/tpu/docs"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="4"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="4"
+      
+        track-metadata-eventdetail="Cloud TPU"
+      
+    >
+    
+          Cloud TPU
+        
+  </a>
+  
+      
+    
+  </li>
+  
+  <li class="devsite-breadcrumb-item
+             ">
+    
+      
+      <div class="devsite-breadcrumb-guillemet material-icons" aria-hidden="true"></div>
+    
+    
+    
+      
+        
+  <a href="https://docs.cloud.google.com/tpu/docs/resources"
+      
+        class="devsite-breadcrumb-link gc-analytics-event"
+      
+        data-category="Site-Wide Custom Events"
+      
+        data-label="Breadcrumbs"
+      
+        data-value="5"
+      
+        track-type="globalNav"
+      
+        track-name="breadcrumb"
+      
+        track-metadata-position="5"
+      
+        track-metadata-eventdetail=""
+      
+    >
+    
+          Resources
+        
+  </a>
+  
+      
+    
+  </li>
+  
+</ul>
+    
+      
+    <devsite-thumb-rating position="header">
+    </devsite-thumb-rating>
+  
+    
+  </div>
+  
+    <devsite-feedback
+  position="header"
+  project-name="Cloud TPU"
+  product-id="5053351"
+  bucket="documentation"
+  context=""
+  version="t-devsite-webserver-20261215-r00-rc00.482513704899142834"
+  data-label="Send Feedback Button"
+  track-type="feedback"
+  track-name="sendFeedbackLink"
+  track-metadata-position="header"
+  class="nocontent"
+  
+  
+  
+    
+      project-icon="https://docs.cloud.google.com/_static/clouddocs/images/icons/categories/ai-and-machine-learning-color.svg"
+    
+  
+  
+    project-support-url="https://docs.cloud.google.com/tpu/docs/support"
+  
+  
+  >
+
+  <button>
+    <span data-nosnippet>
+    
+      
+      Send feedback
+    
+    </span>
+  </button>
+</devsite-feedback>
+  
+    <h1 class="devsite-page-title" tabindex="-1">
+      Cloud TPU release notes<span data-nosnippet>
+    <devsite-actions hidden><devsite-feature-tooltip
+      ack-key="AckCollectionsBookmarkTooltipDismiss"
+      analytics-category="Site-Wide Custom Events"
+      analytics-action-show="Callout Profile displayed"
+      analytics-action-close="Callout Profile dismissed"
+      analytics-label="Create Collection Callout"
+      class="devsite-page-bookmark-tooltip nocontent"
+      dismiss-button="true"
+      id="devsite-collections-dropdown"
+      
+      dismiss-button-text="Dismiss"
+
+      
+      close-button-text="Got it">
+
+    
+    
+      <devsite-bookmark></devsite-bookmark>
+    
+
+    <span slot="popout-heading" data-nosnippet>
+      
+      Stay organized with collections
+    </span>
+    <span slot="popout-contents" data-nosnippet>
+      
+      Save and categorize content based on your preferences.
+    </span>
+  </devsite-feature-tooltip>
+      <devsite-llm-tools></devsite-llm-tools></devsite-actions>
+  </span>
+  
+      
+    </h1>
+  
+
+  <devsite-toc class="devsite-nav"
+    depth="2"
+    devsite-toc-embedded
+    >
+  </devsite-toc>
+  
+    
+  <div class="devsite-article-body clearfix
+  ">
+
+  
+    
+    
+    
+    
+    
+
+    <section class="intro">
+    
+
+<p>This page documents production updates to Cloud TPU. You can
+periodically check this page for announcements about new or updated features,
+bug fixes, known issues, and deprecated functionality.
+
+    </section>
+
+    <section>
+    
+      <p>
+        You can see the latest product updates for all of Google Cloud on the
+        <a href="/release-notes" track-type="releaseNotes" track-name="releaseNotesIndex">
+        Google Cloud</a> page, browse and filter all release notes in the
+        <a href="https://console.cloud.google.com/release-notes" target="console" class="external"
+        track-type="releaseNotes" track-name="consoleLink">Google Cloud console</a>,
+        or programmatically access release notes in
+        <a class="external" href="https://console.cloud.google.com/bigquery?p=bigquery-public-data&d=google_cloud_release_notes&t=release_notes&page=table"
+        track-type="releaseNotes" track-name="bigqueryDataset">BigQuery</a>.
+      </p>
+    
+    </section>
+
+    <section class="xml">
+    
+      
+      
+        
+      
+      <p>
+        To get the latest product updates delivered to you, add the URL of this page to your
+        <a href="https://wikipedia.org/wiki/Comparison_of_feed_aggregators" class="external">feed
+          reader</a>, or add the
+        <a href="https://docs.cloud.google.com/feeds/tpu-release-notes.xml">feed URL</a> directly.
+      </p>
+    
+    </section>
+
+    <section class="releases">
+      
+        
+
+<h2 id="December_10_2026" data-text="December 10, 2026" tabindex="-1">December 10, 2026</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Compute Engine supports TPU v5e. You can create and manage TPU v5e instances
+and multi-host slices by using Compute Engine APIs, including
+support for Flex-start, calendar mode reservations, custom OS images, and
+Hyperdisk ML.</p>
+
+<p>For more information, see <a href="/tpu/docs/tpus-in-compute-engine">TPU resources in Compute Engine</a>
+and <a href="/tpu/docs/v5e">TPU v5e</a>.</p></div>
+    </div>
+<h2 id="October_20_2026" data-text="October 20, 2026" tabindex="-1">October 20, 2026</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><a href="https://github.com/google-pytorch/torch_tpu">TorchTPU</a>, an open-source, native
+PyTorch backend for Cloud TPU, is now available on GitHub. PyTorch on Cloud TPU
+lets you train, fine-tune, and serve models on Cloud TPU hardware using
+standard PyTorch semantics, distributed APIs, and the open-source ecosystem
+tools you already use - including Hugging Face, vLLM, SGLang, llm-d,
+TorchTitan, TorchRec, and Ray. TorchTPU replaces PyTorch/XLA, which is
+deprecated.</p>
+
+<p>For more information, see <a href="/tpu/docs/pytorch-on-tpu">PyTorch on Cloud TPU</a>, the
+<a href="https://torchtpu.readthedocs.io/en/latest/">TorchTPU documentation</a>, and the
+<a href="https://github.com/google-pytorch/tpu-agent-suite">TPU agent suite</a>
+(<a href="https://cloud.google.com/products#product-launch-stages">Preview</a>).</p></div>
+    </div>
+<h2 id="June_01_2026" data-text="June 01, 2026" tabindex="-1">June 01, 2026</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><strong>Generally available</strong>: Compute Engine supports Google&#39;s custom-developed
+accelerator Tensor Processing Unit (TPU), providing a converged experience
+across AI accelerators on Google Cloud. You can use the Compute Engine
+instance API and managed instance group (MIG) API to create and manage TPU VMs.
+You can perform standard VM configurations such as using a custom OS or
+configure boot disk size. Compute Engine APIs support the creation and
+management of TPU slices across all consumption options, enabling small-scale
+experimentation and large-scale training and inference workloads.</p>
+
+<p>For more information, see <a href="/tpu/docs/tpus-in-compute-engine">TPU resources in Compute
+Engine</a>.</p></div>
+    </div>
+<h2 id="April_27_2026" data-text="April 27, 2026" tabindex="-1">April 27, 2026</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><strong>Generally available</strong>: Cloud TPU now offers TPU availability in AI
+zones. To learn more, see
+<a href="/compute/docs/regions-zones/ai-zones">About AI zones</a>.</p></div>
+    </div>
+<h2 id="March_31_2026" data-text="March 31, 2026" tabindex="-1">March 31, 2026</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><strong>Generally available</strong>: TPU7x is generally available (GA). TPU7x is the first
+release within the Ironwood family, Google Cloud&#39;s seventh generation TPU. TPU7x
+supports large-scale AI training and inference, providing performance and
+cost-effectiveness for demanding workloads such as large language (LLMs),
+mixture of experts (MoEs), and diffusion models. For more information, see the
+<a href="/tpu/docs/tpu7x">TPU7x (Ironwood) documentation</a>.</p></div>
+    </div>
+<h2 id="November_24_2025" data-text="November 24, 2025" tabindex="-1">November 24, 2025</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><strong>Preview</strong>: TPU7x is available in Preview. TPU7x is the first release within
+the Ironwood family, Google Cloud&#39;s seventh generation TPU. TPU7x supports
+large-scale AI training and inference, providing performance and
+cost-effectiveness for demanding workloads such as large language models (LLMs),
+mixture of experts (MoEs), and diffusion models. For more information, see the
+<a href="/tpu/docs/tpu7x">TPU7x (Ironwood) documentation</a>.</p></div>
+    </div>
+<h2 id="May_22_2025" data-text="May 22, 2025" tabindex="-1">May 22, 2025</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><strong>Public preview</strong>: You can request Cloud TPUs using future reservations in calendar mode. This mode, powered by the <a href="https://cloud.google.com/blog/products/compute/introducing-dynamic-workload-scheduler">Dynamic Workload Scheduler</a>, lets you check TPU availability up to 120 days in advance and request capacity based on your schedule. You can use calendar mode to reserve TPUs for 1 to 90 days. Requesting a short-term reservation with calendar mode is a good fit for training and experimentation workloads that require precise start times and have a defined duration. For more information, see <a href="/tpu/docs/calendar-mode-reservation">Request a short-term reservation using calendar mode</a>.</p></div>
+    </div>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><strong>Public preview</strong>: You can enable reservation sharing for Cloud TPU. This feature lets you share a reservation across multiple projects. You can also share a reservation with Vertex AI for training or serving workloads. For more information, see <a href="/tpu/docs/share-reservation">Share a Cloud TPU reservation</a>.</p></div>
+    </div>
+<h2 id="March_31_2025" data-text="March 31, 2025" tabindex="-1">March 31, 2025</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p><a href="/tpu/docs/request-using-flex-start">Flex-start for Cloud TPU</a>, powered by <a href="https://cloud.google.com/blog/products/compute/introducing-dynamic-workload-scheduler">Dynamic Workload Scheduler</a>, is available in <a href="https://cloud.google.com/products?e=48754805&amp;hl=en#product-launch-stages">Preview</a>. Flex-start is a flexible and cost-effective consumption option for AI workloads. Flex-start enables you to dynamically provision TPUs for up to 7 days using the queued resources API, without long-term reservations. This option is ideal for quick experimentation, small-scale testing, dynamic inference provisioning, and model fine-tuning. For more information about Flex-start for Cloud TPU, see <a href="/tpu/docs/request-using-flex-start">Request Cloud TPUs using Flex-start</a>.</p></div>
+    </div>
+<h2 id="December_16_2024" data-text="December 16, 2024" tabindex="-1">December 16, 2024</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-announcement">Announcement</span>
+      <div><p>This Release Note announces General Availability of Trillium AKA v6e. Trillium is the 6th generation and latest Cloud TPU. It is fully integrated with our AI Hypercomputer architecture to deliver compelling value to our Google Cloud Platform AI customers.</p>
+
+<p>We used Trillium TPUs to train the new Gemini 2.0, Google&#39;s most capable AI model yet, and now enterprises and startups alike can take advantage of the same powerful, efficient, and sustainable infrastructure. Today, Trillium is generally available for Google Cloud customers and this week we will be delivering our first large tranches of Trillium capacity to some of our biggest Google Cloud Platform customers.</p>
+
+<p>Here are some of the key improvements and capabilities that Trillium delivers,
+with comparisons measured against TPU v5e unless otherwise noted:</p>
+
+<ul>
+<li><p>Over 4x improvement in training performance.</p></li>
+<li><p>Up to 3x increase in inference throughput.</p></li>
+<li><p>A 67% increase in energy efficiency.</p></li>
+<li><p>An impressive 4.7x increase in peak compute performance per chip.</p></li>
+<li><p>Double the High Bandwidth Memory (HBM) capacity.</p></li>
+<li><p>Double the Interchip Interconnect (ICI) bandwidth.</p></li>
+<li><p>100,000 Trillium chips per Jupiter network fabric with 13 Petabits/sec of bisection bandwidth, capable of scaling a single distributed training job to hundreds of thousands of accelerators.</p></li>
+<li><p>Trillium provides up to 2.1x increase in performance per dollar over Cloud TPU v5e and up to 2.5x increase in performance per dollar over Cloud TPU v5p in training dense LLMs like Llama2-70b and Llama3.1-405b.</p></li>
+<li><p>GKE integration enables seamless AI workload orchestration using Google Compute Engine MIGs including XPK for faster iterative development.</p></li>
+<li><p>Multislice training with Trillium scales from one to hundreds of thousands of chips across pods using DCN.</p></li>
+<li><p>Training and serving fungibility enables use of same Cloud TPU quota for both training and inference.</p></li>
+<li><p>Support for collection scheduling with collection SLOs being defended.</p></li>
+<li><p>Full-host VM support to enable inference support for larger models (70B+ parameters).</p></li>
+<li><p>Official Libtpu releases that guarantees stability across all three frameworks (Jax/Pytorch-XLA/Tensorflow).</p></li>
+</ul>
+
+<p>These enhancements enable Trillium to excel across a wide range of AI workloads, including:</p>
+
+<ul>
+<li><p>Scaling AI training workloads like LLMs including dense and Mixture of Experts (MoE) models</p></li>
+<li><p>Inference performance and collection scheduling</p></li>
+<li><p>Embedding-intensive models acceleration</p></li>
+<li><p>Delivering training and inference price-performance</p></li>
+</ul></div>
+    </div>
+<h2 id="November_01_2024" data-text="November 01, 2024" tabindex="-1">November 01, 2024</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>You can now request Cloud TPUs as queued resources in the Google Cloud Console. Queuing your request for TPU resources can help alleviate stockout issues. If the resources you request are not immediately available, your request is added to a queue until the request succeeds or you delete it. You can also specify a time range in which you want to fulfill the resource request. For more information, see <a href="/tpu/docs/queued-resources">Manage queued resources</a>.</p></div>
+    </div>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Creating a Multislice TPU environment is now available in the Google Cloud Console. You can use Multislice to run training jobs using multiple TPU slices within a single Pod or on slices in multiple Pods. You must use a queued resource request to create a Multislice environment. For more information, see <a href="/tpu/docs/multislice-introduction">Cloud TPU Multislice overview</a>.</p></div>
+    </div>
+<h2 id="March_11_2024" data-text="March 11, 2024" tabindex="-1">March 11, 2024</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.16.1. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.16.1">TensorFlow 2.16.1 release notes</a>.</p></div>
+    </div>
+<h2 id="December_04_2023" data-text="December 04, 2023" tabindex="-1">December 04, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.14.1. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.14.1">TensorFlow 2.14.1 release notes</a>.</p></div>
+    </div>
+<h2 id="November_13_2023" data-text="November 13, 2023" tabindex="-1">November 13, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.15.0, which adds support for PJRT. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.15.0">TensorFlow 2.15.0 release notes</a>.</p></div>
+    </div>
+<h2 id="October_05_2023" data-text="October 05, 2023" tabindex="-1">October 05, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.13.1. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.13.1">TensorFlow 2.13.1 release notes</a>.</p></div>
+    </div>
+<h2 id="September_27_2023" data-text="September 27, 2023" tabindex="-1">September 27, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.14.0. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.14.0">TensorFlow 2.14.0 release notes</a>.</p></div>
+    </div>
+<h2 id="August_29_2023" data-text="August 29, 2023" tabindex="-1">August 29, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-announcement">Announcement</span>
+      <div><p>You can now create Cloud Tensor Processing Unit (TPU) nodes in Google Kubernetes Engine (GKE) to run AI workloads, from training to inference models. GKE manages your cluster by automating TPU resource provisioning, scaling, scheduling, repairing, and upgrading. GKE provides TPU infrastructure metrics in Cloud Monitoring, TPU logs, and error reports for better visibility and monitoring of TPU node pools in GKE clusters. TPUs are available with GKE Standard clusters. GKE supports TPU v4 in version 1.26.1.gke-1500 and later, and supports TPU v5e in version 1.27.2-gke.1500 and later. To learn more, see <a href="/tpu/docs/tpus-in-gke">TPUs in GKE introduction</a>.</p></div>
+    </div>
+<h2 id="July_21_2023" data-text="July 21, 2023" tabindex="-1">July 21, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.12.1. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.12.1">TensorFlow 2.12.1 release notes</a>.</p></div>
+    </div>
+<h2 id="July_10_2023" data-text="July 10, 2023" tabindex="-1">July 10, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.13.0. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.13.0">TensorFlow 2.13.0 Release Notes</a>.</p></div>
+    </div>
+<h2 id="June_07_2023" data-text="June 07, 2023" tabindex="-1">June 07, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>You can now view historical logs of maintenance events on your TPU in <a href="https://cloud.google.com/tpu/docs/audit-logs#audited_operations">system
+event audit logs</a>. For additional
+information see the <a href="/tpu/docs/maintenance-events">maintenance events documentation</a>.</p></div>
+    </div>
+<h2 id="March_31_2023" data-text="March 31, 2023" tabindex="-1">March 31, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.11.1. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.11.1">TensorFlow 2.11.1 release notes</a>.</p></div>
+    </div>
+<h2 id="March_27_2023" data-text="March 27, 2023" tabindex="-1">March 27, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.12.0. For more information see the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.12.0">TensorFlow 2.12 release notes</a>.</p></div>
+    </div>
+<h2 id="March_24_2023" data-text="March 24, 2023" tabindex="-1">March 24, 2023</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPUs now support the <a href="https://github.com/pytorch/pytorch/releases">PyTorch 2.0 release</a>, via PyTorch/XLA integration. On top of the underlying improvements and bug fixes in PyTorch&#39;s 2.0 release, this release introduces several features, and PyTorch/XLA specific bug fixes.</p>
+
+<h3 id="beta_features" data-text="Beta Features" tabindex="-1"><strong>Beta Features</strong></h3>
+
+<h4 id="pjrt_runtime" data-text="PJRT runtime" tabindex="-1">PJRT runtime</h4>
+
+<ul>
+<li>Checkout our newest <a href="https://github.com/pytorch/xla/blob/r2.0/docs/pjrt.md">document</a>; PjRt is the default runtime in 2.0.</li>
+<li>New Implementation of <code translate="no" dir="ltr">xm.rendezvous</code> with XLA collective communication which scales better (<a href="https://github.com/pytorch/xla/pull/4181">#4181</a>)</li>
+<li>New PJRT TPU backend through the C-API (<a href="https://github.com/pytorch/xla/pull/4077">#4077</a>)</li>
+<li>Use PJRT to default if no runtime is configured (<a href="https://github.com/pytorch/xla/pull/4599">#4599</a>)</li>
+<li>Experimental support for torch.distributed and DDP on TPU v2 and v3 (<code translate="no" dir="ltr"><a href="https://github.com/pytorch/xla/pull/4520">#4520</a></code>)</li>
+</ul>
+
+<h4 id="fsdp" data-text="FSDP" tabindex="-1">FSDP</h4>
+
+<ul>
+<li>Add <code translate="no" dir="ltr">auto_wrap_policy</code> into XLA FSDP for automatic wrapping (<a href="https://github.com/pytorch/xla/pull/4318">#4318</a>)</li>
+</ul>
+
+<h3 id="stable_features" data-text="Stable Features" tabindex="-1"><strong>Stable Features</strong></h3>
+
+<h4 id="lazy_tensor_core_migration" data-text="Lazy Tensor Core Migration" tabindex="-1">Lazy Tensor Core Migration</h4>
+
+<ul>
+<li>Migration is completed, checkout this <a href="https://dev-discuss.pytorch.org/t/pytorch-xla-2022-q4-dev-update/961">dev discussion</a> for more detail.</li>
+<li>Naively inherits LazyTensor (<a href="https://github.com/pytorch/xla/pull/4271">#4271</a>)</li>
+<li>Adopt even more LazyTensor interfaces (<a href="https://github.com/pytorch/xla/pull/4317">#4317</a>)</li>
+<li>Introduce XLAGraphExecutor (<a href="https://github.com/pytorch/xla/pull/4270">#4270</a>)</li>
+<li>Inherits LazyGraphExecutor (<a href="https://github.com/pytorch/xla/pull/4296">#4296</a>)</li>
+<li>Adopt more LazyGraphExecutor virtual interfaces (<a href="https://github.com/pytorch/xla/pull/4314">#4314</a>)</li>
+<li>Rollback to use <code translate="no" dir="ltr">xla::Shape</code> instead of <code translate="no" dir="ltr">torch::lazy::Shape</code> (<a href="https://github.com/pytorch/xla/pull/4111">#4111</a>)</li>
+<li>Use TORCH_LAZY_COUNTER/METRIC (<a href="https://github.com/pytorch/xla/pull/4208">#4208</a>)</li>
+</ul>
+
+<h4 id="improvements_additions" data-text="Improvements &amp; Additions" tabindex="-1">Improvements &amp; Additions</h4>
+
+<ul>
+<li>Add an option to increase the worker thread efficiency for data loading (<a href="https://github.com/pytorch/xla/pull/4727">#4727</a>)</li>
+<li>Improve numerical stability of torch.sigmoid (<a href="https://github.com/pytorch/xla/pull/4311">#4311</a>)</li>
+<li>Add an api to clear counter and metrics (<a href="https://github.com/pytorch/xla/pull/4109">#4109</a>)</li>
+<li>Add <code translate="no" dir="ltr">met.short_metrics_report</code> to display more concise metrics report (<a href="https://github.com/pytorch/xla/pull/4148">#4148</a>)</li>
+<li>Document environment variables (<a href="https://github.com/pytorch/xla/pull/4273">#4273</a>)</li>
+<li>Op Lowering
+<ul>
+<li><code translate="no" dir="ltr">_linalg_svd</code> (<a href="https://github.com/pytorch/xla/pull/4537">#4537</a>)</li>
+<li><code translate="no" dir="ltr">Upsample_bilinear2d</code> with scale (<a href="https://github.com/pytorch/xla/pull/4464">#4464</a>)</li>
+</ul></li>
+</ul>
+
+<h3 id="experimental_features" data-text="Experimental Features" tabindex="-1"><strong>Experimental Features</strong></h3>
+
+<h4 id="torchdynamo_torchcompile_support" data-text="TorchDynamo (torch.compile) support" tabindex="-1">TorchDynamo (<code translate="no" dir="ltr">torch.compile</code>) support</h4>
+
+<ul>
+<li>Checkout our newest <a href="https://github.com/pytorch/xla/blob/r2.0/docs/dynamo.md">doc</a>.</li>
+<li>Dynamo bridge python binding (<a href="https://github.com/pytorch/xla/pull/4119">#4119</a>)</li>
+<li>Dynamo bridge backend implementation (<a href="https://github.com/pytorch/xla/pull/4523">#4523</a>)</li>
+<li>Training optimization: make execution async (<a href="https://github.com/pytorch/xla/pull/4425">#4425</a>)</li>
+<li>Training optimization: reduce graph execution per step (<a href="https://github.com/pytorch/xla/pull/4523">#4523</a>)</li>
+</ul>
+
+<h4 id="pytorchxla_gspmd_on_single_host" data-text="PyTorch/XLA GSPMD on single host" tabindex="-1">PyTorch/XLA GSPMD on single host</h4>
+
+<ul>
+<li>Preserve parameter sharding with sharded data placeholder (<a href="https://github.com/pytorch/xla/pull/4721">#4721)</a></li>
+<li>Transfer shards from server to host (<a href="https://github.com/pytorch/xla/pull/4508">#4508</a>)</li>
+<li>Store the sharding annotation within XLATensor(#<a href="https://github.com/pytorch/xla/pull/4390">4390</a>)</li>
+<li>Use d2d replication for more efficient input sharding (<a href="https://github.com/pytorch/xla/pull/4336">#4336</a>)</li>
+<li>Mesh to support custom device order. (<a href="https://github.com/pytorch/xla/pull/4162">#4162</a>)</li>
+<li>Introduce virtual SPMD device to avoid unpartitioned data transfer (<a href="https://github.com/pytorch/xla/pull/4091">#4091</a>)</li>
+</ul>
+
+<h3 id="ongoing_development" data-text="Ongoing development" tabindex="-1"><strong>Ongoing development</strong></h3>
+
+<ul>
+<li>Ongoing Dynamic Shape implementation
+<ul>
+<li>Implement missing <code translate="no" dir="ltr">XLASymNodeImpl::Sub</code> (<a href="https://github.com/pytorch/xla/pull/4551">#4551</a>)</li>
+<li>Make <code translate="no" dir="ltr">empty_symint</code> support dynamism. (<a href="https://github.com/pytorch/xla/pull/4550">#4550</a>)</li>
+<li>Add dynamic shape support to <code translate="no" dir="ltr">SigmoidBackward</code> (<a href="https://github.com/pytorch/xla/pull/4322">#4322</a>)</li>
+<li>Add a forward pass NN model with dynamism test (<a href="https://github.com/pytorch/xla/pull/4256">#4256</a>) </li>
+</ul></li>
+<li>Ongoing SPMD multi host execution (<a href="https://github.com/pytorch/xla/pull/4573">#4573</a>)</li>
+</ul>
+
+<h3 id="bug_fixes_improvements" data-text="Bug fixes &amp; improvements" tabindex="-1"><strong>Bug fixes &amp; improvements</strong></h3>
+
+<ul>
+<li>Support int as index type (<a href="https://github.com/pytorch/xla/pull/4602">#4602</a>)</li>
+<li>Only alias inputs and outputs when <code translate="no" dir="ltr">force_ltc_sync == True</code> (<a href="https://github.com/pytorch/xla/pull/4575">#4575</a>)</li>
+<li>Fix race condition between execution and buffer tear down on GPU when using <code translate="no" dir="ltr">bfc_allocator</code> (<code translate="no" dir="ltr"><a href="https://github.com/pytorch/xla/pull/4542">#4542</a></code>)</li>
+<li>Release the GIL during TransferFromServer (<a href="https://github.com/pytorch/xla/pull/4504">#4504</a>)</li>
+<li>Fix type annotations in FSDP (<a href="https://github.com/pytorch/xla/pull/4371">#4371</a>)</li>
+</ul></div>
+    </div>
+<h2 id="December_19_2022" data-text="December 19, 2022" tabindex="-1">December 19, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow patches: <a href="https://pypi.org/project/tensorflow/2.8.4/">2.8.4</a>, <a href="https://pypi.org/project/tensorflow/2.9.3/">2.9.3</a>, and <a href="https://pypi.org/project/tensorflow/2.10.1/">2.10.1</a>. See the TensorFlow release notes for details:</p>
+
+<ul>
+<li><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.8.4">2.8.4 release notes</a></li>
+<li><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.9.3">2.9.3 release notes</a></li>
+<li><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.10.1">2.10.1 release notes</a></li>
+</ul></div>
+    </div>
+<h2 id="December_01_2022" data-text="December 01, 2022" tabindex="-1">December 01, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.11.0. For more information see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.11.0">TensorFlow 2.11 release notes</a>.</p></div>
+    </div>
+<h2 id="September_13_2022" data-text="September 13, 2022" tabindex="-1">September 13, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.10.0. For more information see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.10.0">TensorFlow 2.10 release notes</a>.</p></div>
+    </div>
+<h2 id="June_24_2022" data-text="June 24, 2022" tabindex="-1">June 24, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://pypi.org/project/tensorflow/2.6.5/">TensorFlow 2.6.5</a> and <a href="https://pypi.org/project/tensorflow/2.7.3/">TensorFlow 2.7.3</a>. </p>
+
+<p>For more information see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.6.5">TensorFlow 2.6.5</a> and <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.7.3">TensorFlow 2.7.3</a> release notes.</p></div>
+    </div>
+<h2 id="May_27_2022" data-text="May 27, 2022" tabindex="-1">May 27, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.8.2 and 2.9.1. For more information see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.8.2">TensorFlow 2.8.2 release notes</a>  and <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.9.1">TensorFlow 2.9.1 release notes</a>.</p></div>
+    </div>
+<h2 id="March_18_2022" data-text="March 18, 2022" tabindex="-1">March 18, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.6.3. For more information see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.6.3">TensorFlow 2.6.3 release notes</a>.</p></div>
+    </div>
+<h2 id="March_09_2022" data-text="March 09, 2022" tabindex="-1">March 09, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.5.3 and 2.7.1. For more information see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.5.3">TensorFlow 2.5.3 release notes </a> and <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.7.1">TensorFlow 2.7.1 release notes</a>.</p></div>
+    </div>
+<h2 id="February_03_2022" data-text="February 03, 2022" tabindex="-1">February 03, 2022</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.8.0. For more information, see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.8.0">TensorFlow 2.8.0 Release Notes</a>.</p></div>
+    </div>
+<h2 id="December_02_2021" data-text="December 02, 2021" tabindex="-1">December 02, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU team just released TF-2.4.4, TF-2.5.2 and TF-2.6.2 on Cloud TPUs. The TensorFlow release notes for these releases are shown below.</p>
+
+<ul>
+<li><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.4.4">TF 2.4.4</a></li>
+<li><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.5.2">TF 2.5.2</a></li>
+<li><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.6.2">TF 2.6.2</a></li>
+</ul></div>
+    </div>
+<h2 id="November_05_2021" data-text="November 05, 2021" tabindex="-1">November 05, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.7.0. For more information, see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.7.0">Tensorflow 2.7.0 Release Notes</a></p></div>
+    </div>
+<h2 id="August_24_2021" data-text="August 24, 2021" tabindex="-1">August 24, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU team just released TF-2.3.4, TF-2.4.3 and TF-2.5.1 on Cloud TPUs. The TensorFlow release notes for these releases are shown below.</p>
+
+<ul>
+<li><p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.3.4">Tensoflow-2.3.4 Release notes</a></p></li>
+<li><p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.4.3">Tensoflow-2.4.3 Release notes</a></p></li>
+<li><p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.5.1">Tensoflow-2.5.1 Release notes</a></p></li>
+</ul></div>
+    </div>
+<h2 id="August_12_2021" data-text="August 12, 2021" tabindex="-1">August 12, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.6.0. For more information, see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.6.0">Tensorflow 2.6.0 Release Notes</a>.</p>
+
+<p>In TF 2.6.0, TensorFlow has introduced a new version of the TF/XLA bridge using the MLIR compiler infrastructure. The MLIR bridge is enabled by default. To explicitly disable it at runtime, add the following code snippet to your model&#39;s code:</p>
+
+<p>tf.config.experimental.disable_mlir_bridge()</p></div>
+    </div>
+<h2 id="June_22_2021" data-text="June 22, 2021" tabindex="-1">June 22, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>The Cloud TPU team has released support for TensorFlow 2.4.2. The corresponding Tensorflow release notes are:</p>
+
+<p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.4.2">Tensoflow-2.4.2 Release notes</a></p></div>
+    </div>
+<h2 id="June_17_2021" data-text="June 17, 2021" tabindex="-1">June 17, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU team just released TF-2.1.4, TF-2.2.3 and TF-2.3.3 on Cloud TPUs. The TensorFlow release notes for these releases are shown below.</p>
+
+<ul>
+<li><p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.1.4">Tensoflow-2.1.4 Release notes</a></p></li>
+<li><p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.2.3">Tensoflow-2.2.3 Release notes</a></p></li>
+<li><p><a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.3.3">Tensoflow-2.3.3 Release notes</a></p></li>
+</ul></div>
+    </div>
+<h2 id="June_07_2021" data-text="June 07, 2021" tabindex="-1">June 07, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports Tensorflow 2.5.0. For more information, see <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.5.0">Tensorflow 2.5.0 Release Notes</a></p></div>
+    </div>
+<h2 id="June_01_2021" data-text="June 01, 2021" tabindex="-1">June 01, 2021</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>New Cloud TPU VMs make training your ML models on TPUs easier than ever</p>
+
+<p>The new Cloud TPU VM architecture makes it easier than ever before to use our industry-leading TPU hardware. The Cloud TPU VMs provide direct access to TPU host machines, offering a new and improved user experience for developing and deploying TensorFlow, PyTorch, and JAX on Cloud TPUs. Instead of accessing Cloud TPUs remotely over the network, Cloud TPU VMs let you set up your own interactive development environment on each TPU host machine. Now you can write and debug an ML model line-by-line using a single TPU VM, and then scale it up on a Cloud TPU Pod slice to take advantage of the super-fast TPU interconnects. You have root access to every TPU VM you create, so you can install and run any code you wish in a tight loop with your TPU accelerators. You can use local storage, execute custom code in your input pipelines, and more easily integrate Cloud TPUs into your research and production workflows. Google supports Cloud TPU integrations with TensorFlow, PyTorch, and JAX, and you can even write your own integrations via a new libtpu shared library on the VM. For more information, see https://cloud.google.com/blog/products/compute/introducing-cloud-tpu-vms.</p></div>
+    </div>
+<h2 id="December_14_2020" data-text="December 14, 2020" tabindex="-1">December 14, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU now supports Shared VPC</p>
+
+<p>Shared VPC allows an organization to connect resources from multiple projects to a common VPC network to communicate with each other securely and efficiently using internal IPs from that network. This release enables connecting to Cloud TPU Nodes from Shared VPC networks.</p></div>
+    </div>
+<h2 id="September_11_2020" data-text="September 11, 2020" tabindex="-1">September 11, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><h4 id="compute_engine_tpu_metrics_and_logs_in-context" data-text="Compute Engine TPU Metrics and Logs In-Context" tabindex="-1">Compute Engine TPU Metrics and Logs In-Context</h4>
+
+<p>New Monitoring tab for TPUs provides key TPU Metrics and access to logs at a glance. You can see a variety of key TPU metrics including MXU utilization, CPU, memory, sent/received traffic, and more. In addition, it provides instant access to TPU logs which give insight into important events.</p></div>
+    </div>
+<h2 id="August_20_2020" data-text="August 20, 2020" tabindex="-1">August 20, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><h3 id="pytorchxla_16_release_ga" data-text="PyTorch/XLA 1.6 Release (GA)" tabindex="-1">PyTorch/XLA 1.6 Release (GA)</h3>
+
+<h4 id="highlights" data-text="Highlights" tabindex="-1">Highlights</h4>
+
+<p>Cloud TPUs now support the <a href="https://github.com/pytorch/pytorch/releases/tag/v1.6.0">PyTorch 1.6 release</a>, via PyTorch/XLA integration. With this release we mark our general availability (GA) with the models such as ResNet, FairSeq Transformer and RoBERTa, and HuggingFace GLUE task models that have been rigorously tested and optimized.</p>
+
+<p>In addition, with our PyTorch/XLA 1.6 release, you no longer need to run the <a href="https://github.com/pytorch/xla/blob/master/contrib/scripts/env-setup.py">env-setup.py</a> script on Colab/Kaggle as those are now compatible with native <code translate="no" dir="ltr">torch</code> wheels. You can still continue to use that script if you would like to run with our latest unstable releases.</p>
+
+<h4 id="new_features" data-text="New Features" tabindex="-1">New Features</h4>
+
+<ul>
+<li>XLA RNG state checkpointing/loading (https://github.com/pytorch/xla/pull/2096)</li>
+<li>Device Memory XRT API (https://github.com/pytorch/xla/pull/2295)</li>
+<li>[Kaggle/Colab] Small host VM memory environment utility (https://github.com/pytorch/xla/pull/2025)</li>
+<li>[Advanced User] XLA Builder Support (https://github.com/pytorch/xla/pull/2125)</li>
+<li>New op supported on PyTorch/XLA
+<ul>
+<li>Hardsigmoid (https://github.com/pytorch/xla/pull/1940)</li>
+<li>true_divide (https://github.com/pytorch/xla/pull/1782)</li>
+<li>max_unpool2d (https://github.com/pytorch/xla/pull/2188)</li>
+<li>max_unpool3d (https://github.com/pytorch/xla/pull/2188)</li>
+<li>Replication_pad1d (https://github.com/pytorch/xla/pull/2188)</li>
+<li>Replication_pad2d (https://github.com/pytorch/xla/pull/2188)</li>
+</ul></li>
+<li>Dynamic shape support on XLA:CPU and XLA:GPU (experimental)</li>
+</ul>
+
+<h4 id="bug_fixes" data-text="Bug Fixes" tabindex="-1">Bug Fixes</h4>
+
+<ul>
+<li>RNG Fix (proper dropout)</li>
+<li>Manual all-reduce in backward pass (https://github.com/pytorch/xla/pull/2325)</li>
+</ul></div>
+    </div>
+<h2 id="August_19_2020" data-text="August 19, 2020" tabindex="-1">August 19, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU now supports Shared VPC in Beta.</p>
+
+<p>Shared VPC allows an organization to connect resources from multiple projects to a common VPC network to communicate with each other securely and efficiently using internal IPs from that network. This release enables connecting to Cloud TPU Nodes from Shared VPC networks.</p></div>
+    </div>
+<h2 id="May_29_2020" data-text="May 29, 2020" tabindex="-1">May 29, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow version 1.15.3. See the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v1.15.3">TensorFlow 1.15.3 Release Notes</a>.</p></div>
+    </div>
+<h2 id="May_21_2020" data-text="May 21, 2020" tabindex="-1">May 21, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.1.1 with Keras support. See the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.1.1">TensorFlow 2.1.1 Release Notes</a> for a complete list of features included in this release.</p></div>
+    </div>
+<h2 id="May_12_2020" data-text="May 12, 2020" tabindex="-1">May 12, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU currently supports TensorFlow version 1.15.2. See the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v1.15.2">Release Notes</a>.</p>
+
+<p>TensorFlow 1.15 supported Python 2, but that support has been discontinued with TensorFlow 1.15.2.</p></div>
+    </div>
+<h2 id="May_08_2020" data-text="May 08, 2020" tabindex="-1">May 08, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.2. See the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.2.0">TensorFlow 2.2 Release Notes</a> for a complete list of features included with this release. New models for Image segmentation and Image classification have been added to the official cloud <a href="/tpu/docs/tutorials/support-matrix">TPU supported models list</a>.</p></div>
+    </div>
+<h2 id="April_21_2020" data-text="April 21, 2020" tabindex="-1">April 21, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPUs and Cloud TPU Pods now support PyTorch 1.5 via the PyTorch/XLA integration. This integration makes it possible for PyTorch users to do everything they can do on GPUs on Cloud TPUs, while minimizing changes to the user experience. You can try out PyTorch on an 8-core Cloud TPU device for free via Google Colab, and you can use PyTorch on Cloud TPUs at a much larger scale on Google Cloud (all the way up to full Cloud TPU Pods).</p>
+
+<p>See the ⁠<a href="https://github.com/pytorch/xla/releases/tag/v1.5.0">PyTorch/XLA 1.5 Release Notes</a> for a complete list of features included in this release.</p></div>
+    </div>
+<h2 id="January_09_2020" data-text="January 09, 2020" tabindex="-1">January 09, 2020</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU now supports TensorFlow 2.1 with Keras support. See the <a href="https://github.com/tensorflow/tensorflow/releases/tag/v2.1.0">TensorFlow 2.1 Release Notes</a> for a complete list of features included in this release.</p></div>
+    </div>
+<h2 id="December_05_2019" data-text="December 05, 2019" tabindex="-1">December 05, 2019</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU v2 and v3 Pods are now Generally Available for TensorFlow version 1.x. Supported models can be found <a href="/tpu/docs/tutorials/supported-models">here</a>.</p>
+
+<p>Since TPU resources can scale from a single Cloud TPU to a Cloud TPU Pod, you don&#39;t need to choose between a single Cloud TPU and a Cloud TPU Pod. You can request portions of Cloud TPU Pods in slices or sets of cores, so that you purchase only the processing power you need.</p>
+
+<p>Cloud TPU v2 and v3 Pod advantages over a single v2 or v3 Cloud TPU device:</p>
+
+<ul>
+<li>Increased training speeds for fast iteration in R&amp;D
+*Increased human productivity by providing automatically scalable machine learning (ML) compute</li>
+<li>Ability to train much larger models</li>
+</ul>
+
+<p>Cloud TPU v3 Pod advantages over Cloud TPU v2 Pod:</p>
+
+<ul>
+<li>Faster processing and larger memory:
+<ul>
+<li>v2 Pod: 11.5 petaflops and 4 TB on-chip memory (HBM)</li>
+<li>v3 Pod: 100 petaflops and 32 TB HBM, with liquid cooling* Can train even larger models</li>
+</ul></li>
+</ul></div>
+    </div>
+<h2 id="October_22_2019" data-text="October 22, 2019" tabindex="-1">October 22, 2019</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports TensorFlow version 1.15 (<a href="https://github.com/tensorflow/tensorflow/releases/tag/v1.15.0">Release Notes</a>, <a href="https://www.tensorflow.org/versions/r1.15/api_docs/">API Documentation</a>). See the current supported TensorFlow versions in the <a href="/tpu/docs/supported-versions">Cloud TPU supported versions document</a>. </p>
+
+<p>Cloud TPU support for TensorFlow 1.15 includes the following changes:</p>
+
+<ul>
+<li>The <a href="/tpu/docs/tutorials/support-matrix">official Cloud TPU supported models list</a> has been updated.</li>
+</ul></div>
+    </div>
+<h2 id="July_29_2019" data-text="July 29, 2019" tabindex="-1">July 29, 2019</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.14/api_docs/">TensorFlow version 1.14</a>. Support for Tensorflow versions 1.11 is removed. See the current supported TensorFlow versions in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning policy</a>.</p>
+
+<p>Cloud TPU support for TensorFlow 1.14 includes the following changes:</p>
+
+<ul>
+<li>Improved Error Messages: Cloud TPU errors in TensorFlow 1.14 are aggregated across multiple TPU cores and across multiple workers. This change makes error messages more comprehensible for user code.</li>
+<li>Redesigned object detection codebase: The <a href="https://github.com/tensorflow/tpu/tree/master/models/official/detection">object detection codebase</a> provides optimized training performance, clean and configurable parameter management, and advanced features such as spatial partition, <a href="https://arxiv.org/abs/1904.07392">NAS-FPN</a> and <a href="https://arxiv.org/abs/1805.09501">AutoAugment</a>.</li>
+</ul></div>
+    </div>
+<h2 id="May_07_2019" data-text="May 07, 2019" tabindex="-1">May 07, 2019</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU v3 Pod is available in Beta release.</p>
+
+<p>Since TPU resources can scale from a single Cloud TPU to a Cloud TPU Pod, you don&#39;t need to choose between a single Cloud TPU and a Cloud TPU Pod. You can request portions of Cloud TPU Pods in <em>slices</em> or sets of cores, so that you purchase only the processing power you need.</p>
+
+<p><a href="/tpu/docs/deciding-pod-versus-tpu">Cloud TPU Pod (beta) advantages over a single v3 Cloud TPU device:</a></p>
+
+<ul>
+<li>Increased training speeds for fast iteration in R&amp;D</li>
+<li>Increased human productivity by providing automatically scalable machine learning (ML) compute</li>
+<li>Ability to train much larger models</li>
+</ul>
+
+<p>Cloud TPU v3 Pod <em>(beta)</em> advantages over Cloud TPU v2 Pod <em>(beta)</em>:</p>
+
+<ul>
+<li>Faster processing and larger memory:
+<ul>
+<li>v2 Pod: 11.5 petaflops and 4 TB on-chip memory (HBM)</li>
+<li>v3 Pod: 100 petaflops and 32 TB HBM, with liquid cooling*   Can train even larger models</li>
+</ul></li>
+</ul></div>
+    </div>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU v2 Pod is available in Beta release.</p>
+
+<p>Since TPU resources can scale from a single Cloud TPU to a Cloud TPU Pod, you don&#39;t need to choose between a single Cloud TPU and a Cloud TPU Pod. You can request portions of Cloud TPU Pods in <em>slices</em> or sets of cores, so that you purchase only the processing power you need.</p>
+
+<p><a href="/tpu/docs/deciding-pod-versus-tpu">Cloud TPU Pod (beta) advantages over a single Cloud TPU v2 device:</a></p>
+
+<ul>
+<li>Increased training speeds for fast iteration in R&amp;D</li>
+<li>Increased human productivity by providing automatically scalable machine learning (ML) compute</li>
+<li>Ability to train much larger models</li>
+</ul></div>
+    </div>
+<h2 id="March_11_2019" data-text="March 11, 2019" tabindex="-1">March 11, 2019</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.13/api_docs/">TensorFlow version 1.13</a>. Support for Tensorflow versions 1.8 and 1.9 have been removed.</p>
+
+<p>See the current supported TensorFlow versions in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning policy</a>.</p></div>
+    </div>
+<h2 id="January_31_2019" data-text="January 31, 2019" tabindex="-1">January 31, 2019</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU v3 is now GA (generally available). Cloud TPU v3 has double the memory
+of v2. This gives improved performance and enables support for more classes of
+models, for example deeper ResNets and larger images with RetinaNet. Existing
+models that run on Cloud TPU v2 will continue to work. Refer to <a href="/tpu/docs/system-architecture-tpu-vm#versions">TPU
+versions</a> for more information.</p></div>
+    </div>
+<h2 id="November_08_2018" data-text="November 08, 2018" tabindex="-1">November 08, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.12/api_docs/">TensorFlow version
+1.12</a>. This release
+includes improvements for Keras on Cloud TPUs, performance optimizations
+throughout the software stack, and improved APIs, error messages, and
+reliability.</p>
+
+<p>See the current supported TensorFlow versions in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning
+policy</a>.</p></div>
+    </div>
+<h2 id="November_07_2018" data-text="November 07, 2018" tabindex="-1">November 07, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU v2 Pod is available in Alpha release.</p>
+
+<p>Since TPU resources can scale from a single Cloud TPU to a Cloud TPU Pod, you
+don&#39;t need to choose between a single Cloud TPU and a Cloud TPU Pod. You can
+request portions of Cloud TPU Pods in <em>slices</em> or sets of cores, so that you
+purchase only the processing power you need.</p>
+
+<p><a href="/tpu/docs/deciding-pod-versus-tpu">Cloud TPU Pod (alpha) advantages:</a></p>
+
+<ul>
+<li>Increased training speeds for fast iteration in R&amp;D</li>
+<li>Increased human productivity by providing automatically scalable machine
+learning (ML) compute</li>
+<li>Ability to train much larger models than on a single ML accelerator</li>
+</ul></div>
+    </div>
+<h2 id="October_10_2018" data-text="October 10, 2018" tabindex="-1">October 10, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU v3 is available in Beta release. You now have a choice between v2 and
+v3 in your configuration.</p>
+
+<ul>
+<li>Cloud TPU v3 has double the memory of v2. This gives improved performance
+and enables support for more classes of models, for example deeper ResNets
+and larger images with RetinaNet.</li>
+<li>Existing models that run on Cloud TPU v2 will continue to work.</li>
+<li>Refer to <a href="/tpu/docs/system-architecture-tpu-vm#versions">TPU versions</a> for
+more information.</li>
+</ul></div>
+    </div>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Preemptible TPUs are now GA (generally available). A preemptible TPU is a Cloud
+TPU node that you can create and run at a much lower price than normal nodes.
+However, Cloud TPU may terminate (preempt) these nodes if it requires access to
+the resources for another purpose.</p>
+
+<ul>
+<li>See how to <a href="/tpu/docs/preemptible">use a preemptible TPU</a>.</li>
+<li>Review the <a href="https://cloud.google.com/tpu/docs/pricing">pricing</a> for
+preemptible and normal Cloud TPU nodes.</li>
+</ul></div>
+    </div>
+<h2 id="September_27_2018" data-text="September 27, 2018" tabindex="-1">September 27, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.11/api_docs/">TensorFlow version
+1.11</a>. TensorFlow 1.11
+introduces experimental support for all of the following on Cloud TPU: Keras,
+Colab, eager execution, LARS, RNNs, and <a href="https://github.com/tensorflow/tensor2tensor/blob/master/tensor2tensor/mesh_tensorflow/README.md">Mesh
+TensorFlow</a>.
+This release also introduces a high-performance <a href="/bigtable">Cloud Bigtable</a>
+integration, new XLA compiler optimizations, other performance optimizations
+throughout the software stack, and it provides improved APIs, error messages,
+and reliability.</p>
+
+<p>See the current supported TensorFlow versions in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning
+policy</a>.</p></div>
+    </div>
+<h2 id="September_07_2018" data-text="September 07, 2018" tabindex="-1">September 07, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Support for TensorFlow version 1.7 ended on September 7, 2018. See the current
+supported versions in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning
+policy</a>.</p></div>
+    </div>
+<h2 id="July_24_2018" data-text="July 24, 2018" tabindex="-1">July 24, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>We&#39;re delighted to announce promotional pricing for Cloud TPU, resulting in
+significant price reductions. The following table shows the previous pricing and
+the new pricing available from today:</p>
+
+<p><strong>US</strong></p>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Previous price per TPU per hour</th>
+<th>New price per TPU per hour</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Cloud TPU</td>
+<td>$6.50 USD</td>
+<td>$4.50 USD</td>
+</tr>
+<tr>
+<td>Preemptible TPU</td>
+<td>$1.95 USD</td>
+<td>$1.35 USD</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Europe</strong></p>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Previous price per TPU per hour</th>
+<th>New price per TPU per hour</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Cloud TPU</td>
+<td>$7.15 USD</td>
+<td>$4.95 USD</td>
+</tr>
+<tr>
+<td>Preemptible TPU</td>
+<td>$2.15 USD</td>
+<td>$1.485 USD</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Asia Pacific</strong></p>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Previous price per TPU per hour</th>
+<th>New price per TPU per hour</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Cloud TPU</td>
+<td>$7.54 USD</td>
+<td>$5.22 USD</td>
+</tr>
+<tr>
+<td>Preemptible TPU</td>
+<td>$2.26 USD</td>
+<td>$1.566 USD</td>
+</tr>
+</tbody>
+</table>
+
+<p>See the <a href="https://cloud.google.com/tpu/docs/pricing">pricing guide</a> for details.</p></div>
+    </div>
+<h2 id="July_12_2018" data-text="July 12, 2018" tabindex="-1">July 12, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU is now available in Google Kubernetes Engine as a Beta feature. Run
+your machine learning workload in a Kubernetes cluster on Google Cloud, and let
+GKE manage and scale the Cloud TPU resources for you.</p>
+
+<ul>
+<li>See <a href="/tpu/docs/intro-to-tpu">Introduction to Cloud TPU</a> for more
+information.</li>
+<li>Refer to the <a href="/tpu/docs/kubernetes-engine-setup">GKE setup guide</a> for quick
+instructions on running Cloud TPU with GKE.</li>
+</ul></div>
+    </div>
+<h2 id="July_02_2018" data-text="July 02, 2018" tabindex="-1">July 02, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.9/api_docs/">TensorFlow version
+1.9</a>. TensorFlow 1.9 brings
+increases in Cloud TPU performance as well as improved APIs, error messages, and
+reliability.</p></div>
+    </div>
+<h2 id="June_27_2018" data-text="June 27, 2018" tabindex="-1">June 27, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU is now GA (generally available). Google&#39;s revolutionary TPUs are designed to accelerate machine learning workloads with TensorFlow. Each Cloud TPU provides up to 180 teraflops of performance, providing the computational power to train and run cutting-edge machine learning models.</p>
+
+<ul>
+<li>Follow the <a href="/tpu/docs/quickstart">quickstart guide</a> to set up your Cloud TPU.</li>
+<li>Choose a <a href="/tpu/docs/tutorials">tutorial</a> to run a specific model on your Cloud TPU.</li>
+</ul></div>
+    </div>
+<h2 id="June_18_2018" data-text="June 18, 2018" tabindex="-1">June 18, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Preemptible TPUs are now available in <em>Beta</em>. A preemptible TPU is a Cloud TPU node that you can create and run at a much lower price than normal nodes. However, Cloud TPU may terminate (preempt) these nodes if it requires access to the resources for another purpose.</p>
+
+<ul>
+<li>See how to <a href="/tpu/docs/preemptible">use a preemptible TPU</a>.</li>
+<li>Review the <a href="https://cloud.google.com/tpu/docs/pricing">pricing</a> for preemptible and normal Cloud TPU nodes.</li>
+</ul></div>
+    </div>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU is now available in the European (EU) and Asia Pacific (APAC) regions as well as the United States (US). See the the <a href="https://cloud.google.com/tpu/docs/pricing">pricing details</a> per region. The following zones are available:</p>
+
+<ul>
+<li><strong>US</strong>
+<ul>
+<li><code translate="no" dir="ltr">us-central1-b</code></li>
+<li><code translate="no" dir="ltr">us-central1-c</code></li>
+<li><code translate="no" dir="ltr">us-central1-f</code> (<a href="https://www.tensorflow.org/tfrc/">TFRC program</a> only)</li>
+</ul></li>
+<li><strong>EU</strong>
+<ul>
+<li><code translate="no" dir="ltr">europe-west4-a</code></li>
+</ul></li>
+<li><strong>APAC</strong>
+<ul>
+<li><code translate="no" dir="ltr">asia-east1-c</code></li>
+</ul></li>
+</ul></div>
+    </div>
+<h2 id="June_12_2018" data-text="June 12, 2018" tabindex="-1">June 12, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Support for TensorFlow version 1.6 ended on June 12, 2018. See the current supported versions in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning policy</a>.</p></div>
+    </div>
+<h2 id="April_20_2018" data-text="April 20, 2018" tabindex="-1">April 20, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.8/api_docs/">TensorFlow version 1.8</a>. TensorFlow 1.8 brings increases in Cloud TPU performance as well as improved APIs, error messages, and reliability.</p>
+
+<p>Support for TensorFlow version 1.7 ends on June 20, 2018. See the details in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning policy</a>.</p></div>
+    </div>
+<h2 id="April_02_2018" data-text="April 02, 2018" tabindex="-1">April 02, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-changed">Change</span>
+      <div><p>Cloud TPU now supports <a href="https://www.tensorflow.org/versions/r1.7/api_docs/">TensorFlow version 1.7</a>. Support for TensorFlow version 1.6 ends on June 2, 2018. See the details in the <a href="/tpu/docs/supported-versions">Cloud TPU versioning policy</a>.</p></div>
+    </div>
+<h2 id="February_12_2018" data-text="February 12, 2018" tabindex="-1">February 12, 2018</h2>
+    <div class="devsite-release-note">
+      <span class="devsite-label devsite-label-release-feature">Feature</span>
+      <div><p>Cloud TPU is available in Beta release. Google&#39;s revolutionary TPUs are designed to accelerate machine learning workloads with TensorFlow. Each Cloud TPU provides up to 180 teraflops of performance, providing the computational power to train and run cutting-edge machine learning models.</p>
+
+<ul>
+<li>See how to <a href="/tpu/docs/quota">request TPU quota</a>.</li>
+<li>Follow the <a href="/tpu/docs/quickstart">quickstart guide</a> to set up your Cloud TPU.</li>
+<li>Choose a <a href="/tpu/docs/tutorials">tutorial</a> to run a specific model on your Cloud TPU.</li>
+</ul></div>
+    </div>
+
+
+<p>
+      
+    </section>
+
+  
+  
+
+  
+    <div data-nosnippet>
+      <devsite-hats-survey class="nocontent"
+        hats-id="mwETRvWii0eU5NUYprb0Y9z5GVbc"
+        listnr-id="83405"></devsite-hats-survey>
+    </div>
+  
+
+  
+</div>
+
+  
+    
+    
+      
+    <devsite-thumb-rating position="footer">
+    </devsite-thumb-rating>
+  
+       
+         <devsite-feedback
+  position="footer"
+  project-name="Cloud TPU"
+  product-id="5053351"
+  bucket="documentation"
+  context=""
+  version="t-devsite-webserver-20261215-r00-rc00.482513704899142834"
+  data-label="Send Feedback Button"
+  track-type="feedback"
+  track-name="sendFeedbackLink"
+  track-metadata-position="footer"
+  class="nocontent"
+  
+  
+  
+    
+      project-icon="https://docs.cloud.google.com/_static/clouddocs/images/icons/categories/ai-and-machine-learning-color.svg"
+    
+  
+  
+    project-support-url="https://docs.cloud.google.com/tpu/docs/support"
+  
+  
+  >
+
+  <button>
+    <span data-nosnippet>
+    
+      
+      Send feedback
+    
+    </span>
+  </button>
+</devsite-feedback>
+       
+    
+    
+  
+
+  <div class="devsite-floating-action-buttons"></div></article>
+
+
+<devsite-content-footer class="nocontent">
+  <div data-nosnippet>
+    <p>Except as otherwise noted, the content of this page is licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 License</a>, and code samples are licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 License</a>. For details, see the <a href="https://developers.google.com/site-policies">Google Developers Site Policies</a>. Java is a registered trademark of Oracle and/or its affiliates.</p>
+    <p>Last updated 2026-12-17 UTC.</p>
+  </div>
+</devsite-content-footer>
+
+
+<devsite-notification
+>
+</devsite-notification>
+
+
+  
+<div class="devsite-content-data">
+  
+    
+    
+    <template class="devsite-thumb-rating-feedback">
+      <devsite-feedback
+  position="thumb-rating"
+  project-name="Cloud TPU"
+  product-id="5053351"
+  bucket="documentation"
+  context=""
+  version="t-devsite-webserver-20261215-r00-rc00.482513704899142834"
+  data-label="Send Feedback Button"
+  track-type="feedback"
+  track-name="sendFeedbackLink"
+  track-metadata-position="thumb-rating"
+  class="nocontent"
+  
+  
+  
+    
+      project-icon="https://docs.cloud.google.com/_static/clouddocs/images/icons/categories/ai-and-machine-learning-color.svg"
+    
+  
+  
+    project-support-url="https://docs.cloud.google.com/tpu/docs/support"
+  
+  
+  >
+
+  <button>
+    <span data-nosnippet>
+    
+      Need to tell us more?
+    
+    </span>
+  </button>
+</devsite-feedback>
+    </template>
+  
+  
+    <template class="devsite-content-data-template">
+      [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Hard to understand","hardToUnderstand","thumb-down"],["Incorrect information or sample code","incorrectInformationOrSampleCode","thumb-down"],["Missing the information/samples I need","missingTheInformationSamplesINeed","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-17 UTC."],[],[]]
+    </template>
+  
+</div>
+            
+          </devsite-content>
+        </main>
+        <devsite-footer-promos class="devsite-footer">
+          
+            
+          
+        </devsite-footer-promos>
+        <devsite-footer-linkboxes class="devsite-footer">
+          
+            
+<nav class="devsite-footer-linkboxes nocontent"
+     aria-label="Footer links">
+  
+  <div data-nosnippet>
+    <ul class="devsite-footer-linkboxes-list">
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Products and pricing</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/products/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            track-type="footer link"track-metadata-eventDetail="cloud.google.com/products/"track-metadata-child_headline="products and pricing"track-metadata-module="footer"track-name="see all products"track-metadata-position="footer">
+            
+          
+            See all products
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/pricing/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            track-metadata-module="footer"track-type="footer link"track-name="google cloud pricing"track-metadata-eventDetail="cloud.google.com/pricing/"track-metadata-child_headline="products and pricing"track-metadata-position="footer">
+            
+          
+            Google Cloud pricing
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/marketplace/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            track-type="footer link"track-name="google cloud marketplace"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/marketplace/"track-metadata-child_headline="resources"track-metadata-position="footer">
+            
+          
+            Google Cloud Marketplace
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/contact/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            track-type="footer link"track-metadata-eventDetail="cloud.google.com/contact/"track-name="contact sales"track-metadata-module="footer"track-metadata-child_headline="engage"track-metadata-position="footer">
+            
+              
+              
+            
+          
+            Contact sales
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Support</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//discuss.google.dev/c/google-cloud/14/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            track-metadata-child_headline="engage"target="_blank"track-name="google cloud community"track-metadata-eventDetail="www.googlecloudcommunity.com"track-metadata-module="footer"track-metadata-position="footer"rel="noopener"track-type="footer link">
+            
+          
+            Community forums
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/support-hub/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            track-metadata-child_headline="resources"track-metadata-module="footer"track-name="support"track-type="footer link"track-metadata-position="footer"track-metadata-eventDetail="cloud.google.com/support-hub/">
+            
+          
+            Support
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//docs.cloud.google.com/release-notes"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            track-name="release notes"track-metadata-child_headline="resources"track-type="footer link"track-metadata-eventDetail="cloud.google.com/release-notes/"track-metadata-position="footer"track-metadata-module="footer">
+            
+          
+            Release Notes
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//status.cloud.google.com"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            track-type="footer link"track-name="system status"track-metadata-position="footer"track-metadata-eventDetail="status.cloud.google.com"track-metadata-child_headline="resources"target="_blank"track-metadata-module="footer">
+            
+              
+              
+            
+          
+            System status
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Resources</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//github.com/googlecloudPlatform/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            track-type="footer link"track-name="github"track-metadata-eventDetail="github.com/googlecloudPlatform/"track-metadata-module="footer"track-metadata-child_headline="resources"track-metadata-position="footer">
+            
+          
+            GitHub
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/docs/get-started/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            track-name="google cloud quickstarts"track-type="footer link"track-metadata-module="footer"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/docs/get-started/"track-metadata-position="footer">
+            
+          
+            Getting Started with Google Cloud
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/docs/samples"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            track-name="code samples"track-metadata-eventDetail="cloud.google.com/docs/samples"track-metadata-position="footer"track-metadata-child_headline="resources"track-type="footer link"track-metadata-module="footer">
+            
+          
+            Code samples
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="/architecture/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            track-metadata-eventDetail="cloud.google.com/architecture/"track-name="cloud architecture center"track-metadata-child_headline="resources"track-metadata-module="footer"track-type="footer link"track-metadata-position="footer">
+            
+          
+            Cloud Architecture Center
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/learn/training/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 5)"
+            track-metadata-module="footer"track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-eventDetail="cloud.google.com/learn/training/"track-type="footer link"track-name="training">
+            
+          
+            Training and Certification
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//me.developers.google.com/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 6)"
+            track-metadata-position="footer"track-metadata-child_headline="resources"track-metadata-eventDetail="me.developers.google.com/"track-type="footer link"track-name="builders hub"track-metadata-module="footer">
+            
+              
+              
+            
+          
+            Builders Hub
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    <li class="devsite-footer-linkbox ">
+    <h3 class="devsite-footer-linkbox-heading no-link">Engage</h3>
+      <ul class="devsite-footer-linkbox-list">
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/blog/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 1)"
+            track-type="footer link"track-metadata-child_headline="engage"track-metadata-position="footer"track-metadata-module="footer"track-metadata-eventDetail="cloud.google.com/blog/"track-name="blog">
+            
+          
+            Blog
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//cloud.google.com/events/"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 2)"
+            track-name="events"track-metadata-eventDetail="cloud.google.com/events/"track-metadata-position="footer"track-metadata-module="footer"track-metadata-child_headline="engage"track-type="footer link">
+            
+          
+            Events
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//x.com/googlecloud"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 3)"
+            track-metadata-module="footer"track-metadata-child_headline="engage"track-metadata-eventDetail="x.com/googlecloud"track-type="footer link"rel="noopener"track-name="follow on x"track-metadata-position="footer"target="_blank">
+            
+          
+            X (Twitter)
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//www.youtube.com/googlecloud"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 4)"
+            track-name="google cloud on youtube"track-metadata-module="footer"track-metadata-eventDetail="www.youtube.com/googlecloud"target="_blank"track-type="footer link"track-metadata-position="footer"rel="noopener"track-metadata-child_headline="engage">
+            
+          
+            Google Cloud on YouTube
+          
+          </a>
+          
+          
+        </li>
+        
+        <li class="devsite-footer-linkbox-item">
+          
+          <a href="//www.youtube.com/googlecloudplatform"
+             class="devsite-footer-linkbox-link gc-analytics-event"
+             data-category="Site-Wide Custom Events"
+            
+             data-label="Footer Link (index 5)"
+            track-metadata-position="footer"track-metadata-child_headline="engage"track-type="footer link"rel="noopener"target="_blank"track-metadata-module="footer"track-metadata-eventDetail="www.youtube.com/googlecloudplatform"track-name="google cloud tech on youtube">
+            
+              
+              
+            
+          
+            Google Cloud Tech on YouTube
+          
+          </a>
+          
+          
+        </li>
+        
+      </ul>
+    </li>
+    
+    </ul>
+  </div>
+  
+</nav>
+          
+        </devsite-footer-linkboxes>
+        <devsite-footer-utility class="devsite-footer">
+          
+            
+
+<div class="devsite-footer-utility nocontent" data-nosnippet>
+  
+  
+  <nav class="devsite-footer-sites" aria-label="Other Google Developers websites">
+    <a href="https://developers.google.com/"
+       class="devsite-footer-sites-logo-link gc-analytics-event"
+       data-category="Site-Wide Custom Events"
+       data-label="Footer Google Developers Link">
+      <picture>
+        
+        <source srcset="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/lockup-google-for-developers-dark-theme.svg"
+                media="(prefers-color-scheme: none)"
+                class="devsite-dark-theme">
+        
+        <img class="devsite-footer-sites-logo"
+             src="https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/clouddocs/images/lockup-google-for-developers.svg"
+             loading="lazy"
+             alt="Google Developers">
+      </picture>
+    </a>
+    <ul class="devsite-footer-sites-list">
+      
+      <li class="devsite-footer-sites-item">
+        <a href="https://developer.android.com/"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+         
+           data-label="Footer Android Developers Link"
+         >
+          Android
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="https://developer.chrome.com/"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+         
+           data-label="Footer Chrome Link"
+         >
+          Chrome
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="https://firebase.google.com/"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+         
+           data-label="Footer Firebase Link"
+         >
+          Firebase
+        </a>
+      </li>
+      
+      <li class="devsite-footer-sites-item">
+        <a href="https://ai.google.com/"
+           class="devsite-footer-sites-link
+                  gc-analytics-event"
+           data-category="Site-Wide Custom Events"
+         
+         
+           data-label="Footer Google AI Link"
+         >
+          Google AI
+        </a>
+      </li>
+      
+    </ul>
+  </nav>
+  
+
+  
+  <nav class="devsite-footer-utility-links" aria-label="Utility links">
+    
+    <ul class="devsite-footer-utility-list">
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//about.google/"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer About Google link"
+         
+           track-name="about google"
+         
+           track-metadata-module="utility footer"
+         
+           track-metadata-eventDetail="//about.google/"
+         
+           track-metadata-position="footer"
+         
+           track-type="footer link"
+         
+           target="_blank"
+         >
+          About Google
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 devsite-footer-privacy-link">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//policies.google.com/privacy"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Privacy link"
+         
+           target="_blank"
+         
+           track-metadata-position="footer"
+         
+           track-type="footer link"
+         
+           track-name="privacy"
+         
+           track-metadata-eventDetail="//policies.google.com/privacy"
+         
+           track-metadata-module="utility footer"
+         >
+          Privacy
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//policies.google.com/terms?hl=en"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Site terms link"
+         
+           track-type="footer link"
+         
+           track-metadata-module="utility footer"
+         
+           track-metadata-position="footer"
+         
+           track-name="site terms"
+         
+           track-metadata-eventDetail="//www.google.com/intl/en/policies/terms/regional.html"
+         
+           target="_blank"
+         >
+          Site terms
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 ">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//cloud.google.com/product-terms"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Google Cloud terms link"
+         
+           track-metadata-module="utility footer"
+         
+           track-metadata-eventDetail="//cloud.google.com/product-terms"
+         
+           track-name="google cloud terms"
+         
+           track-type="footer link"
+         
+           track-metadata-position="footer"
+         >
+          Google Cloud terms
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 glue-cookie-notification-bar-control">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="#"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Manage cookies link"
+         
+           aria-hidden="true"
+         
+           track-metadata-position="footer"
+         
+           track-type="footer link"
+         
+           track-metadata-eventDetail="#"
+         
+           track-name="Manage cookies"
+         
+           track-metadata-module="utility footer"
+         >
+          Manage cookies
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 devsite-footer-carbon-button">
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//cloud.google.com/sustainability"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Our third decade of climate action: join us link"
+         
+           track-metadata-module="utility footer"
+         
+           track-name="Our third decade of climate action: join us"
+         
+           track-metadata-eventDetail="/sustainability/"
+         
+           track-metadata-position="footer"
+         
+           track-type="footer link"
+         >
+          Our third decade of climate action: join us
+        </a>
+        
+      </li>
+      
+      <li class="devsite-footer-utility-item
+                 devsite-footer-utility-button">
+        
+        <span class="devsite-footer-utility-description">Sign up for the Google Cloud newsletter</span>
+        
+        
+        <a class="devsite-footer-utility-link gc-analytics-event"
+           href="//cloud.google.com/newsletter/"
+           data-category="Site-Wide Custom Events"
+           data-label="Footer Subscribe link"
+         
+           track-metadata-position="footer"
+         
+           track-type="footer link"
+         
+           track-metadata-module="utility footer"
+         
+           track-name="subscribe"
+         
+           track-metadata-eventDetail="/newsletter/"
+         >
+          Subscribe
+        </a>
+        
+      </li>
+      
+    </ul>
+    
+    
+<devsite-language-selector>
+  <ul role="presentation">
+    
+    
+    <li role="presentation">
+      <a role="menuitem" lang="en"
+        >English</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="de"
+        >Deutsch</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="es_419"
+        >Español – América Latina</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="fr"
+        >Français</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="pt_br"
+        >Português – Brasil</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="zh_cn"
+        >中文 – 简体</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ja"
+        >日本語</a>
+    </li>
+    
+    <li role="presentation">
+      <a role="menuitem" lang="ko"
+        >한국어</a>
+    </li>
+    
+  </ul>
+</devsite-language-selector>
+
+  </nav>
+</div>
+          
+        </devsite-footer-utility>
+        <devsite-panel>
+          
+        </devsite-panel>
+        
+      </section>
+      </section>
+    <devsite-sitemask></devsite-sitemask>
+    <devsite-snackbar></devsite-snackbar>
+    <devsite-tooltip ></devsite-tooltip>
+    <devsite-heading-link></devsite-heading-link>
+    <devsite-analytics>
+      
+        
+
+      
+    </devsite-analytics>
+    
+      <devsite-badger></devsite-badger>
+    
+    
+    
+    
+<cloudx-user></cloudx-user>
+
+
+
+
+  
+    <cloudx-free-trial-eligible-store freeTrialEligible="true"></cloudx-free-trial-eligible-store>
+  
+
+    
+
+
+    <devsite-a11y-announce></devsite-a11y-announce>
+  </body>
+</html>

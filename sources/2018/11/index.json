@@ -9,6 +9,14 @@
       "snapshot": "hist-1.html",
       "archived_at": "2026-12-31",
       "sha256": "7c8e5b1cf54c62bec14df0f42ecc8a782f3df74657564517e5b9a08bbc29d54b"
+    },
+    {
+      "ref": "[^2]",
+      "title": "[1811.06965] GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism",
+      "url": "https://arxiv.org/abs/1811.06965",
+      "snapshot": "hw-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "98e4d7af378f818e2dc9d1bb071b61dd489547ea21859f9b5e7773b09bf66e9d"
     }
   ]
 }

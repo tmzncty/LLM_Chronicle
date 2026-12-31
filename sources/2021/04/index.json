@@ -40,6 +40,14 @@
       "snapshot": "hist-5.html",
       "archived_at": "2026-12-31",
       "sha256": "da2b078dc0d15442c1671b4703f68279652e4abf166f6b2ae1a3635bc58a3271"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2104.07857] ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning",
+      "url": "https://arxiv.org/abs/2104.07857",
+      "snapshot": "hw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7337272ae668e3b4d894f0d2d5d54c67dc03ee0b2f0d460200af19336b651c8d"
     }
   ],
   "updated_at": "2026-12-31"

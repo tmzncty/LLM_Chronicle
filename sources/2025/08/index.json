@@ -94,6 +94,14 @@
       "file_size": 3157,
       "sha256": "53a99a7eb5d7d9449cf0af92ea76151bf2e28cd12b6ad46f8e042efbb013819c",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^12]",
+      "title": "NVIDIA Introduces Spectrum-XGS Ethernet to Connect Distributed Data Centers Into Giga-Scale AI Super-Factories",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-spectrum-xgs-ethernet-to-connect-distributed-data-centers-into-giga-scale-ai-super-factories",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "87eac5c02a51f57aaa30267808f64e05cb751519be13256aa90cb8ff5af09968"
     }
   ],
   "updated_at": "2026-12-31"

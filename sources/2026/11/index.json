@@ -689,6 +689,14 @@
       "snapshot": "audit-other26-86.html",
       "archived_at": "2026-12-31",
       "sha256": "54a7da2927257a6bcf83e38364549ed41a331c9e6105d4aa8178f7535d364e12"
+    },
+    {
+      "ref": "[^87]",
+      "title": "昆仑芯完成商汤SenseNova Loop-9B模型Day 0适配，持续推动芯模协同发展 – 昆仑芯（北京）科技股份有限公司",
+      "url": "https://www.kunlunxin.com/news/5206.html",
+      "snapshot": "hw-87.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9b1803550d75cbccd06e0075a1c9976e4c1974ff7240bd0e46f472b0efe7972f"
     }
   ]
 }

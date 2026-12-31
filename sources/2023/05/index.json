@@ -275,6 +275,38 @@
       "snapshot": "hist-33.html",
       "archived_at": "2026-12-31",
       "sha256": "92bb7e033ee4de26ba787d928d06cbbab371cfd6c9aa131178d9ea32a9077358"
+    },
+    {
+      "ref": "[^34]",
+      "title": "MTIA v1: Meta’s first-generation AI inference accelerator",
+      "url": "https://ai.meta.com/blog/meta-training-inference-accelerator-AI-MTIA/",
+      "snapshot": "hw-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2dbec6ce1ebd65b57082aac4a8e80ee356211bb792e7305f242b0a4e96a178a4"
+    },
+    {
+      "ref": "[^35]",
+      "title": "NVIDIA Launches Accelerated Ethernet Platform for Hyperscale Generative AI",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-accelerated-ethernet-platform-for-hyperscale-generative-ai",
+      "snapshot": "hw-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4c8093b8f067df4a2970fe1878e13955c4ecf4d53bac2ccfda281bff22496a7d"
+    },
+    {
+      "ref": "[^36]",
+      "title": "NVIDIA Grace Hopper Superchips Designed for Accelerated Generative AI Enter Full Production",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-grace-hopper-superchips-designed-for-accelerated-generative-ai-enter-full-production",
+      "snapshot": "hw-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "962b47c813dc1f56675acd8828d7c08b08a8c745c4d2079e01b997d793fa65bc"
+    },
+    {
+      "ref": "[^37]",
+      "title": "NVIDIA Announces DGX GH200 AI Supercomputer",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-dgx-gh200-ai-supercomputer",
+      "snapshot": "hw-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "515a0e80d0dd4d41e61761f27c990ec4848384447d56bb268b5482e12b1daa26"
     }
   ],
   "updated_at": "2026-12-31"

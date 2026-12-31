@@ -16,6 +16,14 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "a9d2097a3b243c7e0a40abdc48a19c055dc477d96d10ef295c4acb9402cf9f63"
+    },
+    {
+      "ref": "[^3]",
+      "title": "TSMC and Broadcom Enhance the CoWoS Platform with World’s First 2X Reticle Size Interposer",
+      "url": "https://pr.tsmc.com/english/news/2026",
+      "snapshot": "hw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e51494e8362821a0c008f1d6ac736816eba330dc21c463028068bed97b10897d"
     }
   ],
   "updated_at": "2026-12-31"
