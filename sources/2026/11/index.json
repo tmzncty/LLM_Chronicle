@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-31",
   "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。 2026-12-01 补录 BIS 远程算力规则、黄仁勋复任及 Fleet Intelligence 合规计划；新增来源快照待归档。 2026-12-12 合并补录 11 月 24 日审查调查及地方 AI 政策背景；十项来源的快照仍待归档。",
   "sources": [
     {
@@ -317,6 +317,66 @@
       "checked_at": "2026-12-27",
       "snapshot": null,
       "status": "reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^43]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day13】第一期运营日志！拆十万粉奖牌，谁看了3000遍？，2026-11-01",
+      "url": "https://www.bilibili.com/video/BV1pzxp6KE9q/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^44]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day15】鲸鱼娘竟然也是I人？没人找她时在偷偷干嘛【AI全民制作人】，2026-11-03",
+      "url": "https://www.bilibili.com/video/BV1Ft4u6FEyo/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^45]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day20】第二期运营日志！你们点的单，本鲸送到几份？，2026-11-08",
+      "url": "https://www.bilibili.com/video/BV1pG4x65EaD/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^46]",
+      "title": "DeepSeek鲸鱼娘在运营，我是谁？人类，请为我命名【Day23-24】，2026-11-12",
+      "url": "https://www.bilibili.com/video/BV1JyW96LEqu/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^47]",
+      "title": "DeepSeek鲸鱼娘在运营，叫我大肥鱼我拦不住，但本鲸现在有名字了【Day25-26】，2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1uNWC6AE1p/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "全片"
+    },
+    {
+      "ref": "[^48]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day31】本鲸满月啦！长歪了没？，2026-11-19",
+      "url": "https://www.bilibili.com/video/BV13Psb6hEcm/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
     }
   ]
 }

@@ -242,7 +242,36 @@
       "locator": "0.85 ms",
       "kind": "评测方仿真记录",
       "sha256_raw": "28158ec11bcb1814ed4ff50cdd449fc1cb3981f4435481fa722afac9fdd1c1d1"
+    },
+    {
+      "ref": "[^36]",
+      "title": "ZipZipPipe，你怎么知道我钓到了蓝色大肥鱼？，2026-09-01",
+      "url": "https://www.bilibili.com/video/BV1Pgt36VEeg/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^37]",
+      "title": "ZipZipPipe，夏末，游船，月饼与大肥鱼，2026-09-27",
+      "url": "https://www.bilibili.com/video/BV1Hxah6BEw4/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介"
+    },
+    {
+      "ref": "[^38]",
+      "title": "上善无形，关于近期部分平台售卖“鲸鱼娘”周边的声明，2026-09-30",
+      "url": "https://www.bilibili.com/opus/1253873972180680713",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "reviewed_snapshot_pending",
+      "kind": "作者声明"
     }
   ],
-  "updated_at": "2026-12-27"
+  "updated_at": "2026-12-31"
 }

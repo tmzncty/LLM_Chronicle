@@ -4499,6 +4499,56 @@
       "snapshot": null,
       "checked_at": "2026-12-30",
       "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^694]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day43】鲸鱼娘的小本本上，到底记了什么？，2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1cS18znEL8/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^695]",
+      "title": "DeepSeek鲸鱼娘在运营，【Day54】什么？鲸鱼娘生病了？我怎么不知道！，2026-12-12",
+      "url": "https://www.bilibili.com/video/BV1SsCozeEPh/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^696]",
+      "title": "Wwhds，千问大小姐，我要去找GPT6.3Astra了，2026-12-17",
+      "url": "https://www.bilibili.com/video/BV19RmSzvE7y/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^697]",
+      "title": "Wwhds，Grok妹妹，我要去找GPT6.3Astra结婚了，2026-12-17",
+      "url": "https://www.bilibili.com/video/BV11bmSzpEZq/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介＋评论"
+    },
+    {
+      "ref": "[^698]",
+      "title": "Erika47，《可灵4.5》GPT决定从根源上解决Claude，2026-12-20",
+      "url": "https://www.bilibili.com/video/BV197UWzZEVR/",
+      "snapshot": null,
+      "checked_at": "2026-12-31",
+      "status": "video_metadata_and_notes_snapshot_pending",
+      "local_note": "../../志/模型上了荧幕/README.md",
+      "evidence": "题录＋简介"
     }
   ],
   "updated_at": "2026-12-31",
