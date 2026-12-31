@@ -72,6 +72,38 @@
       "snapshot": "hist-9.html",
       "archived_at": "2026-12-31",
       "sha256": "db1c22c3f2720c97742282e8e5d863fac1b8e938bf35947a69c48a3fea05c03a"
+    },
+    {
+      "ref": "[^10]",
+      "title": "AMD Instinct™ MI200 Adopted for Large-Scale AI Training in Microsoft Azure",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1072/amd-instinct-mi200-adopted-for-large-scale-ai-training-in-microsoft-azure",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d6eeb4a75ce2af05eb9db5ee76dc5c791ab78cbf40f86e40afc61fd44cf62a5e"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Frontier supercomputer debuts as world’s fastest, breaking exascale barrier – Oak Ridge National Lab",
+      "url": "https://www.ornl.gov/news/frontier-supercomputer-debuts-worlds-fastest-breaking-exascale-barrier",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1fdc3fbfedf78cba4c63a3e3f544da76436470898c5cee90775c2aef1389b689"
+    },
+    {
+      "ref": "[^12]",
+      "title": "World’s First Exascale Supercomputer Powered by AMD EPYC™ Processors and AMD Instinct™ Accelerators",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1073/worlds-first-exascale-supercomputer-powered-by-amd-epyc-processors-and-amd-instinct-accelerators",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "963a82bd2606a67ef351e04c5258862d4f45d44ffdac031c65cc869acfbc2126"
+    },
+    {
+      "ref": "[^13]",
+      "title": "AMD EPYC CPUs, AMD Radeon Instinct GPUs and ROCm Open Source Software to Power World’s Fastest Supercomputer at Oak Ridge National Laboratory",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/887/amd-epyc-cpus-amd-radeon-instinct-gpus-and-rocm-open-source-software-to-power-worlds-fastest-supercomputer-at-oak-ridge-national-laboratory",
+      "snapshot": "hw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "37b5c3b925bbbcb9d15dc2b128ea8227a2cacad63cdf023ac4b06a43bcc0b8f2"
     }
   ],
   "updated_at": "2026-12-31"

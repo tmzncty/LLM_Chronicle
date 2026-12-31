@@ -25,6 +25,14 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "1fafbab5c5abd212c5c468ae6a380a5757e3d9cc224da541f3bb97cf91f12dbe"
+    },
+    {
+      "ref": "[^4]",
+      "title": "搭载寒武纪处理器，金山云新一代云物理机正式上线 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=28",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b843871aa1c63a370b5afd0bd09968d9ffa6b8cd6c0647e93667556652b04bfe"
     }
   ]
 }

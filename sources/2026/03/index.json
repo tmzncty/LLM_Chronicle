@@ -253,6 +253,30 @@
       "status": "archived_text_only",
       "file_size": 13542,
       "sha256": "69377709ba2625302859761f2a89d99643ce965ce90948163971d0c181e210c5"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Expanding Meta’s Custom Silicon to Power Our AI Workloads",
+      "url": "https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/",
+      "snapshot": "hw-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "53688fc35b8acfbaafdf7ecbffee238b164458a5878fc2799cf5f9761e6ab000"
+    },
+    {
+      "ref": "[^34]",
+      "title": "Four MTIA Chips in Two Years: Scaling AI Experiences for Billions",
+      "url": "https://ai.meta.com/blog/meta-mtia-scale-ai-chips-for-billions/",
+      "snapshot": "hw-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ee7bad60b18c673647ea50c6d50efd1ebe1156d1285b5f81169cbcfc295bc815"
+    },
+    {
+      "ref": "[^35]",
+      "title": "NVIDIA Vera Rubin Opens Agentic AI Frontier",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform",
+      "snapshot": "hw-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ce74bc615ea5f41aaba08dc7313ba83b6c2766950ea41b7248e45d0de0bb8a4f"
     }
   ],
   "unreferenced_sources": [

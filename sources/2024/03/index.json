@@ -173,6 +173,30 @@
       "snapshot": "hist-21.html",
       "archived_at": "2026-12-31",
       "sha256": "53776066737b3ff9382912915e476acb5218f2ef4eeae687b150e6ef32593091"
+    },
+    {
+      "ref": "[^22]",
+      "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a9b74261eb600c9c2197062c43ec5a39c51888577729ae4aaf35affbe9c8ae2a"
+    },
+    {
+      "ref": "[^23]",
+      "title": "SK hynix Begins Volume Production of Industry’s First HBM3E – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/",
+      "snapshot": "hw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "011ed9303369758c89ca1dcb1779db5fb5226624555869a411060a601901b50d"
+    },
+    {
+      "ref": "[^24]",
+      "title": "SK hynix Develops World’s Best Performing HBM3E, Provides Samples to Customer for Performance Evaluation – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-develops-worlds-best-performing-hbm3e/",
+      "snapshot": "hw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ee9cff57cc3ad52005d65c0a477507b1be5b6c63606a1cb6be249a5d4a41dbc7"
     }
   ],
   "updated_at": "2026-12-31"

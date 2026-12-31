@@ -210,6 +210,22 @@
       "snapshot": "hist-27.html",
       "archived_at": "2026-12-31",
       "sha256": "7e859e800fcf08f1b1208989bfc4660d5d6c33f29344c3fe9e2571c2e899af98"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Amazon EC2 Trn2 Instances and Trn2 UltraServers for AI/ML training and inference are now available | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-ec2-trn2-instances-and-trn2-ultraservers-for-aiml-training-and-inference-is-now-available/",
+      "snapshot": "hw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e344588a65882c6a2ee131466ac203ffdde2c3c7bc5bc14d7f52172ecf1f65bc"
+    },
+    {
+      "ref": "[^29]",
+      "title": "DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers",
+      "url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers",
+      "snapshot": "hw-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aaf933eccc65f75443eeb3161b045d7b6d13474706274e2dd5f014d07237c576"
     }
   ],
   "updated_at": "2026-12-31",

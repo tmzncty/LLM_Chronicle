@@ -579,6 +579,14 @@
       "snapshot": "audit-other17-68.html",
       "archived_at": "2026-12-31",
       "sha256": "1090af81279c83366c4be1990b0925740fad4de028b788cbf067248118393257"
+    },
+    {
+      "ref": "[^69]",
+      "title": "Cloud TPU release notes | Google Cloud Documentation",
+      "url": "https://cloud.google.com/tpu/docs/release-notes",
+      "snapshot": "hw-69.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
     }
   ],
   "updated_at": "2026-12-31"

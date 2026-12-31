@@ -17,6 +17,14 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "6dd8b1d80803ced4ecd162d52f533d654fccbd02487871627e37f9c4b6c1248f"
+    },
+    {
+      "ref": "[^3]",
+      "title": "[1712.01815v1] Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm，初稿第 4 页",
+      "url": "https://arxiv.org/abs/1712.01815v1",
+      "snapshot": "hw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8174609b2d87aad0fcd2b141aa2b6302b7a01f148ba35c3043817731aa1401e5"
     }
   ]
 }

@@ -182,6 +182,22 @@
       "snapshot": "audit-fund3-20.html",
       "archived_at": "2026-12-31",
       "sha256": "ad532d0b86f2519b278bbcd4041bed973b46b7ba228dc2dd65465f476a1db415"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Samsung Electronics Begins Shipment of Industry-First HBM4E Samples – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3fc75d7e4510eb0d9e5b9367b5547dfafcebf79a398cc3961f4ef8a545b98067"
+    },
+    {
+      "ref": "[^22]",
+      "title": "NVIDIA Vera Rubin Ramps Into Full Production to Power Agentic AI Factories Worldwide",
+      "url": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "50f87c2427b47d7a2c724f743cb69a69ae827d06dbd11c06166fdd9a8c41999a"
     }
   ]
 }

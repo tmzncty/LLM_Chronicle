@@ -190,6 +190,14 @@
       "snapshot": "hist-23.html",
       "archived_at": "2026-12-31",
       "sha256": "c3a0828abe6866a11a3286cba13110a1ca4ca96a59e4436d2d8066ee7be3c138"
+    },
+    {
+      "ref": "[^24]",
+      "title": "AMD Accelerates Pace of Data Center AI Innovation and Leadership with Expanded AMD Instinct GPU Roadmap",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1201/amd-accelerates-pace-of-data-center-ai-innovation-and-leadership-with-expanded-amd-instinct-gpu-roadmap",
+      "snapshot": "hw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e12c8c8338ab42f86c5d6f757becdfcab55f53f581d63683edc42070e748c973"
     }
   ],
   "updated_at": "2026-12-31"

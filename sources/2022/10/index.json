@@ -61,6 +61,22 @@
       "snapshot": "hist-8.html",
       "archived_at": "2026-12-31",
       "sha256": "bfb21910295a57ad5199fb1b2d4355d3d66c479369e79e234b83534dcaaf3597"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Amazon EC2 Trn1 Instances for High-Performance Model Training are Now Available | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-ec2-trn1-instances-for-high-performance-model-training-are-now-available/",
+      "snapshot": "hw-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7c6c9e95afb513e78596a0249413157db71d748e0f23b5cd1a57b18078e359c1"
+    },
+    {
+      "ref": "[^10]",
+      "title": "TSMC Launches OIP 3DFabric Alliance to Shape the Future of Semiconductor and System Innovations",
+      "url": "https://pr.tsmc.com/english/news/2968",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0c7419569e6232f2fde6f42c63e50e6907ea8642978394320783083814be4076"
     }
   ],
   "updated_at": "2026-12-31"

@@ -167,6 +167,22 @@
       "status": "archived_text_only",
       "file_size": 5918,
       "sha256": "f431537d522d728796b5445574dc77e44aafd99e17c6c0ef212d202b796caa3a"
+    },
+    {
+      "ref": "[^20]",
+      "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips, One Incredible AI Supercomputer",
+      "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+      "snapshot": "hw-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5e245c239798bd043e91d246e9defe0aac0b4092c30e5e9e0d18596a8a84754c"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Maia 200: The AI accelerator built for inference - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e4493d81d7bcb57ddc4914f6398e974e4b9c50fa78992b3494451e70bfee8947"
     }
   ]
 }

@@ -195,6 +195,14 @@
       "snapshot": "hist-24.html",
       "archived_at": "2026-12-31",
       "sha256": "de4917d9ae790a0abc4b4595ba7580b2aa55ff6f81146301e0e37f58345e0567"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2408.14158] Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning",
+      "url": "https://arxiv.org/abs/2408.14158",
+      "snapshot": "hw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3c5fd2eae2514e06f1f194e5e7259c46e30141d15bb9fe07b6b6cc86c6936ef6"
     }
   ],
   "updated_at": "2026-12-31"

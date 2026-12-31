@@ -317,6 +317,14 @@
       "snapshot": "hist-38.html",
       "archived_at": "2026-12-31",
       "sha256": "a85fcbebdbc32124b139bbdcc6c438800ad24f42ab0b2a076ed5411e73fe87e4"
+    },
+    {
+      "ref": "[^39]",
+      "title": "[2303.06865] FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+      "url": "https://arxiv.org/abs/2303.06865",
+      "snapshot": "hw-39.html",
+      "archived_at": "2026-12-31",
+      "sha256": "72b79532503597bcfaa83d9519c7d8510acdf861bc561e08cb46056b824a1d77"
     }
   ],
   "updated_at": "2026-12-31",

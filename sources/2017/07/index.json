@@ -8,6 +8,14 @@
       "snapshot": "arxiv-1707-06347.html",
       "archived_at": "2026-12-31",
       "file_size": 42489
+    },
+    {
+      "ref": "[^2]",
+      "title": "Samsung Increases Production of Industry’s Fastest DRAM ─ 8GB HBM2, to Address Rapidly Growing Market Demand – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-increases-production-of-industrys-fastest-dram-8gb-hbm2-to-address-rapidly-growing-market-demand",
+      "snapshot": "hw-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4ef0245622373a7ec4d8bf73e162909096d7224c5ea3c03fca10f76a728e87fe"
     }
   ],
   "updated_at": "2026-12-31"

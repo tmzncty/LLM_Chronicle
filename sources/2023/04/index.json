@@ -166,6 +166,46 @@
       "snapshot": "hist-20.html",
       "archived_at": "2026-12-31",
       "sha256": "5a4f53e9a43fa6ff785783d587d9c36a21c67271b0c93e05c2c1448e151ebeea"
+    },
+    {
+      "ref": "[^21]",
+      "title": "[2304.01433] TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning with Hardware Support for Embeddings",
+      "url": "https://arxiv.org/abs/2304.01433",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fede4019ff8e4c343807df81718d7665379d68e11d7125b7ab6fc2d3ae58bf1b"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Amazon EC2 Inf2 Instances for Low-Cost, High-Performance Generative AI Inference are Now Generally Available | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-ec2-inf2-instances-for-low-cost-high-performance-generative-ai-inference-are-now-generally-available/",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c4f21d9ad5b3227fb91e61135287840e137cbd2557119b57fd8a78af98a05057"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Amazon EC2 Trn1 Instances for High-Performance Model Training are Now Available | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-ec2-trn1-instances-for-high-performance-model-training-are-now-available/",
+      "snapshot": "hw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7c6c9e95afb513e78596a0249413157db71d748e0f23b5cd1a57b18078e359c1"
+    },
+    {
+      "ref": "[^24]",
+      "title": "SK hynix Develops Industry’s First 12-Layer HBM3, Provides Samples to Customers – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-develops-industrys-first-12-layer-hbm3/",
+      "snapshot": "hw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c92b6f30d96bca2dd816bfeace2bd1d95d33ca670d42dfd16ad9de345dd6bc81"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2304.11277] PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+      "url": "https://arxiv.org/abs/2304.11277",
+      "snapshot": "hw-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9bf2e6c7fd94ca8b6d2425f81cf03599db800575a3279699df2917de0392d824"
     }
   ],
   "updated_at": "2026-12-31"

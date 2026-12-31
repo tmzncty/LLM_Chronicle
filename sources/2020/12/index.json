@@ -55,6 +55,14 @@
       "snapshot": "hist-7.html",
       "archived_at": "2026-12-31",
       "sha256": "10d87a1f33c2bd41edff8b945f495966d3816887fdeecfcf5b45679bce98d436"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Compute Express Link® 2.0 Specification Now Available! - Compute Express Link",
+      "url": "https://computeexpresslink.org/blog/compute-express-link-2-0-specification-now-available-2374/",
+      "snapshot": "hw-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e13c4c7ef9e225e7e1662601e0f130c8f06c5717806dec864b682200adf455f7"
     }
   ],
   "updated_at": "2026-12-31"

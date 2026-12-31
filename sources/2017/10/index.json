@@ -41,6 +41,22 @@
       "snapshot": "hist-5.html",
       "archived_at": "2026-12-31",
       "sha256": "c453c60357e0df7bb80936a745d6ff2fed02ebad3091d93af55e643e9ce48ad3"
+    },
+    {
+      "ref": "[^6]",
+      "title": "NVIDIA Launches AI Cloud Container Registry to Accelerate Deep Learning, Volta GPUs Debut on Amazon Web Services",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-ai-cloud-container-registry-to-accelerate-deep-learning-volta-gpus-debut-on-amazon-web-services",
+      "snapshot": "hw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f902e3295098ec9dc0c1b75d297fc89da1134b8fe0a11eca2ea5de4ac5ab3217"
+    },
+    {
+      "ref": "[^7]",
+      "title": "NVIDIA Launches Revolutionary Volta GPU Platform, Fueling Next Era of AI and High Performance Computing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-revolutionary-volta-gpu-platform-fueling-next-era-of-ai-and-high-performance-computing",
+      "snapshot": "hw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3c2794e85e70954a4cc9e14d51564998a7e8a4ce64cba844f96a94703452df8f"
     }
   ]
 }

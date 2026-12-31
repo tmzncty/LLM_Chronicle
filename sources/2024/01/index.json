@@ -124,6 +124,14 @@
       "snapshot": "hist-14.html",
       "archived_at": "2026-12-31",
       "sha256": "49e9f81e99bda20b1494eab630d62d712f03166afd1bf6cedafb43bafee08380"
+    },
+    {
+      "ref": "[^15]",
+      "title": "[2401.04658] Lightning Attention-2: A Free Lunch for Handling Unlimited Sequence Lengths in Large Language Models",
+      "url": "https://arxiv.org/abs/2401.04658",
+      "snapshot": "hw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3bb509298a1e6e733b6bf4a0f3c97ef620aca83f114ef087c8d74880f2d9cffe"
     }
   ]
 }

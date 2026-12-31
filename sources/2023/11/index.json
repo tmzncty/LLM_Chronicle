@@ -220,6 +220,22 @@
       "snapshot": "hist-27.html",
       "archived_at": "2026-12-31",
       "sha256": "163ce060c6caa877c0ea9d8a709edf9a633d7bf09d5091cfa3e364eec4aee0ff"
+    },
+    {
+      "ref": "[^28]",
+      "title": "NVIDIA Supercharges Hopper, the World’s Leading AI Computing Platform",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-supercharges-hopper-the-worlds-leading-ai-computing-platform",
+      "snapshot": "hw-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e5681f393e10017aff5b1a988fcddc67c5c3d42c32fa98129d3ae7c301cda9db"
+    },
+    {
+      "ref": "[^29]",
+      "title": "With a systems approach to chips, Microsoft aims to tailor everything ‘from silicon to service’ to meet AI demand - Source",
+      "url": "https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/",
+      "snapshot": "hw-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4e23ba4468b2eb5ef6ac3762d75c4f68e86eed2a411e679207b4d9f8d94cd84d"
     }
   ],
   "updated_at": "2026-12-31"

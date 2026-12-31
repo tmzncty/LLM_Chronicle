@@ -230,6 +230,46 @@
       "snapshot": "hist-30.html",
       "archived_at": "2026-12-31",
       "sha256": "8f0cdfdfd131df9fbf8b551811fa62b1e595be5d27b6ffd38d955ecf43ec7924"
+    },
+    {
+      "ref": "[^31]",
+      "title": "AMD Delivers Leadership AI Performance with AMD Instinct MI325X Accelerators",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1220/amd-delivers-leadership-ai-performance-with-amd-instinct-mi325x-accelerators",
+      "snapshot": "hw-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "64e18aa228f8cd01672b6b7e8909117b94336a288da339c7b1e79a433065dcf9"
+    },
+    {
+      "ref": "[^32]",
+      "title": "AMD Accelerates Pace of Data Center AI Innovation and Leadership with Expanded AMD Instinct GPU Roadmap",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1201/amd-accelerates-pace-of-data-center-ai-innovation-and-leadership-with-expanded-amd-instinct-gpu-roadmap",
+      "snapshot": "hw-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e12c8c8338ab42f86c5d6f757becdfcab55f53f581d63683edc42070e748c973"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Scaling Rufus, the Amazon generative AI-powered conversational shopping assistant with over 80,000 AWS Inferentia and AWS Trainium chips, for Prime Day | Artificial Intelligence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scaling-rufus-the-amazon-generative-ai-powered-conversational-shopping-assistant-with-over-80000-aws-inferentia-and-aws-trainium-chips-for-prime-day/",
+      "snapshot": "hw-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "deab768f755bc5df29c80c197b45c6c5315aea9d1ad0652fc8576684cafc2f25"
+    },
+    {
+      "ref": "[^34]",
+      "title": "NVIDIA Contributes Blackwell Platform Design to Open Hardware Ecosystem, Accelerating AI Infrastructure Innovation",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-contributes-blackwell-platform-design-to-open-hardware-ecosystem-accelerating-ai-infrastructure-innovation",
+      "snapshot": "hw-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1ac5ea5cd543277d20c661ada9175dc7bdb1eac12030784571907a1e1d32caaf"
+    },
+    {
+      "ref": "[^35]",
+      "title": "NVIDIA Ethernet Networking Accelerates World’s Largest AI Supercomputer, Built by xAI",
+      "url": "https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus",
+      "snapshot": "hw-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d59c463a8d1d146dbca8e8f162905ba7c74d90a3db8d7bb90b747942449b732e"
     }
   ]
 }

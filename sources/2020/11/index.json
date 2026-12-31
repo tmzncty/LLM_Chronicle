@@ -17,6 +17,38 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "576a96ee657625b0e7654008d804d515a52202c6cccc80dab7d65a802d503622"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Apple unleashes M1 - Apple",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+      "snapshot": "hw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "899b0eae72f577657d696bd1a89029c136adc14ee96df0478154a41cece82f12"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Majority of Alexa Now Running on Faster, More Cost-Effective Amazon EC2 Inf1 Instances | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/majority-of-alexa-now-running-on-faster-more-cost-effective-amazon-ec2-inf1-instances/",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2b88084eabb46e8ec44c7b1cdae61a3b8157144715dd77c539186551c11b2a5a"
+    },
+    {
+      "ref": "[^5]",
+      "title": "NVIDIA Doubles Down: Announces A100 80GB GPU, Supercharging World’s Most Powerful GPU for AI Supercomputing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-doubles-down-announces-a100-80gb-gpu-supercharging-worlds-most-powerful-gpu-for-ai-supercomputing",
+      "snapshot": "hw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9f29d3565bf1fddb92409ad6c228f25b237de892bfc8c3372765aa8111864299"
+    },
+    {
+      "ref": "[^6]",
+      "title": "AMD EPYC™ Processors and New AMD Instinct™ MI100 Accelerator Redefine Performance for HPC and Scientific Research",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/980/amd-epyc-processors-and-new-amd-instinct-mi100-accelerator-redefine-performance-for-hpc-and-scientific-research",
+      "snapshot": "hw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "247fa9b3a3a8badc484d49ccfc638da2e86c2d47bec1ce99aa666096935f95a3"
     }
   ]
 }

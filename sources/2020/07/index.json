@@ -15,6 +15,22 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "2f8f497e0a71d935aab55ca17135a01c26cd7544800dad4bbc4ee64a5b2c6b0b"
+    },
+    {
+      "ref": "[^3]",
+      "title": "SK hynix Starts Mass-Production of High-Speed DRAM, ”HBM2E” – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-starts-mass-production-of-high-speed-dram-hbm2e/",
+      "snapshot": "hw-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9db720cd425a1778588322b7cbc838d6bf628a1f3549b298c3526178ac75dc28"
+    },
+    {
+      "ref": "[^4]",
+      "title": "SK hynix Develops World’s Fastest High Bandwidth Memory, HBM2E – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-develops-worlds-fastest-high-bandwidth-memory-hbm2e/",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9cae632692c5d146acfb7eb9490b14cd53dbcf50e934c48ce6b27a873304eeb8"
     }
   ],
   "updated_at": "2026-12-31"

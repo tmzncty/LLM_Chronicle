@@ -89,6 +89,22 @@
       "file_size": 7084,
       "sha256": "b69eda875a7938a547c14e75b683d7f78af72af9ceee7d5d492d2d7be0a464fc",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^10]",
+      "title": "AMD Unveils Vision for an Open AI Ecosystem, Detailing New Silicon, Software and Systems at Advancing AI 2025",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1255/amd-unveils-vision-for-an-open-ai-ecosystem-detailing-new-silicon-software-and-systems-at-advancing-ai-2025",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "75773e6836be2596f57c83032f47347e69ddef6c76f4a634bdc6d48b62b107e8"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2506.12708] Serving Large Language Models on Huawei CloudMatrix384",
+      "url": "https://arxiv.org/abs/2506.12708",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "01dbe04d06527830050abeb3a490fbabe601669a68ff124ad8b13a67684a0fe3"
     }
   ]
 }

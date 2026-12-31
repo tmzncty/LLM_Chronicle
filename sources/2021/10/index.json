@@ -48,6 +48,14 @@
       "snapshot": "hist-6.html",
       "archived_at": "2026-12-31",
       "sha256": "d0cd2ac9cbdeacc5e4d82d918e8a000c3cf9873bb291f9d366d5c989414cb143"
+    },
+    {
+      "ref": "[^7]",
+      "title": "SK hynix Announces Development of HBM3 DRAM – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-announces-development-of-hbm3-dram/",
+      "snapshot": "hw-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dfe9b29358e4346bc4bd4147a8a1675c87c7fc4d72a39c325e3e8cb5ea7271b7"
     }
   ],
   "updated_at": "2026-12-31"

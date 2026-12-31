@@ -82,6 +82,30 @@
       "snapshot": "audit-fund2-9.html",
       "archived_at": "2026-12-31",
       "sha256": "36b3d451588813e394c5158c89e808e7c501951d8bafe855d2faccf83c2da3bf"
+    },
+    {
+      "ref": "[^10]",
+      "title": "UCIe 3.0 Specification: Redefining Chiplet Interconnects",
+      "url": "https://www.uciexpress.org/post/ucie-3-0-specification-redefining-chiplet-interconnects",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "04b720076022a5ca61410c350151293be17cadfd1be66bff8db708258e297525"
+    },
+    {
+      "ref": "[^11]",
+      "title": "SK hynix Completes World’s First HBM4 Development and Readies Mass Production – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-completes-worlds-first-hbm4-development-and-readies-mass-production/",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0a2602dba707a11e6e0db6fd2064abba038d2342c1c7ec6c997132af9152eca6"
+    },
+    {
+      "ref": "[^12]",
+      "title": "华为发布全球最强算力超节点和集群 - 华为",
+      "url": "https://www.huawei.com/cn/news/2025/9/hc-lingqu-ai-superpod",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "63886122574667ffbbb4e8a3a5c372d42582a02e6367f9496a27eaa46d87dbed"
     }
   ],
   "updated_at": "2026-12-31"

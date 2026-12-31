@@ -176,6 +176,22 @@
       "snapshot": "hist-22.html",
       "archived_at": "2026-12-31",
       "sha256": "998f4c826e6dc5aaeedc321bb1b2f5605f29c98ddd925800a38ffca7d6203a38"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Announcing Cloud TPU v5e and A3 GPUs in GA | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/compute/announcing-cloud-tpu-v5e-and-a3-gpus-in-ga",
+      "snapshot": "hw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6f2f7088f46278da4116a729661fc386cbfa75b034272908ba0d9450a39f4686"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Using Cloud TPU Multislice to scale AI workloads | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/compute/using-cloud-tpu-multislice-to-scale-ai-workloads",
+      "snapshot": "hw-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9777a10592f5060da7b4787f30f17cd18bcc7dce6a505f1a197493efc77d5810"
     }
   ],
   "updated_at": "2026-12-31"

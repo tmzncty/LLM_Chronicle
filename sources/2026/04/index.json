@@ -165,6 +165,22 @@
       "status": "archived_text_only",
       "file_size": 12423,
       "sha256": "4b2ef23e26f3722c81e35d4d2c91aa10bd4d4b3093afdf8d27718734f40fc8dc"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Two chips for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "270ad63181a35c0f085c544ee7c06ed2728dd4e3e36d2c035a3b3f22903175f0"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Day 0适配Xiaomi MiMo-V2.5-Pro，昆仑芯持续加速国产大模型落地 – 昆仑芯（北京）科技股份有限公司",
+      "url": "https://www.kunlunxin.com/news/5024.html",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "643e4b53c79a209a19211e8e9b63e8f41c762ef4c82bd464823947265740fa54"
     }
   ]
 }

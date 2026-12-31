@@ -1,0 +1,5122 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html class="no-js glue-flexbox  keyword-blog" lang="en-us" data-locale="en-us" data-version="pr20261214-1839">
+    <head>
+        
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="color-scheme" content="light dark" />
+        <title>Two chips for the agentic era</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0" />
+        <meta name="optimize_experiments" content="[]">
+
+        
+  
+
+
+
+
+<!--Article Specific Metadata-->
+<meta name="description" content="An overview of Google’s eighth generation TPUs, built for the agentic era."/>
+<meta name="keywords" content="None"/>
+<meta name="article-author" content="Amin Vahdat"/>
+<meta name="robots" content="max-image-preview:large">
+
+<!--Open Graph Metadata-->
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Our eighth generation TPUs: two chips for the agentic era"/>
+
+<meta property="og:description" content="An overview of Google’s eighth generation TPUs, built for the agentic era." />
+<meta property="og:image" content="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_hero.width-1300.png" />
+<meta property="og:site_name" content="Google" />
+<meta property="og:url" content="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/" />
+<meta property="article:publisher" content="https://www.facebook.com/Google/" />
+<meta property="article:published_time" content="2026-04-22" />
+
+<!--Twitter Card Metadata-->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/" />
+<meta name="twitter:title" content="Our eighth generation TPUs: two chips for the agentic era"/>
+<meta name="twitter:description" content="An overview of Google’s eighth generation TPUs, built for the agentic era." />
+<meta name="twitter:image:src" content="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_hero.width-1300.png" />
+<meta name="twitter:site" content="@google" />
+
+
+
+
+
+
+
+        
+  <meta name="page" content="84272" />
+  <meta name="locale" content="en-us" />
+  <meta name="published_time" content="2026-04-22T12:00:00+00:00" />
+  <meta name="content_type" content="blogv2.articlepage" />
+  <meta name="tags" content="Google Cloud" />
+  <meta name="authors" content="Amin Vahdat" />
+
+
+
+        
+        
+
+        
+        
+  
+  
+  
+
+
+
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        
+
+
+        
+        
+        <link class="deferred-stylesheet" rel="preload" type="text/css" href="/static/keyword/css/blog/index.min.css?version=pr20261214-1839" as="style">
+
+
+        <link class="deferred-stylesheet" rel="preload" type="text/css" href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,600,700|Google+Sans+Flex:400,500,700|Product+Sans:400&amp;display=swap&amp;lang=en" as="style">
+
+
+        <link class="deferred-stylesheet" rel="preload" type="text/css" href="https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.css" as="style">
+
+
+
+        
+        
+        
+
+	
+        
+
+        
+  
+            
+        
+  
+  <link rel="stylesheet" type="text/css" href="/static/keyword/css/print/index.min.css?version=pr20261214-1839" media="print" />
+
+
+        
+
+<link rel="canonical" href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"/>
+
+<link rel="icon" type="image/x-icon" href="/static/blogv2/images/favicon.ico?version=pr20261214-1839">
+<link href="/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839" rel="apple-touch-icon">
+
+
+
+        <meta property="gtm-tag" content="GTM-TRV24V">
+
+
+
+        <!-- https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API -->
+
+
+      </head>
+
+    <body class="template-articlepage keyword-blog">
+        
+        
+
+
+        
+
+
+<div class="data-layer-init-data" data-ga4-analytics='
+  {
+    "event": "dataLayer_initialized",
+    
+      "page_name": "Two chips for the agentic era",
+    
+    "experiments": "undefined",
+    "locale": "en-us",
+    "page_type": "blogv2 | article page",
+    "primary_tag": "products - google cloud",
+    "secondary_tags": "undefined",
+    
+      "landing_page_tags": "undefined",
+    
+    
+      "article_name": "Our eighth generation TPUs: two chips for the agentic era",
+      "author_name": "Amin Vahdat",
+    
+    "publish_date": "2026-04-22|12:00",
+    "hero_media": "image",
+    
+      "special_hero": "undefined",
+    
+    "days_since_published": "253",
+    
+      "content_category": "Products - Google Cloud",
+    
+    "word_count": "long 600+",
+    "has_audio": "no",
+    "has_video": "no",
+    "color_theme": "light"
+  }'>
+</div>
+
+        
+
+        
+
+
+        
+
+
+
+        
+          
+
+
+<div class="uni-nav__content-pusher"></div>
+<header
+  class="uni-nav redesign-patch uni-page--fullbleed uni-nav-article"
+  data-content-type="blogv2 | article page"
+  data-component="uni-header">
+  <div class="uni-page">
+    <nav class="uni-nav__container">
+      
+      <div class="uni-nav__jump-to-content-wrapper">
+        <uni-cta href="#jump-content" class="uni-nav__jump-to-content" emphasis="medium">
+          Skip to main content
+        </uni-cta>
+      </div>
+      <div class="uni-nav__left" data-analytics-module='{
+          "module_name": "main nav",
+          "section_header": "News from Google"
+        }'>
+        <!-- Mobile Menu Toggle -->
+        <button class="uni-nav__menu-btn uni-nav__menu-btn--open" aria-label="Open Menu" aria-expanded="false">
+          
+
+        </button>
+        <button class="uni-nav__menu-btn uni-nav__menu-btn--close" aria-label="Close Menu"
+          aria-expanded="false">
+          
+
+        </button>
+        <!-- Logo -->
+        
+        
+          <a href="/" class="uni-nav__logo" aria-label="News from Google" title="News from Google">
+            
+
+            <!-- SuperG Logo -->
+            <img class="uni-nav__logo--super-g" src="/static/blogv2/images/super-g-aurora.svg?version=pr20261214-1839" alt="" width="30" height="30" aria-hidden="true">
+          </a>
+        
+        
+          <p class="uni-nav-article__article-title font-body-m">Our eighth generation TPUs: two chips for the agentic era</p>
+        
+      </div>
+      
+
+<div id="mobile-menu-overlay" class="uni-nav-mobile__wrapper" aria-hidden="true"
+  data-analytics-module='{
+      "module_name":"main nav",
+      "section_header": "Mobile menu"
+   }'>
+  <nav
+    class="uni-nav-mobile"
+    aria-modal="true">
+    <div class="uni-nav-mobile__container">
+      <section class="uni-nav-mobile__section">
+        <ul class="uni-nav-mobile__link-list">
+          
+            
+            <li class="uni-nav-mobile__link-list-item">
+              <button
+                class="uni-nav-link uni-nav-link--full-width uni-nav-link--main-menu uni-nav-link--has-subnav font-body-xl"
+                aria-expanded="false"
+                aria-controls="mobile-subnav-1">
+                Innovation &amp; AI
+                
+
+              </button>
+            </li>
+            
+          
+            
+            <li class="uni-nav-mobile__link-list-item">
+              <button
+                class="uni-nav-link uni-nav-link--full-width uni-nav-link--main-menu uni-nav-link--has-subnav font-body-xl"
+                aria-expanded="false"
+                aria-controls="mobile-subnav-2">
+                Products &amp; platforms
+                
+
+              </button>
+            </li>
+            
+          
+            
+            <li class="uni-nav-mobile__link-list-item">
+              <button
+                class="uni-nav-link uni-nav-link--full-width uni-nav-link--main-menu uni-nav-link--has-subnav font-body-xl"
+                aria-expanded="false"
+                aria-controls="mobile-subnav-3">
+                Company news
+                
+
+              </button>
+            </li>
+            
+          
+            
+              <li class="uni-nav-mobile__link-list-item">
+                <a href="/feed" class="uni-nav-link uni-nav-link--full-width uni-nav-link--main-menu font-body-xl">Feed</a>
+              </li>
+            
+          
+        </ul>
+      </section>
+      
+        
+          
+          <section class="uni-nav-mobile__section">
+            <uni-cta class="uni-nav__subscribe" href="/newsletter-subscribe/" emphasis="high"><span>Newsletter</span></uni-cta>
+          </section>
+        
+      
+      <div class="uni-nav-mobile__shape-container">
+        <div class="uni-nav-mobile__shape" data-shape="pill"></div>
+      </div>
+    </div>
+  </nav>
+  
+    
+      
+
+<div id="mobile-subnav-1" class="uni-nav-mobile-subnav" aria-hidden="true">
+  <div class="uni-nav-mobile-subnav__container">
+    <section class="uni-nav-mobile-subnav__header uni-nav-mobile__section uni-nav-mobile__section--divider">
+      <button type="button" class="uni-nav-link uni-nav-mobile-subnav__back-btn font-body-xl" aria-label="Back">
+        
+
+        Back
+      </button>
+    </section>
+    <section class="uni-nav-mobile__section uni-nav-mobile__section--intro">
+      <h3 class="uni-nav-mobile__section-title font-h3">Innovation &amp; AI</h3>
+      
+      
+        <uni-cta class="uni-nav-mobile__see-all-cta" href="/innovation-and-ai/" emphasis="medium" icon-id-right="arrow-forward" additional-class="uni-nav-link--subitem-cta">
+          
+            See all in Innovation &amp; AI
+          
+        </uni-cta>
+      
+    </section>
+
+    <section class="uni-nav-mobile__section">
+      <ul class="uni-nav-mobile__link-list">
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-1-1">
+              Models &amp; Research
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-1-1">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/models-and-research/google-deepmind/"
+                    data-navigation="models-research">
+                    Google DeepMind
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/models-and-research/google-research/"
+                    data-navigation="models-research">
+                    Google Research
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/models-and-research/google-labs/"
+                    data-navigation="models-research">
+                    Google Labs
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/models-and-research/gemini-models/"
+                    data-navigation="models-research">
+                    Gemini models
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/models-and-research/quantum-computing/"
+                    data-navigation="models-research">
+                    Quantum computing
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/innovation-and-ai/models-and-research/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Models &amp; Research">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-1-2">
+              Products
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-1-2">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/technology/developers-tools/"
+                    data-navigation="products">
+                    Developer tools
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/products/gemini-app/"
+                    data-navigation="products">
+                    Gemini app
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/products/gemini-notebook/"
+                    data-navigation="products">
+                    Gemini Notebook
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/innovation-and-ai/products/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Products">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-1-3">
+              Infrastructure &amp; cloud
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-1-3">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/infrastructure-and-cloud/global-network/"
+                    data-navigation="infrastructure-cloud">
+                    Global network
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+                    data-navigation="infrastructure-cloud">
+                    Google Cloud
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/innovation-and-ai/infrastructure-and-cloud/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Infrastructure &amp; cloud">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-1-4">
+              Technology
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-1-4">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/technology/safety-security/"
+                    data-navigation="technology">
+                    Safety &amp; Security
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/technology/health/"
+                    data-navigation="technology">
+                    Health
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/innovation-and-ai/technology/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Technology">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+      </ul>
+    </section>
+    
+      <hr class="uni-nav-mobile__divider"></hr>
+      <section class="uni-nav-mobile__section">
+        <p class="font-h6 uni-nav-mobile__section-title--small">Learn more:</p>
+        <ul class="uni-nav-mobile__link-list">
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://deepmind.google/blog/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Google DeepMind blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://research.google/blog/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Google Research blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://developers.googleblog.com/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Google Developers blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://cloud.google.com/blog" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Google Cloud blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+        </ul>
+      </section>
+    
+  </div>
+  <div class="uni-nav-mobile__shape-container uni-nav-mobile__shape-container--subnav">
+    <div class="uni-nav-mobile__shape uni-nav-mobile__shape--4-sided-cookie" data-shape="4-sided-cookie"></div>
+  </div>
+</div>
+
+    
+  
+    
+      
+
+<div id="mobile-subnav-2" class="uni-nav-mobile-subnav" aria-hidden="true">
+  <div class="uni-nav-mobile-subnav__container">
+    <section class="uni-nav-mobile-subnav__header uni-nav-mobile__section uni-nav-mobile__section--divider">
+      <button type="button" class="uni-nav-link uni-nav-mobile-subnav__back-btn font-body-xl" aria-label="Back">
+        
+
+        Back
+      </button>
+    </section>
+    <section class="uni-nav-mobile__section uni-nav-mobile__section--intro">
+      <h3 class="uni-nav-mobile__section-title font-h3">Products &amp; platforms</h3>
+      
+      
+        <uni-cta class="uni-nav-mobile__see-all-cta" href="/products-and-platforms/" emphasis="medium" icon-id-right="arrow-forward" additional-class="uni-nav-link--subitem-cta">
+          
+            See all in Products &amp; platforms
+          
+        </uni-cta>
+      
+    </section>
+
+    <section class="uni-nav-mobile__section">
+      <ul class="uni-nav-mobile__link-list">
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-2-1">
+              Products
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-2-1">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/search/"
+                    data-navigation="products">
+                    Search
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/maps/"
+                    data-navigation="products">
+                    Maps
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/chrome/"
+                    data-navigation="products">
+                    Chrome
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/photos/"
+                    data-navigation="products">
+                    Google Photos
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/workspace/"
+                    data-navigation="products">
+                    Google Workspace
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/education/"
+                    data-navigation="products">
+                    Learning &amp; Education
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/products/shopping/"
+                    data-navigation="products">
+                    Shopping
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/products-and-platforms/products/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Products">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-2-2">
+              Platforms
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-2-2">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/platforms/android/"
+                    data-navigation="platforms">
+                    Android
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/platforms/google-play/"
+                    data-navigation="platforms">
+                    Google Play
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/platforms/wear-os/"
+                    data-navigation="platforms">
+                    Wear OS
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/products-and-platforms/platforms/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Platforms">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-2-3">
+              Devices
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-2-3">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/devices/pixel/"
+                    data-navigation="devices">
+                    Pixel
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/devices/google-nest/"
+                    data-navigation="devices">
+                    Google Nest
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/devices/fitbit/"
+                    data-navigation="devices">
+                    Fitbit
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/devices/chromebooks/"
+                    data-navigation="devices">
+                    Chromebook
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/products-and-platforms/devices/googlebook/"
+                    data-navigation="devices">
+                    Googlebook
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/products-and-platforms/devices/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Devices">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+      </ul>
+    </section>
+    
+      <hr class="uni-nav-mobile__divider"></hr>
+      <section class="uni-nav-mobile__section">
+        <p class="font-h6 uni-nav-mobile__section-title--small">Learn more:</p>
+        <ul class="uni-nav-mobile__link-list">
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://blog.google/products/ads-commerce/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Google Ads &amp; Commerce blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://blog.google/waze/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Waze blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://blog.youtube" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              YouTube blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+        </ul>
+      </section>
+    
+  </div>
+  <div class="uni-nav-mobile__shape-container uni-nav-mobile__shape-container--subnav">
+    <div class="uni-nav-mobile__shape uni-nav-mobile__shape--8-leaf-clover" data-shape="8-leaf-clover"></div>
+  </div>
+</div>
+
+    
+  
+    
+      
+
+<div id="mobile-subnav-3" class="uni-nav-mobile-subnav" aria-hidden="true">
+  <div class="uni-nav-mobile-subnav__container">
+    <section class="uni-nav-mobile-subnav__header uni-nav-mobile__section uni-nav-mobile__section--divider">
+      <button type="button" class="uni-nav-link uni-nav-mobile-subnav__back-btn font-body-xl" aria-label="Back">
+        
+
+        Back
+      </button>
+    </section>
+    <section class="uni-nav-mobile__section uni-nav-mobile__section--intro">
+      <h3 class="uni-nav-mobile__section-title font-h3">Company news</h3>
+      
+      
+        <uni-cta class="uni-nav-mobile__see-all-cta" href="/company-news/" emphasis="medium" icon-id-right="arrow-forward" additional-class="uni-nav-link--subitem-cta">
+          
+            See all in Company news
+          
+        </uni-cta>
+      
+    </section>
+
+    <section class="uni-nav-mobile__section">
+      <ul class="uni-nav-mobile__link-list">
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-3-1">
+              Outreach &amp; initiatives
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-3-1">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/company-news/outreach-and-initiatives/creating-opportunity/"
+                    data-navigation="outreach-initiatives">
+                    Creating opportunity
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/technology/safety-security/"
+                    data-navigation="outreach-initiatives">
+                    Safety &amp; security
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/company-news/outreach-and-initiatives/google-org/"
+                    data-navigation="outreach-initiatives">
+                    Google.org
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/company-news/outreach-and-initiatives/public-policy/"
+                    data-navigation="outreach-initiatives">
+                    Public policy
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/company-news/outreach-and-initiatives/sustainability/"
+                    data-navigation="outreach-initiatives">
+                    Sustainability
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/innovation-and-ai/technology/health/"
+                    data-navigation="outreach-initiatives">
+                    Health
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/company-news/outreach-and-initiatives/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Outreach &amp; initiatives">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-3-2">
+              Leadership
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-3-2">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/authors/sundar-pichai/"
+                    data-navigation="leadership">
+                    Sundar Pichai, CEO
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/authors/"
+                    data-navigation="leadership">
+                    More authors
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/authors/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Leadership">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+        <li class="uni-nav-mobile__link-list-item has-submenu">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--full-width uni-nav-mobile-subnav__sublist-trigger font-body-xl" aria-controls="mobile-subnav-sublist-3-3">
+              Inside Google
+              
+
+            </button>
+            <ul class="uni-nav-mobile-subnav__sublist" aria-hidden="true" id="mobile-subnav-sublist-3-3">
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/company-news/inside-google/around-the-globe/"
+                    data-navigation="inside-google">
+                    Around the globe
+                    
+                  </a>
+                </li>
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  
+                  <a class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--full-width font-body-m"
+                    href="/company-news/inside-google/life-at-google/"
+                    data-navigation="inside-google">
+                    Life at Google
+                    
+                  </a>
+                </li>
+              
+              
+                <li class="uni-nav-mobile-subnav__sublist-item">
+                  <a href="/company-news/inside-google/"
+                    class="uni-nav-link uni-nav-link--sublist-mobile uni-nav-link--sublist font-body-m"
+                    data-navigation="Inside Google">
+                    See all
+                    
+
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+      
+      </ul>
+    </section>
+    
+      <hr class="uni-nav-mobile__divider"></hr>
+      <section class="uni-nav-mobile__section">
+        <p class="font-h6 uni-nav-mobile__section-title--small">Learn more:</p>
+        <ul class="uni-nav-mobile__link-list">
+        
+          <li class="uni-nav-mobile__link-list-item">
+            <a href="https://blog.google/security/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+              Google Security blog
+              <span class="uni-nav-link--learn-more-icon">
+</span>
+            </a>
+          </li>
+        
+        </ul>
+      </section>
+    
+  </div>
+  <div class="uni-nav-mobile__shape-container uni-nav-mobile__shape-container--subnav">
+    <div class="uni-nav-mobile__shape uni-nav-mobile__shape--4-leaf-clover" data-shape="4-leaf-clover"></div>
+  </div>
+</div>
+
+    
+  
+    
+  
+</div>
+
+
+      <div class="uni-nav__primary" data-analytics-module='{
+          "module_name":"main nav",
+          "section_header": "Desktop menu"
+      }'>
+        <ul class="uni-nav__list">
+        
+          <li class="uni-nav__item">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--desktop uni-nav-link--dropdown font-body-s" aria-expanded="false" aria-controls="desktop-nav-1" aria-haspopup="true">
+              Innovation &amp; AI
+              
+
+            </button>
+            
+
+<div class="uni-nav-desktop uni-page--fullbleed" id="desktop-nav-1" role="region" aria-label="Innovation &amp; AI submenu" aria-hidden="true">
+  <div class="uni-page">
+    <div class="uni-nav-desktop__container uni-grid">
+      <div class="uni-nav-desktop__header">
+        <h3 class="uni-nav-desktop__title font-h3">Innovation &amp; AI</h3>
+        
+        
+          <uni-cta class="uni-nav-desktop__see-all-cta" href="/innovation-and-ai/" emphasis="medium" icon-id-right="arrow-forward" additional-class="uni-nav-link--subitem-cta">
+            
+              See all in Innovation &amp; AI
+            
+          </uni-cta>
+        
+      </div>
+
+      <div class="uni-nav-desktop__content">
+        <ul class="uni-nav-desktop__list">
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-innovation-ai-1">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-innovation-ai-1">Models &amp; Research</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/models-and-research/google-deepmind/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google DeepMind 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/models-and-research/google-research/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Research 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/models-and-research/google-labs/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Labs 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/models-and-research/gemini-models/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Gemini models 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/models-and-research/quantum-computing/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Quantum computing 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/innovation-and-ai/models-and-research/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Models &amp; Research articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-innovation-ai-2">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-innovation-ai-2">Products</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/technology/developers-tools/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Developer tools 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/products/gemini-app/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Gemini app 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/products/gemini-notebook/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Gemini Notebook 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/innovation-and-ai/products/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Products articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-innovation-ai-3">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-innovation-ai-3">Infrastructure &amp; cloud</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/infrastructure-and-cloud/global-network/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Global network 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/infrastructure-and-cloud/google-cloud/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Cloud 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/innovation-and-ai/infrastructure-and-cloud/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Infrastructure &amp; cloud articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-innovation-ai-4">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-innovation-ai-4">Technology</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/technology/safety-security/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Safety &amp; Security 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/technology/health/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Health 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/innovation-and-ai/technology/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Technology articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+        </ul>
+      </div>
+
+      
+        <div class="uni-nav-desktop__footer">
+          
+            <p class="font-h6 uni-nav-desktop__list-title--learn-more uni-nav-mobile__section-title--small">
+              Learn more:
+            </p>
+            <div class="uni-nav-desktop__learn-more-links">
+              
+                <a href="https://deepmind.google/blog/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Google DeepMind blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+                <a href="https://research.google/blog/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Google Research blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+                <a href="https://developers.googleblog.com/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Google Developers blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+                <a href="https://cloud.google.com/blog" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Google Cloud blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+            </div>
+          
+        </div>
+      
+    </div>
+  </div>
+  
+    <div class="uni-nav-desktop__shape-container">
+      <div class="uni-nav-desktop__shape uni-nav-desktop__shape--4-sided-cookie" data-shape="4-sided-cookie"></div>
+    </div>
+  
+</div>
+
+          
+          </li>
+        
+          <li class="uni-nav__item">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--desktop uni-nav-link--dropdown font-body-s" aria-expanded="false" aria-controls="desktop-nav-2" aria-haspopup="true">
+              Products &amp; platforms
+              
+
+            </button>
+            
+
+<div class="uni-nav-desktop uni-page--fullbleed" id="desktop-nav-2" role="region" aria-label="Products &amp; platforms submenu" aria-hidden="true">
+  <div class="uni-page">
+    <div class="uni-nav-desktop__container uni-grid">
+      <div class="uni-nav-desktop__header">
+        <h3 class="uni-nav-desktop__title font-h3">Products &amp; platforms</h3>
+        
+        
+          <uni-cta class="uni-nav-desktop__see-all-cta" href="/products-and-platforms/" emphasis="medium" icon-id-right="arrow-forward" additional-class="uni-nav-link--subitem-cta">
+            
+              See all in Products &amp; platforms
+            
+          </uni-cta>
+        
+      </div>
+
+      <div class="uni-nav-desktop__content">
+        <ul class="uni-nav-desktop__list">
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-products-platforms-1">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-products-platforms-1">Products</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/search/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Search 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/maps/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Maps 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/chrome/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Chrome 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/photos/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Photos 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/workspace/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Workspace 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/education/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Learning &amp; Education 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/products/shopping/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Shopping 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/products-and-platforms/products/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Products articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-products-platforms-2">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-products-platforms-2">Platforms</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/platforms/android/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Android 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/platforms/google-play/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Play 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/platforms/wear-os/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Wear OS 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/products-and-platforms/platforms/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Platforms articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-products-platforms-3">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-products-platforms-3">Devices</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/devices/pixel/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Pixel 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/devices/google-nest/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google Nest 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/devices/fitbit/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Fitbit 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/devices/chromebooks/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Chromebook 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/products-and-platforms/devices/googlebook/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Googlebook 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/products-and-platforms/devices/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Devices articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+        </ul>
+      </div>
+
+      
+        <div class="uni-nav-desktop__footer">
+          
+            <p class="font-h6 uni-nav-desktop__list-title--learn-more uni-nav-mobile__section-title--small">
+              Learn more:
+            </p>
+            <div class="uni-nav-desktop__learn-more-links">
+              
+                <a href="https://blog.google/products/ads-commerce/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Google Ads &amp; Commerce blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+                <a href="https://blog.google/waze/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Waze blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+                <a href="https://blog.youtube" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>YouTube blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+            </div>
+          
+        </div>
+      
+    </div>
+  </div>
+  
+    <div class="uni-nav-desktop__shape-container">
+      <div class="uni-nav-desktop__shape uni-nav-desktop__shape--8-leaf-clover" data-shape="8-leaf-clover"></div>
+    </div>
+  
+</div>
+
+          
+          </li>
+        
+          <li class="uni-nav__item">
+          
+            <button class="uni-nav-link uni-nav-link--expand uni-nav-link--desktop uni-nav-link--dropdown font-body-s" aria-expanded="false" aria-controls="desktop-nav-3" aria-haspopup="true">
+              Company news
+              
+
+            </button>
+            
+
+<div class="uni-nav-desktop uni-page--fullbleed" id="desktop-nav-3" role="region" aria-label="Company news submenu" aria-hidden="true">
+  <div class="uni-page">
+    <div class="uni-nav-desktop__container uni-grid">
+      <div class="uni-nav-desktop__header">
+        <h3 class="uni-nav-desktop__title font-h3">Company news</h3>
+        
+        
+          <uni-cta class="uni-nav-desktop__see-all-cta" href="/company-news/" emphasis="medium" icon-id-right="arrow-forward" additional-class="uni-nav-link--subitem-cta">
+            
+              See all in Company news
+            
+          </uni-cta>
+        
+      </div>
+
+      <div class="uni-nav-desktop__content">
+        <ul class="uni-nav-desktop__list">
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-company-news-1">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-company-news-1">Outreach &amp; initiatives</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/company-news/outreach-and-initiatives/creating-opportunity/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Creating opportunity 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/technology/safety-security/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Safety &amp; security 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/company-news/outreach-and-initiatives/google-org/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Google.org 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/company-news/outreach-and-initiatives/public-policy/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Public policy 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/company-news/outreach-and-initiatives/sustainability/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Sustainability 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/innovation-and-ai/technology/health/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Health 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/company-news/outreach-and-initiatives/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Outreach &amp; initiatives articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-company-news-2">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-company-news-2">Leadership</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/authors/sundar-pichai/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Sundar Pichai, CEO 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/authors/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          More authors 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/authors/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Leadership articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+            <li class="uni-nav-desktop__item" role="group" aria-labelledby="desktop-nav-group-company-news-3">
+              <p class="font-h6 uni-nav-desktop__list-title uni-nav-mobile__section-title--small" id="desktop-nav-group-company-news-3">Inside Google</p>
+
+              
+                <ul class="uni-nav-desktop__sublist">
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/company-news/inside-google/around-the-globe/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Around the globe 
+                        </a>
+                      
+                    </li>
+                  
+                    <li class="uni-nav-desktop__subitem">
+                      
+                        
+                        <a href="/company-news/inside-google/life-at-google/" class="uni-nav-link uni-nav-link--sublist uni-nav-link--full-width font-body-xl">
+                          Life at Google 
+                        </a>
+                      
+                    </li>
+                   
+                    <li class="uni-nav-desktop__subitem">
+                      <a href="/company-news/inside-google/" class="uni-nav-link uni-nav-link--see-all font-body-xl" title="See all Inside Google articles">See all 
+</a>
+                    </li>
+                  
+                </ul>
+              
+            </li>
+          
+        </ul>
+      </div>
+
+      
+        <div class="uni-nav-desktop__footer">
+          
+            <p class="font-h6 uni-nav-desktop__list-title--learn-more uni-nav-mobile__section-title--small">
+              Learn more:
+            </p>
+            <div class="uni-nav-desktop__learn-more-links">
+              
+                <a href="https://blog.google/security/" class="uni-nav-link uni-nav-link--learn-more font-body-xl">
+                  <span>Google Security blog</span>
+                  <span class="uni-nav-link--learn-more-icon">
+                    
+
+                  </span>
+                </a>
+              
+            </div>
+          
+        </div>
+      
+    </div>
+  </div>
+  
+    <div class="uni-nav-desktop__shape-container">
+      <div class="uni-nav-desktop__shape uni-nav-desktop__shape--4-leaf-clover" data-shape="4-leaf-clover"></div>
+    </div>
+  
+</div>
+
+          
+          </li>
+        
+          <li class="uni-nav__item">
+          
+            <a href="/feed" class="uni-nav-link uni-nav-link--desktop font-body-s">
+              Feed
+            </a>
+          
+          </li>
+        
+        </ul>
+      </div>
+
+      
+        
+
+
+<div class="uni-article-progress-bar slide-up" data-component="uni-progress-bar" role="none">
+  <div class="uni-article-progress-bar__title uni-article-progress-bar__ellipsis">Our eighth generation TPUs: two chips for the agentic era</div>
+  <div class="uni-article-progress-bar__social"
+    data-analytics-module='{
+      "module_name": "Progress Bar",
+      "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+    }'
+  >
+    
+
+
+<div class ="uni-social-share " data-component="uni-social-share-dropdown">
+  <a class="uni-social-share__trigger" role="button" tabindex="0" aria-label="Share" aria-expanded="false">
+    
+    
+
+    <div class="uni-social-share__button">Share</div>
+  </a>
+  <div class="uni-social-share__dialog uni-social-share__content " aria-labelledby="social-share-icon">
+    
+
+
+<a aria-label="Share on X"
+    class="article-share__link-text uni-click-tracker"
+    href="https://twitter.com/intent/tweet?text=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%20%40google&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+    target="_blank"
+    data-ga4-method="twitter">
+  
+
+  <div class="article-share__title">x.com</div>
+</a>
+
+<a aria-label="Share on Facebook"
+    class="article-share__link-text uni-click-tracker"
+    href="https://www.facebook.com/sharer/sharer.php?caption=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&u=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+    target="_blank"
+    data-ga4-method="facebook">
+  
+
+  <div class="article-share__title">Facebook</div>
+</a>
+
+<a aria-label="Share on LinkedIn"
+    class="article-share__link-text uni-click-tracker"
+    href="https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/&title=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era"
+    target="_blank"
+    data-ga4-method="linkedin">
+  
+
+  <div class="article-share__title">LinkedIn</div>
+</a>
+
+<a aria-label="Share with Email"
+    class="article-share__link-text uni-click-tracker article-share__email"
+    
+      href="mailto:?subject=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&body=Check out this article on the Keyword:%0A%0AOur%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%0A%0AAn overview of Google’s eighth generation TPUs, built for the agentic era.%0A%0Ahttps://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+    
+    target="_blank"
+    data-ga4-method="email">
+  
+
+  <div class="article-share__title">Mail</div>
+</a>
+
+    
+
+
+<div class="copy-link uni-copy-share uni-click-tracker"
+  data-component="uni-copy-popup-component"
+  data-ga4-analytics-share-copy-link
+  data-ga4-method="Copy link">
+  
+  <button class="copy-link__trigger copy-link__trigger-text"
+    data-ga4-method="Copy link"
+    title="Copy link">
+    
+
+    <div class="copy-link__title">Copy link</div>
+  </button>
+  <div class="copy-link__dialog copy-link__content" uni-options='{"copyTextButton": "Copied"}' aria-hidden="true" tabindex="-1">
+    <input class="h-c-copy copy-link__url" value="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/" id="copy-link" readonly="readonly" type="text"/>
+    <div class="copy-link__copy-message" role="status"></div>
+  </div>
+</div>
+
+  </div>
+</div>
+
+  </div>
+  <div class="uni-article-progress-bar__indicator hide-progress-bar"></div>
+</div>
+
+      
+
+      <div class="uni-nav__actions">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<uni-search-bar
+  class="uni-search-bar"
+  search-placeholder=""
+  onboarding-text=""
+  
+  >
+  <div slot="suggested-searches-slot">
+    []
+  </div>
+</uni-search-bar>
+
+        
+
+
+<div class="uni-nav__item">
+  <button
+    type="button"
+    class="uni-nav__action-btn uni-nav__action-btn--kebab uni-nav-link--dropdown"
+    title='Secondary menu'
+    aria-expanded="false"
+    aria-haspopup="menu"
+    aria-controls="header-kebab-dropdown"
+    aria-label="Secondary menu"
+    data-analytics-module='{
+      "module_name": "main nav",
+      "section_header": "Secondary menu"
+    }'>
+    <!-- Kebab Icon (3 vertical dots) -->
+    
+
+  </button>
+
+  <!-- Kebab Dropdown Menu -->
+  <div id="header-kebab-dropdown" class="uni-nav__dropdown-menu" aria-hidden="true"
+    data-analytics-module='{
+      "module_name": "main nav",
+      "section_header": "Secondary menu"
+    }'>
+    <div class="uni-nav__dropdown-menu-inner">
+      <span class="font-body-xs">Preferences</span>
+      <ul class="uni-nav__dropdown-menu-link-list">
+        <li>
+          <div class="uni-nav__dropdown-menu-link uni-nav__dropdown-menu-link--select font-ctas" data-component="uni-lang-picker">
+            
+
+            
+
+
+  <div data-component="uni-lang-picker" class="uni-lang-picker">
+    <select
+      name="language-picker"
+      class="uni-lang-picker__select font-ctas uni-lang-picker--inside-menu"
+      aria-label="Change Region">
+      
+      <option
+        label="Global (English)"
+        value="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+        lang="en-us"
+        class="uni-lang-picker__option"
+        
+          selected="selected"
+          data-selected-index="0"
+        >
+        Global (English)
+      </option>
+      
+      <option
+        label="Africa (English)"
+        value="https://blog.google/intl/en-africa/"
+        lang="en-africa"
+        class="uni-lang-picker__option"
+        >
+        Africa (English)
+      </option>
+      
+      <option
+        label="Australia (English)"
+        value="https://blog.google/intl/en-au/"
+        lang="en-au"
+        class="uni-lang-picker__option"
+        >
+        Australia (English)
+      </option>
+      
+      <option
+        label="Brasil (Português)"
+        value="https://blog.google/intl/pt-br/"
+        lang="pt-br"
+        class="uni-lang-picker__option"
+        >
+        Brasil (Português)
+      </option>
+      
+      <option
+        label="Canada (English)"
+        value="https://blog.google/intl/en-ca/"
+        lang="en-ca"
+        class="uni-lang-picker__option"
+        >
+        Canada (English)
+      </option>
+      
+      <option
+        label="Canada (Français)"
+        value="https://blog.google/intl/fr-ca/"
+        lang="fr-ca"
+        class="uni-lang-picker__option"
+        >
+        Canada (Français)
+      </option>
+      
+      <option
+        label="Česko (Čeština)"
+        value="https://blog.google/intl/cs-cz/"
+        lang="cs-cz"
+        class="uni-lang-picker__option"
+        >
+        Česko (Čeština)
+      </option>
+      
+      <option
+        label="Deutschland (Deutsch)"
+        value="https://blog.google/intl/de-de/"
+        lang="de-de"
+        class="uni-lang-picker__option"
+        >
+        Deutschland (Deutsch)
+      </option>
+      
+      <option
+        label="España (Español)"
+        value="https://blog.google/intl/es-es/"
+        lang="es-es"
+        class="uni-lang-picker__option"
+        >
+        España (Español)
+      </option>
+      
+      <option
+        label="France (Français)"
+        value="https://blog.google/intl/fr-fr/"
+        lang="fr-fr"
+        class="uni-lang-picker__option"
+        >
+        France (Français)
+      </option>
+      
+      <option
+        label="Greece (Ελληνικά)"
+        value="https://blog.google/intl/el-gr/"
+        lang="el-gr"
+        class="uni-lang-picker__option"
+        >
+        Greece (Ελληνικά)
+      </option>
+      
+      <option
+        label="India (English)"
+        value="https://blog.google/intl/en-in/"
+        lang="en-in"
+        class="uni-lang-picker__option"
+        >
+        India (English)
+      </option>
+      
+      <option
+        label="Indonesia (Bahasa Indonesia)"
+        value="https://blog.google/intl/id-id/"
+        lang="id-id"
+        class="uni-lang-picker__option"
+        >
+        Indonesia (Bahasa Indonesia)
+      </option>
+      
+      <option
+        label="Ireland (English)"
+        value="https://blog.google/intl/en-ie/"
+        lang="en-ie"
+        class="uni-lang-picker__option"
+        >
+        Ireland (English)
+      </option>
+      
+      <option
+        label="Italia (Italiano)"
+        value="https://blog.google/intl/it-it/"
+        lang="it-it"
+        class="uni-lang-picker__option"
+        >
+        Italia (Italiano)
+      </option>
+      
+      <option
+        label="日本 (日本語)"
+        value="https://blog.google/intl/ja-jp/"
+        lang="ja-jp"
+        class="uni-lang-picker__option"
+        >
+        日本 (日本語)
+      </option>
+      
+      <option
+        label="대한민국 (한국어)"
+        value="https://blog.google/intl/ko-kr/"
+        lang="ko-kr"
+        class="uni-lang-picker__option"
+        >
+        대한민국 (한국어)
+      </option>
+      
+      <option
+        label="Latinoamérica (Español)"
+        value="https://blog.google/intl/es-419/"
+        lang="es-419"
+        class="uni-lang-picker__option"
+        >
+        Latinoamérica (Español)
+      </option>
+      
+      <option
+        label="Malaysia (English)"
+        value="https://blog.google/intl/en-my/"
+        lang="en-my"
+        class="uni-lang-picker__option"
+        >
+        Malaysia (English)
+      </option>
+      
+      <option
+        label="الشرق الأوسط وشمال أفريقيا (اللغة العربية)"
+        value="https://blog.google/intl/ar-mena/"
+        lang="ar-mena"
+        class="uni-lang-picker__option"
+        >
+        الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+      </option>
+      
+      <option
+        label="MENA (English)"
+        value="https://blog.google/intl/en-mena/"
+        lang="en-mena"
+        class="uni-lang-picker__option"
+        >
+        MENA (English)
+      </option>
+      
+      <option
+        label="Nederlands (Nederland)"
+        value="https://blog.google/intl/nl-nl/"
+        lang="nl-nl"
+        class="uni-lang-picker__option"
+        >
+        Nederlands (Nederland)
+      </option>
+      
+      <option
+        label="New Zealand (English)"
+        value="https://blog.google/intl/en-nz/"
+        lang="en-nz"
+        class="uni-lang-picker__option"
+        >
+        New Zealand (English)
+      </option>
+      
+      <option
+        label="Polska (Polski)"
+        value="https://blog.google/intl/pl-pl/"
+        lang="pl-pl"
+        class="uni-lang-picker__option"
+        >
+        Polska (Polski)
+      </option>
+      
+      <option
+        label="Portugal (Português)"
+        value="https://blog.google/intl/pt-pt/"
+        lang="pt-pt"
+        class="uni-lang-picker__option"
+        >
+        Portugal (Português)
+      </option>
+      
+      <option
+        label="România (Română)"
+        value="https://blog.google/intl/ro-ro/"
+        lang="ro-ro"
+        class="uni-lang-picker__option"
+        >
+        România (Română)
+      </option>
+      
+      <option
+        label="Sverige (Svenska)"
+        value="https://blog.google/intl/sv-se/"
+        lang="sv-se"
+        class="uni-lang-picker__option"
+        >
+        Sverige (Svenska)
+      </option>
+      
+      <option
+        label="ประเทศไทย (ไทย)"
+        value="https://blog.google/intl/th-th/"
+        lang="th-th"
+        class="uni-lang-picker__option"
+        >
+        ประเทศไทย (ไทย)
+      </option>
+      
+      <option
+        label="Türkiye (Türkçe)"
+        value="https://blog.google/intl/tr-tr/"
+        lang="tr-tr"
+        class="uni-lang-picker__option"
+        >
+        Türkiye (Türkçe)
+      </option>
+      
+      <option
+        label="台灣 (中文)"
+        value="https://blog.google/intl/zh-tw/"
+        lang="zh-tw"
+        class="uni-lang-picker__option"
+        >
+        台灣 (中文)
+      </option>
+      
+    </select>
+    <span class="uni-lang-picker__chevron">
+      
+
+    </span>
+  </div>
+
+          </div>
+        </li>
+        <li>
+          <button
+            type="button"
+            class="uni-nav__dropdown-menu-link font-ctas"
+            data-component="uni-theme-toggle"
+            aria-label="Switch to Dark mode"
+            data-dark-aria-label="Switch to Dark mode"
+            data-light-aria-label="Switch to Light mode">
+            
+
+            <span class="uni-theme-toggle__text" data-dark-text="Dark mode" data-light-text="Light mode">Dark mode</span>
+          </button>
+        </li>
+      </ul>
+      <span class="font-body-xs">Links</span>
+      <ul class="uni-nav__dropdown-menu-link-list">
+        <li>
+          
+            <a class="uni-nav__dropdown-menu-link font-ctas" href="/image-library/"
+              title="Images">
+Images</a>
+          
+        </li>
+        <li>
+          <a
+            href="/rss/"
+            class="uni-nav__dropdown-menu-link font-ctas">
+              
+RSS feed</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Share Dropdown Menu -->
+  
+  <div class="uni-share-dropdown" data-component="uni-share-dropdown" data-analytics-module='{
+         "module_name": "Progress Bar",
+         "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+       }'>
+    <button
+      aria-label="Share"
+      aria-expanded="false"
+      aria-haspopup="menu"
+      aria-controls="header-share-dropdown"
+      data-ga4-analytics-share-dropdown-click
+      class="uni-share-dropdown__trigger uni-nav__action-btn uni-nav__action-btn--share">
+      <!-- Share Icon -->
+      
+
+    </button>
+    <div id="header-share-dropdown" class="uni-share-dropdown__menu " aria-hidden="true">
+  <div class="uni-share-dropdown__menu-inner">
+    <ul class="uni-share-dropdown__menu-link-list uni-social-share">
+      
+
+
+<li>
+  <a aria-label="Share on X"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://twitter.com/intent/tweet?text=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%20%40google&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      target="_blank"
+      data-ga4-method="twitter">
+    
+
+    <span>x.com</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share on Facebook"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://www.facebook.com/sharer/sharer.php?caption=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&u=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      target="_blank"
+      data-ga4-method="facebook">
+    
+
+    <span>Facebook</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share on LinkedIn"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/&title=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era"
+      target="_blank"
+      data-ga4-method="linkedin">
+    
+
+    <span>LinkedIn</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share with Email"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      
+        href="mailto:?subject=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&body=Check out this article on the Keyword:%0A%0AOur%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%0A%0AAn overview of Google’s eighth generation TPUs, built for the agentic era.%0A%0Ahttps://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      
+      target="_blank"
+      data-ga4-method="email">
+    
+
+    <span>Mail</span>
+  </a>
+</li>
+
+<li data-component="uni-copy-popup-component">
+  <button aria-label="Copy link"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker uni-copy-share"
+      data-ga4-analytics-share-copy-link
+      data-ga4-method="Copy link"
+      data-copy-text="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/">
+    
+
+    <span>Copy link</span>
+  </button>
+  <div class="uni-share-dropdown__copy-toast" uni-options='{"copyTextButton": "Copied"}' aria-hidden="true" tabindex="-1">
+    <span class="uni-share-dropdown__copy-toast-message font-body-xs" role="status"></span>
+  </div>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+  </div>
+  
+</div>
+
+        
+          
+            
+            <uni-cta class="uni-nav__subscribe" emphasis="high"><span>Newsletter</span></uni-cta>
+          
+        
+      </div>
+    </nav>
+  </div>
+  
+    <div class="uni-nav__progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+  
+</header>
+
+        
+
+        
+        <main id="jump-content" class="site-content" tabindex="-1">
+            
+    
+    
+
+    <article class="uni-article-wrapper"
+      data-hero-type="standard"
+      data-gradient-overlay="none"
+      data-content-position="middle-center"
+      data-abstract-text-size="large"
+      data-enable-abstract-animation="true">
+
+    
+      
+
+
+
+
+
+
+
+
+
+<section class="uni-article-hero uni-article-hero--neutral"
+  data-hero-type="standard"
+  data-gradient-overlay="none"
+  data-content-position="middle-center"
+  data-abstract-text-size="large"
+  data-enable-abstract-animation="true"
+  data-analytics-module='{
+    "module_name": "Hero Menu",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+
+  <div class="uni-page--fullbleed uni-article-hero__container">
+    
+    <div class="uni-page">
+      
+        <div class="uni-grid uni-article-hero__header">
+          
+            <div class="uni-grid__col--span-4 uni-grid__col--span-12-tablet uni-grid__col--start-3-desktop uni-grid__col--span-8-desktop uni-article-hero__breadcrumb">
+              
+
+
+    
+
+
+
+
+
+
+
+
+
+  <uni-breadcrumbs class="uni-breadcrumb__container uni-grid__col--span-4 uni-grid__col--span-8-tablet uni-grid__col--start-3-tablet">
+    <button class="uni-breadcrumb__prev-btn hide" aria-label="Previous">
+      
+
+    </button>
+    <div class="uni-breadcrumb__focusable uni-breadcrumb__focusable--start"></div>
+    <nav aria-label="Breadcrumb" class="breadcrumb uni-breadcrumb__scrollable">
+      <span class="uni-breadcrumb__label">Breadcrumb</span>
+      <ol data-analytics-module='{
+        "module_name": "breadcrumbs",
+        "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+      }'>
+      
+        <li>
+        
+          <a href="https://blog.google/"
+            class="uni-breadcrumb__button uni-breadcrumb__button--homepage font-body-s"
+            title="News from Google"
+            
+
+data-ga4-analytics-landing-lead='{
+  "event": "landing_page_lead",
+  "link_text": "News from Google"
+}'
+>
+            Home
+          </a>
+        
+        </li>
+      
+        <li>
+        
+        
+
+          
+            <a href="https://blog.google/innovation-and-ai/"
+              class="uni-breadcrumb__button font-body-s"
+              
+
+data-ga4-analytics-landing-lead='{
+  "event": "landing_page_lead",
+  "link_text": "Innovation \u0026 AI"
+}'
+>
+                Innovation &amp; AI
+            </a>
+          
+        
+        </li>
+      
+        <li>
+        
+        
+
+          
+            <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/"
+              class="uni-breadcrumb__button font-body-s"
+              
+
+data-ga4-analytics-landing-lead='{
+  "event": "landing_page_lead",
+  "link_text": "Infrastructure \u0026 Cloud"
+}'
+>
+                Infrastructure &amp; Cloud
+            </a>
+          
+        
+        </li>
+      
+        <li>
+        
+        
+
+          
+            <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+              class="uni-breadcrumb__button font-body-s"
+              
+
+data-ga4-analytics-landing-lead='{
+  "event": "landing_page_lead",
+  "link_text": "Google Cloud"
+}'
+>
+                Google Cloud
+            </a>
+          
+        
+        </li>
+      
+      
+      
+      </ol>
+    </nav>
+    <div class="uni-breadcrumb__focusable uni-breadcrumb__focusable--end"></div>
+    <button class="uni-breadcrumb__next-btn hide" aria-label="Next">
+      
+
+    </button>
+  </uni-breadcrumbs>
+
+
+            </div>
+          
+        </div>
+      
+      
+      <div class="uni-grid uni-article-hero__content-grid">
+        <div class="uni-grid__col--span-4 uni-grid__col--span-12-tablet uni-grid__col--span-8-desktop uni-grid__col--start-3-desktop uni-article-hero__main-content">
+          <h1 class="uni-article-hero__title font-h1">Our eighth generation TPUs: two chips for the agentic era</h1>
+
+          <div class="uni-article-hero__meta-wrapper">
+            <div class="uni-article-hero__meta-header">
+              
+              <div class="uni-article-hero__meta-aside">
+                
+                
+                
+                  <uni-reading-time class="uni-article-hero__reading-time font-body-s"></uni-reading-time>
+                
+              </div>
+              <!-- Share Dropdown Menu -->
+              <div class="uni-share-dropdown uni-article-hero__meta-aside-share" data-component="uni-share-dropdown">
+                <uni-cta
+                  emphasis="low"
+                  aria-label="Share"
+                  aria-expanded="false"
+                  aria-haspopup="menu"
+                  aria-controls="article-hero-share-dropdown-1"
+                  icon-id-right="share"
+                  data-ga4-analytics-share-dropdown-click
+                  class="uni-share-dropdown__trigger">
+                </uni-cta>
+                <div id="article-hero-share-dropdown-1" class="uni-share-dropdown__menu " aria-hidden="true">
+  <div class="uni-share-dropdown__menu-inner">
+    <ul class="uni-share-dropdown__menu-link-list uni-social-share">
+      
+
+
+<li>
+  <a aria-label="Share on X"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://twitter.com/intent/tweet?text=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%20%40google&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      target="_blank"
+      data-ga4-method="twitter">
+    
+
+    <span>x.com</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share on Facebook"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://www.facebook.com/sharer/sharer.php?caption=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&u=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      target="_blank"
+      data-ga4-method="facebook">
+    
+
+    <span>Facebook</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share on LinkedIn"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/&title=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era"
+      target="_blank"
+      data-ga4-method="linkedin">
+    
+
+    <span>LinkedIn</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share with Email"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      
+        href="mailto:?subject=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&body=Check out this article on the Keyword:%0A%0AOur%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%0A%0AAn overview of Google’s eighth generation TPUs, built for the agentic era.%0A%0Ahttps://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      
+      target="_blank"
+      data-ga4-method="email">
+    
+
+    <span>Mail</span>
+  </a>
+</li>
+
+<li data-component="uni-copy-popup-component">
+  <button aria-label="Copy link"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker uni-copy-share"
+      data-ga4-analytics-share-copy-link
+      data-ga4-method="Copy link"
+      data-copy-text="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/">
+    
+
+    <span>Copy link</span>
+  </button>
+  <div class="uni-share-dropdown__copy-toast" uni-options='{"copyTextButton": "Copied"}' aria-hidden="true" tabindex="-1">
+    <span class="uni-share-dropdown__copy-toast-message font-body-xs" role="status"></span>
+  </div>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+              </div>
+            </div>
+
+
+            
+            
+              <div class="uni-article-hero__abstract font-body-xl">
+                <div class="rich-text">The culmination of a decade of development, TPU 8t and TPU 8i are custom-engineered to power the next generation of supercomputing with efficiency and scale.</div>
+              </div>
+            
+          </div>
+
+          <hr class="uni-article-hero__divider">
+
+          
+          <div class="uni-article-hero__authors-actions">
+            <div class="uni-article-hero__authors-wrapper">
+              
+                
+
+<div class="uni-article-hero__authors uni-grid">
+  
+    
+    <div class="uni-article-hero__author uni-article-hero__author--one-author">
+      <div class="uni-article-hero__author-info">
+        
+          
+          <a href="https://blog.google/authors/amin-vahdat/" class="uni-article-hero__author-link">
+        
+            <p class="uni-article-hero__author-name font-author-name">Amin Vahdat</p>
+            
+              
+                <p class="uni-article-hero__author-title font-author-info">SVP and Chief Technologist, AI and Infrastructure</p>
+              
+            
+        
+          </a>
+        
+      </div>
+    </div>
+  
+</div>
+
+              
+            </div>
+
+            <div class="uni-article-hero__actions-wrapper">
+              <!-- Share Dropdown Menu -->
+              <div class="uni-share-dropdown uni-article-hero__actions-share" data-component="uni-share-dropdown">
+                <uni-cta
+                  emphasis="low"
+                  aria-label="Share"
+                  aria-expanded="false"
+                  aria-haspopup="menu"
+                  aria-controls="article-hero-share-dropdown-2"
+                  icon-id-left="share"
+                  data-ga4-analytics-share-dropdown-click
+                  class="uni-share-dropdown__trigger">
+                  Share
+                </uni-cta>
+                <div id="article-hero-share-dropdown-2" class="uni-share-dropdown__menu " aria-hidden="true">
+  <div class="uni-share-dropdown__menu-inner">
+    <ul class="uni-share-dropdown__menu-link-list uni-social-share">
+      
+
+
+<li>
+  <a aria-label="Share on X"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://twitter.com/intent/tweet?text=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%20%40google&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      target="_blank"
+      data-ga4-method="twitter">
+    
+
+    <span>x.com</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share on Facebook"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://www.facebook.com/sharer/sharer.php?caption=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&u=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      target="_blank"
+      data-ga4-method="facebook">
+    
+
+    <span>Facebook</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share on LinkedIn"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      href="https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/&title=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era"
+      target="_blank"
+      data-ga4-method="linkedin">
+    
+
+    <span>LinkedIn</span>
+  </a>
+</li>
+
+<li>
+  <a aria-label="Share with Email"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker"
+      
+        href="mailto:?subject=Our%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era&body=Check out this article on the Keyword:%0A%0AOur%20eighth%20generation%20TPUs%3A%20two%20chips%20for%20the%20agentic%20era%0A%0AAn overview of Google’s eighth generation TPUs, built for the agentic era.%0A%0Ahttps://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+      
+      target="_blank"
+      data-ga4-method="email">
+    
+
+    <span>Mail</span>
+  </a>
+</li>
+
+<li data-component="uni-copy-popup-component">
+  <button aria-label="Copy link"
+      class="uni-share-dropdown__menu-link font-ctas uni-click-tracker uni-copy-share"
+      data-ga4-analytics-share-copy-link
+      data-ga4-method="Copy link"
+      data-copy-text="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/">
+    
+
+    <span>Copy link</span>
+  </button>
+  <div class="uni-share-dropdown__copy-toast" uni-options='{"copyTextButton": "Copied"}' aria-hidden="true" tabindex="-1">
+    <span class="uni-share-dropdown__copy-toast-message font-body-xs" role="status"></span>
+  </div>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+              </div>
+            </div>
+          </div>
+          <hr class="uni-article-hero__divider">
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="uni-article-hero__media-slot">
+      
+        
+
+
+
+
+
+
+
+
+
+
+  
+    <div class="uni-article-hero__image-container">
+      <div class="uni-article-hero__aspect-ratio">
+        <div class="uni-article-hero__image-wrapper">
+          <img
+            alt="Computer chips"
+            class="uni-article-hero__image uni-progressive-image--blur"
+            data-component="uni-progressive-image"
+            fetchpriority="high"
+            src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_her.width-200.format-webp.webp"
+            
+              data-sizes="(max-width: 1023px) 100vw, (max-width: 1440px) 95vw, 1408px"
+              data-srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_her.width-450.format-webp.webp 450w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_her.width-900.format-webp.webp 900w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_he.width-1200.format-webp.webp 1200w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_he.width-1600.format-webp.webp 1600w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/two_chips_for_the_agentic_era_he.width-2200.format-webp.webp 2200w"
+            
+            >
+        </div>
+      </div>
+      
+    </div>
+  
+
+
+
+
+
+      
+    </div>
+  </div>
+</section>
+
+    
+    <div class="uni-page uni-grid article-container__ai-box-container">
+      <div class="article-container__ai-box uni-grid__col--layout-6">
+        
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Workaround for Safari: Safari fails to resolve linear gradients defined in external SVG sprites when referenced via <use>. Inlining them here makes them available in the DOM for the page. -->
+
+
+
+<div class="audio-player-tts"
+     data-component="uni-audio-player-tts"
+     uni-l10n='{
+       "stop": "Pause article audio description",
+       "play": "Play article audio description",
+       "progress": "Current audio progress minutes with seconds: [[progress]]",
+       "duration": "Duration of the audio minutes with seconds: [[duration]]",
+       "settings": "Click for settings",
+       "timeText": "[[duration]] minutes"
+     }'
+     data-analytics-module='{
+      "module_name": "Audio TTS",
+      "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+     }'
+     data-tts-audios='[
+      
+        {"voice_name": "Umbriel",
+        "voice_source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_84272_umbriel_2026_04_22_18_38_26.wav"},
+      
+        {"voice_name": "Gacrux",
+        "voice_source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_84272_gacrux_2026_04_22_18_44_07.wav"}
+      ]'>
+  
+  <audio
+    class="audio-player-tts__player"
+    title="Our eighth generation TPUs: two chips for the agentic era">
+      <source
+        src="https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_84272_umbriel_2026_04_22_18_38_26.wav"
+        type="audio/x-wav" />
+      <p>Your browser does not support the audio element.</p>
+  </audio>
+  
+  <div class="audio-player-tts__container"  aria-label="">
+    <div class="audio-player-tts__content">
+      <button class="audio-player-tts__preview-play" aria-label="Play article audio description">
+        
+
+      </button>
+      <div class="audio-player-tts__text-content">
+        <span class="audio-player-tts__text-content--title font-ctas">
+          Listen to article
+        </span>
+        <div class="audio-player-tts__duration font-caption">[[duration]] minutes</div>
+        <span class="audio-player-tts__disclaimer" tabindex="0" role="tooltip" aria-label="This content is generated by Google AI. Generative AI is experimental">
+          <div class="audio-player-tts__disclaimer--copy font-body-s">This content is generated by Google AI. Generative AI is experimental</div>
+          
+
+        </span>
+      </div>
+      <button class="audio-player-tts__pause" aria-label="Pause article audio description">
+        
+
+        
+
+      </button>
+      <div class="audio-player-tts__console">
+        <div class="audio-player-tts__time-bar">
+          <span class="audio-player-tts__current-time font-body-s"></span>
+          <div class="audio-player-tts__timeline-slider-container">
+            <input type="range" class="timeline__slider" max="100" value="0" step="5" aria-valuetext="Audio Slider" aria-label="Audio Slider" tabindex="0" role="slider">
+          </div>
+          <span class="audio-player-tts__duration-time font-body-s"></span>
+        </div>
+        <button class="audio-player-tts__audio-settings" aria-label="Click for settings">
+          
+
+        </button>
+        <div class="audio-player-tts__settings-container">
+          <div class="audio-player-tts__settings--main uni-cta-text">
+            <button class="audio-player-tts__settings--current-voice" aria-label="Click to change voice">
+              <span class="audio-player-tts__settings--current-voice-info">
+                
+
+                <span>Voice</span>
+              </span>
+              <span class="audio-player-tts__settings--current-voice-next">
+                <span class="audio-player-tts__settings--current-voice-text font-body-s" ></span>
+                
+
+              </span>
+            </button>
+            <button class="audio-player-tts__settings--current-speed" aria-label="Click to change speed">
+              <span class="audio-player-tts__settings--current-speed-info">
+                  
+
+                  <span>Speed</span>
+                </span>
+                <span class="audio-player-tts__settings--current-speed-next">
+                  <span class="audio-player-tts__settings--current-speed-text font-body-s"></span>
+                  
+
+                </span>
+            </button>
+          </div>
+          <div class="audio-player-tts__settings--voices uni-cta-text">
+            <button class="audio-player-tts__settings-back" aria-label="Click to go back">
+ <span>Voice</span></button>
+          </div>
+          <div class="audio-player-tts__settings--speeds uni-cta-text">
+            <button class="audio-player-tts__settings-back" aria-label="Click to go back">
+ <span>Speed</span></button>
+            <button class="audio-player-tts__settings-option" data-speed="0.75" aria-label="speed 0.75X"><span>0.75X</span></button>
+            <button class="audio-player-tts__settings-option audio-player-tts__settings-option--selected" data-speed="1" aria-label="speed 1X"><span>1X</span></button>
+            <button class="audio-player-tts__settings-option" data-speed="1.5" aria-label="speed 1.5X"><span>1.5X</span></button>
+            <button class="audio-player-tts__settings-option" data-speed="2" aria-label="speed 2X"><span>2X</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+        
+          
+            
+
+
+<div class="uni-ai-summary "
+  data-component="uni-ai-generated-summary"
+  data-analytics-module='{
+    "event": "module_impression",
+    "module_name": "ai_summary",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'
+>
+  <div class="uni-ai-summary__btn-container">
+    <button class="uni-ai-summary__btn font-ctas" aria-expanded="false" aria-controls="uni-ai-summary-dropdown">
+      <span class="uni-ai-summary__icon-wrapper">
+        
+
+      </span>
+      <span class="uni-ai-summary__btn-text font-ctas">
+        Read AI-generated summary
+        <span class="uni-ai-summary__icon-wrapper uni-ai-summary__icon-wrapper--chevron">
+          
+
+        </span>
+      </span>
+    </button>
+
+    <div id="uni-ai-summary-dropdown" class="uni-ai-summary__dropdown" aria-hidden="true">
+      <div class="uni-ai-summary__dropdown-inner">
+        
+          <div class="uni-ai-summary__summary active" data-summary-id="ai_summary_1">
+            <div class="uni-ai-summary__copy font-h6">
+              <p>Google is launching its eighth-generation Tensor Processor Units, featuring two specialized chips: the TPU 8t for massive model training and the TPU 8i for high-speed inference. These chips are purpose-built to handle the complex, iterative demands of AI agents while delivering significant gains in power efficiency and performance. You can request more information now to prepare for their general availability later this year.</p>
+            </div>
+            <small class="uni-ai-summary__legal font-body-xs">
+              Summaries were generated by Google AI. Generative AI is experimental.
+            </small>
+          </div>
+        
+          <div class="uni-ai-summary__summary " data-summary-id="ai_summary_2">
+            <div class="uni-ai-summary__copy font-h6">
+              <ul>
+<li>Google’s new eighth generation TPUs, TPU 8t and 8i, power the next era of AI.</li>
+<li>The TPU 8t is a training powerhouse built to speed up complex model development.</li>
+<li>The TPU 8i specializes in low-latency inference to support fast, collaborative AI agents.</li>
+<li>Both chips use custom hardware to deliver better performance and energy efficiency than before.</li>
+<li>These new systems will be available later this year to help scale your AI workloads.</li>
+</ul>
+            </div>
+            <small class="uni-ai-summary__legal font-body-xs">
+              Summaries were generated by Google AI. Generative AI is experimental.
+            </small>
+          </div>
+        
+          <div class="uni-ai-summary__summary " data-summary-id="ai_summary_3">
+            <div class="uni-ai-summary__copy font-h6">
+              <p>Google just announced its eighth generation of custom AI chips, the TPU 8t and TPU 8i. These chips are built to handle the heavy lifting required for training massive AI models and running complex AI agents. By specializing each chip for either training or performance, Google makes AI faster and more energy-efficient. This new hardware helps developers build smarter tools that can reason and solve problems more effectively.</p>
+            </div>
+            <small class="uni-ai-summary__legal font-body-xs">
+              Summaries were generated by Google AI. Generative AI is experimental.
+            </small>
+          </div>
+        
+
+        
+        <div class="uni-ai-summary__explore">
+          <h4 class="uni-ai-summary__explore-title font-h6">
+            Explore other styles:
+          </h4>
+          <ul class="uni-ai-summary__chips">
+            
+            <li>
+              <button class="uni-ai-summary__chip-btn font-body-s" aria-label="General summary" data-summary-id="ai_summary_1" aria-pressed="true">
+                
+                  
+
+                
+                <span class="uni-ai-summary__chip-text" aria-hidden="true">
+                  General summary
+                </span>
+              </button>
+            </li>
+            
+            <li>
+              <button class="uni-ai-summary__chip-btn font-body-s" aria-label="Bullet points" data-summary-id="ai_summary_2" >
+                
+                  
+
+                
+                <span class="uni-ai-summary__chip-text" aria-hidden="true">
+                  Bullet points
+                </span>
+              </button>
+            </li>
+            
+            <li>
+              <button class="uni-ai-summary__chip-btn font-body-s" aria-label="Basic explainer" data-summary-id="ai_summary_3" >
+                
+                  
+
+                
+                <span class="uni-ai-summary__chip-text" aria-hidden="true">
+                  Basic explainer
+                </span>
+              </button>
+            </li>
+            
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+          
+        
+      </div>
+    </div>
+    
+    <section class="uni-container article-container">
+      
+        
+        
+        <div class="uni-content uni-blog-article-container article-container__content"
+            data-reading-time="true"
+            data-reveal-animation="true"
+            data-component="uni-article-body">
+
+          
+          
+<!--article text-->
+
+  
+    
+
+<section
+  class="uni-page uni-grid uni-article-paragraph"
+  data-analytics-module='{
+    "module_name": "Paragraph",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <uni-article-paragraph class="uni-article-paragraph__container uni-grid__col--layout-6">
+    <div class="rich-text"><p data-block-key="u6ow2">Today at Google Cloud Next, we are introducing the eighth generation of Google's custom Tensor Processor Unit (TPU), coming soon with two distinct, purpose-built architectures for training and inference: TPU 8t and TPU 8i. These two chips are designed to power our custom-built supercomputers, to drive everything from cutting-edge model training and agent development, to massive inference workloads. TPUs have been powering leading foundation models, including Gemini, for years. These 8th generation TPUs together will deliver scale, efficiency and capabilities across training, serving and agentic workloads.</p><p data-block-key="25qbt">In this age of AI agents, models must reason through problems, execute multi-step workflows and learn from their own actions in continuous loops. This places a new set of demands on infrastructure, and TPU 8t and TPU 8i were designed in partnership with Google DeepMind to take on the most demanding AI workloads and adapt to evolving model architectures at scale.</p><p data-block-key="fjgsi">TPUs set the standard for a number of ML supercomputing components including custom numerics, liquid cooling, custom interconnects and more, and our eighth generation TPUs are the culmination of more than a decade of development. The key insight behind the original TPU design continues to hold today: by customizing and co-designing silicon with hardware, networking and software, including model architecture and application requirements, we can deliver dramatically more power efficiency and absolute performance.</p><p data-block-key="et2vn">We are thrilled to see how a decade of innovation translates into real-world breakthroughs. Today, pioneering organizations like Citadel Securities are pushing the boundaries of what's possible, choosing TPUs to power their cutting-edge AI workloads:</p></div>
+  </uni-article-paragraph>
+</section>
+
+  
+
+  
+    
+
+
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="uni-page uni-grid uni-inline-image-section" data-component="uni-inline-image">
+  <uni-inline-image
+    class="uni-inline-image uni-inline-image--full"
+    alignment="full"
+    alt-text="Quote from Josh Woods, CTO, Citadel Securities"
+    external-image=""
+    or-mp4-video-title=""
+    or-mp4-video-url=""
+    section-header="Our eighth generation TPUs: two chips for the agentic era"
+    
+    
+    
+    
+    
+    
+      autoplay="true"
+    
+  >
+    
+
+    
+      <div slot="image-slot">
+        <img
+          alt="Quote from Josh Woods, CTO, Citadel Securities"
+          src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/quote_inline_2.width-1200.format-webp.webp"
+          
+            loading="lazy"
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 80vw, 1200px"
+            srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/quote_inline_2.width-500.format-webp.webp 500w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/quote_inline_2.width-800.format-webp.webp 800w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/quote_inline_2.width-1200.format-webp.webp 1200w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/quote_inline_2.width-1600.format-webp.webp 1600w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/quote_inline_2.width-2000.format-webp.webp 2000w"
+          
+        >
+      </div>
+    
+  </uni-inline-image>
+</section>
+
+  
+
+  
+    
+
+<section
+  class="uni-page uni-grid uni-article-paragraph"
+  data-analytics-module='{
+    "module_name": "Paragraph",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <uni-article-paragraph class="uni-article-paragraph__container uni-grid__col--layout-6">
+    <div class="rich-text"><h2 data-block-key="u6ow2">Two chips to meet the moment</h2><p data-block-key="b0qut">Hardware development cycles are much longer than software. With each generation of TPUs, we need to consider what technologies and demands will exist by the time they are brought to market. Several years ago, we anticipated rising demand for inference from customers as frontier AI models are deployed in production and at scale. And with the rise of AI agents, we determined the community would benefit from chips individually specialized to the needs of training and serving.</p><p data-block-key="9vvhl">TPU 8t shines at massive, compute-intensive training workloads designed with larger compute throughput and more scale-up bandwidth. TPU 8i is designed with more memory bandwidth to serve the most latency-sensitive inference workloads, which is critical because interactions between agents at scale magnify even small inefficiencies.</p><p data-block-key="cmgkb">Importantly, both chips can run various workloads, but specialization unlocks significant efficiencies and gains.</p><h2 data-block-key="19mca">TPU 8t: The training powerhouse</h2><p data-block-key="12d3i">TPU 8t is built to reduce the frontier model development cycle from months to weeks. By balancing the highest possible compute throughput, shared memory and interchip bandwidth with the best possible power efficiency and productive compute time, we have crafted a system that delivers nearly 3x the compute performance per pod over the previous generation, enabling faster innovation to ensure our customers continue to set the pace for the industry.</p><ul><li data-block-key="61rep"><b>Massive scale</b>: A single TPU 8t superpod now scales to 9,600 chips and two petabytes of shared high bandwidth memory, with double the interchip bandwidth of the previous generation. This architecture delivers 121 ExaFlops of compute and allows the most complex models to leverage a single, massive pool of memory.</li><li data-block-key="e3o4q"><b>Maximum utilization</b>: By also integrating 10x faster storage access, combined with TPUDirect to pull data directly into the TPU, TPU 8t helps ensure maximum utilization of the end-to-end system.</li><li data-block-key="dntpg"><b>Near-linear scaling</b>: Our new <a href="https://cloud.google.com/blog/products/networking/introducing-virgo-megascale-data-center-fabric">Virgo Network</a>, combined with JAX and our Pathways software, means TPU 8t can provide near-linear scaling for up to a million chips in a single logical cluster.</li></ul><p data-block-key="24av4">In addition to raw performance, TPU 8t is engineered to target over 97% “goodput” — a measure of useful, productive compute time — through a comprehensive set of Reliability, Availability and Serviceability (RAS) capabilities. These include real-time telemetry across tens of thousands of chips, automatic detection and rerouting around faulty ICI links without interrupting a job, and Optical Circuit Switching (OCS) that reconfigures hardware around failures with no human intervention.</p><p data-block-key="25u02">Every hardware failure, network stall or checkpoint restart is time the cluster is not training, and at frontier training scale, every percentage point can translate into days of active training time.</p></div>
+  </uni-article-paragraph>
+</section>
+
+  
+
+  
+    
+
+
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="uni-page uni-grid uni-inline-image-section" data-component="uni-inline-image">
+  <uni-inline-image
+    class="uni-inline-image uni-inline-image--full"
+    alignment="full"
+    alt-text="Table of specs of Ironwood and TPU 8t"
+    external-image=""
+    or-mp4-video-title=""
+    or-mp4-video-url=""
+    section-header="Our eighth generation TPUs: two chips for the agentic era"
+    
+    
+    
+    
+    
+    
+      autoplay="true"
+    
+  >
+    
+
+    
+      <div slot="image-slot">
+        <img
+          alt="Table of specs of Ironwood and TPU 8t"
+          src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_1.width-1200.format-webp.webp"
+          
+            loading="lazy"
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 80vw, 1200px"
+            srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_1.width-500.format-webp.webp 500w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_1.width-800.format-webp.webp 800w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_1.width-1200.format-webp.webp 1200w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_1.width-1600.format-webp.webp 1600w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_1.width-2000.format-webp.webp 2000w"
+          
+        >
+      </div>
+    
+  </uni-inline-image>
+</section>
+
+  
+
+  
+    
+
+<section
+  class="uni-page uni-grid uni-article-paragraph"
+  data-analytics-module='{
+    "module_name": "Paragraph",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <uni-article-paragraph class="uni-article-paragraph__container uni-grid__col--layout-6">
+    <div class="rich-text"><h2 data-block-key="u6ow2">TPU 8i: The reasoning engine</h2><p data-block-key="ddhoi">In the agentic era, users expect to be able to ask questions, delegate tasks and get outcomes. TPU 8i is designed to handle the intricate, collaborative, iterative work of many specialized agents, often “swarming” together in complex flows to deliver solutions and insights for the most challenging tasks. We redesigned the stack to eliminate the “waiting room” effect through four key innovations:</p><ul><li data-block-key="18t56"><b>Breaking the “memory wall”</b>: To stop processors from sitting idle, TPU 8i pairs 288 GB of high-bandwidth memory with 384 MB of on-chip SRAM — 3x more than the previous generation — keeping a model's active working set entirely on-chip.</li><li data-block-key="2i1o4"><b>Axion-powered efficiency</b>: We doubled the physical CPU hosts per server, moving to our custom Axion Arm-based CPUs. By using a non-uniform memory architecture (NUMA) for isolation, we have optimized the full system for superior performance.</li><li data-block-key="flcg1"><b>Scaling MoE models</b>: For modern Mixture of Expert (MoE) models, we doubled the Interconnect (ICI) bandwidth to 19.2 Tb/s. Our new Boardfly architecture reduces the maximum network diameter by more than 50%, ensuring the system works as one cohesive, low-latency unit.</li><li data-block-key="2p3qr"><b>Eliminating lag:</b> Our new on-chip Collectives Acceleration Engine (CAE) offloads global operations, reducing on-chip latency by up to 5x, minimizing lag.</li></ul><p data-block-key="26pbe">These innovations deliver 80% better performance-per-dollar compared to the previous generation, enabling businesses to serve nearly twice the customer volume at the same cost.</p></div>
+  </uni-article-paragraph>
+</section>
+
+  
+
+  
+    
+
+
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="uni-page uni-grid uni-inline-image-section" data-component="uni-inline-image">
+  <uni-inline-image
+    class="uni-inline-image uni-inline-image--full"
+    alignment="full"
+    alt-text="Table of specs of Irownood and TPU 8i"
+    external-image=""
+    or-mp4-video-title=""
+    or-mp4-video-url=""
+    section-header="Our eighth generation TPUs: two chips for the agentic era"
+    
+    
+    
+    
+    
+    
+      autoplay="true"
+    
+  >
+    
+
+    
+      <div slot="image-slot">
+        <img
+          alt="Table of specs of Irownood and TPU 8i"
+          src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_2.width-1200.format-webp.webp"
+          
+            loading="lazy"
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 80vw, 1200px"
+            srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_2.width-500.format-webp.webp 500w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_2.width-800.format-webp.webp 800w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_2.width-1200.format-webp.webp 1200w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_2.width-1600.format-webp.webp 1600w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/TPU_8_Cloud_inline_2.width-2000.format-webp.webp 2000w"
+          
+        >
+      </div>
+    
+  </uni-inline-image>
+</section>
+
+  
+
+  
+    
+
+
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="uni-page uni-grid uni-inline-image-section" data-component="uni-inline-image">
+  <uni-inline-image
+    class="uni-inline-image uni-inline-image--full"
+    alignment="full"
+    alt-text="Graph of connected TPUs"
+    external-image=""
+    or-mp4-video-title=""
+    or-mp4-video-url=""
+    section-header="Our eighth generation TPUs: two chips for the agentic era"
+    
+    
+    
+    
+    
+    
+      autoplay="true"
+    
+  >
+    
+      <div slot="caption-slot">
+        <div class="rich-text"><p data-block-key="npo4h">TPU 8i hierarchical Boardfly topology building up from a building block of four fully connected chips into a fully connected group of eight boards, with 36 of such groups fully connected into a TPU 8i pod</p></div>
+      </div>
+    
+
+    
+      <div slot="image-slot">
+        <img
+          alt="Graph of connected TPUs"
+          src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_inlin.width-1200.format-webp.webp"
+          
+            loading="lazy"
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 80vw, 1200px"
+            srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_inline.width-500.format-webp.webp 500w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_inline.width-800.format-webp.webp 800w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_inlin.width-1200.format-webp.webp 1200w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_inlin.width-1600.format-webp.webp 1600w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_inlin.width-2000.format-webp.webp 2000w"
+          
+        >
+      </div>
+    
+  </uni-inline-image>
+</section>
+
+  
+
+  
+    
+
+<section
+  class="uni-page uni-grid uni-article-paragraph"
+  data-analytics-module='{
+    "module_name": "Paragraph",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <uni-article-paragraph class="uni-article-paragraph__container uni-grid__col--layout-6">
+    <div class="rich-text"><h2 data-block-key="u6ow2">Co-designed for Gemini, open for everyone</h2><p data-block-key="9jqv7">This eighth generation TPU is also the latest expression of our co-design philosophy, where every spec is built to solve AI’s biggest hurdles.</p><ul><li data-block-key="f804h">Boardfly topology was designed specifically for the communication demands of today's most capable reasoning models.</li><li data-block-key="6q0r0">SRAM capacity in TPU 8i was sized for the KV cache footprint of reasoning models at production scale.</li><li data-block-key="5ncnj">Virgo Network fabric's bandwidth targets were derived from the parallelism requirements of trillion-parameter training.</li></ul><p data-block-key="d50kl">And for the first time, both chips run on Google’s own Axion ARM-based CPU host, allowing us to optimize the full system, not just the chip, for performance and efficiency.</p><p data-block-key="bekas">Both platforms support native JAX, MaxText, PyTorch, SGLang and vLLM — the frameworks developers already use — and offer bare metal access, giving customers direct hardware access without the overhead of virtualization. Open-source contributions including MaxText reference implementations and Tunix for reinforcement learning support turn key paths between capability and production deployment.</p><h2 data-block-key="30jj8">Designing for power efficiency at scale</h2><p data-block-key="2pd8r">In today’s data centers, power, not just chip supply, is a binding constraint. To solve this, we have optimized efficiency across the entire stack, with integrated power management that dynamically adjusts the power draw based on real-time demand. TPU 8t and TPU 8i deliver up to two times better performance-per-watt over the previous generation, Ironwood.</p><p data-block-key="did3l">But efficiency at Google is not just a chip-level metric; it’s also a system-level commitment that runs from silicon to the data center. For example, we integrate network connectivity with compute on the same chip, significantly reducing the power costs of moving data across the TPU pod. Even our data centers are co-designed with our TPUs. We innovated across hardware and software to enable our data centers to deliver six times more computing power per unit of electricity than they did just five years ago.</p><p data-block-key="31f4b">TPU 8t and TPU 8i continue that trajectory. Both are supported by our fourth-generation liquid cooling technology that sustains performance densities air cooling cannot. By owning the full stack, from Axion host to accelerator, we can optimize system-level energy efficiency in ways that simply cannot be achieved when the host and chip are designed independently.</p></div>
+  </uni-article-paragraph>
+</section>
+
+  
+
+  
+    
+
+
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="uni-page uni-grid uni-inline-image-section" data-component="uni-inline-image">
+  <uni-inline-image
+    class="uni-inline-image uni-inline-image--large"
+    alignment="large"
+    alt-text="A cooling distribution unit"
+    external-image=""
+    or-mp4-video-title=""
+    or-mp4-video-url=""
+    section-header="Our eighth generation TPUs: two chips for the agentic era"
+    
+    
+    
+    
+    
+    
+      autoplay="true"
+    
+  >
+    
+      <div slot="caption-slot">
+        <div class="rich-text"><p data-block-key="npo4h">Google Cloud’s fourth generation cooling distribution unit</p></div>
+      </div>
+    
+
+    
+      <div slot="image-slot">
+        <img
+          alt="A cooling distribution unit"
+          src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_Inlin.width-1200.format-webp.webp"
+          
+            loading="lazy"
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 80vw, 1200px"
+            srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_Inline.width-500.format-webp.webp 500w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_Inline.width-800.format-webp.webp 800w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_Inlin.width-1200.format-webp.webp 1200w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_Inlin.width-1600.format-webp.webp 1600w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Our_eighth_generation_TPUs_Inlin.width-2000.format-webp.webp 2000w"
+          
+        >
+      </div>
+    
+  </uni-inline-image>
+</section>
+
+  
+
+  
+    
+
+<section
+  class="uni-page uni-grid uni-article-paragraph"
+  data-analytics-module='{
+    "module_name": "Paragraph",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <uni-article-paragraph class="uni-article-paragraph__container uni-grid__col--layout-6">
+    <div class="rich-text"><h2 data-block-key="u6ow2">Infrastructure for the agentic era</h2><p data-block-key="7su20">Every major computing transition has required infrastructure breakthroughs, and the agentic era is no different. Infrastructure must evolve to meet the demands of autonomous agents operating in continuous loops of reasoning, planning, execution and learning.</p><p data-block-key="9qrlp">TPU 8t and TPU 8i are our answer to this challenge: two specialized architectures built to redefine what is possible in AI, from building the most capable AI models, to swarms of agents perfectly orchestrated, to managing the most complex reasoning tasks. Both chips will be generally available later this year, and can be used as part of Google’s AI Hypercomputer, which brings together purpose-built hardware (compute, storage, networking), open software (frameworks, inference engines), and flexible consumption (orchestration, cluster management and delivery models) into a unified stack.</p><p data-block-key="ac3ea">Agentic computing will redefine what is possible. We are thrilled to announce the latest incarnation of our relentless innovation to power this transformation, TPU 8i and 8t. Interested customers can <a href="https://cloud.google.com/resources/tpu-interest">request more information</a>.</p></div>
+  </uni-article-paragraph>
+</section>
+
+  
+
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<uni-portal portal-id="article-newsletter-portal">
+
+
+<section
+  class="
+    uni-article-newsletter
+    
+      uni-article-newsletter--bottom
+      uni-article-newsletter--neutral
+    
+  "
+  data-component="uni-article-newsletter"
+  data-analytics-module='{
+    "module_name": "Newsletter",
+    "section_header": "Get the latest news from Google in your inbox"
+  }'
+>
+  <div class="uni-page">
+    <div class="uni-grid">
+      
+      <div class="uni-article-newsletter__background uni-grid__col--span-4 uni-grid__col--span-12-tablet uni-grid__col--span-6-desktop uni-grid__col--start-7-desktop" aria-hidden="true">
+
+        
+        <div
+          class="
+            uni-article-newsletter__shape
+            
+              uni-article-newsletter__shape--pill
+            
+          "
+          aria-hidden="true"
+        ></div>
+      </div>
+      <div class="uni-article-newsletter__inner uni-grid__col--span-12 uni-grid__col--span-6-desktop uni-grid__col--start-1"
+        
+      >
+        <div class="uni-article-newsletter__form-group">
+          <h2 class="uni-article-newsletter__title font-h3">
+            Get the latest news from Google in your inbox
+          </h2>
+          <p class="uni-article-newsletter__description font-body-m">
+            Sign up for our newsletters with product updates, event information, special offers, and more.
+          </p>
+
+          <div class="uni-article-newsletter__form-container">
+            <div class="uni-article-newsletter__input-group">
+              <uni-newsletter-form
+                class="uni-landing-newsletter-form"
+                action="https://services.google.com/fb/submissions/thekeywordnewsletterprodv2/"
+                method="POST"
+                content-type="blogv2 | article page"
+                cta-override=""
+                data-error-icon-url="/static/blogv2/images/alert_error_form.svg"
+              >
+              </uni-newsletter-form>
+            </div>
+          </div>
+
+          
+
+
+
+
+<div class="uni-landing-newsletter-success is-hidden">
+  <div class="uni-landing-newsletter-success__message">
+    <div class="uni-landing-newsletter-success__logo">
+      
+
+    </div>
+    <div class="uni-landing-newsletter-success__text">
+      <p class="font-body-s">Done. Just one step more.</p>
+      <p
+        class="uni-landing-newsletter-success__text-confirm font-body-xs"
+        id="subscribe_success_label"
+        tabindex="-1"
+        role="text">
+        Check your inbox to confirm your subscription.
+      </p>
+    </div>
+  </div>
+  <p class="uni-landing-newsletter-success__final-text font-body-s">
+    You can also subscribe with a <button class="uni-landing-newsletter-success__different-email uni-anchor">different email address</button>.
+  </p>
+</div>
+
+
+          <p class="uni-article-newsletter__info font-caption">
+            Your information will be used in accordance with <a href="https://policies.google.com/privacy" target="_blank" class="uni-anchor">Google's privacy policy.</a> You may opt out at any time.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</uni-portal>
+
+
+  
+
+
+          
+          
+
+          
+            
+
+
+<div
+  class="
+    uni-blog-article-tags
+    article-tags
+    uni-page
+    uni-grid
+    
+  "
+  data-component="uni-article-tags"
+  data-analytics-module='{
+    "module_name": "Article Tags",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <div class="uni-grid__col--layout-8">
+    <div class="uni-blog-article-tags__wrapper">
+      <span class="uni-blog-article-tags__label font-h4">Posted in:</span>
+    </div>
+    <nav class="uni-blog-article-tags__container uni-click-tracker">
+      <ul class="uni-blog-article-tags__tags-list">
+        
+        
+          
+          
+          
+            <li class="uni-blog-article-tags__tags-item">
+              
+
+  <a class="uni-blog-article-tags__tags-value font-body-s uni-blog-article-tags__theme-aquamarine uni-blog-article-tags__link-active"
+     href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+     
+
+data-ga4-analytics-landing-lead='{
+  "event": "landing_page_lead",
+  "link_text": "Google Cloud"
+}'
+>
+    Google Cloud
+  </a>
+
+
+            </li>
+          
+        
+
+        
+
+        
+        
+          
+          
+          
+        
+
+        
+      </ul>
+    </nav>
+  </div>
+</div>
+
+          
+        </div>
+      
+    </section>
+  </article>
+  
+
+
+
+
+
+  
+
+  
+    
+
+
+
+
+
+
+
+
+
+<uni-related-articles class="uni-related-articles kw-speakable-hidden ga4-carousel"
+  data-analytics-module='{
+    "module_name": "Article Footer Related Stories",
+    "section_header": "Related stories"
+  }'
+  data-shape-context-provider
+>
+  <div class="uni-page">
+    <div class="uni-grid">
+      <h2 class="uni-grid__col--span-12 uni-related-articles__header font-h3">
+        Related stories
+      </h2>
+    </div>
+  </div>
+
+  <div class="uni-page--fullbleed">
+    <uni-carousel>
+      <scrollable-cards-panel-viewport slot="viewport" class="uni-related-articles__viewport" step="1">
+        
+          
+
+
+
+
+
+
+
+
+  
+
+<a
+  href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/"
+  class="uni-article-card"
+  aria-label="
+    
+      
+      Google Cloud - 
+    
+    GM is building its new in-car OnStar assistant with Google Cloud and Gemini
+    
+    
+    
+      - Dec 22, 2026
+    
+  "
+  data-index="1"
+  data-target="card"
+  data-primaryTag="products - google cloud"
+  data-image="true"
+  
+    
+
+
+
+
+
+
+data-ga4-analytics-footer-lead-click='{
+  "link_text": "GM is building its new in\u002Dcar OnStar assistant with Google Cloud and Gemini",
+  "link_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "source_content": "Related stories",
+  "related_index": "1",
+  "related_article_tag": "products - google cloud",
+  "article_name": "GM is building its new in\u002Dcar OnStar assistant with Google Cloud and Gemini",
+  "author_name": "",
+  "content_type": "blogv2 | Short Post"
+}'
+
+  
+  data-theme-color="aquamarine"
+>
+  <div class="uni-article-card__shape-container">
+    <div
+      class="uni-article-card__shape"
+      data-shape-context-consumer='["8-leaf-clover", "ghost-ish", "square"]'>
+      
+        
+  
+
+
+<img
+  src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-H.2e16d0ba.fill-300x300.format-webp.webp"
+  alt=""
+
+  
+    class="uni-article-card__img"
+  
+
+  
+    sizes="auto"
+    srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-H.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-H.2e16d0ba.fill-600x600.format-webp.webp 600w"
+  
+
+  
+    loading="lazy"
+  
+  />
+
+
+
+
+      
+    </div>
+  </div>
+
+  <div class="uni-article-card__content">
+    <div class="uni-article-card__text">
+      
+      <span
+        class="uni-article-card__eyebrow font-eyebrow"
+        data-target="eyebrow">
+        
+          Google Cloud
+        
+      </span>
+      
+      <h3
+        class="uni-article-card__title font-h5"
+        data-target="title">
+        GM is building its new in-car OnStar assistant with Google Cloud and Gemini
+      </h3>
+      
+    </div>
+
+    <div
+      class="uni-article-card__meta"
+      data-target="author">
+      
+    </div>
+  </div>
+</a>
+
+
+        
+          
+
+
+
+
+
+
+
+
+  
+
+<a
+  href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  class="uni-article-card"
+  aria-label="
+    
+      
+      Gemini models - 
+    
+    Gemini Decision 2: A frontier decision model
+    
+    
+      - By Felix Yu& Sarah McCarthy
+    
+    
+      - Dec 15, 2026
+    
+  "
+  data-index="2"
+  data-target="card"
+  data-primaryTag="topics - gemini models"
+  data-image="true"
+  
+    
+
+
+
+
+
+
+data-ga4-analytics-footer-lead-click='{
+  "link_text": "Gemini Decision 2: A frontier decision model",
+  "link_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "source_content": "Related stories",
+  "related_index": "2",
+  "related_article_tag": "topics - gemini models",
+  "article_name": "Gemini Decision 2: A frontier decision model",
+  "author_name": "Felix Yu, Sarah McCarthy",
+  "content_type": "blogv2 | article page"
+}'
+
+  
+  data-theme-color="blue"
+>
+  <div class="uni-article-card__shape-container">
+    <div
+      class="uni-article-card__shape"
+      data-shape-context-consumer='["4-sided-cookie", "bun", "square"]'>
+      
+        
+  
+
+
+<img
+  src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__ke.2e16d0ba.fill-300x300.format-webp.webp"
+  alt=""
+
+  
+    class="uni-article-card__img"
+  
+
+  
+    sizes="auto"
+    srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__ke.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__ke.2e16d0ba.fill-600x600.format-webp.webp 600w"
+  
+
+  
+    loading="lazy"
+  
+  />
+
+
+
+
+      
+    </div>
+  </div>
+
+  <div class="uni-article-card__content">
+    <div class="uni-article-card__text">
+      
+      <span
+        class="uni-article-card__eyebrow font-eyebrow"
+        data-target="eyebrow">
+        
+          Gemini models
+        
+      </span>
+      
+      <h3
+        class="uni-article-card__title font-h5"
+        data-target="title">
+        Gemini Decision 2: A frontier decision model
+      </h3>
+      
+    </div>
+
+    <div
+      class="uni-article-card__meta"
+      data-target="author">
+      
+        <span class="uni-article-card__author font-author-name">
+          By
+          
+            
+            Felix Yu
+          
+            & 
+            Sarah McCarthy
+          
+        </span>
+      
+    </div>
+  </div>
+</a>
+
+
+        
+          
+
+
+
+
+
+
+
+
+  
+
+<a
+  href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  class="uni-article-card"
+  aria-label="
+    
+      
+      Gemini models - 
+    
+    Accurate, robust transcription for real-world audio
+    
+    
+      - By Parisa Haghani& Anton Beckerman
+    
+    
+      - Dec 10, 2026
+    
+  "
+  data-index="3"
+  data-target="card"
+  data-primaryTag="topics - gemini models"
+  data-image="true"
+  
+    
+
+
+
+
+
+
+data-ga4-analytics-footer-lead-click='{
+  "link_text": "Accurate, robust transcription for real\u002Dworld audio",
+  "link_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "source_content": "Related stories",
+  "related_index": "3",
+  "related_article_tag": "topics - gemini models",
+  "article_name": "Accurate, robust transcription for real\u002Dworld audio",
+  "author_name": "Parisa Haghani, Anton Beckerman",
+  "content_type": "blogv2 | article page"
+}'
+
+  
+  data-theme-color="blue"
+>
+  <div class="uni-article-card__shape-container">
+    <div
+      class="uni-article-card__shape"
+      data-shape-context-consumer='["4-sided-cookie", "bun", "square"]'>
+      
+        
+  
+
+
+<img
+  src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bun.2e16d0ba.fill-300x300.format-webp.webp"
+  alt=""
+
+  
+    class="uni-article-card__img"
+  
+
+  
+    sizes="auto"
+    srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bun.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bun.2e16d0ba.fill-600x600.format-webp.webp 600w"
+  
+
+  
+    loading="lazy"
+  
+  />
+
+
+
+
+      
+    </div>
+  </div>
+
+  <div class="uni-article-card__content">
+    <div class="uni-article-card__text">
+      
+      <span
+        class="uni-article-card__eyebrow font-eyebrow"
+        data-target="eyebrow">
+        
+          Gemini models
+        
+      </span>
+      
+      <h3
+        class="uni-article-card__title font-h5"
+        data-target="title">
+        Accurate, robust transcription for real-world audio
+      </h3>
+      
+    </div>
+
+    <div
+      class="uni-article-card__meta"
+      data-target="author">
+      
+        <span class="uni-article-card__author font-author-name">
+          By
+          
+            
+            Parisa Haghani
+          
+            & 
+            Anton Beckerman
+          
+        </span>
+      
+    </div>
+  </div>
+</a>
+
+
+        
+          
+
+
+
+
+
+
+
+
+  
+
+<a
+  href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+  class="uni-article-card"
+  aria-label="
+    
+      
+      A message from our CEO - 
+    
+    Bringing the Gemini agent to businesses everywhere
+    
+    
+      - By Sundar Pichai
+    
+    
+      - Dec 09, 2026
+    
+  "
+  data-index="4"
+  data-target="card"
+  data-primaryTag="topics - a message from our ceo"
+  data-image="true"
+  
+    
+
+
+
+
+
+
+data-ga4-analytics-footer-lead-click='{
+  "link_text": "Bringing the Gemini agent to businesses everywhere",
+  "link_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+  "source_content": "Related stories",
+  "related_index": "4",
+  "related_article_tag": "topics - a message from our ceo",
+  "article_name": "Bringing the Gemini agent to businesses everywhere",
+  "author_name": "Sundar Pichai",
+  "content_type": "blogv2 | article page"
+}'
+
+  
+  data-theme-color="yellow"
+>
+  <div class="uni-article-card__shape-container">
+    <div
+      class="uni-article-card__shape"
+      data-shape-context-consumer='["4-leaf-clover", "circle", "square"]'>
+      
+        
+  
+
+
+<img
+  src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-ent.2e16d0ba.fill-300x300.format-webp.webp"
+  alt=""
+
+  
+    class="uni-article-card__img"
+  
+
+  
+    sizes="auto"
+    srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-ent.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-ent.2e16d0ba.fill-600x600.format-webp.webp 600w"
+  
+
+  
+    loading="lazy"
+  
+  />
+
+
+
+
+      
+    </div>
+  </div>
+
+  <div class="uni-article-card__content">
+    <div class="uni-article-card__text">
+      
+      <span
+        class="uni-article-card__eyebrow font-eyebrow"
+        data-target="eyebrow">
+        
+          A message from our CEO
+        
+      </span>
+      
+      <h3
+        class="uni-article-card__title font-h5"
+        data-target="title">
+        Bringing the Gemini agent to businesses everywhere
+      </h3>
+      
+    </div>
+
+    <div
+      class="uni-article-card__meta"
+      data-target="author">
+      
+        <span class="uni-article-card__author font-author-name">
+          By
+          
+            
+            Sundar Pichai
+          
+        </span>
+      
+    </div>
+  </div>
+</a>
+
+
+        
+          
+
+
+
+
+
+
+
+
+  
+
+<a
+  href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  class="uni-article-card"
+  aria-label="
+    
+      
+      Developer tools - 
+    
+    Join Google and Kaggle’s new AI Evaluation Intensive
+    
+    
+      - By Anant Nawalgaria& Frank Guan
+    
+    
+      - Dec 07, 2026
+    
+  "
+  data-index="5"
+  data-target="card"
+  data-primaryTag="products - developer tools"
+  data-image="true"
+  
+    
+
+
+
+
+
+
+data-ga4-analytics-footer-lead-click='{
+  "link_text": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "link_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source_content": "Related stories",
+  "related_index": "5",
+  "related_article_tag": "products - developer tools",
+  "article_name": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "author_name": "Anant Nawalgaria, Frank Guan",
+  "content_type": "blogv2 | article page"
+}'
+
+  
+  data-theme-color="green"
+>
+  <div class="uni-article-card__shape-container">
+    <div
+      class="uni-article-card__shape"
+      data-shape-context-consumer='["6-sided-cookie", "8-leaf-clover", "square"]'>
+      
+        
+  
+
+
+<img
+  src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Over.2e16d0ba.fill-300x300.format-webp.webp"
+  alt=""
+
+  
+    class="uni-article-card__img"
+  
+
+  
+    sizes="auto"
+    srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Over.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Over.2e16d0ba.fill-600x600.format-webp.webp 600w"
+  
+
+  
+    loading="lazy"
+  
+  />
+
+
+
+
+      
+    </div>
+  </div>
+
+  <div class="uni-article-card__content">
+    <div class="uni-article-card__text">
+      
+      <span
+        class="uni-article-card__eyebrow font-eyebrow"
+        data-target="eyebrow">
+        
+          Developer tools
+        
+      </span>
+      
+      <h3
+        class="uni-article-card__title font-h5"
+        data-target="title">
+        Join Google and Kaggle’s new AI Evaluation Intensive
+      </h3>
+      
+    </div>
+
+    <div
+      class="uni-article-card__meta"
+      data-target="author">
+      
+        <span class="uni-article-card__author font-author-name">
+          By
+          
+            
+            Anant Nawalgaria
+          
+            & 
+            Frank Guan
+          
+        </span>
+      
+    </div>
+  </div>
+</a>
+
+
+        
+          
+
+
+
+
+
+
+
+
+  
+
+<a
+  href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026/"
+  class="uni-article-card"
+  aria-label="
+    
+      
+      Google Cloud - 
+    
+    Outpace automated cyber threats with security built for nonstop defense.
+    
+    
+      - By Google Threat Intelligence Group (GTIG)
+    
+    
+      - Nov 16, 2026
+    
+  "
+  data-index="6"
+  data-target="card"
+  data-primaryTag="products - google cloud"
+  data-image="true"
+  
+    
+
+
+
+
+
+
+data-ga4-analytics-footer-lead-click='{
+  "link_text": "Outpace automated cyber threats with security built for nonstop defense.",
+  "link_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026/",
+  "source_content": "Related stories",
+  "related_index": "6",
+  "related_article_tag": "products - google cloud",
+  "article_name": "Outpace automated cyber threats with security built for nonstop defense.",
+  "author_name": "Google Threat Intelligence Group (GTIG)",
+  "content_type": "blogv2 | Short Post"
+}'
+
+  
+  data-theme-color="aquamarine"
+>
+  <div class="uni-article-card__shape-container">
+    <div
+      class="uni-article-card__shape"
+      data-shape-context-consumer='["8-leaf-clover", "ghost-ish", "square"]'>
+      
+        
+  
+
+
+<img
+  src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Threat_Tracker.2e16d0ba.fill-300x300.format-webp.webp"
+  alt=""
+
+  
+    class="uni-article-card__img"
+  
+
+  
+    sizes="auto"
+    srcset="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Threat_Tracker.2e16d0ba.fill-300x300.format-webp.webp 300w, https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Threat_Tracker.2e16d0ba.fill-600x600.format-webp.webp 600w"
+  
+
+  
+    loading="lazy"
+  
+  />
+
+
+
+
+      
+    </div>
+  </div>
+
+  <div class="uni-article-card__content">
+    <div class="uni-article-card__text">
+      
+      <span
+        class="uni-article-card__eyebrow font-eyebrow"
+        data-target="eyebrow">
+        
+          Google Cloud
+        
+      </span>
+      
+      <h3
+        class="uni-article-card__title font-h5"
+        data-target="title">
+        Outpace automated cyber threats with security built for nonstop defense.
+      </h3>
+      
+    </div>
+
+    <div
+      class="uni-article-card__meta"
+      data-target="author">
+      
+        <span class="uni-article-card__author font-author-name">
+          By
+          
+            
+            Google Threat Intelligence Group (GTIG)
+          
+        </span>
+      
+    </div>
+  </div>
+</a>
+
+
+        
+      </scrollable-cards-panel-viewport>
+
+      <div slot="controls" class="uni-page">
+        <div class="uni-grid">
+          <div class="uni-grid__col--span-4 uni-grid__col--span-6-tablet uni-grid__col--span-4-mobile">
+            <uni-carousel-controls class="uni-related-articles__controls"></uni-carousel-controls>
+          </div>
+        </div>
+      </div>
+    </uni-carousel>
+  </div>
+</uni-related-articles>
+
+  
+
+        </main>
+
+        
+
+          
+            
+          
+        
+        <uni-portal destination portal-id="article-newsletter-portal"></uni-portal>
+        
+        
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+
+
+<footer
+  class="uni-footer redesign-patch"
+  id="footer-standard"
+  data-component="uni-footer-component"
+  data-analytics-module='{
+    "module_name": "footer",
+    "section_header": "Our eighth generation TPUs: two chips for the agentic era"
+  }'>
+  <section class="uni-footer__logo">
+    <a href="https://www.google.com" aria-label="The Google logo">
+      
+
+    </a>
+  </section>
+  <ul class="uni-footer__main-links">
+    <li class="uni-footer__links-item">
+      
+      <uni-cta emphasis="low" href="https://policies.google.com/privacy">
+        Privacy
+      </uni-cta>
+    </li>
+    <li class="uni-footer__links-item">
+      
+      <uni-cta emphasis="low" href="https://policies.google.com/terms">
+        Terms
+      </uni-cta>
+    </li>
+    <li class="uni-footer__links-item">
+      
+      <uni-cta emphasis="low" href="https://support.google.com">
+        Help
+      </uni-cta>
+    </li>
+    <li class="uni-footer__links-item">
+      
+
+<div
+  class="uni-dropdown font-ctas"
+  data-component="uni-dropdown">
+  <select
+    name="more-of-google-dropdown"
+    id="more-of-google-dropdown-select"
+    class="uni-dropdown__select"
+    aria-label="More of Google">
+    
+    <option
+      value="https://about.google/"
+      label="More of Google"
+      class="uni-dropdown__option">
+      More of Google
+    </option>
+    
+    <option
+      value="https://about.google/products/"
+      label="Google Products"
+      class="uni-dropdown__option">
+      Google Products
+    </option>
+    
+    <option
+      value="/about/"
+      label="About the Blog"
+      class="uni-dropdown__option">
+      About the Blog
+    </option>
+    
+  </select>
+  <span class="uni-dropdown__chevron">
+    
+
+  </span>
+</div>
+
+    </li>
+    <li class="uni-footer__links-item">
+      
+
+
+  <div data-component="uni-lang-picker" class="uni-lang-picker">
+    <select
+      name="language-picker"
+      class="uni-lang-picker__select font-ctas"
+      aria-label="Change Region">
+      
+      <option
+        label="Global (English)"
+        value="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+        lang="en-us"
+        class="uni-lang-picker__option"
+        
+          selected="selected"
+          data-selected-index="0"
+        >
+        Global (English)
+      </option>
+      
+      <option
+        label="Africa (English)"
+        value="https://blog.google/intl/en-africa/"
+        lang="en-africa"
+        class="uni-lang-picker__option"
+        >
+        Africa (English)
+      </option>
+      
+      <option
+        label="Australia (English)"
+        value="https://blog.google/intl/en-au/"
+        lang="en-au"
+        class="uni-lang-picker__option"
+        >
+        Australia (English)
+      </option>
+      
+      <option
+        label="Brasil (Português)"
+        value="https://blog.google/intl/pt-br/"
+        lang="pt-br"
+        class="uni-lang-picker__option"
+        >
+        Brasil (Português)
+      </option>
+      
+      <option
+        label="Canada (English)"
+        value="https://blog.google/intl/en-ca/"
+        lang="en-ca"
+        class="uni-lang-picker__option"
+        >
+        Canada (English)
+      </option>
+      
+      <option
+        label="Canada (Français)"
+        value="https://blog.google/intl/fr-ca/"
+        lang="fr-ca"
+        class="uni-lang-picker__option"
+        >
+        Canada (Français)
+      </option>
+      
+      <option
+        label="Česko (Čeština)"
+        value="https://blog.google/intl/cs-cz/"
+        lang="cs-cz"
+        class="uni-lang-picker__option"
+        >
+        Česko (Čeština)
+      </option>
+      
+      <option
+        label="Deutschland (Deutsch)"
+        value="https://blog.google/intl/de-de/"
+        lang="de-de"
+        class="uni-lang-picker__option"
+        >
+        Deutschland (Deutsch)
+      </option>
+      
+      <option
+        label="España (Español)"
+        value="https://blog.google/intl/es-es/"
+        lang="es-es"
+        class="uni-lang-picker__option"
+        >
+        España (Español)
+      </option>
+      
+      <option
+        label="France (Français)"
+        value="https://blog.google/intl/fr-fr/"
+        lang="fr-fr"
+        class="uni-lang-picker__option"
+        >
+        France (Français)
+      </option>
+      
+      <option
+        label="Greece (Ελληνικά)"
+        value="https://blog.google/intl/el-gr/"
+        lang="el-gr"
+        class="uni-lang-picker__option"
+        >
+        Greece (Ελληνικά)
+      </option>
+      
+      <option
+        label="India (English)"
+        value="https://blog.google/intl/en-in/"
+        lang="en-in"
+        class="uni-lang-picker__option"
+        >
+        India (English)
+      </option>
+      
+      <option
+        label="Indonesia (Bahasa Indonesia)"
+        value="https://blog.google/intl/id-id/"
+        lang="id-id"
+        class="uni-lang-picker__option"
+        >
+        Indonesia (Bahasa Indonesia)
+      </option>
+      
+      <option
+        label="Ireland (English)"
+        value="https://blog.google/intl/en-ie/"
+        lang="en-ie"
+        class="uni-lang-picker__option"
+        >
+        Ireland (English)
+      </option>
+      
+      <option
+        label="Italia (Italiano)"
+        value="https://blog.google/intl/it-it/"
+        lang="it-it"
+        class="uni-lang-picker__option"
+        >
+        Italia (Italiano)
+      </option>
+      
+      <option
+        label="日本 (日本語)"
+        value="https://blog.google/intl/ja-jp/"
+        lang="ja-jp"
+        class="uni-lang-picker__option"
+        >
+        日本 (日本語)
+      </option>
+      
+      <option
+        label="대한민국 (한국어)"
+        value="https://blog.google/intl/ko-kr/"
+        lang="ko-kr"
+        class="uni-lang-picker__option"
+        >
+        대한민국 (한국어)
+      </option>
+      
+      <option
+        label="Latinoamérica (Español)"
+        value="https://blog.google/intl/es-419/"
+        lang="es-419"
+        class="uni-lang-picker__option"
+        >
+        Latinoamérica (Español)
+      </option>
+      
+      <option
+        label="Malaysia (English)"
+        value="https://blog.google/intl/en-my/"
+        lang="en-my"
+        class="uni-lang-picker__option"
+        >
+        Malaysia (English)
+      </option>
+      
+      <option
+        label="الشرق الأوسط وشمال أفريقيا (اللغة العربية)"
+        value="https://blog.google/intl/ar-mena/"
+        lang="ar-mena"
+        class="uni-lang-picker__option"
+        >
+        الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+      </option>
+      
+      <option
+        label="MENA (English)"
+        value="https://blog.google/intl/en-mena/"
+        lang="en-mena"
+        class="uni-lang-picker__option"
+        >
+        MENA (English)
+      </option>
+      
+      <option
+        label="Nederlands (Nederland)"
+        value="https://blog.google/intl/nl-nl/"
+        lang="nl-nl"
+        class="uni-lang-picker__option"
+        >
+        Nederlands (Nederland)
+      </option>
+      
+      <option
+        label="New Zealand (English)"
+        value="https://blog.google/intl/en-nz/"
+        lang="en-nz"
+        class="uni-lang-picker__option"
+        >
+        New Zealand (English)
+      </option>
+      
+      <option
+        label="Polska (Polski)"
+        value="https://blog.google/intl/pl-pl/"
+        lang="pl-pl"
+        class="uni-lang-picker__option"
+        >
+        Polska (Polski)
+      </option>
+      
+      <option
+        label="Portugal (Português)"
+        value="https://blog.google/intl/pt-pt/"
+        lang="pt-pt"
+        class="uni-lang-picker__option"
+        >
+        Portugal (Português)
+      </option>
+      
+      <option
+        label="România (Română)"
+        value="https://blog.google/intl/ro-ro/"
+        lang="ro-ro"
+        class="uni-lang-picker__option"
+        >
+        România (Română)
+      </option>
+      
+      <option
+        label="Sverige (Svenska)"
+        value="https://blog.google/intl/sv-se/"
+        lang="sv-se"
+        class="uni-lang-picker__option"
+        >
+        Sverige (Svenska)
+      </option>
+      
+      <option
+        label="ประเทศไทย (ไทย)"
+        value="https://blog.google/intl/th-th/"
+        lang="th-th"
+        class="uni-lang-picker__option"
+        >
+        ประเทศไทย (ไทย)
+      </option>
+      
+      <option
+        label="Türkiye (Türkçe)"
+        value="https://blog.google/intl/tr-tr/"
+        lang="tr-tr"
+        class="uni-lang-picker__option"
+        >
+        Türkiye (Türkçe)
+      </option>
+      
+      <option
+        label="台灣 (中文)"
+        value="https://blog.google/intl/zh-tw/"
+        lang="zh-tw"
+        class="uni-lang-picker__option"
+        >
+        台灣 (中文)
+      </option>
+      
+    </select>
+    <span class="uni-lang-picker__chevron">
+      
+
+    </span>
+  </div>
+
+    </li>
+  </ul>
+
+    <ul class="uni-footer__social-networks">
+      
+        
+        <li class="uni-footer__social-item">
+          <uni-cta
+            emphasis="low"
+            aria-label="Instagram"
+            href="https://www.instagram.com/google/"
+            icon-id-left="social-instagram" />
+        </li>
+      
+      
+        
+          
+          <li class="uni-footer__social-item">
+            <uni-cta
+              emphasis="low"
+              aria-label="x.com"
+              href="https://twitter.com/google"
+              icon-id-left="social-x" />
+          </li>
+        
+      
+       
+        
+        <li class="uni-footer__social-item">
+          <uni-cta
+            emphasis="low"
+            aria-label="YouTube"
+            href="https://www.youtube.com/google"
+            icon-id-left="social-youtube" />
+        </li>
+      
+      
+        
+          
+          <li class="uni-footer__social-item">
+            <uni-cta
+              emphasis="low"
+              aria-label="Facebook"
+              href="https://www.facebook.com/Google"
+              icon-id-left="social-facebook" />
+          </li>
+        
+       
+      
+          
+        <li class="uni-footer__social-item">
+          <uni-cta
+            emphasis="low"
+            aria-label="LinkedIn"
+            href="https://www.linkedin.com/company/google"
+            icon-id-left="social-linkedin" />
+        </li>
+       
+      
+    </ul>
+  
+</footer>
+        
+        
+
+        
+        <div id="base-scripts" data-scripts='[
+              { "url": "/static/blogv2/js/csp/gtm.js?version=pr20261214-1839",
+                "options": {
+                  "async": false,
+                  "defer": true
+                }
+              },
+              { "url": "/static/keyword/js/all/index.js?version=pr20261214-1839",
+                "options": {
+                  "async": false,
+                  "defer": false
+                }
+              },
+              {
+                "url": "https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.js",
+                "options": {
+                  "async": false,
+                  "defer": true
+                },
+                "attributes": {
+                  "data-glue-cookie-notification-bar-category": "2B",
+                  "data-glue-cookie-notification-bar-site-id": "blog.google"
+                }
+              }
+            ]'></div>
+        <div class="extra-scripts">
+          
+        
+        <div async data-src="https://cdn.ampproject.org/amp-story-player-v0.js" data-id="amp-cdn"></div>
+      
+        </div>
+
+        
+
+    </body>
+</html>

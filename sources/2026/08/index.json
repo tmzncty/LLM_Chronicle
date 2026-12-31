@@ -323,6 +323,31 @@
       "status": "archived_text_only",
       "file_size": 7169,
       "sha256": "33a68dd2fab1f00718113b66dcd94ab16d6acf9fb11b16f53824812d598da217"
+    },
+    {
+      "ref": "[^43]",
+      "title": "Apple introduces new Mac Studio with M5 Max and M5 Ultra - Apple",
+      "url": "https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/",
+      "snapshot": "hw-43.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6ef26358c084a86f9d21e2a9aa25d46baa72f9db9b3bea155d9b4f3b87363df0"
+    },
+    {
+      "ref": "[^44]",
+      "title": "Apple reveals M3 Ultra, taking Apple silicon to a new extreme - Apple",
+      "url": "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+      "snapshot": "hw-44.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eb1b92ca71e0146edda0825252de6df67cc2884b243dfecf55387260138c1dbf"
+    },
+    {
+      "ref": "[^45]",
+      "title": "AMD, Cisco and HUMAIN Expand Saudi Arabia’s AI Infrastructure as AMD Instinct Systems Go Live",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1298/amd-cisco-and-humain-expand-saudi-arabias-ai-infrastructure-as-amd-instinct-systems-go-live",
+      "snapshot": "hw-45.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cfa7d82b1a3ecb6632293fb3fb0b00f2d3965f6fd803bd7bc4a861cd0006bba2"
     }
-  ]
+  ],
+  "month": "2026-08"
 }

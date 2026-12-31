@@ -97,6 +97,54 @@
       "snapshot": "audit-fund1-11.html",
       "archived_at": "2026-12-31",
       "sha256": "08cc18370f57c37727e877002340a33e58a881adf10900abb910f56ca6288c14"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Apple reveals M3 Ultra, taking Apple silicon to a new extreme - Apple",
+      "url": "https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eb1b92ca71e0146edda0825252de6df67cc2884b243dfecf55387260138c1dbf"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Apple introduces M2 Ultra - Apple",
+      "url": "https://www.apple.com/newsroom/2023/06/apple-introduces-m2-ultra/",
+      "snapshot": "hw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fe7ef728c8c2b63df42b1e83b0fef69b751347710b14fe68db0d85c2340a26ae"
+    },
+    {
+      "ref": "[^14]",
+      "title": "NVIDIA Blackwell Ultra AI Factory Platform Paves Way for Age of AI Reasoning",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-ultra-ai-factory-platform-paves-way-for-age-of-ai-reasoning",
+      "snapshot": "hw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e89d57029d47e2734be591e9bfc8acf39dc6dc6002da9457e89ffb5ada5a666"
+    },
+    {
+      "ref": "[^15]",
+      "title": "NVIDIA Announces Spectrum-X Photonics, Co-Packaged Optics Networking Switches to Scale AI Factories to Millions of GPUs",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+      "snapshot": "hw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bce6503aed1147344813782dec1d75829f3869c8d2888e3430b0ad76abbc969e"
+    },
+    {
+      "ref": "[^16]",
+      "title": "NVIDIA Announces DGX Spark and DGX Station Personal AI Computers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-dgx-spark-and-dgx-station-personal-ai-computers",
+      "snapshot": "hw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "934bca5c5e4bfee770e6b3a14031c0f28df96dea5bcec3a6c560f4d1d6fec5fb"
+    },
+    {
+      "ref": "[^17]",
+      "title": "SK hynix Ships World’s First 12-Layer HBM4 Samples to Customers – SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-ships-world-first-12-layer-hbm4-samples-to-customers/",
+      "snapshot": "hw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "911ddc02f730e5e7b8370a460bd76b51532a1d40f8dc5a33f23d81ae36d858c5"
     }
   ]
 }

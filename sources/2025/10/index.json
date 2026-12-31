@@ -86,6 +86,38 @@
       "file_size": 6021,
       "sha256": "8630404f745b2cdd22e50600eaa427df2283e7c6dc251084862ef0d58ef5460d",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^10]",
+      "title": "NVIDIA DGX Spark Arrives for World’s AI Developers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-dgx-spark-arrives-for-worlds-ai-developers",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c1428c1d7a68f4b452c8967143619640dd65e36c674e2374d7908533dd9bcb77"
+    },
+    {
+      "ref": "[^11]",
+      "title": "NVIDIA Announces DGX Spark and DGX Station Personal AI Computers",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-dgx-spark-and-dgx-station-personal-ai-computers",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "934bca5c5e4bfee770e6b3a14031c0f28df96dea5bcec3a6c560f4d1d6fec5fb"
+    },
+    {
+      "ref": "[^12]",
+      "title": "AMD Showcases “Helios” Rack-Scale Platform Built on the Open Compute Project Open Rack for AI, Introduced by Meta",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1261/amd-showcases-helios-rack-scale-platform-built-on-the-open-compute-project-open-rack-for-ai-introduced-by-meta",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f79fb8f9145366478a68940a8ae3017a6a188e384345020051c4d4f952e73ffc"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Apple unleashes M5, the next big leap in AI performance for Apple silicon - Apple",
+      "url": "https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/",
+      "snapshot": "hw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "617022a52188051fc69c7a5b68c3248a96755a906fc73117cb81aa4de5c7a802"
     }
   ],
   "updated_at": "2026-12-31"

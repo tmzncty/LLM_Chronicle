@@ -78,6 +78,30 @@
       "snapshot": "hist-9.html",
       "archived_at": "2026-12-31",
       "sha256": "5e15425a299890c0e0af44b67ec1377ece85db12194ee0d401f66c008b976b1a"
+    },
+    {
+      "ref": "[^10]",
+      "title": "2022 WAIC：寒武纪展现全算力产品实力 用“芯”助力行业快速升级 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=51",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "23dc671552945a36710ec5626ac1ab5207431c65fadbff43df3328987d96551b"
+    },
+    {
+      "ref": "[^11]",
+      "title": "NVIDIA Hopper in Full Production",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-hopper-in-full-production",
+      "snapshot": "hw-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ed84b14931c4f35adb0efaee986dfde5cfd8c870eed3f84848483eed30df1a8c"
+    },
+    {
+      "ref": "[^12]",
+      "title": "NVIDIA Announces Hopper Architecture, the Next Generation of Accelerated Computing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing",
+      "snapshot": "hw-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "05274299622c7ca81fbdd9fce3ebc680c3bd7b46187a296c153b45128399e74a"
     }
   ],
   "updated_at": "2026-12-31"

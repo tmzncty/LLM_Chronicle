@@ -164,6 +164,30 @@
       "snapshot": "hist-20.html",
       "archived_at": "2026-12-31",
       "sha256": "a4dfe084480acf672792efc043bee39aa6155c59b463b446239b65bf3027ef01"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Apple introduces M2 Ultra - Apple",
+      "url": "https://www.apple.com/newsroom/2023/06/apple-introduces-m2-ultra/",
+      "snapshot": "hw-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fe7ef728c8c2b63df42b1e83b0fef69b751347710b14fe68db0d85c2340a26ae"
+    },
+    {
+      "ref": "[^22]",
+      "title": "TSMC Announces the Opening of Advanced Backend Fab 6, Marking a Milestone in the Expansion of 3DFabric™ System Integration Technology",
+      "url": "https://pr.tsmc.com/english/news/3033",
+      "snapshot": "hw-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e76ba20e43a7a4956241db70f2e1fc7f58d63515a1054d2194867e15c54078f1"
+    },
+    {
+      "ref": "[^23]",
+      "title": "AMD Expands Leadership Data Center Portfolio with New EPYC CPUs and Shares Details on Next-Generation AMD Instinct Accelerator and Software Enablement for Generative AI",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1136/amd-expands-leadership-data-center-portfolio-with-new-epyc-cpus-and-shares-details-on-next-generation-amd-instinct-accelerator-and-software-enablement-for-generative-ai",
+      "snapshot": "hw-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "563f2395672a6b09485df6c1312328e9f78851856c4496638352479fa0c43142"
     }
   ]
 }

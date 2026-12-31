@@ -25,6 +25,22 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Amazon EC2 Update – Inf1 Instances with AWS Inferentia Chips for High Performance Cost-Effective Inferencing | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-ec2-update-inf1-instances-with-aws-inferentia-chips-for-high-performance-cost-effective-inferencing/",
+      "snapshot": "hw-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "51237535d54d67acba4239b9f7baae068323ced89499867f2e47327b50300135"
+    },
+    {
+      "ref": "[^5]",
+      "title": "寒武纪推出BANG语言，高效编程模式释放智能芯片强劲性能 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=29",
+      "snapshot": "hw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "802a15149d948865532a817e0343e27c03c4f61427ff4b5d33e8083b55e4d656"
     }
   ]
 }

@@ -95,6 +95,30 @@
       "file_size": 32202,
       "sha256": "f738da46ceaa630c202ed5db23f4a4bc6e64ea135bd30f31032d122263965bfe",
       "snapshot_type": "visible_text_html"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Ironwood: The first Google TPU for the age of inference",
+      "url": "https://blog.google/products/google-cloud/ironwood-tpu-age-of-inference/",
+      "snapshot": "hw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b92bb30447d59161e20591902eaf5c387c633c1a367258da4fb19c2fd8a5e3ae"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Cloud TPU release notes | Google Cloud Documentation",
+      "url": "https://cloud.google.com/tpu/docs/release-notes",
+      "snapshot": "hw-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^15]",
+      "title": "重磅发布！昆仑芯超节点产品推出，大模型训推任务性能跨越式提升 – 昆仑芯（北京）科技股份有限公司",
+      "url": "https://www.kunlunxin.com/news/4541.html",
+      "snapshot": "hw-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a722085bdad59770b10bbe5a3354807af2291cea580537a882573533b1bf494"
     }
   ]
 }

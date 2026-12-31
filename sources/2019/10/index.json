@@ -37,6 +37,14 @@
       "snapshot": "hist-4.html",
       "archived_at": "2026-12-31",
       "sha256": "b87e0bf52915c46473691201c0b21447e4ea306ada71bedc06185350f2593cc7"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Samsung Electronics Develops Industry’s First 12-Layer 3D-TSV Chip Packaging Technology – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-electronics-develops-industrys-first-12-layer-3d-tsv-chip-packaging-technology",
+      "snapshot": "hw-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d4e13b01f5fee551fb4cdd8439ae1270147651c0c26b702ddcbdf75398276b73"
     }
   ],
   "updated_at": "2026-12-31"

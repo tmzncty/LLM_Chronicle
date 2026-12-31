@@ -114,6 +114,22 @@
       "snapshot": "hist-15.html",
       "archived_at": "2026-12-31",
       "sha256": "81135e5fe173e63fc2f1a6716e3aacda26f1ac73d07ea929041ae7cc5a062fc9"
+    },
+    {
+      "ref": "[^16]",
+      "title": "AMD Accelerates Exascale Computing to New Heights Powering the Fastest Supercomputer Ever, El Capitan",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1227/amd-accelerates-exascale-computing-to-new-heights-powering-the-fastest-supercomputer-ever-el-capitan",
+      "snapshot": "hw-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0c541b2d84c73fb2afeca8e09a001b77754a4682e2b3f7a23217365c06cd6528"
+    },
+    {
+      "ref": "[^17]",
+      "title": "AMD Delivers Leadership Portfolio of Data Center AI Solutions with AMD Instinct MI300 Series",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1173/amd-delivers-leadership-portfolio-of-data-center-ai-solutions-with-amd-instinct-mi300-series",
+      "snapshot": "hw-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "80550e09445951a389f29659cbb52cd13090a6d61d0f9ee61dcd705e65eea1f6"
     }
   ]
 }

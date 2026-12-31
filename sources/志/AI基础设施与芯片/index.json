@@ -1,7 +1,7 @@
 {
   "entry": "志/AI基础设施与芯片",
   "updated_at": "2026-12-31",
-  "archive_note": "仅列 §2.3 本次补入的 [^23]–[^29]。已核读原网页，未生成存档快照（snapshot pending）。四份财报来自同一家公司，行业调查与云服务商公告的统计对象和日期另列。",
+  "archive_note": "旧稿第 23 至 29 注未生成存档。另收本次核对的 TPU、A100、Trillium 和思元资料，快照保存可读正文。",
   "sources": [
     {
       "ref": "[^23]",
@@ -65,6 +65,46 @@
       "checked_at": "2026-12-31",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Jouppi 等，In-Datacenter Performance Analysis of a Tensor Processing Unit",
+      "url": "https://arxiv.org/abs/1704.04760",
+      "snapshot": "hw-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dc4e0f53551e629e2e71d92bb197bf0941a104a6a3ee9e52de2b7713250cd323"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Introducing Trillium, sixth-generation TPUs | Google Cloud Blog（页面署 5 月 14 日，结构化元数据记 15 日）",
+      "url": "https://cloud.google.com/blog/products/compute/introducing-trillium-6th-gen-tpus",
+      "snapshot": "hw-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cf0f1f32b419437a8edc61e1dc666ac42f7f2fbb794b1769a4567b2ca9a23a71"
+    },
+    {
+      "ref": "[^13]",
+      "title": "2022 WAIC：寒武纪展现全算力产品实力 用“芯”助力行业快速升级 - 公司新闻 - 寒武纪",
+      "url": "https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=51",
+      "snapshot": "hw-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "23dc671552945a36710ec5626ac1ab5207431c65fadbff43df3328987d96551b"
+    },
+    {
+      "ref": "[^30]",
+      "title": "NVIDIA’s New Ampere Data Center GPU in Full Production",
+      "url": "https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production",
+      "snapshot": "hw-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8d4e818cbc289ca67aca8152b7cf98731f81ba86b45399e0490a635cee042f09"
+    },
+    {
+      "ref": "[^31]",
+      "title": "NVIDIA Doubles Down: Announces A100 80GB GPU, Supercharging World’s Most Powerful GPU for AI Supercomputing",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-doubles-down-announces-a100-80gb-gpu-supercharging-worlds-most-powerful-gpu-for-ai-supercomputing",
+      "snapshot": "hw-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9f29d3565bf1fddb92409ad6c228f25b237de892bfc8c3372765aa8111864299"
     }
   ]
 }

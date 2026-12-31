@@ -275,6 +275,38 @@
       "snapshot": "hist-32.html",
       "archived_at": "2026-12-31",
       "sha256": "c9affd2e20582865b76460304477521e537903f449009035447dd6607aeecaac"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Apple introduces M4 chip - Apple",
+      "url": "https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/",
+      "snapshot": "hw-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a1f1915c46628fbab553ba2224e230dd8a4c9609cd45e1b898462c71031b5985"
+    },
+    {
+      "ref": "[^34]",
+      "title": "Introducing Trillium, sixth-generation TPUs | Google Cloud Blog（页面署 5 月 14 日，结构化元数据记 15 日）",
+      "url": "https://cloud.google.com/blog/products/compute/introducing-trillium-6th-gen-tpus",
+      "snapshot": "hw-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cf0f1f32b419437a8edc61e1dc666ac42f7f2fbb794b1769a4567b2ca9a23a71"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Cloud TPU release notes | Google Cloud Documentation",
+      "url": "https://cloud.google.com/tpu/docs/release-notes",
+      "snapshot": "hw-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^36]",
+      "title": "AMD Instinct MI300X Accelerators Power Microsoft Azure OpenAI Service Workloads and New Azure ND MI300X V5 VMs",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1198/amd-instinct-mi300x-accelerators-power-microsoft-azure-openai-service-workloads-and-new-azure-nd-mi300x-v5-vms",
+      "snapshot": "hw-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5e768610554f926f7c54fb629c760f8ef222e4beb96baa07f90a5ed992310960"
     }
   ],
   "updated_at": "2026-12-31"
