@@ -1,0 +1,242 @@
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models</title>
+    <!-- Bootstrap CSS -->
+    <!-- https://codepen.io/surjithctly/pen/PJqKzQ -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
+          integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+
+    <!-- Custom CSS (after Bootstrap so it can override) -->
+    <link rel="stylesheet" href="/static/papers/css/papers.css">
+    <link rel="stylesheet" href="/static/papers/css/modern-theme.css?v=17">
+
+    
+
+    <meta name="citation_title" content="C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models">
+    
+        <meta name="citation_author" content="Huang, Yuzhen">
+    
+        <meta name="citation_author" content="Bai, Yuzhuo">
+    
+        <meta name="citation_author" content="Zhu, Zhihao">
+    
+        <meta name="citation_author" content="Zhang, Junlei">
+    
+        <meta name="citation_author" content="Zhang, Jinghan">
+    
+        <meta name="citation_author" content="Su, Tangjun">
+    
+        <meta name="citation_author" content="Liu, Junteng">
+    
+        <meta name="citation_author" content="Lv, Chuancheng">
+    
+        <meta name="citation_author" content="Zhang, Yikai">
+    
+        <meta name="citation_author" content="lei, jiayi">
+    
+        <meta name="citation_author" content="Fu, Yao">
+    
+        <meta name="citation_author" content="Sun, Maosong">
+    
+        <meta name="citation_author" content="He, Junxian">
+    
+    <meta name="citation_journal_title" content="Advances in Neural Information Processing Systems">
+    <meta name="citation_volume" content="36">
+    <meta name="citation_doi" content="10.52202/075280-2749">
+    
+        <meta name="citation_firstpage" content="62991">
+        <meta name="citation_lastpage" content="63010">
+    
+    
+    <meta name="citation_pdf_url" content="https://proceedings.neurips.cc/paper_files/paper/2023/file/c6ec1844bec96d6d32ae95ae694e23d8-Paper-Datasets_and_Benchmarks.pdf">
+    <meta name="citation_publication_date" content="2023-12-15">
+
+
+
+
+
+    <script type="text/javascript" async
+            src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/latest.js?config=TeX-MML-AM_CHTML">
+    </script>
+    <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+      "tex2jax": {
+        "inlineMath": [["$","$"], ["\\(","\\)"]],
+        "displayMath": [["\\[","\\]"]],
+        "processEscapes": true
+      }
+    }
+    );
+
+    </script>
+
+    <style>
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #333;
+                color: #eee;
+            }
+        }
+
+        .btn-spacer {
+            margin: 2px;
+        }
+
+        .footer {
+            position: fixed;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            background-color: #eee;
+            color: black;
+        }
+
+
+    </style>
+
+</head>
+
+
+<body class="modern-theme">
+
+
+<nav class="navbar navbar-expand-md bg-body-tertiary">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand" href="/">NeurIPS Proceedings</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                <a class="nav-link" href="/admin/login/?next=/admin/"><i class="fas fa-sign-in-alt" title="Login"></i></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/admin/logout/?nextp=/admin"><i class="fas fa-sign-out-alt" title="Logout"></i></a>
+            </li>
+
+            </ul>
+            <form class="navbar-search" role="search" method="get" action="/papers/search">
+                <input class="form-control" id="navsearch" type="search" placeholder="Search" aria-label="Search" name="q">
+                <button class="navbar-search-btn" type="submit" aria-label="Search" title="Search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+
+
+
+<div class="container-fluid">
+    <div class="col p-3 paper-detail">
+
+    
+        <header class="paper-header">
+            <h1 class="paper-title">C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models</h1>
+            <p class="paper-authors">Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, jiayi lei, Yao Fu, Maosong Sun, Junxian He</p>
+            <p class="paper-meta">
+                <a href="/paper_files/paper/2023">Advances in Neural Information Processing Systems 36  (NeurIPS 2023)</a>
+                <span class="paper-track">Datasets and Benchmarks Track</span>
+                <span class="paper-doi-inline">DOI: <a href="https://doi.org/10.52202/075280-2749" class="paper-doi">10.52202/075280-2749</a></span>
+            </p>
+        </header>
+
+        <div class="paper-actions"><a href="/paper_files/paper/19730-/bibtex" class="btn btn-light btn-spacer">Bibtex</a> <a class='btn btn-primary btn-spacer' href='/paper_files/paper/2023/file/c6ec1844bec96d6d32ae95ae694e23d8-Paper-Datasets_and_Benchmarks.pdf'>Paper</a> <a class='btn btn-light btn-spacer' href='/paper_files/paper/2023/file/c6ec1844bec96d6d32ae95ae694e23d8-Supplemental-Datasets_and_Benchmarks.zip'>Supplemental</a></div>
+
+        
+
+        <section class="paper-section">
+            <h2 class="section-label">Abstract</h2>
+            <p class="paper-abstract"><p>New NLP benchmarks are urgently needed to align with the rapid development of large language models (LLMs). We present C-Eval, the first comprehensive Chinese evaluation suite designed to assess advanced knowledge and reasoning abilities of foundation models in a Chinese context. C-Eval comprises multiple-choice questions across four difficulty levels: middle school, high school, college, and professional. The questions span 52 diverse disciplines, ranging from humanities to science and engineering. C-Eval is accompanied by C-Eval Hard, a subset of very challenging subjects in C-Eval that requires advanced reasoning abilities to solve. We conduct a comprehensive evaluation of the most advanced LLMs on C-Eval, including both English- and Chinese-oriented models. Results indicate that only GPT-4 could achieve an average accuracy of over 60%, suggesting that there is still significant room for improvement for current LLMs. We anticipate C-Eval will help analyze important strengths and shortcomings of foundation models, and foster their development and growth for Chinese users.</p>
+</p>
+        </section>
+
+    
+
+    </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+<script>
+    // Nested dropdowns: Bootstrap has no submenus, so open and close them here.
+    document.querySelectorAll('.dropdown-menu a.dropdown-toggle').forEach(function (toggle) {
+        toggle.addEventListener('click', function (e) {
+            // Keep the parent menu open and don't follow the link.
+            e.preventDefault();
+            e.stopPropagation();
+            var subMenu = toggle.nextElementSibling;
+            if (!subMenu || !subMenu.classList.contains('dropdown-menu')) {
+                return;
+            }
+            var opening = !subMenu.classList.contains('show');
+            toggle.closest('.dropdown-menu').querySelectorAll('.dropdown-menu.show').forEach(function (open) {
+                open.classList.remove('show');
+            });
+            subMenu.classList.toggle('show', opening);
+        });
+    });
+    document.querySelectorAll('.nav-item.dropdown').forEach(function (item) {
+        item.addEventListener('hidden.bs.dropdown', function () {
+            item.querySelectorAll('.dropdown-submenu .dropdown-menu.show').forEach(function (open) {
+                open.classList.remove('show');
+            });
+        });
+    });
+</script>
+
+
+
+
+<br> 
+        <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h4 class="modal-title" id="myModalLabel">Name Change Policy</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p>Requests for name changes in the electronic proceedings will be accepted with no questions asked.  However name changes may cause bibliographic tracking issues.  Authors are asked to consider this carefully and discuss it with their co-authors prior to requesting a name change in the electronic proceedings.</p>
+
+<p>Use the "Report an Issue" link to request a name change.</p>
+
+              </div> 
+              <div class="modal-footer">
+
+
+              </div>
+            </div><!-- /.modal-content -->
+          </div><!-- /.modal-dialog -->
+        </div><!-- /.modal -->
+
+
+
+<footer class="footer">
+    <div class="btn-spacer">
+        <a href="https://neurips.cc/Help/Contact?select=Conference">Report an Issue</a> &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;        <a href="#" class="modal-link" data-bs-toggle="modal" data-bs-target="#myModal">Name Change Policy</a>
+    </div>
+
+</footer>
+<div class='hidden'>Do not remove: This comment is monitored to verify that the site is working properly</div>
+<!-- Do not remove: This comment is monitored to verify that the site is working properly -->
+
+</body>
+</html>

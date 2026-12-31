@@ -12,6 +12,41 @@
       "curl_status": 200
     },
     {
+      "ref": "[^6]",
+      "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+      "url": "https://arxiv.org/abs/2412.14161",
+      "snapshot": "arxiv-2412-14161.html",
+      "archived_at": "2026-12-31",
+      "file_size": 45707
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-CODE",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-MODEL",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://arxiv.org/abs/2407.21783",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
+    {
       "ref": "[^2]",
       "url": "https://github.com/deepseek-ai/DeepSeek-V3",
       "title": "DeepSeek-V3",
@@ -21,6 +56,5 @@
       "file_size_human": "401.2 KB",
       "curl_status": 200
     }
-  ],
-  "updated_at": "2026-06-09"
+  ]
 }

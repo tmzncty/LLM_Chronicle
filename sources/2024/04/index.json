@@ -1,0 +1,50 @@
+{
+  "month": "2024-04",
+  "sources": [
+    {
+      "ref": "[^7]",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2404.07972",
+      "snapshot": "arxiv-2404-07972.html",
+      "archived_at": "2026-12-31",
+      "file_size": 45544
+    },
+    {
+      "ref": "[^1]",
+      "url": "https://ai.meta.com/blog/meta-llama-3/",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://en.wikipedia.org/wiki/Llama_(language_model)",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://huggingface.co/meta-llama",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://en.wikipedia.org/wiki/Phi_(language_model)",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://arxiv.org/abs/2404.14619",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://en.wikipedia.org/wiki/Mistral_AI",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

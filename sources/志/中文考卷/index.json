@@ -1,0 +1,83 @@
+{
+  "topic": "中文考卷",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "url": "https://aclanthology.org/2023.alp-1.9/",
+      "title": "Can Large Language Model Comprehend Ancient Chinese? A Preliminary Test on ACLUE - ACL Anthology",
+      "snapshot": "acl-aclue.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 41157,
+      "sha256": "ac1cccc5673f9ce28dbb13c353a563210a7a74710889b9014e87fe3d9658b579"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/c6ec1844bec96d6d32ae95ae694e23d8-Abstract-Datasets_and_Benchmarks.html",
+      "title": "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models",
+      "snapshot": "neurips-ceval.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 10811,
+      "sha256": "41e677d308b70898be6d4af77e1fc55b0030e01ec2b36289d94ff2ad38d95cbe"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://aclanthology.org/2024.findings-acl.671/",
+      "title": "CMMLU: Measuring massive multitask language understanding in Chinese - ACL Anthology",
+      "snapshot": "acl-cmmlu.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 45400,
+      "sha256": "aee4a29811ca95cbc38580ec0149f624f95610ad0975b0d91552450fc9e868ed"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://arxiv.org/abs/2305.08322",
+      "title": "[2305.08322] C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models",
+      "snapshot": "arxiv-2305-08322.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 43677,
+      "sha256": "edff667e3b2e666cc401aa3406bfe49a44cb5d35c411e0f170757ca8e517f6c4"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://arxiv.org/abs/2306.09212",
+      "title": "[2306.09212] CMMLU: Measuring massive multitask language understanding in Chinese",
+      "snapshot": "arxiv-2306-09212.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 41155,
+      "sha256": "1cf05308f351b1b61d27fd82a94a6f93fb0c583453d6e6a704307fb905355d0e"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://arxiv.org/abs/2310.09550",
+      "title": "[2310.09550] Can Large Language Model Comprehend Ancient Chinese? A Preliminary Test on ACLUE",
+      "snapshot": "arxiv-2310-09550.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 39405,
+      "sha256": "8236f402774b404e83b3c68ce2d1cbe52b0c7c46244d12f6ff08e11f00dd9805"
+    },
+    {
+      "ref": "[^7]",
+      "url": "https://github.com/haonan-li/CMMLU/tree/d6e7b716d8ac694f38969a6c0407437d1fded799/data/test",
+      "title": "CMMLU/data/test at d6e7b716d8ac694f38969a6c0407437d1fded799 · haonan-li/CMMLU · GitHub",
+      "snapshot": "github-cmmlu-test.html",
+      "screenshot": null,
+      "archived_at": "2026-12-31",
+      "wayback_url": null,
+      "file_size": 340954,
+      "sha256": "3b338517d4c6c88e7593c06cd1fd89158b98c6466e33bfd7546b0976a5cbd415"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

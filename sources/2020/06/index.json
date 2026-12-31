@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 53364,
       "file_size_human": "52.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://openai.com/blog/openai-api",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^2]"
     },
     {
       "url": "https://openai.com/blog/microsoft-invests-in-and-partners-with-openai",
@@ -35,7 +37,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^3]"
     },
     {
       "url": "https://arxiv.org/abs/2206.07682",
@@ -47,8 +50,23 @@
       "wayback_url": null,
       "file_size": 46139,
       "file_size_human": "45.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^4]"
+    },
+    {
+      "ref": "[^5]",
+      "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+      "url": "https://arxiv.org/abs/2006.16668",
+      "snapshot": "arxiv-2006-16668.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42657
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://web.archive.org/web/20240501200000/https://openai.com/blog/openai-api",
+      "snapshot": null,
+      "status": "snapshot_pending"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

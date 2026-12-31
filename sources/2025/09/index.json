@@ -1,0 +1,20 @@
+{
+  "month": "2025-09",
+  "sources": [
+    {
+      "ref": "[^2]",
+      "title": "Why Language Models Hallucinate",
+      "url": "https://arxiv.org/abs/2509.04664",
+      "snapshot": "arxiv-2509-04664.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41738
+    },
+    {
+      "ref": "[^1]",
+      "url": "https://gitcode.csdn.net/69c880230a2f6a37c59b424c.html",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

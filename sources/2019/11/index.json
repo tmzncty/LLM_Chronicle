@@ -1,0 +1,38 @@
+{
+  "month": "2019-11",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Generalization through Memorization: Nearest Neighbor Language Models",
+      "url": "https://arxiv.org/abs/1911.00172",
+      "snapshot": "arxiv-1911-00172.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42987
+    },
+    {
+      "ref": "[^2]",
+      "title": "DialoGPT: Large-Scale Generative Pre-training for Conversational Response Generation",
+      "url": "https://arxiv.org/abs/1911.00536",
+      "snapshot": "arxiv-1911-00536.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42205
+    },
+    {
+      "ref": "[^3]",
+      "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+      "url": "https://arxiv.org/abs/1911.02116",
+      "snapshot": "arxiv-1911-02116.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43198
+    },
+    {
+      "ref": "[^4]",
+      "title": "Fast Transformer Decoding: One Write-Head is All You Need",
+      "url": "https://arxiv.org/abs/1911.02150",
+      "snapshot": "arxiv-1911-02150.html",
+      "archived_at": "2026-12-31",
+      "file_size": 39999
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

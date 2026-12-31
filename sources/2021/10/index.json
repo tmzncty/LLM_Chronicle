@@ -1,0 +1,30 @@
+{
+  "month": "2021-10",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "8-bit Optimizers via Block-wise Quantization",
+      "url": "https://arxiv.org/abs/2110.02861",
+      "snapshot": "arxiv-2110-02861.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44016
+    },
+    {
+      "ref": "[^2]",
+      "title": "Multitask Prompted Training Enables Zero-Shot Task Generalization",
+      "url": "https://arxiv.org/abs/2110.08207",
+      "snapshot": "arxiv-2110-08207.html",
+      "archived_at": "2026-12-31",
+      "file_size": 49714
+    },
+    {
+      "ref": "[^3]",
+      "title": "Training Verifiers to Solve Math Word Problems",
+      "url": "https://arxiv.org/abs/2110.14168",
+      "snapshot": "arxiv-2110-14168.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43177
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

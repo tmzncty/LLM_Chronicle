@@ -1,0 +1,14 @@
+{
+  "month": "2018-08",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+      "url": "https://arxiv.org/abs/1808.06226",
+      "snapshot": "arxiv-1808-06226.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40482
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

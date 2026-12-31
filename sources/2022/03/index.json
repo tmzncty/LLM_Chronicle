@@ -24,7 +24,15 @@
       "file_size": 140146,
       "file_size_human": "136.9 KB",
       "curl_status": 200
+    },
+    {
+      "ref": "[^3]",
+      "title": "Training language models to follow instructions with human feedback",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "snapshot": "arxiv-2203-02155.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44290
     }
   ],
-  "updated_at": "2026-06-09"
+  "updated_at": "2026-12-31"
 }

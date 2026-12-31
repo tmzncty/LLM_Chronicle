@@ -2,7 +2,7 @@
   "month": "2024-08",
   "sources": [
     {
-      "ref": "^1",
+      "ref": "[^1]",
       "url": "https://blackforestlabs.ai/announcing-black-forest-labs/",
       "title": null,
       "snapshot": "blackforestlabs-ai-announcing-black-forest-labs.html",
@@ -13,7 +13,29 @@
       "file_size": 217492,
       "file_size_human": "212.4 KB",
       "curl_status": 200
+    },
+    {
+      "ref": "[^2]",
+      "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+      "url": "https://arxiv.org/abs/2408.03314",
+      "snapshot": "arxiv-2408-03314.html",
+      "archived_at": "2026-12-31",
+      "file_size": 45025
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://aclanthology.org/2024.findings-acl.671/",
+      "title": "CMMLU: Measuring massive multitask language understanding in Chinese - ACL Anthology",
+      "snapshot": "../../志/中文考卷/acl-cmmlu.html",
+      "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://aclanthology.org/2024.acl-long.279/",
+      "title": "Are Emergent Abilities in Large Language Models just In-Context Learning? - ACL Anthology",
+      "snapshot": "../../志/涌现之争/acl-lu.html",
+      "archived_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

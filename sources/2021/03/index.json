@@ -1,0 +1,21 @@
+{
+  "month": "2021-03",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "GLM: General Language Model Pretraining with Autoregressive Blank Infilling",
+      "url": "https://arxiv.org/abs/2103.10360",
+      "snapshot": "arxiv-2103-10360.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42904
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://api.crossref.org/works/10.1145/3442188.3445922",
+      "title": "On the Dangers of Stochastic Parrots",
+      "snapshot": "../../志/鹦鹉之争/crossref.json",
+      "archived_at": "2026-12-31"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

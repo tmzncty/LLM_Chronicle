@@ -1,0 +1,22 @@
+{
+  "month": "2020-09",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Learning to summarize from human feedback",
+      "url": "https://arxiv.org/abs/2009.01325",
+      "snapshot": "arxiv-2009-01325.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43826
+    },
+    {
+      "ref": "[^2]",
+      "title": "Measuring Massive Multitask Language Understanding",
+      "url": "https://arxiv.org/abs/2009.03300",
+      "snapshot": "arxiv-2009-03300.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42643
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

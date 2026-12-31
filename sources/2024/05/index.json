@@ -59,6 +59,14 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^6]",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "url": "https://arxiv.org/abs/2405.15793",
+      "snapshot": "arxiv-2405-15793.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42478
     }
   ],
   "updated_at": "2026-12-31"

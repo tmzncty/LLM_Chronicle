@@ -1,0 +1,14 @@
+{
+  "month": "2021-04",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation",
+      "url": "https://arxiv.org/abs/2104.12369",
+      "snapshot": "arxiv-2104-12369.html",
+      "archived_at": "2026-12-31",
+      "file_size": 48101
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

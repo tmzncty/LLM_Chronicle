@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^1]"
     },
     {
       "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
@@ -23,7 +24,8 @@
       "wayback_url": null,
       "file_size": 582775,
       "file_size_human": "569.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
     },
     {
       "url": "https://openai.com/research/gpt-2-1-5b-release",
@@ -35,7 +37,8 @@
       "wayback_url": null,
       "file_size": 0,
       "file_size_human": "N/A",
-      "curl_status": "unknown"
+      "curl_status": "unknown",
+      "ref": "[^3]"
     },
     {
       "url": "https://www.theguardian.com/technology/2019/feb/14/elon-musk-backed-ai-writes-convincing-news-fiction",
@@ -47,8 +50,26 @@
       "wayback_url": null,
       "file_size": 391221,
       "file_size_human": "382.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^4]"
     },
+    {
+      "ref": "[^6]",
+      "title": "Parameter-Efficient Transfer Learning for NLP",
+      "url": "https://arxiv.org/abs/1902.00751",
+      "snapshot": "arxiv-1902-00751.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42775
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://web.archive.org/web/20191001000000/https://thegradient.pub/openais-gpt-2-the-model-the-hype-and-the-controversy/",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
     {
       "url": "https://thegradient.pub/openais-gpt-2-the-model-the-hype-and-the-controversy/（",
       "title": null,
@@ -61,6 +82,5 @@
       "file_size_human": "N/A",
       "curl_status": "unknown"
     }
-  ],
-  "updated_at": "2026-05-25"
+  ]
 }

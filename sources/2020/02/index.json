@@ -1,0 +1,14 @@
+{
+  "month": "2020-02",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "url": "https://arxiv.org/abs/2002.08909",
+      "snapshot": "arxiv-2002-08909.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42216
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

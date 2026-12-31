@@ -11,8 +11,17 @@
       "wayback_url": null,
       "file_size": 48196,
       "file_size_human": "47.1 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Deep reinforcement learning from human preferences",
+      "url": "https://arxiv.org/abs/1706.03741",
+      "snapshot": "arxiv-1706-03741.html",
+      "archived_at": "2026-12-31",
+      "file_size": 40988
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

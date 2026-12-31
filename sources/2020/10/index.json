@@ -1,0 +1,22 @@
+{
+  "month": "2020-10",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "mT5: A massively multilingual pre-trained text-to-text transformer",
+      "url": "https://arxiv.org/abs/2010.11934",
+      "snapshot": "arxiv-2010-11934.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42649
+    },
+    {
+      "ref": "[^2]",
+      "title": "Scaling Laws for Autoregressive Generative Modeling",
+      "url": "https://arxiv.org/abs/2010.14701",
+      "snapshot": "arxiv-2010-14701.html",
+      "archived_at": "2026-12-31",
+      "file_size": 48158
+    }
+  ],
+  "updated_at": "2026-12-31"
+}

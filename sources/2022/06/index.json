@@ -16,6 +16,22 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
+      "url": "https://arxiv.org/abs/2206.04615",
+      "snapshot": "arxiv-2206-04615.html",
+      "archived_at": "2026-12-31",
+      "file_size": 121101
+    },
+    {
+      "ref": "[^4]",
+      "title": "Emergent Abilities of Large Language Models",
+      "url": "https://arxiv.org/abs/2206.07682",
+      "snapshot": "arxiv-2206-07682.html",
+      "archived_at": "2026-12-31",
+      "file_size": 41247
     }
   ],
   "updated_at": "2026-12-31"

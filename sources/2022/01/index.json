@@ -28,6 +28,29 @@
       "screenshot": null,
       "archived_at": "2026-06-09",
       "wayback_url": "https://web.archive.org/web/20170612172359/https://arxiv.org/abs/1706.03741"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "snapshot": "arxiv-2201-11903.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42603
+    },
+    {
+      "ref": "[^5]",
+      "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+      "url": "https://arxiv.org/abs/2201.12086",
+      "snapshot": "arxiv-2201-12086.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43353
+    },
+    {
+      "ref": "[^1]",
+      "url": "https://web.archive.org/web/20220127203232/https://openai.com/blog/instruction-following/",
+      "snapshot": null,
+      "status": "snapshot_pending"
     }
-  ]
+  ],
+  "updated_at": "2026-12-31"
 }

@@ -29,6 +29,14 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Deduplicating Training Data Makes Language Models Better",
+      "url": "https://arxiv.org/abs/2107.06499",
+      "snapshot": "arxiv-2107-06499.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42481
     }
   ],
   "updated_at": "2026-12-31"

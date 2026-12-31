@@ -14,7 +14,38 @@
       "url": "https://huggingface.co/google/flan-t5-xxl",
       "snapshot": null,
       "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+      "url": "https://arxiv.org/abs/2210.02414",
+      "snapshot": "arxiv-2210-02414.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44152
+    },
+    {
+      "ref": "[^4]",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "snapshot": "arxiv-2210-03629.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44231
+    },
+    {
+      "ref": "[^5]",
+      "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+      "url": "https://arxiv.org/abs/2210.17323",
+      "snapshot": "arxiv-2210-17323.html",
+      "archived_at": "2026-12-31",
+      "file_size": 44030
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://arxiv.org/abs/2210.13382",
+      "title": "[2210.13382] Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+      "snapshot": "../../志/鹦鹉之争/arxiv-othello.html",
+      "archived_at": "2026-12-31"
     }
   ],
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-31"
 }

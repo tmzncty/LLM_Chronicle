@@ -1,14 +1,74 @@
 {
   "month": "2025-06",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-31",
   "archive_note": "保留原 2026-05 对线性注意力社区争议的截图归档，并在 2026-08 Agent 主线补订中加入 A2A/ACP 协议治理来源。新增活链暂待 HTML 快照。",
   "sources": [
-    {"ref":"[^1]","url":"https://arxiv.org/abs/2305.13048","title":"RWKV: Reinventing RNNs for the Transformer Era","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^2]","url":"https://arxiv.org/abs/2312.06635","title":"Gated Linear Attention Transformers with Hardware-Efficient Training","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://zhuanlan.zhihu.com/p/1916067576737400654","title":"线性注意力社区争议记录 — 知乎","snapshot":null,"screenshot":"zhuanlan-zhihu-com-p-1916067576737400654.png","screenshot_status":"MANUAL_NEEDED","archived_at":"2026-05-25","status":"community_source"},
-    {"ref":"[^3]","url":"https://zhuanlan.zhihu.com/p/1915601328211759191","title":"线性注意力社区争议补充 — 知乎","snapshot":null,"screenshot":"zhuanlan-zhihu-com-p-1915601328211759191.png","screenshot_status":"MANUAL_NEEDED","archived_at":"2026-05-25","status":"community_source"},
-    {"ref":"[^4]","url":"https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents","title":"Linux Foundation launches the Agent2Agent Protocol Project","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^5]","url":"https://research.ibm.com/projects/agent-communication-protocol","title":"Agent Communication Protocol (ACP) — IBM Research","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^6]","title":"Bartz v. Anthropic，卷宗 231，William Alsup，关于合理使用的简易判决裁定，2025-06-23","url":"https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf","locator":"第 3–4、14–16、31 页，尤见第 14 页第 17–19 行","checked_at":"2026-12-28","snapshot":"../../志/Anthropic购书考/231.0.html","status":"text_excerpt_archived","sha256":"6d37e99e468b5d1076fedf44c32bfaf11d9a71eb70cc678691549946a5800c52","archived_at":"2026-12-28"}
+    {
+      "ref": "[^1]",
+      "url": "https://arxiv.org/abs/2305.13048",
+      "title": "RWKV: Reinventing RNNs for the Transformer Era",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://arxiv.org/abs/2312.06635",
+      "title": "Gated Linear Attention Transformers with Hardware-Efficient Training",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://zhuanlan.zhihu.com/p/1916067576737400654",
+      "title": "线性注意力社区争议记录 — 知乎",
+      "snapshot": null,
+      "screenshot": "zhuanlan-zhihu-com-p-1916067576737400654.png",
+      "screenshot_status": "MANUAL_NEEDED",
+      "archived_at": "2026-05-25",
+      "status": "community_source"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://zhuanlan.zhihu.com/p/1915601328211759191",
+      "title": "线性注意力社区争议补充 — 知乎",
+      "snapshot": null,
+      "screenshot": "zhuanlan-zhihu-com-p-1915601328211759191.png",
+      "screenshot_status": "MANUAL_NEEDED",
+      "archived_at": "2026-05-25",
+      "status": "community_source"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
+      "title": "Linux Foundation launches the Agent2Agent Protocol Project",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "url": "https://research.ibm.com/projects/agent-communication-protocol",
+      "title": "Agent Communication Protocol (ACP) — IBM Research",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Bartz v. Anthropic，卷宗 231，William Alsup，关于合理使用的简易判决裁定，2025-06-23",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.231.0.pdf",
+      "locator": "第 3–4、14–16、31 页，尤见第 14 页第 17–19 行",
+      "checked_at": "2026-12-28",
+      "snapshot": "../../志/Anthropic购书考/231.0.html",
+      "status": "text_excerpt_archived",
+      "sha256": "6d37e99e468b5d1076fedf44c32bfaf11d9a71eb70cc678691549946a5800c52",
+      "archived_at": "2026-12-28"
+    },
+    {
+      "ref": "[^7]",
+      "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "url": "https://arxiv.org/abs/2506.07982",
+      "snapshot": "arxiv-2506-07982.html",
+      "archived_at": "2026-12-31",
+      "file_size": 42206
+    }
   ]
 }

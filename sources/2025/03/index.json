@@ -1,10 +1,44 @@
 {
   "month": "2025-03",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-31",
   "archive_note": "补入 Bedrock Multi-Agent GA 与 OpenAI Responses API / Agents SDK。HTML snapshot 待本地归档。",
   "sources": [
-    {"ref":"[^1]","url":"https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-bedrock-multi-agent-collaboration/","title":"Amazon Bedrock multi-agent collaboration GA","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^2]","url":"https://openai.com/index/new-tools-for-building-agents/","title":"New tools for building agents — OpenAI","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/","title":"Gemini 2.5 — Google","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {
+      "ref": "[^1]",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-bedrock-multi-agent-collaboration/",
+      "title": "Amazon Bedrock multi-agent collaboration GA",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://openai.com/index/new-tools-for-building-agents/",
+      "title": "New tools for building agents — OpenAI",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/",
+      "title": "Gemini 2.5 — Google",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+      "url": "https://arxiv.org/abs/2503.14476",
+      "snapshot": "arxiv-2503-14476.html",
+      "archived_at": "2026-12-31",
+      "file_size": 46233
+    },
+    {
+      "ref": "[^5]",
+      "title": "Measuring AI Ability to Complete Long Software Tasks",
+      "url": "https://arxiv.org/abs/2503.14499",
+      "snapshot": "arxiv-2503-14499.html",
+      "archived_at": "2026-12-31",
+      "file_size": 46525
+    }
   ]
 }

@@ -11,8 +11,26 @@
       "wayback_url": null,
       "file_size": 414889,
       "file_size_human": "405.2 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
+    {
+      "ref": "[^3]",
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "url": "https://arxiv.org/abs/2312.00752",
+      "snapshot": "arxiv-2312-00752.html",
+      "archived_at": "2026-12-31",
+      "file_size": 43088
+    },
+    {
+      "ref": "[^2]",
+      "url": "https://www.bloomberg.com/news/articles/2023-12-07/google-s-most-capable-ai-model-gemini-has-a-catch",
+      "snapshot": null,
+      "status": "snapshot_pending"
+    }
+  ],
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
     {
       "url": "https://www.bloomberg.com/",
       "title": null,
@@ -25,6 +43,5 @@
       "file_size_human": "7.8 MB",
       "curl_status": 200
     }
-  ],
-  "updated_at": "2026-05-25"
+  ]
 }
