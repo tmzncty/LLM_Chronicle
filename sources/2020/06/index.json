@@ -66,6 +66,46 @@
       "url": "https://web.archive.org/web/20240501200000/https://openai.com/blog/openai-api",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "FastSpeech 2: Fast and High-Quality End-to-End Text to Speech（arXiv 初稿提交于 2020-06-08）",
+      "url": "https://arxiv.org/abs/2006.04558",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b6d6ada42b99e973db6d73be3a5bcf47152d0a35e8627e84f7bcad45df1567c4"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Linformer: Self-Attention with Linear Complexity（arXiv 初稿提交于 2020-06-08）",
+      "url": "https://arxiv.org/abs/2006.04768",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de909da898b7f4f01c029365de6f135ad83aa4ab7b344ed77223673727e05a42"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，Image GPT",
+      "url": "https://openai.com/index/image-gpt",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3c02c3d48e93ff1612a4161d6248b73c90c5f089f1f2bd60c78a8ac0163247f3"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Denoising Diffusion Probabilistic Models（arXiv 初稿提交于 2020-06-19）",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d0a64d907fad1134f3adb4f8d4090f70a36d177921b0c8fd94ae170c27f7f20d"
+    },
+    {
+      "ref": "[^10]",
+      "title": "wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations（arXiv 初稿提交于 2020-06-20）",
+      "url": "https://arxiv.org/abs/2006.11477",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e828f961638f3a653a0c40ac2d3fe12a491c678d7f4312791434e37d96a3fb4b"
     }
   ],
   "updated_at": "2026-12-31"

@@ -24,6 +24,30 @@
       "snapshot": null,
       "status": "reviewed_snapshot_pending",
       "checked_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，Improving language model behavior by training on a curated dataset",
+      "url": "https://openai.com/index/improving-language-model-behavior",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3bd3d9c0e2124bcabd67a9cc9b3c984b873cb37d3977802f708988e34c5f078f"
+    },
+    {
+      "ref": "[^5]",
+      "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units（arXiv 初稿提交于 2021-06-14）",
+      "url": "https://arxiv.org/abs/2106.07447",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fceb06d85480e868f4f9d663fda1210355310484e935bd7fbb7e0c26c25cd1e0"
+    },
+    {
+      "ref": "[^6]",
+      "title": "BEiT: BERT Pre-Training of Image Transformers（arXiv 初稿提交于 2021-06-15）",
+      "url": "https://arxiv.org/abs/2106.08254",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0ad574ae1d414ad0cf723e26bd6ece4715aec1c3a05fcbc7a2d48fe6ee2c6c92"
     }
   ],
   "updated_at": "2026-12-31"

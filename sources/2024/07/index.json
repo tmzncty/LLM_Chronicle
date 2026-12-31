@@ -11,7 +11,8 @@
       "wayback_url": null,
       "file_size": 205441,
       "file_size_human": "200.6 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
     },
     {
       "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
@@ -23,8 +24,137 @@
       "wayback_url": null,
       "file_size": 403997,
       "file_size_human": "394.5 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^2]"
+    },
+    {
+      "ref": "[^3]",
+      "title": "[2407.02485] RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation in LLMs",
+      "url": "https://arxiv.org/abs/2407.02485",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4115b9fd475ad7f29111106e4210f8401828b7cbe49a2a23138ce8ff0caf55e1"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Learning to (Learn at Test Time): RNNs with Expressive Hidden States（arXiv 初稿提交于 2024-07-05）",
+      "url": "https://arxiv.org/abs/2407.04620",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a1271e0c16361ee30f488238477ff78c33d38ff44a45a17f9cdaf7c16814676"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2407.05407] CosyVoice: A Scalable Multilingual Zero-shot Text-to-speech Synthesizer based on Supervised Semantic Tokens（初稿递交于2024-07-07）",
+      "url": "https://arxiv.org/abs/2407.05407",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0019b255a57ef91158bca88315b7c7ea07b6cb511d934f94b425f23e5fc80865"
+    },
+    {
+      "ref": "[^6]",
+      "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision（arXiv 初稿提交于 2024-07-11）",
+      "url": "https://arxiv.org/abs/2407.08608",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "caccd0732657de6e6d9dd45181983480fae35dbadcc982c059a01ba528801f36"
+    },
+    {
+      "ref": "[^7]",
+      "title": "SmolLM - blazingly fast and remarkably powerful",
+      "url": "https://huggingface.co/blog/smollm",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "902c3b8393809038b52e4178ca0bd545dbb22ebc96ab7ed0980bd31cfa99c238"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Codestral Mamba | Mistral AI",
+      "url": "https://mistral.ai/news/codestral-mamba/",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8fe5880d924528e7aac49d3c7410f3f8b4b4e0d8bd4a5ccd44e4e510dd7fef21"
+    },
+    {
+      "ref": "[^9]",
+      "title": "MathΣtral | Mistral AI",
+      "url": "https://mistral.ai/news/mathstral/",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d8445c09af8faf37ab99b556718dec9c928da740354c26be614d6374b3988aa3"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI，GPT-4o mini: advancing cost-efficient intelligence",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eb94173d9e4347ca2d7d6e8521fd1c3f394862b0f11b38944e0c7c5b9f830d53"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Mistral NeMo | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-nemo/",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "db95b258ce831c0ff72f425be49a1b4dfcc481a1f36e7238917724c341373f3e"
+    },
+    {
+      "ref": "[^12]",
+      "title": "ICML 2024 大会日程，维也纳",
+      "url": "https://icml.cc/Conferences/2024",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "05d941c659f45ccd20d67701d9160e321b407ea48a235555cfe425cdf14c9b11"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+      "url": "https://proceedings.mlr.press/v235/liang24b.html",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0589fb38238a4fec69519b4d28c5b49b5cf71a6188729e024ee3bf29928a28a3"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Large Enough | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-large-2407/",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "966939572ffb8318e7f7e971194c20691747906896fb81a64f822d6a3c79c18c"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Copilot text completion for pull request descriptions beta - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-07-24-copilot-text-completion-for-pull-request-descriptions-beta/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3ecbc24efd607e25c051875c120aa9aaf64feaf74d34819c46972d16b7252622"
+    },
+    {
+      "ref": "[^16]",
+      "title": "OpenAI，SearchGPT is a prototype of new AI search features",
+      "url": "https://openai.com/index/searchgpt-prototype",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "64a495229aa269320b0738ea9fecb357c3f0196ea53f9a39f7729306b90f4385"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Gemini gets 1.5 Flash, a new related content feature and more",
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c5ebc913f2eaecd3f9ebcaa2ae6c8e5469326f923e909ca5c948d11cd8cb2c92"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Update: Expanding access to Meta Segment Anything 2.1 on Amazon SageMaker JumpStart",
+      "url": "https://ai.meta.com/blog/segment-anything-2/",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bdc66abbba65d23a5882c89371eef8d4bdbea9b1ea73b8b046bf3e51ebb18c38"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

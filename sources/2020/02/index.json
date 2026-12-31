@@ -8,6 +8,30 @@
       "snapshot": "arxiv-2002-08909.html",
       "archived_at": "2026-12-31",
       "file_size": 42216
+    },
+    {
+      "ref": "[^2]",
+      "title": "How Much Knowledge Can You Pack Into the Parameters of a Language Model?（arXiv 初稿提交于 2020-02-10）",
+      "url": "https://arxiv.org/abs/2002.08910",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "329581d99354b3e80a5a396c369a3780983282b69342c892fae64d4cd3eae726"
+    },
+    {
+      "ref": "[^3]",
+      "title": "On Layer Normalization in the Transformer Architecture（arXiv 初稿提交于 2020-02-12）",
+      "url": "https://arxiv.org/abs/2002.04745",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "915e51cdb72f6386597d71589aca97a0b38cc843a2f99c7af756c31a45607c97"
+    },
+    {
+      "ref": "[^4]",
+      "title": "ymcui/Chinese-BERT-wwm 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-BERT-wwm/master/README.md",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
     }
   ],
   "updated_at": "2026-12-31"

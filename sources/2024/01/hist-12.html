@@ -1,0 +1,417 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing Qwen-VL | Qwen</title></head><body>
+<p>Introducing Qwen-VL | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Introducing Qwen-VL</p>
+<p>January 25, 2024</p>
+<p>· 12 min · 2505 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>Along with the rapid development of our large language model Qwen, we leveraged Qwen’s capabilities and unified multimodal pretraining to address the limitations of multimodal models in generalization, and we opensourced multimodal model Qwen-VL in Sep. 2023. Recently, the Qwen-VL series has undergone a significant upgrade with the launch of two enhanced versions, Qwen-VL-Plus and Qwen-VL-Max. The key technical advancements in these versions include:</p>
+<p>Substantially boost in image-related reasoning capabilities;</p>
+<p>Considerable enhancement in recognizing, extracting, and analyzing details within images and texts contained therein;</p>
+<p>Support for high-definition images with resolutions above one million pixels and images of various aspect ratios.</p>
+<p>Model Name</p>
+<p>Model Description</p>
+<p>qwen-vl-plus</p>
+<p>Qwen&#x27;s</p>
+<p>Enhanced Large Visual Language Model</p>
+<p>. Significantly upgraded for detailed recognition capabilities and text recognition abilities, supporting ultra-high pixel resolutions up to millions of pixels and arbitrary aspect ratios for image input. It delivers significant performance across a broad range of visual tasks.</p>
+<p>qwen-vl-max</p>
+<p>Qwen&#x27;s</p>
+<p>Most Capable Large Visual Language Model</p>
+<p>. Compared to the enhanced version, further improvements have been made to visual reasoning and instruction-following capabilities, offering a higher level of visual perception and cognitive understanding. It delivers optimal performance on an even broader range of complex tasks.</p>
+<p>Compared to the open-source version of Qwen-VL, these two models perform on par with Gemini Ultra and GPT-4V in multiple text-image multimodal tasks, significantly surpassing the previous best results from open-source models.</p>
+<p>Notably, Qwen-VL-Max outperforms both GPT-4V from OpenAI and Gemini from Google in tasks on Chinese question answering and Chinese text comprehension. This breakthrough underscores the model’s advanced capabilities and its potential to set new standards in the field of multimodal AI research and application.</p>
+<p>Model</p>
+<p>DocVQA</p>
+<p>Document understanding</p>
+<p>ChartQA</p>
+<p>Chart understanding</p>
+<p>AI2D</p>
+<p>Science diagrams</p>
+<p>TextVQA</p>
+<p>Text reading</p>
+<p>MMMU</p>
+<p>College-level problems</p>
+<p>MathVista</p>
+<p>Mathematical reasoning</p>
+<p>MM-Bench-CN</p>
+<p>Natural image QA in Chinese</p>
+<p>Other Best</p>
+<p>Open-source LVLM</p>
+<p>81.6%</p>
+<p>(CogAgent)</p>
+<p>68.4%</p>
+<p>(CogAgent)</p>
+<p>73.7%</p>
+<p>(Fuyu-Medium)</p>
+<p>76.1%</p>
+<p>(CogAgent)</p>
+<p>45.9%</p>
+<p>(Yi-VL-34B)</p>
+<p>36.7%</p>
+<p>(SPHINX-V2)</p>
+<p>72.4%</p>
+<p>(InternLM-XComposer-VL)</p>
+<p>Gemini Pro</p>
+<p>88.1%</p>
+<p>74.1%</p>
+<p>73.9%</p>
+<p>74.6%</p>
+<p>47.9%</p>
+<p>45.2%</p>
+<p>74.3%</p>
+<p>Gemini Ultra</p>
+<p>90.9%</p>
+<p>80.8%</p>
+<p>1</p>
+<p>79.5%</p>
+<p>1</p>
+<p>82.3%</p>
+<p>1</p>
+<p>59.4%</p>
+<p>1</p>
+<p>53.0%</p>
+<p>1</p>
+<p>-</p>
+<p>GPT-4V</p>
+<p>88.4%</p>
+<p>78.5%</p>
+<p>78.2%</p>
+<p>78.0%</p>
+<p>56.8%</p>
+<p>49.9%</p>
+<p>73.9%</p>
+<p>Qwen-VL-Plus</p>
+<p>91.4%</p>
+<p>78.1%</p>
+<p>75.9%</p>
+<p>78.9%</p>
+<p>45.2%</p>
+<p>43.3%</p>
+<p>68.0%</p>
+<p>Qwen-VL-Max</p>
+<p>93.1%</p>
+<p>1</p>
+<p>79.8%</p>
+<p>2</p>
+<p>79.3%</p>
+<p>2</p>
+<p>79.5%</p>
+<p>2</p>
+<p>51.4%</p>
+<p>3</p>
+<p>50.0%</p>
+<p>2</p>
+<p>75.1%</p>
+<p>1</p>
+<p>New versions of the Qwen-VL-Plus and Qwen-VL-Max models not only exhibit exceptional benchmark performance but also demonstrate a marked improvement in problem-solving capabilities within real-world scenarios. These advanced models effortlessly engage in dialogue, identify celebrities and landmarks, generate text, and notably, have significantly enhanced their abilities to describe and interpret visual content.</p>
+<p>Here we present some practical examples:</p>
+<p>1. Basic Recognition Capabilities</p>
+<p>#</p>
+<p>The latest Qwen-VL models are now more adept at accurately describing and identifying complex information within images, as well as providing detailed background and answering related questions. For instance, Qwen-VL can recognize not only common objects, but also celebrities and landmarks. Qwen-VL can write poetry in various languages inspired by visuals, and analyze everyday screenshots.</p>
+<p>Example: celebrity recognition</p>
+<p>Next</p>
+<p>User</p>
+<p>who are they?</p>
+<p>Qwen-VL</p>
+<p>These are some of the most famous and highest-paid celebrities in the world. From left to right, top to bottom:</p>
+<p>Justin Bieber (Canadian singer)</p>
+<p>Lionel Messi (Argentine soccer player)</p>
+<p>Cristiano Ronaldo (Portuguese soccer player)</p>
+<p>Elon Musk (South African-born American entrepreneur and businessman)</p>
+<p>Kylie Jenner (American media personality and socialite)</p>
+<p>Taylor Swift (American singer-songwriter)</p>
+<p>Robert Downey Jr. (American actor)</p>
+<p>Scarlett Johansson (American actress)</p>
+<p>It’s worth noting that this is just a small sample of the many talented and successful celebrities out there, and that fame and wealth are not the only measures of success or importance.</p>
+<p>User</p>
+<p>their chinese name?</p>
+<p>Qwen-VL</p>
+<p>Here are the Chinese names of the celebrities mentioned:</p>
+<p>Justin Bieber: 贾斯汀·比伯</p>
+<p>Lionel Messi: 莱昂内尔·梅西</p>
+<p>Cristiano Ronaldo: 克里斯蒂亚诺·罗纳尔多</p>
+<p>Elon Musk: 埃隆·马斯克</p>
+<p>Kylie Jenner: 凯莉·詹娜</p>
+<p>Taylor Swift: 泰勒·斯威夫特</p>
+<p>Robert Downey Jr.: 小罗伯特·唐尼</p>
+<p>Scarlett Johansson: 斯嘉丽·约翰逊</p>
+<p>Note that these are just one possible translation of their names into Chinese, and there may be other variations used in different contexts or regions.</p>
+<p>Example: landmark recognition</p>
+<p>Next</p>
+<p>User</p>
+<p>Where is it in the picture? How did you recognize it?</p>
+<p>Qwen-VL</p>
+<p>The picture shows a busy street at night in New York City, USA. The Empire State Building can be seen in the background, which is a distinctive landmark of New York City. Therefore, I recognized it as New York City.</p>
+<p>Example: poem writing</p>
+<p>Next</p>
+<p>User</p>
+<p>Look at pictures and write a poem.</p>
+<p>Qwen-VL</p>
+<p>A rocky crag by the sea, A place of solitude and mystery. The water calm and blue, Reflecting the sky above, anew.</p>
+<p>The mountain stands tall and proud, Its peak reaching towards the clouds. A symbol of strength and resilience, Enduring through time’s relentless persistence.</p>
+<p>The world around may change and shift, But this mountain remains steadfast and uplifted. A reminder to us all, To stand firm in our own personal call.</p>
+<p>So let us take a moment to pause, And appreciate this natural cause. For in its beauty and grandeur, We find inspiration and renewal, forever.</p>
+<p>Example: mobile app screenshot understanding</p>
+<p>Next</p>
+<p>User</p>
+<p>Describe the image.</p>
+<p>Qwen-VL</p>
+<p>The image is a screenshot of an app displaying a map of Beijing, China. The map is centered on the Summer Palace and Yuyuantan Park. The app provides directions for driving from Yuyuantan Park to the Summer Palace. It offers two options: one takes 22 minutes and the other takes 25 minutes. The app also indicates that there are local plate restrictions on the route.</p>
+<p>2. Visual Agent Capability: The Essential Role of Localization</p>
+<p>#</p>
+<p>Beyond its fundamental capabilities in description and recognition, Qwen-VL also has impressive abilities to pinpoint and query specific elements. For instance, it can accurately highlight the black cars within an image. Moreover, Qwen-VL is also equipped to make judgments, deductions, and decisions based on the prevailing context of a scene.</p>
+<p>Example: Locate Whatever You Desire</p>
+<p>Next</p>
+<p>User</p>
+<p>Locate the red car</p>
+<p>Qwen-VL</p>
+<p>The red car is located in the bottom right corner of the image.</p>
+<p>Example: Contextually Anchored Image Description Generation</p>
+<p>Next</p>
+<p>User</p>
+<p>What does the pointed news talk about?</p>
+<p>Qwen-VL</p>
+<p>The pointed news is about OpenAI’s chatbot ChatGPT having personalized instructions to store your preferences.</p>
+<p>Example: Autonomous Driving</p>
+<p>Next</p>
+<p>User</p>
+<p>The current vehicle speed is 150km/h. According to the picture, how should the vehicle operate? A. To accelerate B. Slow down C. Maintain the original speed D. Parking Choose an answer and give reasons.</p>
+<p>Qwen-VL</p>
+<p>B. Slow down</p>
+<p>According to the traffic sign in the picture, the maximum speed limit for the current lane is 100 km/h. If the current vehicle speed is 150 km/h, it exceeds the speed limit and should slow down to comply with the traffic regulations.</p>
+<p>3. Visual Reasoning Capability: To Solve Real Problems</p>
+<p>#</p>
+<p>One of the most notable advancements in the latest Qwen-VL is its capacity for complex reasoning based on visual inputs. This enhanced visual reasoning capability goes well beyond mere content description, extending to the comprehension and interpretation of intricate representations such as flowcharts, diagrams, and other symbolic systems. In the realms of problem-solving and reasoning, Qwen-VL-Plus/Max excels not only in mathematical problem-solving and information organization but also in conducting more profound interpretations and analyses of charts and graphs.</p>
+<p>Example: Math</p>
+<p>Next</p>
+<p>User</p>
+<p>read the image and solve it step by step</p>
+<p>Qwen-VL</p>
+<p>The image shows two geometric figures, a rectangular prism and a cube, with their dimensions labeled. The problem asks to calculate the surface area and volume of these figures.</p>
+<p>For the rectangular prism:</p>
+<p>Length (l) = 4 cm</p>
+<p>Width (w) = 2 cm</p>
+<p>Height (h) = 3 cm</p>
+<p>Surface Area (SA) of a rectangular prism = 2lw + 2lh + 2wh Volume (V) of a rectangular prism = lwh</p>
+<p>Substituting the given values: SA = 2(4cm)(2cm) + 2(4cm)(3cm) + 2(2cm)(3cm) SA = 16cm² + 24cm² + 12cm² SA = 52cm²</p>
+<p>V = (4cm)(2cm)(3cm) V = 24cm³</p>
+<p>For the cube:</p>
+<p>Side length (a) = 3 dm</p>
+<p>Surface Area (SA) of a cube = 6a² Volume (V) of a cube = a³</p>
+<p>Substituting the given value: SA = 6(3dm)² SA = 6(9dm²) SA = 54dm²</p>
+<p>V = (3dm)³ V = 27dm³</p>
+<p>So, the surface area and volume for each figure are as follows:</p>
+<p>For the rectangular prism:</p>
+<p>Surface Area = 52 cm²</p>
+<p>Volume = 24 cm³</p>
+<p>For the cube:</p>
+<p>Surface Area = 54 dm²</p>
+<p>Volume = 27 dm³</p>
+<p>Example: Code</p>
+<p>Next</p>
+<p>User</p>
+<p>convert the process into a python code program</p>
+<p>Qwen-VL</p>
+<p>The image shows a Scratch programming block, which can be converted into Python code as follows:</p>
+<p>import</p>
+<p>random</p>
+<p># Set up the variables</p>
+<p>a</p>
+<p>=</p>
+<p>random</p>
+<p>.</p>
+<p>randint</p>
+<p>(</p>
+<p>1</p>
+<p>,</p>
+<p>50</p>
+<p>)</p>
+<p>b</p>
+<p>=</p>
+<p>random</p>
+<p>.</p>
+<p>randint</p>
+<p>(</p>
+<p>1</p>
+<p>,</p>
+<p>50</p>
+<p>)</p>
+<p>answer</p>
+<p>=</p>
+<p>a</p>
+<p>+</p>
+<p>b</p>
+<p># Ask the user for their input</p>
+<p>response</p>
+<p>=</p>
+<p>int</p>
+<p>(</p>
+<p>input</p>
+<p>(</p>
+<p>f</p>
+<p>&quot;What is</p>
+<p>{</p>
+<p>a</p>
+<p>}</p>
+<p>+</p>
+<p>{</p>
+<p>b</p>
+<p>}</p>
+<p>? &quot;</p>
+<p>))</p>
+<p># Check if the response matches the answer</p>
+<p>if</p>
+<p>response</p>
+<p>==</p>
+<p>answer</p>
+<p>:</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;Correct!&quot;</p>
+<p>)</p>
+<p>else</p>
+<p>:</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;Incorrect!&quot;</p>
+<p>)</p>
+<p>This Python code generates two random numbers between 1 and 50, adds them together to get the answer, and then asks the user for their response. It then checks if the response matches the answer, and prints out a message accordingly.</p>
+<p>Example: Table</p>
+<p>Next</p>
+<p>User</p>
+<p>Spot a data point that stands out in these charts and what that implicates. Then produce a detailed markdown table for all the data shown.</p>
+<p>Qwen-VL</p>
+<p>The most striking data point in these charts is the high percentage of plastic waste that is mismanaged in the United States, which stands at 4%. This implies that a significant portion of plastic waste in the US is not being properly disposed of or recycled, leading to environmental pollution and potential harm to ecosystems and human health.</p>
+<p>Here’s a detailed markdown table for all the data shown:</p>
+<p>Region</p>
+<p>Landfilled (2019)</p>
+<p>Mismanaged (2019)</p>
+<p>Incinerated (2019)</p>
+<p>Recycled (2019)</p>
+<p>World</p>
+<p>49%</p>
+<p>22%</p>
+<p>19%</p>
+<p>9%</p>
+<p>United States</p>
+<p>73%</p>
+<p>4%</p>
+<p>19%</p>
+<p>4%</p>
+<p>Europe</p>
+<p>44%</p>
+<p>6%</p>
+<p>38%</p>
+<p>12%</p>
+<p>Asia (excluding China and India)</p>
+<p>39%</p>
+<p>34%</p>
+<p>19%</p>
+<p>8%</p>
+<p>Note: The data source for this information is the OECD (Organisation for Economic Co-operation and Development), and the percentages represent the share of plastic waste that is recycled, landfilled, incinerated, and mismanaged in each region in 2019.</p>
+<p>Example: Reasoning</p>
+<p>Next</p>
+<p>User</p>
+<p>Look at this sequence of three shapes. What shape should come as the fourth shape? Explain your reasoning with detailed descriptions of the first shapes.</p>
+<p>Qwen-VL</p>
+<p>The sequence of shapes is a triangle, square, and pentagon, followed by a question mark. This pattern suggests that the next shape in the sequence should be a hexagon. The pattern appears to be based on the number of sides in each shape, with each subsequent shape having one more side than the previous one. Therefore, the fourth shape should have six sides, making it a hexagon.</p>
+<p>User</p>
+<p>翻译成中文</p>
+<p>Qwen-VL</p>
+<p>看这个三个形状的序列。下一个形状应该是什么形状？解释你的推理过程。 形状序列是三角形、正方形和五边形，然后是一个问号。这表明下一个形状应该是六边形。这个序列似乎基于每个形状的边数，每个后续形状比前一个形状多一条边。因此，第四个形状应该有六条边，使它成为一个六边形。</p>
+<p>Example: Model Flow</p>
+<p>Next</p>
+<p>User</p>
+<p>explain the picture</p>
+<p>Qwen-VL</p>
+<p>The image presents a three-stage training pipeline for the Qwen-VL series, a visual language model. Each stage is represented by a box labeled “QwenLM” and is accompanied by a smaller box indicating the type of data used in that stage.</p>
+<p>In Stage 1, the model is pre-trained using image-text pairs. This stage involves learning from a large dataset of images and their corresponding text descriptions to understand the relationship between visual and linguistic information.</p>
+<p>Stage 2 is multi-task pre-training with multi-task and interleaved VL data. Here, the model is trained on multiple tasks simultaneously, such as image captioning, visual question answering, and referring expression comprehension. The use of interleaved data helps the model learn to switch between tasks efficiently.</p>
+<p>Finally, in Stage 3, the model undergoes supervised finetuning with chat-interleaved VL data. This stage involves refining the model’s performance on specific tasks using labeled data. The chat-interleaved data provides a more conversational context for the model to learn from, enhancing its ability to understand and respond to natural language queries.</p>
+<p>Overall, this three-stage training pipeline aims to develop a robust visual language model capable of understanding and generating human-like responses to visual and linguistic inputs.</p>
+<p>4. Text Information Recognition &amp; Processing</p>
+<p>#</p>
+<p>Text processing in images has also improved significantly, especially in terms of recognizing Chinese and English text. Qwen-VL-Plus/Max can now efficiently extract information from tables and documents and reformat this information to meet custom output requirements. In addition, it has an efficient mechanism for identifying and converting dense text, which is very effective in dealing with documents that contain a lot of information. It supports images with extreme aspect ratios, ensuring the flexibility to process diverse visual content.</p>
+<p>Example: Information Retrieval</p>
+<p>Next</p>
+<p>User</p>
+<p>Please read the text in this image and return the information in the following JSON format (note xxx is placeholder, if the information is not available in the image, put “N/A” instead). {“class”: xxx, “DLN”: xxx, “DOB”: xxx, “Name”: xxx, “Address”: xxx, “EXP”: xxx, “ISS”: xxX, “SEX”: xxx, “HGT”: xxx, “WGT”: xxx, “EYES”: xxx, “HAIR”: xxX, “DONOR”: xxx}</p>
+<p>Qwen-VL</p>
+<p>{“class”: “C”, “DLN”: “I1234568”, “DOB”: “08/31/1977”, “Name”: “IMA CARDHOLDER”, “Address”: “2570 24TH STREET ANYTOWN, CA 95818”, “EXP”: “08/31/2014”, “ISS”: “08/31/2009”, “SEX”: “F”, “HGT”: “5’-05&quot;”, “WGT”: “125 lb”, “EYES”: “BRN”, “HAIR”: “BRN”, “DONOR”: “YES”}</p>
+<p>Example: Text Information Recognition &amp; Processing</p>
+<p>Next</p>
+<p>User</p>
+<p>规范格式输出图中所有文字</p>
+<p>Qwen-VL</p>
+<p>图片中的文字如下：</p>
+<p>学习提示</p>
+<p>郭沫若的诗集《女神》是中国新诗的代表作品，它以崭新的内容和形式，表达了“五四”时期狂飙突进的时代精神。《立在地球边上放号》是《女神》中富有代表性的一首诗。诗人设想站在地球边上全方位俯瞰地球，放声呼唤，纵情高歌，想象着那怒涌的白云、壮丽的北冰洋和狂暴的太平洋，意在赞美摧毁旧世界、创造新生活的雄强之力，体现了“五四”所焕发的自由宏阔、雄奇奔放的气概。阅读时要注意联系“五四”特定的时代氛围来理解这首诗的内涵与形式特征。</p>
+<p>闻一多的《红烛》化用“蜡炬”这一古典意象，赋予它新的含义，赞美的红烛以“烧蜡成灰”来点亮世界的奉献精神。注意体会诗人如何借助与红烛的“对话”表达青春的困惑与希望，以及对理想的坚毅追求。洋溢在诗中的幻想和情绪渲染，叹词的回环使用，诗句长短错落形成的节奏美，也是欣赏时关注的。</p>
+<p>昌耀的《峨日朵雪峰之侧》内蕴丰富，阅读时要注意发挥想象，体味“雪峰”、“太阳”、“蜘蛛”等意象营造出的凝重而又壮美的氛围，感受其中蕴含的谦卑而强劲的生命力量。</p>
+<p>雪莱的《致云雀》意蕴深刻，比喻新颖，要注意体会诗人的情感，理解云雀的象征意义；把握作品节与节之间环环相扣的特点，欣赏诗人想象的奇特和运用修辞手法的大胆、灵活。</p>
+<p>学习这组诗作，要多借助朗读，理清诗歌的抒情脉络，把握意象的内涵，感悟诗人抒发的情思，体会象征手法的运用。</p>
+<p>第一单元</p>
+<p>11</p>
+<p>请注意，图片中的文字可能需要进一步的排版和格式化，以便于阅读和理解。如果您需要帮助，请随时告诉我。</p>
+<p>Example: Text Information Recognition &amp; Processing</p>
+<p>Next</p>
+<p>User</p>
+<p>A brief summary of the blog</p>
+<p>Qwen-VL</p>
+<p>The blog post announces several new updates and improvements to OpenAI’s platform, including:</p>
+<p>GPT-4 Turbo with a 128K context window, which is more capable and supports a 128K context window.</p>
+<p>New Assistants API that makes it easier for developers to build their own assistive AI apps and tools.</p>
+<p>New multimodal capabilities in the platform, including text-to-speech (TTS).</p>
+<p>Improved instruction following and JSON mode.</p>
+<p>Reproducible outputs and log probabilities.</p>
+<p>Updated GPT-3.5 Turbo with a 16K context window by default.</p>
+<p>The post also mentions that these updates will be rolled out to all paying customers starting at 10am PT today.</p>
+<p>How to Use</p>
+<p>#</p>
+<p>Now you can access Qwen-VL-Plus and Qwen-VL-Max through the Huggingface Spaces, the Qwen website, and Dashscope APIs.</p>
+<p>Try Qwen-VL-Plus (</p>
+<p>https://huggingface.co/spaces/Qwen/Qwen-VL-Plus</p>
+<p>) and Qwen-VL-Max (</p>
+<p>https://huggingface.co/spaces/Qwen/Qwen-VL-Max</p>
+<p>) in the Huggingface Spaces</p>
+<p>Log in to the QianWen web portal at</p>
+<p>https://tongyi.aliyun.com/qianwen</p>
+<p>, and switch to “Image Understanding” mode to harness the latest Qwen-VL-Max capabilities.</p>
+<p>Access the powerful APIs of Qwen-VL-Plus and Qwen-VL-Max through the Dashscope platform (</p>
+<p>https://help.aliyun.com/zh/dashscope/developer-reference/vl-plus-quick-start</p>
+<p>).</p>
+<p>Summary</p>
+<p>#</p>
+<p>Qwen-VL-Plus and Qwen-VL-Max make significant strides in enhancing high-resolution recognition, text analysis, and image reasoning capabilities. These models now match the performance of GPT4-v and Gemini, outperforming all other open-source and proprietary models in many tasks, such as MMMU, CMMMU, and MathVista. They achieve world-class results in document analysis (DocVQA) and Chinese language-related image understanding (MM-Bench-CN).</p>
+<p>Our objective is to continually tap into and elevate the potential of Qwen-VL, enabling it to make a difference across a broader range of applications. We can envision Qwen-VL as an assistant equipped with superhuman visual and linguistic comprehension skills that can provide robust support in everyday dialogues as well as complex scenarios like driving environments and programming contexts.</p>
+<p>While there is still a long way to go, we are confident that Qwen-VL will evolve to perceive and understand the world akin to human cognition through continuous optimization and expansion!</p>
+<p>Our Official Website:</p>
+<p>https://tongyi.aliyun.com/qianwen</p>
+<p>Github:</p>
+<p>https://github.com/QwenLM/Qwen-VL</p>
+<p>Huggingface:</p>
+<p>http://huggingface.co/Qwen/Qwen-VL-Chat</p>
+<p>ModelScope:</p>
+<p>https://modelscope.cn/studios/qwen/Qwen-VL-Chat-Demo</p>
+<p>API:</p>
+<p>https://help.aliyun.com/zh/dashscope/developer-reference/tongyi-qianwen-vl-plus-api</p>
+<p>Discord:</p>
+<p>https://discord.gg/CV4E9rpNSD</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

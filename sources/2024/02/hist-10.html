@@ -1,0 +1,1109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Introducing Qwen1.5 | Qwen</title></head><body>
+<p>Introducing Qwen1.5 | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Introducing Qwen1.5</p>
+<p>February 4, 2024</p>
+<p>· 14 min · 2895 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>DEMO</p>
+<p>DISCORD</p>
+<p>Introduction</p>
+<p>#</p>
+<p>In recent months, our focus has been on developing a “good” model while optimizing the developer experience. As we progress towards</p>
+<p>Qwen1.5</p>
+<p>, the next iteration in our Qwen series, this update arrives just before the Chinese New Year.</p>
+<p>With Qwen1.5, we are open-sourcing base and chat models across six sizes: 0.5B, 1.8B, 4B, 7B, 14B, 32B, 72B, and 110B, and also an MoE model (see</p>
+<p>blog</p>
+<p>for more information). In line with tradition, we’re also providing quantized models, including Int4 and Int8 GPTQ models, as well as AWQ and GGUF quantized models. To enhance the developer experience, we’ve merged Qwen1.5’s code into Hugging Face transformers, making it accessible with</p>
+<p>transformers&gt;=4.37.0</p>
+<p>without needing</p>
+<p>trust_remote_code</p>
+<p>.</p>
+<p>We’ve collaborated with frameworks like</p>
+<p>vLLM</p>
+<p>,</p>
+<p>SGLang</p>
+<p>for deployment,</p>
+<p>AutoAWQ</p>
+<p>,</p>
+<p>AutoGPTQ</p>
+<p>for quantization,</p>
+<p>Axolotl</p>
+<p>,</p>
+<p>LLaMA-Factory</p>
+<p>for finetuning, and</p>
+<p>llama.cpp</p>
+<p>for local LLM inference, all of which now support Qwen1.5. The Qwen1.5 series is available on platforms such as</p>
+<p>Ollama</p>
+<p>and</p>
+<p>LMStudio</p>
+<p>. Additionally, API services are offered not only on DashScope but also on</p>
+<p>together.ai</p>
+<p>, with global accessibility. Visit</p>
+<p>here</p>
+<p>to get started, and we recommend trying out</p>
+<p>Qwen1.5-72B-chat</p>
+<p>.</p>
+<p>This release brings substantial improvements to the alignment of chat models with human preferences and enhanced multilingual capabilities. All models now uniformly support a context length of up to 32768 tokens. There have also been minor improvements in the quality of base language models that may benefit your finetuning endeavors. This step represents a small stride toward our objective of creating a truly “good” model.</p>
+<p>Performance</p>
+<p>#</p>
+<p>To provide a better understanding of the performance of Qwen1.5, we have conducted a comprehensive evaluation of both base and chat models on different capabilities, including basic capabilities such as language understanding, coding, reasoning, multilingual capabilities, human preference, agent, retrieval-augmented generation (RAG), etc.</p>
+<p>Basic Capabilities</p>
+<p>#</p>
+<p>To assess the basic capabilities of language models, we have conducted evaluations on traditional benchmarks, including MMLU (5-shot), C-Eval, Humaneval, GS8K, BBH, etc.</p>
+<p>Model</p>
+<p>MMLU</p>
+<p>C-Eval</p>
+<p>GSM8K</p>
+<p>MATH</p>
+<p>HumanEval</p>
+<p>MBPP</p>
+<p>BBH</p>
+<p>CMMLU</p>
+<p>GPT-4</p>
+<p>86.4</p>
+<p>69.9</p>
+<p>92.0</p>
+<p>45.8</p>
+<p>67.0</p>
+<p>61.8</p>
+<p>86.7</p>
+<p>71.0</p>
+<p>Llama2-7B</p>
+<p>46.8</p>
+<p>32.5</p>
+<p>16.7</p>
+<p>3.3</p>
+<p>12.8</p>
+<p>20.8</p>
+<p>38.2</p>
+<p>31.8</p>
+<p>Llama2-13B</p>
+<p>55.0</p>
+<p>41.4</p>
+<p>29.6</p>
+<p>5.0</p>
+<p>18.9</p>
+<p>30.3</p>
+<p>45.6</p>
+<p>38.4</p>
+<p>Llama2-34B</p>
+<p>62.6</p>
+<p>-</p>
+<p>42.2</p>
+<p>6.2</p>
+<p>22.6</p>
+<p>33.0</p>
+<p>44.1</p>
+<p>-</p>
+<p>Llama2-70B</p>
+<p>69.8</p>
+<p>50.1</p>
+<p>54.4</p>
+<p>10.6</p>
+<p>23.7</p>
+<p>37.7</p>
+<p>58.4</p>
+<p>53.6</p>
+<p>Mistral-7B</p>
+<p>64.1</p>
+<p>47.4</p>
+<p>47.5</p>
+<p>11.3</p>
+<p>27.4</p>
+<p>38.6</p>
+<p>56.7</p>
+<p>44.7</p>
+<p>Mixtral-8x7B</p>
+<p>70.6</p>
+<p>-</p>
+<p>74.4</p>
+<p>28.4</p>
+<p>40.2</p>
+<p>60.7</p>
+<p>-</p>
+<p>-</p>
+<p>Qwen1.5-7B</p>
+<p>61.0</p>
+<p>74.1</p>
+<p>62.5</p>
+<p>20.3</p>
+<p>36.0</p>
+<p>37.4</p>
+<p>40.2</p>
+<p>73.1</p>
+<p>Qwen1.5-14B</p>
+<p>67.6</p>
+<p>78.7</p>
+<p>70.1</p>
+<p>29.2</p>
+<p>37.8</p>
+<p>44.0</p>
+<p>53.7</p>
+<p>77.6</p>
+<p>Qwen1.5-32B</p>
+<p>73.4</p>
+<p>83.5</p>
+<p>77.4</p>
+<p>36.1</p>
+<p>37.2</p>
+<p>49.4</p>
+<p>66.8</p>
+<p>82.3</p>
+<p>Qwen1.5-72B</p>
+<p>77.5</p>
+<p>84.1</p>
+<p>79.5</p>
+<p>34.1</p>
+<p>41.5</p>
+<p>53.4</p>
+<p>65.5</p>
+<p>83.5</p>
+<p>At every model size, Qwen1.5 demonstrates strong performance across the diverse evaluation benchmarks. In particular, Qwen1.5-72B outperforms Llama2-70B across all benchmarks, showcasing its exceptional capabilities in language understanding, reasoning, and math.</p>
+<p>In light of the recent surge in interest for small language models, we have compared Qwen1.5 with sizes smaller than 7 billion parameters, against the most outstanding small-scale models within the community. The results are shown below:</p>
+<p>Model</p>
+<p>Non-Emb Params</p>
+<p>MMLU</p>
+<p>C-Eval</p>
+<p>GSM8K</p>
+<p>MATH</p>
+<p>HumanEval</p>
+<p>MBPP</p>
+<p>BBH</p>
+<p>CMMLU</p>
+<p>Tinyllama-1.1B</p>
+<p>1.1B</p>
+<p>24.3</p>
+<p>25.0</p>
+<p>2.3</p>
+<p>0.7</p>
+<p>6.7</p>
+<p>19.9</p>
+<p>28.8</p>
+<p>24.0</p>
+<p>Gemini-Nano-3B</p>
+<p>-</p>
+<p>-</p>
+<p>-</p>
+<p>22.8</p>
+<p>-</p>
+<p>-</p>
+<p>27.2</p>
+<p>42.4</p>
+<p>-</p>
+<p>StableLM-Zephyr-3B</p>
+<p>2.7B</p>
+<p>45.9</p>
+<p>30.3</p>
+<p>52.5</p>
+<p>12.5</p>
+<p>35.4</p>
+<p>31.9</p>
+<p>37.7</p>
+<p>30.9</p>
+<p>Phi-2</p>
+<p>2.5B</p>
+<p>52.7</p>
+<p>23.4</p>
+<p>57.2</p>
+<p>3.5</p>
+<p>47.6</p>
+<p>55.0</p>
+<p>43.4</p>
+<p>24.2</p>
+<p>MiniCPM-2B</p>
+<p>2.4B</p>
+<p>53.5</p>
+<p>51.1</p>
+<p>53.8</p>
+<p>10.2</p>
+<p>50.0</p>
+<p>47.3</p>
+<p>36.9</p>
+<p>51.1</p>
+<p>Gemma-2B</p>
+<p>2.0B</p>
+<p>42.3</p>
+<p>-</p>
+<p>17.7</p>
+<p>11.8</p>
+<p>22.0</p>
+<p>29.2</p>
+<p>35.2</p>
+<p>-</p>
+<p>Qwen1.5-0.5B</p>
+<p>0.3B</p>
+<p>39.2</p>
+<p>50.5</p>
+<p>22.0</p>
+<p>3.1</p>
+<p>12.2</p>
+<p>6.8</p>
+<p>18.3</p>
+<p>46.6</p>
+<p>Qwen1.5-1.8B</p>
+<p>1.2B</p>
+<p>46.8</p>
+<p>59.7</p>
+<p>38.4</p>
+<p>10.1</p>
+<p>20.1</p>
+<p>18.0</p>
+<p>24.2</p>
+<p>57.8</p>
+<p>Qwen1.5-4B</p>
+<p>3.1B</p>
+<p>56.1</p>
+<p>67.6</p>
+<p>57.0</p>
+<p>10.0</p>
+<p>25.6</p>
+<p>29.2</p>
+<p>32.5</p>
+<p>66.7</p>
+<p>Qwen1.5-MoE-A2.7B</p>
+<p>2.0B</p>
+<p>62.5</p>
+<p>79.2</p>
+<p>61.5</p>
+<p>21.9</p>
+<p>34.2</p>
+<p>36.6</p>
+<p>39.1</p>
+<p>79.2</p>
+<p>We can confidently assert that Qwen1.5 base models under 7 billion parameters are highly competitive with the leading small-scale models in the community. In the future, we will continue to improve the quality of small models and exploring methods for effectively transferring the advanced capabilities inherent in larger models into the smaller ones.</p>
+<p>Aligning with Human Preference</p>
+<p>#</p>
+<p>Alignment aims to enhance instruction-following capabilities of LLMs and help provide responses that are closely aligned with human preferences. Recognizing the significance of integrating human preferences into the learning process, we effectively employed techniques such as Direct Policy Optimization (DPO) and Proximal Policy Optimization (PPO) in aligning the latest Qwen series.</p>
+<p>However, assessing the quality of such chat models poses a significant challenge. Admittedly, while comprehensive human evaluation is the optimal approach, it faces significant challenges pertaining to scalability and reproducibility. Therefore, we initially evaluate our models on two widely-used benchmarks, utilizing advanced LLMs as judges: MT-Bench and Alpaca-Eval. The results are presented below:</p>
+<p>We notice there are non-negligible variance in the scores on MT-Bench. So we have three runs with different seeds in our results and we report the average score with standard deviation.</p>
+<p>Models</p>
+<p>MT-Bench</p>
+<p>AlpacaEval 2.0</p>
+<p>Avg. Score</p>
+<p>Win Rate</p>
+<p>Length</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>8.61</p>
+<p>0.04</p>
+<p>(8.67/8.61/8.56)</p>
+<p>27.18</p>
+<p>1.30</p>
+<p>1600</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>7.91</p>
+<p>0.11</p>
+<p>(7.99/7.99/7.77)</p>
+<p>19.7</p>
+<p>1.12</p>
+<p>1608</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>7.60</p>
+<p>0.05</p>
+<p>(7.58/7.55/7.66)</p>
+<p>13.20</p>
+<p>1.43</p>
+<p>1606</p>
+<p>Despite still significantly trailing behind GPT-4-Turbo, the largest open-source Qwen1.5 model, Qwen1.5-72B-Chat, exhibits superior performance, surpassing Claude-2.1, GPT-3.5-Turbo-0613, Mixtral-8x7b-instruct, and TULU 2 DPO 70B, being on par with Mistral Medium, on both MT-Bench and Alpaca-Eval v2.</p>
+<p>Furthermore, although the scoring of LLM Judges may seemingly correlate with the lengths of responses, our observations indicate that our models do not generate lengthy responses to manipulate the bias of LLM judges. The average length of Qwen1.5-Chat on AlpacaEval 2.0 is only 1618, which aligns with the length of GPT-4 and is shorter than that of GPT-4-Turbo. Additionally, our experiments with our web service and app also reveal that users prefer the majority of responses from the new chat models.</p>
+<p>Multilingual Understanding of Base Models</p>
+<p>#</p>
+<p>We have carefully selected a diverse set of 12 languages from Europe, East Asia, and Southeast Asia to thoroughly evaluate the multilingual capabilities of our foundational model. In order to accomplish this, we have curated test sets from the community’s open-source repositories, covering four distinct dimensions: Exams, Understanding, Translation, and Math. The table below provides detailed information about each test set, including evaluation settings, metrics, and the languages they encompass:</p>
+<p>Dataset</p>
+<p>Category</p>
+<p>Method/Metric</p>
+<p>Languages</p>
+<p>MMLU-multi</p>
+<p>Exams</p>
+<p>5-shot/Acc</p>
+<p>ar, es, fr, pt, de, it, ru, ja, ko, id</p>
+<p>M3Exams</p>
+<p>Exams</p>
+<p>5-shot/Acc</p>
+<p>pt, it, vi, th</p>
+<p>BELEBELE</p>
+<p>Understanding</p>
+<p>5-shot/Acc</p>
+<p>ar, es, fr, pt, de, it, ru, ja, ko, vi, th, id</p>
+<p>XWinograd</p>
+<p>Understanding</p>
+<p>5-shot/Acc</p>
+<p>fr, pt, ru, ja</p>
+<p>XCOPA</p>
+<p>Understanding</p>
+<p>5-shot/Acc</p>
+<p>vi, id, th</p>
+<p>PAWS-X</p>
+<p>Understanding</p>
+<p>5-shot/Acc</p>
+<p>es, fr, de, ja, ko</p>
+<p>XStoryCloze</p>
+<p>Understanding</p>
+<p>0-shot/Acc</p>
+<p>ar, es, ru, id</p>
+<p>Flores(zh/en↔xx)</p>
+<p>Translation</p>
+<p>5-shot/BLEU</p>
+<p>ar, es, fr, pt, de, it, ru, ja, ko, vi, th, id</p>
+<p>MGSM</p>
+<p>Math</p>
+<p>8-shot/Acc</p>
+<p>es, fr, ru, de, ja, th</p>
+<p>The detailed results are demonstrated below:</p>
+<p>Models</p>
+<p>Exams</p>
+<p>Understanding</p>
+<p>Math</p>
+<p>Translation</p>
+<p>GPT-3.5</p>
+<p>52.24</p>
+<p>71.84</p>
+<p>32.80</p>
+<p>31.85</p>
+<p>GPT-4</p>
+<p>71.64</p>
+<p>83.82</p>
+<p>80.13</p>
+<p>34.37</p>
+<p>Llama2-7B</p>
+<p>34.03</p>
+<p>50.13</p>
+<p>9.40</p>
+<p>22.19</p>
+<p>Llama2-13B</p>
+<p>39.55</p>
+<p>57.26</p>
+<p>16.80</p>
+<p>25.89</p>
+<p>Llama2-70B</p>
+<p>55.88</p>
+<p>73.19</p>
+<p>40.20</p>
+<p>31.56</p>
+<p>Mistral-7B</p>
+<p>47.12</p>
+<p>63.30</p>
+<p>26.33</p>
+<p>23.33</p>
+<p>Mixtral-8x7B</p>
+<p>56.08</p>
+<p>70.70</p>
+<p>45.00</p>
+<p>29.78</p>
+<p>Qwen1.5-0.5B</p>
+<p>26.98</p>
+<p>44.08</p>
+<p>3.13</p>
+<p>9.17</p>
+<p>Qwen1.5-1.8B</p>
+<p>33.57</p>
+<p>48.37</p>
+<p>6.47</p>
+<p>16.19</p>
+<p>Qwen1.5-4B</p>
+<p>41.43</p>
+<p>59.76</p>
+<p>21.33</p>
+<p>23.34</p>
+<p>Qwen1.5-MoE-A2.7B</p>
+<p>44.54</p>
+<p>61.08</p>
+<p>30.20</p>
+<p>27.35</p>
+<p>Qwen1.5-7B</p>
+<p>47.70</p>
+<p>67.63</p>
+<p>37.27</p>
+<p>28.36</p>
+<p>Qwen1.5-14B</p>
+<p>55.72</p>
+<p>74.10</p>
+<p>49.93</p>
+<p>31.69</p>
+<p>Qwen1.5-72B</p>
+<p>66.35</p>
+<p>78.16</p>
+<p>61.67</p>
+<p>35.57</p>
+<p>The base models of Qwen1.5 showcase impressive multilingual capabilities, as demonstrated by its performance across a diverse set of 12 languages. In evaluations covering various dimensions such as exams, understanding, translation, and math, Qwen1.5 consistently delivers strong results. From languages like Arabic, Spanish, and French to Japanese, Korean, and Thai, Qwen1.5 demonstrates its ability to comprehend and generate high-quality content across different linguistic contexts. We compared Qwen1.5-72B-Chat with GPT-3.5, and the results are shown below:</p>
+<p>These results demonstrate the strong multilingual capabilities of Qwen1.5 chat models, which can serve downstream applications, such as translation, language understanding, and multilingual chat. Also, we believe that the improvements in multilingual capabilities can also level up the general capabilities.</p>
+<p>Support of Long Context</p>
+<p>#</p>
+<p>With the increasing demand for long-context understanding, we have expanded the capability of all models to support contexts up to 32K tokens. We have evaluated the performance of Qwen1.5 models on the</p>
+<p>L-Eval benchmark</p>
+<p>, which measures the ability of models to generate responses based on long context. The results are shown below:</p>
+<p>Models</p>
+<p>Coursera</p>
+<p>GSM</p>
+<p>QuALITY</p>
+<p>TOEFL</p>
+<p>SFiction</p>
+<p>Avg.</p>
+<p>GPT3.5-turbo-16k</p>
+<p>63.51</p>
+<p>84.00</p>
+<p>61.38</p>
+<p>78.43</p>
+<p>64.84</p>
+<p>70.43</p>
+<p>Claude1.3-100k</p>
+<p>60.03</p>
+<p>88.00</p>
+<p>73.76</p>
+<p>83.64</p>
+<p>72.65</p>
+<p>75.62</p>
+<p>GPT4-32k</p>
+<p>75.58</p>
+<p>96.00</p>
+<p>82.17</p>
+<p>84.38</p>
+<p>74.99</p>
+<p>82.62</p>
+<p>Qwen-72B-Chat</p>
+<p>58.13</p>
+<p>76.00</p>
+<p>77.22</p>
+<p>86.24</p>
+<p>69.53</p>
+<p>73.42</p>
+<p>Qwen1.5-0.5B-Chat</p>
+<p>30.81</p>
+<p>6.00</p>
+<p>34.16</p>
+<p>40.52</p>
+<p>49.22</p>
+<p>32.14</p>
+<p>Qwen1.5-1.8B-Chat</p>
+<p>39.24</p>
+<p>37.00</p>
+<p>42.08</p>
+<p>55.76</p>
+<p>44.53</p>
+<p>43.72</p>
+<p>Qwen1.5-4B-Chat</p>
+<p>54.94</p>
+<p>47.00</p>
+<p>57.92</p>
+<p>69.15</p>
+<p>56.25</p>
+<p>57.05</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>59.74</p>
+<p>60.00</p>
+<p>64.36</p>
+<p>79.18</p>
+<p>62.50</p>
+<p>65.16</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>69.04</p>
+<p>79.00</p>
+<p>74.75</p>
+<p>83.64</p>
+<p>75.78</p>
+<p>76.44</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>71.95</p>
+<p>82.00</p>
+<p>77.72</p>
+<p>85.50</p>
+<p>73.44</p>
+<p>78.12</p>
+<p>In terms of the performance, even a small model like Qwen1.5-7B-Chat demonstrates competitive performance against GPT-3.5 on 4 out of 5 tasks. Our best model, Qwen1.5-72B-Chat, significantly outperforms GPT3.5-turbo-16k and only slightly falls behind GPT4-32k. These results highlight our outstanding performance within 32K tokens, yet they do not imply that our models are limited to supporting only 32K tokens. You can modify</p>
+<p>max_position_embedding</p>
+<p>and</p>
+<p>sliding_window</p>
+<p>in</p>
+<p>config.json</p>
+<p>to a larger value to see if the model performance is still satisfactory for your tasks.</p>
+<p>Capabilities to Connect with External Systems</p>
+<p>#</p>
+<p>Large language models (LLMs) are popular in part due to their ability to integrate external knowledge and tools. Retrieval-Augmented Generation (RAG) has gained traction as it mitigates common LLM issues like hallucination, real-time data shortage, and private information handling. Additionally, strong LLMs typically excel at using APIs and tools via function calling, making them ideal for serving as AI agents.</p>
+<p>We first assess the performance of Qwen1.5-Chat on</p>
+<p>RGB</p>
+<p>, an RAG benchmark for which we have not performed any specific optimization:</p>
+<p>RGB English Benchmark for Retrieval-Augmented Generation</p>
+<p>Models</p>
+<p>Noise 0.8 (Acc.↑)</p>
+<p>Rejection 1.0 (Acc.↑)</p>
+<p>Integration 0.4 (Acc.↑)</p>
+<p>Counterfactual (Acc.↑)</p>
+<p>GPT4-Turbo</p>
+<p>85.67</p>
+<p>47.33</p>
+<p>60.00</p>
+<p>90.00</p>
+<p>GPT3.5-Turbo</p>
+<p>74.33</p>
+<p>27.67</p>
+<p>47.00</p>
+<p>21.00</p>
+<p>Llama2-70B-Chat</p>
+<p>82.00</p>
+<p>31.00</p>
+<p>56.00</p>
+<p>15.00</p>
+<p>Mistral-7B-Instruct-v0.2</p>
+<p>82.00</p>
+<p>31.00</p>
+<p>56.00</p>
+<p>15.00</p>
+<p>Mixtral-8x7B-Instruct-v0.1</p>
+<p>82.67</p>
+<p>37.00</p>
+<p>67.00</p>
+<p>8.00</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>77.67</p>
+<p>25.00</p>
+<p>52.00</p>
+<p>9.00</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>80.67</p>
+<p>24.00</p>
+<p>60.00</p>
+<p>8.00</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>81.67</p>
+<p>48.67</p>
+<p>61.00</p>
+<p>28.00</p>
+<p>RGB Chinese Benchmark for Retrieval-Augmented Generation</p>
+<p>Models</p>
+<p>Noise 0.8 (Acc.↑)</p>
+<p>Rejection 1.0 (Acc.↑)</p>
+<p>Integration 0.4 (Acc.↑)</p>
+<p>Counterfactual (Acc.↑)</p>
+<p>GPT4-Turbo</p>
+<p>75.00</p>
+<p>38.67</p>
+<p>63.00</p>
+<p>90.00</p>
+<p>GPT3.5-Turbo</p>
+<p>69.00</p>
+<p>13.00</p>
+<p>55.00</p>
+<p>25.00</p>
+<p>Llama2-70B-Chat</p>
+<p>28.00</p>
+<p>17.00</p>
+<p>32.00</p>
+<p>8.00</p>
+<p>Mistral-7B-Instruct-v0.2</p>
+<p>54.67</p>
+<p>28.67</p>
+<p>37.00</p>
+<p>4.00</p>
+<p>Mixtral-8x7B-Instruct-v0.1</p>
+<p>27.33</p>
+<p>4.00</p>
+<p>24.00</p>
+<p>4.00</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>71.00</p>
+<p>10.33</p>
+<p>54.00</p>
+<p>20.00</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>75.00</p>
+<p>16.67</p>
+<p>55.00</p>
+<p>22.00</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>76.00</p>
+<p>51.00</p>
+<p>66.00</p>
+<p>44.00</p>
+<p>We then assess Qwen’s capacity to function as a general-purpose agent by testing it on the</p>
+<p>T-Eval</p>
+<p>benchmark. None of the Qwen models have undergone any optimization tailored specifically for this benchmark:</p>
+<p>Agent Performance on T-Eval English</p>
+<p>Models</p>
+<p>Overall</p>
+<p>Instruct</p>
+<p>Plan</p>
+<p>Reason</p>
+<p>Retrieve</p>
+<p>Understand</p>
+<p>Review</p>
+<p>GPT4-Turbo</p>
+<p>86.4</p>
+<p>96.3</p>
+<p>87.8</p>
+<p>65.3</p>
+<p>88.9</p>
+<p>85.8</p>
+<p>94.5</p>
+<p>Llama-2-70B-Chat</p>
+<p>58.59</p>
+<p>77.80</p>
+<p>63.75</p>
+<p>39.07</p>
+<p>51.35</p>
+<p>50.34</p>
+<p>69.20</p>
+<p>Mistral-7B-Instruct-v0.2</p>
+<p>46.68</p>
+<p>63.57</p>
+<p>60.88</p>
+<p>32.59</p>
+<p>17.58</p>
+<p>38.08</p>
+<p>67.35</p>
+<p>Mixtral-8x7B-Instruct-v0.1</p>
+<p>62.15</p>
+<p>42.39</p>
+<p>46.48</p>
+<p>60.35</p>
+<p>76.69</p>
+<p>73.70</p>
+<p>73.31</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>59.67</p>
+<p>71.12</p>
+<p>62.95</p>
+<p>37.60</p>
+<p>61.17</p>
+<p>53.75</p>
+<p>71.46</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>71.77</p>
+<p>86.16</p>
+<p>73.09</p>
+<p>49.51</p>
+<p>72.07</p>
+<p>66.03</p>
+<p>83.78</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>76.69</p>
+<p>80.96</p>
+<p>83.12</p>
+<p>56.89</p>
+<p>80.17</p>
+<p>76.68</p>
+<p>82.34</p>
+<p>Agent Performance on T-Eval Chinese</p>
+<p>Models</p>
+<p>Overall</p>
+<p>Instruct</p>
+<p>Plan</p>
+<p>Reason</p>
+<p>Retrieve</p>
+<p>Understand</p>
+<p>Review</p>
+<p>GPT4-Turbo</p>
+<p>85.9</p>
+<p>97.6</p>
+<p>87.0</p>
+<p>68.4</p>
+<p>89.2</p>
+<p>86.8</p>
+<p>86.0</p>
+<p>Llama-2-70B-Chat</p>
+<p>51.15</p>
+<p>53.78</p>
+<p>56.65</p>
+<p>34.27</p>
+<p>48.24</p>
+<p>50.49</p>
+<p>63.45</p>
+<p>Mistral-7B-Instruct-v0.2</p>
+<p>46.26</p>
+<p>49.64</p>
+<p>61.82</p>
+<p>36.17</p>
+<p>20.26</p>
+<p>47.25</p>
+<p>62.42</p>
+<p>Mixtral-8x7B-Instruct-v0.1</p>
+<p>62.77</p>
+<p>26.38</p>
+<p>60.79</p>
+<p>62.02</p>
+<p>76.60</p>
+<p>77.74</p>
+<p>73.10</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>53.15</p>
+<p>60.56</p>
+<p>62.31</p>
+<p>42.07</p>
+<p>55.28</p>
+<p>55.76</p>
+<p>42.92</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>64.85</p>
+<p>84.25</p>
+<p>64.77</p>
+<p>54.68</p>
+<p>72.35</p>
+<p>68.88</p>
+<p>44.15</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>72.88</p>
+<p>97.50</p>
+<p>80.83</p>
+<p>58.11</p>
+<p>76.14</p>
+<p>71.94</p>
+<p>52.77</p>
+<p>To test the capabilities of tool using, also known as function calling, we follow our previous practice and use our opensourced evaluation</p>
+<p>benchmark</p>
+<p>for assessing the models’ ability to appropriately select and use tools:</p>
+<p>Tool-Use Benchmark</p>
+<p>Models</p>
+<p>Tool Selection (Acc.↑)</p>
+<p>Tool Input (Rouge-L↑)</p>
+<p>False Positive (Acc.↑)</p>
+<p>GPT-4</p>
+<p>98.0</p>
+<p>95.3</p>
+<p>76.1</p>
+<p>GPT-3.5</p>
+<p>74.5</p>
+<p>80.7</p>
+<p>19.4</p>
+<p>Llama-2-70B-Chat</p>
+<p>88.54</p>
+<p>70.36</p>
+<p>0.37</p>
+<p>Mistral-7B-Instruct-v0.2</p>
+<p>94.79</p>
+<p>82.81</p>
+<p>6.34</p>
+<p>Mixtral-8x7B-Instruct-v0.1</p>
+<p>99.31</p>
+<p>94.46</p>
+<p>31.34</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>95.83</p>
+<p>89.48</p>
+<p>92.54</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>93.06</p>
+<p>88.74</p>
+<p>92.91</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>95.14</p>
+<p>91.14</p>
+<p>98.51</p>
+<p>Finally, since the Python code interpreter has emerged as an increasingly powerful tool for advanced LLMs, we also evaluate our models’ capability in utilizing this tool on our previously open-sourced</p>
+<p>benchmark</p>
+<p>:</p>
+<p>Code Interpreter Benchmark</p>
+<p>Models</p>
+<p>Accuracy of Code Execution Results (%)</p>
+<p>Executable Rate of Code (%)</p>
+<p>Math↑</p>
+<p>Visualization-Hard↑</p>
+<p>Visualization-Easy↑</p>
+<p>General↑</p>
+<p>GPT-4</p>
+<p>82.8</p>
+<p>66.7</p>
+<p>60.8</p>
+<p>82.8</p>
+<p>GPT-3.5</p>
+<p>47.3</p>
+<p>33.3</p>
+<p>55.7</p>
+<p>74.1</p>
+<p>Mistral-7B-Instruct-v0.2</p>
+<p>25.5</p>
+<p>19.1</p>
+<p>44.3</p>
+<p>62.1</p>
+<p>Mixtral-8x7B-Instruct-v0.1</p>
+<p>47.8</p>
+<p>33.3</p>
+<p>54.4</p>
+<p>60.3</p>
+<p>Qwen1.5-7B-Chat</p>
+<p>54.0</p>
+<p>35.7</p>
+<p>36.7</p>
+<p>65.5</p>
+<p>Qwen1.5-14B-Chat</p>
+<p>62.1</p>
+<p>46.4</p>
+<p>48.1</p>
+<p>70.6</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>73.1</p>
+<p>52.3</p>
+<p>50.6</p>
+<p>87.9</p>
+<p>Larger Qwen1.5-Chat models generally outperform smaller ones, nearing GPT-4’s tool-use performance. However, in code interpreter tasks like math problem-solving and visualization, even the largest Qwen1.5-72B-Chat model lags significantly behind GPT-4 due to coding capabilities. We aim in future versions to enhance the coding capabilities of all Qwen models during both pre-training and alignment.</p>
+<p>Develop with Qwen1.5</p>
+<p>#</p>
+<p>The biggest difference in Qwen1.5 is the integration of Qwen1.5 to Hugging Face transformers. Since 4.37.0, you can use Qwen1.5 without our custom code, which means that you can load the model like the following:</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>AutoModelForCausalLM</p>
+<p># This is what we previously used</p>
+<p>model</p>
+<p>=</p>
+<p>AutoModelForCausalLM</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen-7B-Chat&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>,</p>
+<p>trust_remote_code</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p># This is what you can use now</p>
+<p>model</p>
+<p>=</p>
+<p>AutoModelForCausalLM</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen1.5-7B-Chat&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>)</p>
+<p>The usage of Qwen1.5 for chat is different from the previous version. You can use the following code to chat with Qwen1.5:</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>AutoModelForCausalLM</p>
+<p>,</p>
+<p>AutoTokenizer</p>
+<p>device</p>
+<p>=</p>
+<p>&quot;cuda&quot;</p>
+<p># the device to load the model onto</p>
+<p>model</p>
+<p>=</p>
+<p>AutoModelForCausalLM</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen1.5-14B-Chat-AWQ&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>)</p>
+<p>tokenizer</p>
+<p>=</p>
+<p>AutoTokenizer</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen1.5-14B-Chat-AWQ&quot;</p>
+<p>)</p>
+<p>prompt</p>
+<p>=</p>
+<p>&quot;Give me a short introduction to large language model.&quot;</p>
+<p>messages</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;system&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>&quot;You are a helpful assistant.&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>prompt</p>
+<p>}</p>
+<p>]</p>
+<p>text</p>
+<p>=</p>
+<p>tokenizer</p>
+<p>.</p>
+<p>apply_chat_template</p>
+<p>(</p>
+<p>messages</p>
+<p>,</p>
+<p>tokenize</p>
+<p>=</p>
+<p>False</p>
+<p>,</p>
+<p>add_generation_prompt</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p>model_inputs</p>
+<p>=</p>
+<p>tokenizer</p>
+<p>([</p>
+<p>text</p>
+<p>],</p>
+<p>return_tensors</p>
+<p>=</p>
+<p>&quot;pt&quot;</p>
+<p>)</p>
+<p>.</p>
+<p>to</p>
+<p>(</p>
+<p>device</p>
+<p>)</p>
+<p>generated_ids</p>
+<p>=</p>
+<p>model</p>
+<p>.</p>
+<p>generate</p>
+<p>(</p>
+<p>model_inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>,</p>
+<p>max_new_tokens</p>
+<p>=</p>
+<p>512</p>
+<p>)</p>
+<p>generated_ids</p>
+<p>=</p>
+<p>[</p>
+<p>output_ids</p>
+<p>[</p>
+<p>len</p>
+<p>(</p>
+<p>input_ids</p>
+<p>):]</p>
+<p>for</p>
+<p>input_ids</p>
+<p>,</p>
+<p>output_ids</p>
+<p>in</p>
+<p>zip</p>
+<p>(</p>
+<p>model_inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>,</p>
+<p>generated_ids</p>
+<p>)</p>
+<p>]</p>
+<p>response</p>
+<p>=</p>
+<p>tokenizer</p>
+<p>.</p>
+<p>batch_decode</p>
+<p>(</p>
+<p>generated_ids</p>
+<p>,</p>
+<p>skip_special_tokens</p>
+<p>=</p>
+<p>True</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>For chat models, we no longer use a specific</p>
+<p>model.chat()</p>
+<p>method, but instead we use</p>
+<p>model.generate()</p>
+<p>with the chat template written in</p>
+<p>tokenizer_config.json</p>
+<p>so that we can use</p>
+<p>tokenizer.apply_chat_template()</p>
+<p>to generate the input, and we use</p>
+<p>eos_token</p>
+<p>to control when to stop the generation.</p>
+<p>We also provide AWQ models and GPTQ models (including Int4 and Int8 models) for you to use Qwen1.5 in low-resource or deployment scenarios. As Huggingface transformers supports</p>
+<p>AWQ</p>
+<p>and</p>
+<p>GPTQ</p>
+<p>, you can use them in the same way above only with the corresponding model names.</p>
+<p>Furthermore, we have integrated our code to popular inference frameworks so that you can deploy your model easily. Now</p>
+<p>vLLM&gt;=0.3.0</p>
+<p>and</p>
+<p>SGLang&gt;=0.1.11</p>
+<p>officially support Qwen1.5. Check their official github repos and docs to learn about the detailed usage. Here we demonstrate an example to show how to use vLLM to build an OpenAI-API compatible interface for our model:</p>
+<p>python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen1.5-7B-Chat</p>
+<p>curl http://localhost:8000/v1/chat/completions</p>
+<p>\</p>
+<p>-H</p>
+<p>&quot;Content-Type: application/json&quot;</p>
+<p>\</p>
+<p>-d</p>
+<p>&#x27;{</p>
+<p>&quot;model&quot;: &quot;Qwen/Qwen1.5-7B-Chat&quot;,</p>
+<p>&quot;messages&quot;: [</p>
+<p>{&quot;role&quot;: &quot;system&quot;, &quot;content&quot;: &quot;You are a helpful assistant.&quot;},</p>
+<p>{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Tell me something about large language models.&quot;}</p>
+<p>]</p>
+<p>}&#x27;</p>
+<p>For users to run LLM locally, llama.cpp also provides support to Qwen1.5, and we officially provide quantized models in the GGUF format in our HF model hub. You can use the following code to run Qwen1.5 in llama.cpp:</p>
+<p>./main -m qwen1.5-7b-chat-q2_k.gguf -n</p>
+<p>512</p>
+<p>--color -i -cml -f prompts/chat-with-qwen.txt</p>
+<p>Besides, you can use the GGUF file with Ollama. Thanks to the support of</p>
+<p>Ollama</p>
+<p>, you can now directly use one line of command:</p>
+<p>ollama run qwen</p>
+<p>Or you can use the GGUF file to play with</p>
+<p>llamafile</p>
+<p>to run our models with a single file.</p>
+<p>To make a web demo locally, we advise you to use</p>
+<p>Text generation web UI</p>
+<p>which is very easy to use.</p>
+<p>For advanced developers that hope to train better or more suitable models for themselves, such as post-training, Qwen1.5 is supported by Hugging face</p>
+<p>trainer</p>
+<p>and Peft. Also, there are easy-to-use frameworks that support both supervised finetuning (SFT) and alignment (PPO, DPO, etc.). Now, both</p>
+<p>LLaMA-Factory</p>
+<p>and</p>
+<p>Axolotl</p>
+<p>have supported the training of Qwen1.5. We advise you to turn to their official github repos and docs for more advanced usages.</p>
+<p>If you would like to use Qwen1.5 for downstream applications, such as RAG, tool use, agent, you can now build OpenAI-API compatible API or run local models for famous frameworks, e.g.,</p>
+<p>LlamaIndex</p>
+<p>,</p>
+<p>LangChain</p>
+<p>,</p>
+<p>CrewAI</p>
+<p>.</p>
+<p>Overall, as we care about your developing experience, we not only have tried our best to provide good models to the community but also have made efforts to make things easier for all of you. We hope that you can enjoy using Qwen1.5 and that it can help you with your tasks of either research or applications.</p>
+<p>Conclusion</p>
+<p>#</p>
+<p>We are excited to introduce Qwen1.5, the next version of our Qwen series. In this release, we have opensourced both base and chat models of 6 sizes, including 0.5B, 1.8B, 4B, 7B, 14B, and 72B, and we have also provided quantized models. We have merged our code of Qwen1.5 to Hugging face transformers, and you can directly use it with</p>
+<p>transformers&gt;=4.37.0</p>
+<p>without</p>
+<p>trust_remote_code</p>
+<p>. Additionally, we have had frameworks, e.g., vLLM, SGLang, AutoGPTQ, etc., supported Qwen1.5. We believe from now on, using our models will be much easier. We believe that this release is though a small step towards model quality, but it is a big step towards developer experience. Hope you like it and enjoy using it. Join our</p>
+<p>Discord</p>
+<p>or</p>
+<p>WeChat</p>
+<p>to share your experience, comments, or whatever you like with us. We are looking forward to hearing from you.</p>
+<p>Citation</p>
+<p>#</p>
+<p>@misc{qwen1.5, title = {Introducing Qwen1.5}, url = {https://qwenlm.github.io/blog/qwen1.5/}, author = {Qwen Team}, month = {February}, year = {2024} }</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

@@ -8,6 +8,38 @@
       "snapshot": "arxiv-2104-12369.html",
       "archived_at": "2026-12-31",
       "file_size": 48101
+    },
+    {
+      "ref": "[^2]",
+      "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM（arXiv 初稿提交于 2021-04-09）",
+      "url": "https://arxiv.org/abs/2104.04473",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cc12b47489f1ebfdc234c6be45121f985af3b858fdab4749ceb5b8aad8a5b7ac"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions（arXiv 初稿提交于 2021-04-18）",
+      "url": "https://arxiv.org/abs/2104.08773",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "683f99c37eace7a8427d56629053715232c3cad421309101e2833235d6b23380"
+    },
+    {
+      "ref": "[^4]",
+      "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding（arXiv 初稿提交于 2021-04-20）",
+      "url": "https://arxiv.org/abs/2104.09864",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f2c2e01395cee65ffd2c59d82cb1e0fc0d79cc13b7a2a38bc928581bfd129f8"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Emerging Properties in Self-Supervised Vision Transformers（arXiv 初稿提交于 2021-04-29）",
+      "url": "https://arxiv.org/abs/2104.14294",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "da2b078dc0d15442c1671b4703f68279652e4abf166f6b2ae1a3635bc58a3271"
     }
   ],
   "updated_at": "2026-12-31"

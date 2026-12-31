@@ -16,6 +16,30 @@
       "snapshot": "arxiv-2009-03300.html",
       "archived_at": "2026-12-31",
       "file_size": 42643
+    },
+    {
+      "ref": "[^3]",
+      "title": "thu-coai/CDial-GPT 项目更新记录",
+      "url": "https://raw.githubusercontent.com/thu-coai/CDial-GPT/master/README.md",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c4d8f562ad6a96ca24156c96de75b9cd39c1751849d4a196067d7491dd2b414a"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，OpenAI licenses GPT-3 technology to Microsoft",
+      "url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ecca791578f317cb2d479c2c2809e135ee2c6d6d6eedd6506d304ec4630f26d"
+    },
+    {
+      "ref": "[^5]",
+      "title": "RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models（arXiv 初稿提交于 2020-09-24）",
+      "url": "https://arxiv.org/abs/2009.11462",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e73596fc5f4df57c146d6843168ddfb73c07a066283fe9120776ab4b649d4fae"
     }
   ],
   "updated_at": "2026-12-31"

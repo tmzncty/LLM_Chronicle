@@ -1,0 +1,22 @@
+{
+  "month": "2022-02",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Quantifying Memorization Across Neural Language Models（arXiv 初稿提交于 2022-02-15）",
+      "url": "https://arxiv.org/abs/2202.07646",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ba61a6a31aeea7bb1247e40489a28c791a60a23b683bf93591d28301af0705d9"
+    },
+    {
+      "ref": "[^2]",
+      "title": "SGPT: GPT Sentence Embeddings for Semantic Search（arXiv 初稿提交于 2022-02-17）",
+      "url": "https://arxiv.org/abs/2202.08904",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "917f08d84e3b5b2fb395ccfe6fdd30a5aee2920f607065c7561e44c3fa9fa7c0"
+    }
+  ]
+}

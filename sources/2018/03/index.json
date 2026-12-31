@@ -1,0 +1,30 @@
+{
+  "month": "2018-03",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Self-Attention with Relative Position Representations（arXiv 初稿提交于 2018-03-06）",
+      "url": "https://arxiv.org/abs/1803.02155",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f79c9957e2731ee4b69e19f33882b88e9f86d538149203caf231ccecebc233c8"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Datasheets for Datasets（arXiv 初稿提交于 2018-03-23）",
+      "url": "https://arxiv.org/abs/1803.09010",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c8f4476a72288d2a8742bf7939e8a5126971f0328616320466d49abc3b1e581c"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Universal Sentence Encoder（arXiv 初稿提交于 2018-03-29）",
+      "url": "https://arxiv.org/abs/1803.11175",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2fb762a1fd69dcf7d00b7d1a3f0de126844e50d54288175b49f9becfe249c410"
+    }
+  ]
+}

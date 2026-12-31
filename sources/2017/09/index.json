@@ -1,0 +1,14 @@
+{
+  "month": "2017-09",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "FiLM: Visual Reasoning with a General Conditioning Layer（arXiv 初稿提交于 2017-09-22）",
+      "url": "https://arxiv.org/abs/1709.07871",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5be8d7c05504f3e1cdd7d49f45d9af670b4d9d0de44e36f823377a5e7cd336e1"
+    }
+  ]
+}

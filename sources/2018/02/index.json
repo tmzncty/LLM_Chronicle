@@ -11,8 +11,17 @@
       "wayback_url": null,
       "file_size": 45395,
       "file_size_human": "44.3 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Image Transformer（arXiv 初稿提交于 2018-02-15）",
+      "url": "https://arxiv.org/abs/1802.05751",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "45ffe23a2310813a52d0d675796eb50a785c561bc2ecc060350912ee8b8b7a98"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }

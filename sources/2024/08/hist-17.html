@@ -1,0 +1,309 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>LLMs are bad at returning code in JSON | aider</title></head><body>
+<p>LLMs are bad at returning code in JSON | aider</p>
+<p>Skip to main content</p>
+<p>Menu</p>
+<p>Expand</p>
+<p>(external link)</p>
+<p>Document</p>
+<p>Search</p>
+<p>Copy</p>
+<p>Copied</p>
+<p>aider</p>
+<p>Installation</p>
+<p>Optional steps</p>
+<p>Aider with docker</p>
+<p>GitHub Codespaces</p>
+<p>Replit</p>
+<p>Usage</p>
+<p>Tips</p>
+<p>In-chat commands</p>
+<p>Chat modes</p>
+<p>Tutorial videos</p>
+<p>Voice-to-code with aider</p>
+<p>Images &amp; web pages</p>
+<p>Prompt caching</p>
+<p>Aider in your IDE</p>
+<p>Notifications</p>
+<p>Aider in your browser</p>
+<p>Specifying coding conventions</p>
+<p>Copy/paste with web chat</p>
+<p>Linting and testing</p>
+<p>Editing config &amp; text files</p>
+<p>Connecting to LLMs</p>
+<p>OpenAI</p>
+<p>Anthropic</p>
+<p>Gemini</p>
+<p>GROQ</p>
+<p>LM Studio</p>
+<p>xAI</p>
+<p>Azure</p>
+<p>Cohere</p>
+<p>DeepSeek</p>
+<p>Ollama</p>
+<p>OpenAI compatible APIs</p>
+<p>OpenRouter</p>
+<p>GitHub Copilot</p>
+<p>Vertex AI</p>
+<p>Amazon Bedrock</p>
+<p>Other LLMs</p>
+<p>Model warnings</p>
+<p>Configuration</p>
+<p>API Keys</p>
+<p>Options reference</p>
+<p>YAML config file</p>
+<p>Config with .env</p>
+<p>Editor configuration</p>
+<p>Reasoning models</p>
+<p>Advanced model settings</p>
+<p>Model Aliases</p>
+<p>Troubleshooting</p>
+<p>File editing problems</p>
+<p>Model warnings</p>
+<p>Token limits</p>
+<p>Aider not found</p>
+<p>Dependency versions</p>
+<p>Models and API keys</p>
+<p>Using /help</p>
+<p>Screen recordings</p>
+<p>Add language support via tree-sitter-language-pack</p>
+<p>Add –auto-accept-architect feature</p>
+<p>Don’t /drop read-only files added at launch</p>
+<p>Warn when users apply unsupported reasoning settings</p>
+<p>Example chat transcripts</p>
+<p>Create a simple flask app with aider</p>
+<p>Modify an open source 2048 game with aider</p>
+<p>A complex multi-file change, with debugging</p>
+<p>Create a “black box” test case</p>
+<p>Automatically update docs with aider</p>
+<p>Build pong with aider and pygame.</p>
+<p>Complete a css exercise with aider</p>
+<p>Download, analyze and plot US Census data</p>
+<p>Editing an asciinema cast file with aider</p>
+<p>Hello aider!</p>
+<p>Honor the NO_COLOR environment variable</p>
+<p>Improve css styling of chat transcripts</p>
+<p>Semantic search &amp; replace code with aider</p>
+<p>More info</p>
+<p>Git integration</p>
+<p>Supported languages</p>
+<p>Repository map</p>
+<p>Scripting aider</p>
+<p>Infinite output</p>
+<p>Edit formats</p>
+<p>Analytics</p>
+<p>Privacy policy</p>
+<p>FAQ</p>
+<p>Release history</p>
+<p>Aider LLM Leaderboards</p>
+<p>Code editing leaderboard</p>
+<p>Refactoring leaderboard</p>
+<p>Scores by release date</p>
+<p>Benchmark notes</p>
+<p>Contributing results</p>
+<p>Aider blog</p>
+<p>GitHub</p>
+<p>Discord</p>
+<p>Aider is AI pair programming in your terminal. Aider is on</p>
+<p>GitHub</p>
+<p>and</p>
+<p>Discord</p>
+<p>.</p>
+<p>GitHub</p>
+<p>Discord</p>
+<p>Blog</p>
+<p>August 14, 2024</p>
+<p>LLMs are bad at returning code in JSON</p>
+<p>LLMs produce lower quality code if they’re asked to return it as part of a structured JSON response. This seems to be true for many top models, including those with specialized support for JSON. Benchmarks show that models struggle with syntax errors in the code they write, related to quoting and escaping it into JSON. The benchmark results also imply a decreased capacity for solving coding problems due to the burden of JSON formatting.</p>
+<p>Figure 1: Aider coding benchmark scores of models using either plain markdown text or JSON to return code. Pass rate (%) averaged over 5 runs. Models produce better code when they return it as markdown text, as compared to returning code in a structured JSON response.</p>
+<p>Background</p>
+<p>People often ask why aider uses a plain text format for LLMs to specify code edits (below), rather than relying on LLM tools and structured JSON responses.</p>
+<p>greeting</p>
+<p>.</p>
+<p>py</p>
+<p>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</p>
+<p>SEARCH</p>
+<p>def</p>
+<p>greeting</p>
+<p>():</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;Hello&quot;</p>
+<p>)</p>
+<p>=======</p>
+<p>def</p>
+<p>greeting</p>
+<p>():</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;Goodbye&quot;</p>
+<p>)</p>
+<p>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</p>
+<p>REPLACE</p>
+<p>People expect that it would be easier and more reliable to use tool calls, which would involve a structured JSON response more like this:</p>
+<p>{</p>
+<p>&quot;filename&quot;</p>
+<p>:</p>
+<p>&quot;greeting.py&quot;</p>
+<p>,</p>
+<p>&quot;search&quot;</p>
+<p>:</p>
+<p>&quot;def greeting():</p>
+<p>\n</p>
+<p>print(</p>
+<p>\&quot;</p>
+<p>Hello</p>
+<p>\&quot;</p>
+<p>)</p>
+<p>\n</p>
+<p>&quot;</p>
+<p>&quot;replace&quot;</p>
+<p>:</p>
+<p>&quot;def greeting():</p>
+<p>\n</p>
+<p>print(</p>
+<p>\&quot;</p>
+<p>Goodbye</p>
+<p>\&quot;</p>
+<p>)</p>
+<p>\n</p>
+<p>&quot;</p>
+<p>}</p>
+<p>This question becomes increasingly relevant as LLM providers continue to improve their tooling for reliably generating JSON. For example,</p>
+<p>OpenAI recently announced</p>
+<p>the ability to strictly enforce that JSON responses will be syntactically correct and conform to a specified schema.</p>
+<p>But just producing valid JSON is not sufficient for AI code generation – the code inside the JSON matters too. It has to be high quality code that solves the assigned coding task without errors or bugs. Unfortunately, LLMs write worse code when they’re asked to wrap it in JSON.</p>
+<p>In some sense this shouldn’t be surprising. Just look at the very simple JSON example above, with the escaped quotes</p>
+<p>\&quot;</p>
+<p>and newlines</p>
+<p>\n</p>
+<p>mixed into the code. Imagine the additional complexity if the code itself contained quoted strings with their own escape sequences.</p>
+<p>Would</p>
+<p>you</p>
+<p>write better code by typing it out normally or typing it as a properly escaped JSON string?</p>
+<p>Quantifying the benefits of plain text</p>
+<p>Previous</p>
+<p>aider benchmark results</p>
+<p>showed the superiority of returning code as plain text compared to JSON-wrapped function calls. Those results were obtained over a year ago, against models far less capable than those available today. OpenAI’s newly announced support for “strict” JSON suggests the possibility that modern models might be able to return quality code inside a structured JSON response.</p>
+<p>The results presented here are based on the</p>
+<p>aider “code editing” benchmark</p>
+<p>of 133 practice exercises from the Exercism python repository. The benchmark was simplified somewhat to focus on the differences between plain text and JSON responses. In particular, models were restricted to a single attempt to solve each task without a second try to fix errors.</p>
+<p>The performance of each model was compared across different strategies for returning code:</p>
+<p>Markdown</p>
+<p>– the model returned the whole source code file in standard markdown triple-backtick fences.</p>
+<p>JSON</p>
+<p>– the model used a tool function call to return the whole source code file in a structured JSON response.</p>
+<p>JSON (strict)</p>
+<p>– the same as the “JSON” strategy, but with</p>
+<p>strict=True</p>
+<p>. Only gpt-4o-2024-08-06 supported this setting.</p>
+<p>The markdown strategy was the same as aider’s “whole” edit format, where the LLM returns an entire updated copy of the source file like this:</p>
+<p>Here is the program you asked for which prints &quot;Hello&quot;: greeting.py ``` def greeting(): print(&quot;Hello&quot;) ```</p>
+<p>Both JSON strategies required the LLM to call the</p>
+<p>write_file</p>
+<p>function with an explanation/plan and the entire updated copy of the source file. The LLM didn’t have to specify the filename, since the benchmark operates on one source file at a time.</p>
+<p>{</p>
+<p>&quot;explanation&quot;</p>
+<p>:</p>
+<p>&quot;Here is the program you asked for which prints</p>
+<p>\&quot;</p>
+<p>Hello</p>
+<p>\&quot;</p>
+<p>&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>&quot;def greeting():</p>
+<p>\n</p>
+<p>print(</p>
+<p>\&quot;</p>
+<p>Hello</p>
+<p>\&quot;</p>
+<p>)</p>
+<p>\n</p>
+<p>&quot;</p>
+<p>}</p>
+<p>This experimental setup was designed to quantify the effects of JSON-wrapping on the LLMs ability to write code to solve a task.</p>
+<p>Results</p>
+<p>Four of the strongest code editing models were benchmarked to assess the impact of JSON-wrapping code:</p>
+<p>claude-3-5-sonnet-20240620</p>
+<p>deepseek-coder (V2 0724)</p>
+<p>gpt-4o-2024-05-13</p>
+<p>gpt-4o-2024-08-06</p>
+<p>Each combination of model and code wrapping strategy was benchmarked 5 times on all 133 problems.</p>
+<p>Overall coding skill</p>
+<p>As shown in Figure 1, all of the models did worse on the benchmark when asked to return code in a structured JSON response. Most did significantly worse, performing well below their result with the markdown strategy.</p>
+<p>Some noteworthy observations:</p>
+<p>OpenAI’s gpt-4o-2024-05-13 was the only model where the markdown and JSON results were close. Using JSON only dropped the score by 0.4 percent, a difference which is within the margin of error for 5 trials.</p>
+<p>The use of OpenAI’s new strict mode offered no improvement as compared to non-strict JSON. Both JSON results were well below the markdown result.</p>
+<p>The results from Sonnet and DeepSeek Coder suffered the worst harm from JSON wrapping.</p>
+<p>Syntax errors</p>
+<p>Models tend to make more syntax errors</p>
+<p>in the code they write</p>
+<p>when asked to wrap it in JSON. The models can reliably produce valid JSON, but code inside is more prone to syntax errors.</p>
+<p>Figure 2 shows the number of syntax errors found in the code produced by each model and code wrapping strategy. It totals up the</p>
+<p>SyntaxError</p>
+<p>and</p>
+<p>IndentationError</p>
+<p>errors from all 5 runs, for each model and strategy combination.</p>
+<p>Below is an example of a</p>
+<p>SyntaxError</p>
+<p>created by gpt-4o-2024-05-13 using the JSON code wrapping strategy. It appears that the model got confused about escaping and quoting while trying to format the JSON response.</p>
+<p>Traceback</p>
+<p>(</p>
+<p>most</p>
+<p>recent</p>
+<p>call</p>
+<p>last</p>
+<p>):</p>
+<p>...</p>
+<p>File</p>
+<p>&quot;bottle-song/bottle_song.py&quot;</p>
+<p>,</p>
+<p>line</p>
+<p>9</p>
+<p>lyrics</p>
+<p>.</p>
+<p>append</p>
+<p>(</p>
+<p>f</p>
+<p>&#x27;There&#x27;</p>
+<p>ll</p>
+<p>be</p>
+<p>{</p>
+<p>i</p>
+<p>-</p>
+<p>1</p>
+<p>}</p>
+<p>green</p>
+<p>bottles</p>
+<p>hanging</p>
+<p>on</p>
+<p>the</p>
+<p>wall</p>
+<p>.</p>
+<p>&#x27;) ^ SyntaxError: unterminated string literal (detected at line 9)</p>
+<p>The problematic line of code contains a single-quoted string which also contains a single-quote character. It should have been output as the following chunk of JSON, with a double slash in</p>
+<p>There\\&#x27;ll</p>
+<p>. That is needed to JSON-escape the</p>
+<p>\</p>
+<p>so that it survives JSON-decoding to produce</p>
+<p>There\&#x27;ll</p>
+<p>in the resulting code. That would correctly escape the single-quote inside the single-quoted string.</p>
+<p>...lyrics.append(f&#x27;There\\&#x27;ll be {i - 1} green bottles hanging on the wall.&#x27;)\n...</p>
+<p>Figure 2: Number of</p>
+<p>SyntaxError</p>
+<p>and</p>
+<p>IndentationError</p>
+<p>errors found in model generated code, totaled from 5 runs. Models tend to make more syntax and formatting errors when asked to wrap code in JSON.</p>
+<p>Beyond syntax errors</p>
+<p>Sonnet’s results seems to indicate that the negative effects of JSON-wrapping go beyond just syntactic difficulties. Sonnet avoided syntax errors regardless of the code wrapping strategy, but its benchmark scores in Figure 1 were nonetheless lower with JSON. This implies that JSON-wrapping may distract or challenge models in a way that reduces their ability to reason about solving coding problems.</p>
+<p>Conclusions</p>
+<p>While the specific results differ from the similar</p>
+<p>July 2023 experiments</p>
+<p>, the conclusion remains unchanged: LLMs are bad at returning code in structured JSON responses.</p>
+<p>OpenAI appears to be making progress in allowing LLMs to return JSON-wrapped code without harming the code quality. But it seems premature to consider switching from plain text to JSON-wrapped code at this time.</p>
+<p>Notes on the aider leaderboard</p>
+<p>The results presented here are not directly comparable to results from the main</p>
+<p>aider LLM leaderboard</p>
+<p>. A number of settings were changed to simplify the benchmark in order to focus on comparing plain text and JSON-wrapped code.</p>
+</body></html>

@@ -21,6 +21,22 @@
       "snapshot": "arxiv-2101-03961.html",
       "archived_at": "2026-12-31",
       "file_size": 44400
+    },
+    {
+      "ref": "[^3]",
+      "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation（arXiv 初稿提交于 2021-01-01）",
+      "url": "https://arxiv.org/abs/2101.00190",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d193a6359641bf96a0f7679d7df390af684061bcb2c9fa857dcd282ce7cbb6d5"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，CLIP: Connecting text and images",
+      "url": "https://openai.com/index/clip",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "20fafa170803efc638047ce6b0baa59c03e81512e49f78d183bff1fa81d53ee1"
     }
   ],
   "updated_at": "2026-12-31"

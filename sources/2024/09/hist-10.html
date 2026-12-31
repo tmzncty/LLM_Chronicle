@@ -1,0 +1,628 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>[Deprecated] Pixtral 12B | Mistral AI</title></head><body>
+<p>[Deprecated] Pixtral 12B | Mistral AI</p>
+<p>Skip to content</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Cloud</p>
+<p>Customers</p>
+<p>Company</p>
+<p>Get in touch</p>
+<p>Try Vibe</p>
+<p>Sovereign AI</p>
+<p>Why Sovereign AI</p>
+<p>Products</p>
+<p>Method</p>
+<p>Sovereign AI in practice</p>
+<p>Products</p>
+<p>Vibe</p>
+<p>Studio</p>
+<p>Forge</p>
+<p>Cloud</p>
+<p>Inference</p>
+<p>Compute</p>
+<p>Customers</p>
+<p>Energy &amp; utilities</p>
+<p>Manufacturing</p>
+<p>Financial services</p>
+<p>Public sector</p>
+<p>Cybersecurity</p>
+<p>All customers</p>
+<p>Company</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>About us</p>
+<p>Careers</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Cloud</p>
+<p>Customers</p>
+<p>Company</p>
+<p>Why Sovereign AI</p>
+<p>Products</p>
+<p>Method</p>
+<p>Sovereign AI in practice</p>
+<p>Vibe</p>
+<p>Studio</p>
+<p>Forge</p>
+<p>Inference</p>
+<p>Compute</p>
+<p>Energy &amp; utilities</p>
+<p>Manufacturing</p>
+<p>Financial services</p>
+<p>Public sector</p>
+<p>Cybersecurity</p>
+<p>All customers</p>
+<p>Blog</p>
+<p>Docs</p>
+<p>About us</p>
+<p>Careers</p>
+<p>Get in touch</p>
+<p>Start building</p>
+<p>Vibe</p>
+<p>Work</p>
+<p>Code</p>
+<p>Studio</p>
+<p>API</p>
+<p>Agents</p>
+<p>Audio</p>
+<p>Document AI</p>
+<p>Workflows</p>
+<p>Apps</p>
+<p>Pricing</p>
+<p>Search Mistral website</p>
+<p>Vibe</p>
+<p>Mistral Cloud</p>
+<p>Research</p>
+<p>Sovereign AI</p>
+<p>Mistral Discovery: Frontier AI in the hands of scientists</p>
+<p>All</p>
+<p>0</p>
+<p>Pages</p>
+<p>0</p>
+<p>Models</p>
+<p>0</p>
+<p>Customers</p>
+<p>0</p>
+<p>News</p>
+<p>0</p>
+<p>Loading...</p>
+<p>Unable to load search results.</p>
+<p>Try again</p>
+<p>No results</p>
+<p>Try adjusting your search or filters to find what you are looking for.</p>
+<p>Research</p>
+<p>Announcing Pixtral 12B</p>
+<p>September 17, 2024</p>
+<p>By Mistral team</p>
+<p>Back to Blog</p>
+<p>8 min read</p>
+<p>Share this post</p>
+<p>Copy url to clipboard</p>
+<p>Copied</p>
+<p>Heads up: this model is deprecated</p>
+<p>Pixtral 12B is no longer maintained and has been replaced by our latest, more powerful vision and multimodal models.</p>
+<p>Explore our current vision capabilities</p>
+<p>Pixtral 12B in short:</p>
+<p>Natively multimodal, trained with interleaved image and text data</p>
+<p>Strong performance on multimodal tasks, excels in instruction following</p>
+<p>Maintains state-of-the-art performance on text-only benchmarks</p>
+<p>Architecture:</p>
+<p>New 400M parameter vision encoder trained from scratch</p>
+<p>12B parameter multimodal decoder based on Mistral Nemo</p>
+<p>Supports variable image sizes and aspect ratios</p>
+<p>Supports multiple images in the long context window of 128k tokens</p>
+<p>Use:</p>
+<p>License: Apache 2.0</p>
+<p>Try it</p>
+<p>on La Plateforme</p>
+<p>or</p>
+<p>on Le Chat</p>
+<p>Pixtral is trained to understand both natural images and documents, achieving 52.5% on the MMMU reasoning benchmark, surpassing a number of larger models. The model shows strong abilities in tasks such as chart and figure understanding, document question answering, multimodal reasoning and instruction following. Pixtral is able to ingest images at their natural resolution and aspect ratio, giving the user flexibility on the number of tokens used to process an image. Pixtral is also able to process any number of images in its long context window of 128K tokens. Unlike previous open-source models, Pixtral does not compromise on text benchmark performance to excel in multimodal tasks.</p>
+<p>Performance</p>
+<p>Pixtral was trained to be a</p>
+<p>drop-in replacement for Mistral Nemo 12B</p>
+<p>. Its key distinguishing factor from existing open-source models is the delivery of</p>
+<p>best-in-class multimodal reasoning</p>
+<p>without compromising on key text capabilities</p>
+<p>such as instruction following, coding, and math.</p>
+<p>Evaluation protocol</p>
+<p>We re-evaluate a range of open and closed models through the</p>
+<p>same</p>
+<p>evaluation harness</p>
+<p>. For each dataset, the prompt was chosen such that we could reproduce the results of leading multimodal models (GPT-4o and Claude-3.5-Sonnet). All models were then evaluated with this same prompt. Overall, Pixtral substantially outperforms all open models around its scale and, in many cases, outperforms closed models such as Claude 3 Haiku. Pixtral even outperforms or matches the performance of much larger models like LLaVa OneVision 72B on multimodal benchmarks.All prompts will be open-sourced.</p>
+<p>Performance of Pixtral compared to closed and larger multimodal models. [All models were benchmarked through the same evaluation harness and with the same prompt. We verify that prompts reproduce the performance reported for GPT-4o and Claude 3.5 Sonnet (prompts will be provided in technical report)].</p>
+<p>Instruction following</p>
+<p>Pixtral particularly excels at both multimodal and text-only instruction following as compared to other open multimodal models. It substantially outperforms Qwen2-VL 7B, LLaVa-OneVision 7B and Phi-3.5 Vision in instruction following, with a 20% relative improvement in text</p>
+<p>IF-Eval</p>
+<p>and</p>
+<p>MT-Bench</p>
+<p>over the nearest OSS model. To further evaluate this ability for multimodal use cases, we create multimodal versions of these benchmarks:</p>
+<p>MM-IF-Eval</p>
+<p>and</p>
+<p>MM-MT-Bench</p>
+<p>. Pixtral outperforms open-source alternatives on multimodal instruction following benchmarks as well. We will open-source</p>
+<p>MM-MT-Bench</p>
+<p>to the community.</p>
+<p>Performance of Pixtral compared to open multimodal models. All models were benchmarked through the same evaluation harness and with the same prompt.</p>
+<p>Architecture</p>
+<p>Variable image size:</p>
+<p>Pixtral is designed to optimize for both speed and performance. We trained a new vision encoder that natively supports variable image sizes:</p>
+<p>We simply pass images through the vision encoder at their native resolution and aspect ratio, converting them into image tokens for each 16x16 patch in the image</p>
+<p>These tokens are then flattened to create a sequence, with</p>
+<p>[IMG BREAK]</p>
+<p>and</p>
+<p>[IMG END]</p>
+<p>tokens added between rows and at the end of the image.</p>
+<p>[IMG BREAK]</p>
+<p>tokens let the model distinguish between images of different aspect ratios with the same number of tokens.</p>
+<p>In this way, Pixtral can be used to accurately understand complex diagrams, charts and documents in high resolution, while providing fast inference speeds on small images like icons, clipart, and equations.</p>
+<p>Pixtral uses a new vision encoder trained from scratch that natively supports variable image sizes.</p>
+<p>Final architecture:</p>
+<p>Pixtral has two components: the Vision Encoder, which tokenizes images, and a Multimodal Transformer Decoder, which predicts the next text token given a sequence of text and images. The model is trained to predict the next text token on interleaved image and text data. This architecture allows Pixtral to process any number of images with arbitrary sizes in its large context window of 128K tokens.</p>
+<p>Qualitative Examples</p>
+<p>Reasoning over complex figures</p>
+<p>This table combines the data from both tables, ensuring that all models and their respective scores from each benchmark are included in a single, cohesive format.</p>
+<p>Prompt:</p>
+<p>List the top 5 countries in Europe with the highest GDP</p>
+<p>Response:</p>
+<p>The top 5 countries in Europe with the highest GDP, based on the image, are:</p>
+<p>Germany</p>
+<p>GDP: $3.99 trillion</p>
+<p>Percentage: 4.65%</p>
+<p>United Kingdom</p>
+<p>GDP: $2.82 trillion</p>
+<p>Percentage: 3.29%</p>
+<p>France</p>
+<p>GDP: $2.78 trillion</p>
+<p>Percentage: 3.24%</p>
+<p>Italy</p>
+<p>GDP: $2.07 trillion</p>
+<p>Percentage: 2.42%</p>
+<p>Spain</p>
+<p>GDP: $1.43 trillion</p>
+<p>Percentage: 1.66%</p>
+<p>These countries are highlighted in green on the diagram.</p>
+<p>Chart Understanding and Analysis</p>
+<p>Image:</p>
+<p>Prompt:</p>
+<p>When did things start to go wrong for dark dragon?</p>
+<p>Response:</p>
+<p>The image is a line graph titled &#x27;train/loss&#x27; that shows the training loss over steps for four different models: dark-dragon-50, dainty-sunset-49, different-haze-34, and morning-field-33. The x-axis represents the steps, ranging from 0 to 60k, and the y-axis represents the loss on a logarithmic scale from 1e-5 to 1e+5.</p>
+<p>To determine when things started to go wrong for the dark-dragon-50 model, we need to look at the red line representing this model. Initially, the loss decreases, indicating that the model is learning effectively. However, around the 10k step mark, the loss starts to spike significantly. This spike indicates that the model&#x27;s performance is deteriorating. The loss continues to spike and fluctuate, reaching very high values, which suggests that the model is not learning effectively and is likely overfitting or encountering other issues.</p>
+<p>Therefore, the critical point where things started to go wrong for the dark-dragon-50 model is around the 10k step mark.</p>
+<p>Multi-image instruction following</p>
+<p>Images:</p>
+<p>Prompt:</p>
+<p>Combine information in both the tables into a single markdown table</p>
+<p>Response:</p>
+<p>To combine the information from both tables into a single table, we need to align the models and their corresponding scores from each benchmark. Here is the combined table:</p>
+<p>Text</p>
+<p>| Model | MMMU (CoT) | Mathvista (CoT) | ChartQA (CoT) | DocVQA (ANLS) | VQAv2 (VQA Match) |</p>
+<p>|------------------------|------------|-----------------|---------------|---------------|-------------------|</p>
+<p>| Pixtral 12B | 52.5 | 58.0 | 81.8 | 90.7 | 78.6 |</p>
+<p>| Claude-3 Haiku | 50.4 | 44.8 | 69.6 | 74.6 | 68.4 |</p>
+<p>| Gemini-1.5 Flash 8B (0827) | 50.7 | 56.9 | 78.0 | 79.5 | 65.5 |</p>
+<p>| LLaVA-OV 72B | 54.4 | 57.2 | 66.9 | 91.6 | 83.8 |</p>
+<p>| GPT-4o | 68.6 | 64.6 | 85.1 | 88.9 | 77.8 |</p>
+<p>| Claude-3.5 Sonnet | 68.0 | 64.4 | 87.6 | 90.3 | 70.7 |</p>
+<p>| Qwen2-VL 7B | 47.6 | 54.4 | 38.6 | 94.5 | 75.9 |</p>
+<p>| LLaVA-OV 7B | 45.1 | 36.1 | 67.1 | 90.5 | 78.3 |</p>
+<p>| Phi-3 Vision | 40.3 | 36.4 | 72.0 | 84.9 | 42.4 |</p>
+<p>| Phi-3.5 Vision | 38.3 | 39.3 | 67.7 | 74.4 | 56.1 |</p>
+<p>This table combines the data from both tables, ensuring that all models and their respective scores from each benchmark are included in a single, cohesive format.</p>
+<p>Image to Code</p>
+<p>Image:</p>
+<p>Prompt:</p>
+<p>Write HTML code to create a website like this</p>
+<p>Response:</p>
+<p>Certainly! Below is an example of HTML code to create a simple webpage that allows users to pick an ice cream flavor. This example includes a dropdown menu for selecting the flavor and a &quot;Next&quot; button.</p>
+<p>Text</p>
+<p>```html</p>
+<p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;html lang=&quot;en&quot;&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+<p>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+<p>&lt;title&gt;Pick an Ice Cream Flavor&lt;/title&gt;</p>
+<p>&lt;style&gt;</p>
+<p>body {</p>
+<p>font-family: Arial, sans-serif;</p>
+<p>display: flex;</p>
+<p>justify-content: center;</p>
+<p>align-items: center;</p>
+<p>height: 100vh;</p>
+<p>background-color: #f0f0f0;</p>
+<p>}</p>
+<p>.container {</p>
+<p>background: white;</p>
+<p>padding: 20px;</p>
+<p>border-radius: 8px;</p>
+<p>box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);</p>
+<p>}</p>
+<p>h1 {</p>
+<p>text-align: center;</p>
+<p>}</p>
+<p>select {</p>
+<p>width: 100%;</p>
+<p>padding: 10px;</p>
+<p>margin-top: 10px;</p>
+<p>margin-bottom: 20px;</p>
+<p>}</p>
+<p>button {</p>
+<p>width: 100%;</p>
+<p>padding: 10px;</p>
+<p>background-color: #4CAF50;</p>
+<p>color: white;</p>
+<p>border: none;</p>
+<p>border-radius: 4px;</p>
+<p>cursor: pointer;</p>
+<p>}</p>
+<p>button:hover {</p>
+<p>background-color: #45a049;</p>
+<p>}</p>
+<p>&lt;/style&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>&lt;div class=&quot;container&quot;&gt;</p>
+<p>&lt;h1&gt;Pick An Ice Cream Flavor&lt;/h1&gt;</p>
+<p>&lt;select id=&quot;flavorSelect&quot;&gt;</p>
+<p>&lt;option value=&quot;vanilla&quot;&gt;Vanilla&lt;/option&gt;</p>
+<p>&lt;option value=&quot;chocolate&quot;&gt;Chocolate&lt;/option&gt;</p>
+<p>&lt;option value=&quot;strawberry&quot;&gt;Strawberry&lt;/option&gt;</p>
+<p>&lt;option value=&quot;cookie_dough&quot;&gt;Cookie Dough&lt;/option&gt;</p>
+<p>&lt;option value=&quot;mint_chocolate&quot;&gt;Mint Chocolate&lt;/option&gt;</p>
+<p>&lt;/select&gt;</p>
+<p>&lt;button onclick=&quot;next()&quot;&gt;Next&lt;/button&gt;</p>
+<p>&lt;/div&gt;</p>
+<p>&lt;footer style=&quot;position: fixed; bottom: 0; width: 100%; text-align: center; font-size: 12px;&quot;&gt;</p>
+<p>&amp;copy; copyright MistralAI</p>
+<p>&lt;/footer&gt;</p>
+<p>&lt;script&gt;</p>
+<p>function next() {</p>
+<p>const selectedFlavor = document.getElementById(&#x27;flavorSelect&#x27;).value;</p>
+<p>alert(&#x27;You selected: &#x27; + selectedFlavor);</p>
+<p>}</p>
+<p>&lt;/script&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p>
+<p>Explanation:</p>
+<p>HTML Structure:</p>
+<p>The webpage consists of a container div that holds the heading, a dropdown menu, and a button.</p>
+<p>CSS Styling:</p>
+<p>Basic styling is applied to center the content and style the elements.</p>
+<p>JavaScript Function:</p>
+<p>The</p>
+<p>`next`</p>
+<p>function is called when the &quot;Next&quot; button is clicked. It retrieves the selected flavor from the dropdown menu and displays an alert with the chosen flavor.</p>
+<p>You can copy and paste this code into an HTML file and open it in a web browser to see the result.</p>
+<p>Website Generated:</p>
+<p>Natural scene understanding</p>
+<p>Prompt:</p>
+<p>Is this person really big, or is this building just super small?</p>
+<p>Response:</p>
+<p>The image shows a person holding their thumb in front of the Leaning Tower of Pisa, making it appear as if the thumb is much larger than the tower. This creates an optical illusion, making the tower seem smaller than it actually is. In reality, the Leaning Tower of Pisa is a large and iconic structure, and the person&#x27;s thumb is not nearly as large as it appears in the image. The purpose of this photo is to demonstrate the impressive height and size of the tower by comparing it to a familiar object, such as a thumb.</p>
+<p>How to run Pixtral?</p>
+<p>Le Chat</p>
+<p>You can try Pixtral easily and freely via</p>
+<p>Le Chat</p>
+<p>, our user-friendly conversational chat interface. You can choose Pixtral in the model list, upload an image, and start asking questions about the image.</p>
+<p>La Plateforme</p>
+<p>Pixtral is also available on La Plateforme. You can leverage Pixtral&#x27;s capabilities through API calls, enabling seamless integration with various applications and workflows. Below is a simple example. Please find more details in our</p>
+<p>docs</p>
+<p>.</p>
+<p>Bash</p>
+<p>curl</p>
+<p>https://api.mistral.ai/v1/chat/completions</p>
+<p>\</p>
+<p>-H</p>
+<p>&quot;Content-Type: application/json&quot;</p>
+<p>\</p>
+<p>-H</p>
+<p>&quot;Authorization: Bearer</p>
+<p>$MISTRAL_API_KEY</p>
+<p>&quot;</p>
+<p>\</p>
+<p>-d</p>
+<p>&#x27;{</p>
+<p>&quot;model&quot;: &quot;pixtral-12b-2409&quot;,</p>
+<p>&quot;messages&quot;: [</p>
+<p>{</p>
+<p>&quot;role&quot;: &quot;user&quot;,</p>
+<p>&quot;content&quot;: [</p>
+<p>{</p>
+<p>&quot;type&quot;: &quot;text&quot;,</p>
+<p>&quot;text&quot;: &quot;What’s in this image?&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;type&quot;: &quot;image_url&quot;,</p>
+<p>&quot;image_url&quot;: &quot;https://tripfixers.com/wp-content/uploads/2019/11/eiffel-tower-with-snow.jpeg&quot;</p>
+<p>}</p>
+<p>]</p>
+<p>}</p>
+<p>],</p>
+<p>&quot;max_tokens&quot;: 300</p>
+<p>}&#x27;</p>
+<p>mistral-inference</p>
+<p>The easiest way to run Pixtral locally is to use</p>
+<p>mistral-inference</p>
+<p>. After installing</p>
+<p>mistral_inference</p>
+<p>, you can download the model, load the model, and run the model using the code below. For detailed information, please see</p>
+<p>here</p>
+<p>.</p>
+<p>Python</p>
+<p># download the model</p>
+<p>from</p>
+<p>huggingface_hub</p>
+<p>import</p>
+<p>snapshot_download</p>
+<p>from</p>
+<p>pathlib</p>
+<p>import</p>
+<p>Path</p>
+<p>mistral_models_path</p>
+<p>=</p>
+<p>Path.</p>
+<p>home</p>
+<p>().</p>
+<p>joinpath</p>
+<p>(</p>
+<p>&#x27;mistral_models&#x27;</p>
+<p>,</p>
+<p>&#x27;Pixtral&#x27;</p>
+<p>)</p>
+<p>mistral_models_path.</p>
+<p>mkdir</p>
+<p>(</p>
+<p>parents</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>exist_ok</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p>snapshot_download</p>
+<p>(</p>
+<p>repo_id</p>
+<p>=</p>
+<p>&quot;mistralai/Pixtral-12B-2409&quot;</p>
+<p>,</p>
+<p>allow_patterns</p>
+<p>=</p>
+<p>[</p>
+<p>&quot;params.json&quot;</p>
+<p>,</p>
+<p>&quot;consolidated.safetensors&quot;</p>
+<p>,</p>
+<p>&quot;tekken.json&quot;</p>
+<p>],</p>
+<p>local_dir</p>
+<p>=</p>
+<p>mistral_models_path)</p>
+<p># load the model</p>
+<p>from</p>
+<p>mistral_inference.transformer</p>
+<p>import</p>
+<p>Transformer</p>
+<p>from</p>
+<p>mistral_inference.generate</p>
+<p>import</p>
+<p>generate</p>
+<p>from</p>
+<p>mistral_common.tokens.tokenizers.mistral</p>
+<p>import</p>
+<p>MistralTokenizer</p>
+<p>from</p>
+<p>mistral_common.protocol.instruct.messages</p>
+<p>import</p>
+<p>UserMessage, TextChunk, ImageURLChunk</p>
+<p>from</p>
+<p>mistral_common.protocol.instruct.request</p>
+<p>import</p>
+<p>ChatCompletionRequest</p>
+<p>tokenizer</p>
+<p>=</p>
+<p>MistralTokenizer.</p>
+<p>from_file</p>
+<p>(</p>
+<p>f</p>
+<p>&quot;</p>
+<p>{</p>
+<p>mistral_models_path</p>
+<p>}</p>
+<p>/tekken.json&quot;</p>
+<p>)</p>
+<p>model</p>
+<p>=</p>
+<p>Transformer.</p>
+<p>from_folder</p>
+<p>(mistral_models_path)</p>
+<p># Run the model</p>
+<p>url</p>
+<p>=</p>
+<p>&quot;https://huggingface.co/datasets/patrickvonplaten/random_img/resolve/main/yosemite.png&quot;</p>
+<p>prompt</p>
+<p>=</p>
+<p>&quot;Describe the image.&quot;</p>
+<p>completion_request</p>
+<p>=</p>
+<p>ChatCompletionRequest</p>
+<p>(</p>
+<p>messages</p>
+<p>=</p>
+<p>[</p>
+<p>UserMessage</p>
+<p>(</p>
+<p>content</p>
+<p>=</p>
+<p>[</p>
+<p>ImageURLChunk</p>
+<p>(</p>
+<p>image_url</p>
+<p>=</p>
+<p>url),</p>
+<p>TextChunk</p>
+<p>(</p>
+<p>text</p>
+<p>=</p>
+<p>prompt)])])</p>
+<p>encoded</p>
+<p>=</p>
+<p>tokenizer.</p>
+<p>encode_chat_completion</p>
+<p>(completion_request)</p>
+<p>images</p>
+<p>=</p>
+<p>encoded.images</p>
+<p>tokens</p>
+<p>=</p>
+<p>encoded.tokens</p>
+<p>out_tokens, _</p>
+<p>=</p>
+<p>generate</p>
+<p>([tokens], model,</p>
+<p>images</p>
+<p>=</p>
+<p>[images],</p>
+<p>max_tokens</p>
+<p>=</p>
+<p>256</p>
+<p>,</p>
+<p>temperature</p>
+<p>=</p>
+<p>0.35</p>
+<p>,</p>
+<p>eos_id</p>
+<p>=</p>
+<p>tokenizer.instruct_tokenizer.tokenizer.eos_id)</p>
+<p>result</p>
+<p>=</p>
+<p>tokenizer.</p>
+<p>decode</p>
+<p>(out_tokens[</p>
+<p>0</p>
+<p>])</p>
+<p>print</p>
+<p>(result)</p>
+<p>vLLM</p>
+<p>If you choose to serve Pixtral locally, we also recommend using Pixtral with the</p>
+<p>vLLM library</p>
+<p>as a fantastic option to reach higher serving throughput. We thank the vLLM team for their support to integrate Pixtral quickly. Below is a simple usage example. Please find more information</p>
+<p>here</p>
+<p>.</p>
+<p>Python</p>
+<p>from</p>
+<p>vllm</p>
+<p>import</p>
+<p>LLM</p>
+<p>from</p>
+<p>vllm.sampling_params</p>
+<p>import</p>
+<p>SamplingParams</p>
+<p>model_name</p>
+<p>=</p>
+<p>&quot;mistralai/Pixtral-12B-2409&quot;</p>
+<p>sampling_params</p>
+<p>=</p>
+<p>SamplingParams</p>
+<p>(</p>
+<p>max_tokens</p>
+<p>=</p>
+<p>8192</p>
+<p>)</p>
+<p>llm</p>
+<p>=</p>
+<p>LLM</p>
+<p>(</p>
+<p>model</p>
+<p>=</p>
+<p>model_name,</p>
+<p>tokenizer_mode</p>
+<p>=</p>
+<p>&quot;mistral&quot;</p>
+<p>)</p>
+<p>prompt</p>
+<p>=</p>
+<p>&quot;Describe this image in one sentence.&quot;</p>
+<p>image_url</p>
+<p>=</p>
+<p>&quot;https://picsum.photos/id/237/200/300&quot;</p>
+<p>messages</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>: [{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;text&quot;</p>
+<p>,</p>
+<p>&quot;text&quot;</p>
+<p>: prompt}, {</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;image_url&quot;</p>
+<p>,</p>
+<p>&quot;image_url&quot;</p>
+<p>: {</p>
+<p>&quot;url&quot;</p>
+<p>: image_url}}]</p>
+<p>},</p>
+<p>]</p>
+<p>outputs</p>
+<p>=</p>
+<p>vllm_model.model.</p>
+<p>chat</p>
+<p>(messages,</p>
+<p>sampling_params</p>
+<p>=</p>
+<p>sampling_params)</p>
+<p>print</p>
+<p>(outputs[</p>
+<p>0</p>
+<p>].outputs[</p>
+<p>0</p>
+<p>].text)</p>
+<p>0%</p>
+<p>Build with us</p>
+<p>Customers</p>
+<p>Partners</p>
+<p>Brand</p>
+<p>Pricing</p>
+<p>Dive deeper</p>
+<p>Coding</p>
+<p>Document intelligence</p>
+<p>Speech</p>
+<p>Applied AI services</p>
+<p>All use cases</p>
+<p>Company</p>
+<p>Terms of Service</p>
+<p>Privacy Policy</p>
+<p>Privacy choices</p>
+<p>Data processing agreement</p>
+<p>Trust Center</p>
+<p>Legal notice</p>
+<p>Get Mistral Vibe</p>
+<p>Download for macOS</p>
+<p>Download for Windows</p>
+<p>Download for Linux</p>
+<p>Download for iOS</p>
+<p>Download for Android</p>
+<p>macOS</p>
+<p>Windows</p>
+<p>Linux (AppImage)</p>
+<p>Linux (Debian, Ubuntu)</p>
+<p>iOS</p>
+<p>Android</p>
+<p>All platforms</p>
+<p>Mistral AI © 2026</p>
+<p>English</p>
+<p>English</p>
+<p>Français</p>
+<p>Italiano</p>
+</body></html>

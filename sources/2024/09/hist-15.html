@@ -1,0 +1,176 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Llama 3.2: Revolutionizing edge AI and vision with open, customizable models</title></head><body>
+<p>Llama 3.2: Revolutionizing edge AI and vision with open, customizable models</p>
+<p>Products</p>
+<p>AI Research</p>
+<p>Resources</p>
+<p>About</p>
+<p>AI Developers</p>
+<p>Try Muse</p>
+<p>FEATURED</p>
+<p>Large Language Model</p>
+<p>Llama 3.2: Revolutionizing edge AI and vision with open, customizable models</p>
+<p>September 25, 2024</p>
+<p>•</p>
+<p>15 minute read</p>
+<p>Takeaways:</p>
+<p>Today, we’re releasing Llama 3.2, which includes small and medium-sized vision LLMs (11B and 90B), and lightweight, text-only models (1B and 3B) that fit onto edge and mobile devices, including pre-trained and instruction-tuned versions.</p>
+<p>The Llama 3.2 1B and 3B models support context length of 128K tokens and are state-of-the-art in their class for on-device use cases like summarization, instruction following, and rewriting tasks running locally at the edge. These models are enabled on day one for Qualcomm and MediaTek hardware and optimized for Arm processors.</p>
+<p>Supported by a broad ecosystem, the Llama 3.2 11B and 90B vision models are drop-in replacements for their corresponding text model equivalents, while exceeding on image understanding tasks compared to closed models, such as Claude 3 Haiku. Unlike other open multimodal models, both pre-trained and aligned models are available to be fine-tuned for custom applications using torchtune and deployed locally using torchchat. They’re also available to try using our smart assistant, Meta AI.</p>
+<p>We’re sharing the first official</p>
+<p>Llama Stack</p>
+<p>distributions, which will greatly simplify the way developers work with Llama models in different environments, including single-node, on-prem, cloud, and on-device, enabling turnkey deployment of retrieval-augmented generation (RAG) and tooling-enabled applications with integrated safety.</p>
+<p>We’ve been working closely with partners like AWS, Databricks, Dell Technologies, Fireworks, Infosys, and Together AI to build Llama Stack distributions for their downstream enterprise clients. On-device distribution is via PyTorch</p>
+<p>ExecuTorch</p>
+<p>, and single-node distribution is via Ollama.</p>
+<p>We continue to share our work because we believe</p>
+<p>openness drives innovation and is good for developers, Meta, and the world</p>
+<p>. Llama is already leading the way on openness, modifiability, and cost efficiency—enabling more people to have creative, useful, and life-changing breakthroughs using generative AI.</p>
+<p>We’re making Llama 3.2 models available for download on</p>
+<p>llama.com</p>
+<p>and</p>
+<p>Hugging Face</p>
+<p>, as well as available for immediate development on our broad ecosystem of partner platforms, including AMD, AWS, Databricks, Dell, Google Cloud, Groq, IBM, Intel, Microsoft Azure, NVIDIA, Oracle Cloud, Snowflake, and more.</p>
+<p>We’ve been excited by the</p>
+<p>impact the Llama 3.1 herd of models have made</p>
+<p>in the two months since we announced them, including the</p>
+<p>405B</p>
+<p>—the first open frontier-level AI model. While these models are incredibly powerful, we recognize that building with them requires significant compute resources and expertise. We’ve also heard from developers who don’t have access to these resources and still want the opportunity to build with Llama. As Meta Founder and CEO Mark Zuckerberg shared today at Connect, they won’t have to wait any longer. Today, we’re releasing Llama 3.2, which includes small and medium-sized vision LLMs (11B and 90B) and lightweight, text-only models (1B and 3B) that fit onto select edge and mobile devices.</p>
+<p>It’s only been a year and a half since we first announced Llama, and we’ve made incredible progress in such a short amount of time. This year,</p>
+<p>Llama has achieved 10x growth</p>
+<p>and become the standard for responsible innovation. Llama also continues to lead on openness, modifiability, and cost efficiency, and it’s competitive with closed models—even leading in some areas. We believe that openness drives innovation and is the right path forward, which is why we continue to share our research and collaborate with our partners and the developer community.</p>
+<p>We’re making Llama 3.2 models available for download on</p>
+<p>llama.com</p>
+<p>and</p>
+<p>Hugging Face</p>
+<p>, as well as available for immediate development on our broad ecosystem of partner platforms. Partners are an important part of this work, and we’ve worked with over 25 companies, including AMD, AWS, Databricks, Dell, Google Cloud, Groq, IBM, Intel, Microsoft Azure, NVIDIA, Oracle Cloud, and Snowflake, to enable services on day one. For the Llama 3.2 release, we’re also working with on-device partners Arm, MediaTek, and Qualcomm to offer a broad range of services at launch. Starting today, we’re also making</p>
+<p>Llama Stack</p>
+<p>available to the community. More details on the latest release, including information on the</p>
+<p>multimodal availability</p>
+<p>in Europe, can be found in</p>
+<p>our acceptable use policy</p>
+<p>.</p>
+<p>Meet Llama 3.2</p>
+<p>The two largest models of the Llama 3.2 collection, 11B and 90B, support image reasoning use cases, such as document-level understanding including charts and graphs, captioning of images, and visual grounding tasks such as directionally pinpointing objects in images based on natural language descriptions. For example, a person could ask a question about which month in the previous year their small business had the best sales, and Llama 3.2 can then reason based on an available graph and quickly provide the answer. In another example, the model could reason with a map and help answer questions such as when a hike might become steeper or the distance of a particular trail marked on the map. The 11B and 90B models can also bridge the gap between vision and language by extracting details from an image, understanding the scene, and then crafting a sentence or two that could be used as an image caption to help tell the story.</p>
+<p>The lightweight 1B and 3B models are highly capable with multilingual text generation and tool calling abilities. These models empower developers to build personalized, on-device agentic applications with strong privacy where data never leaves the device. For example, such an application could help summarize the last 10 messages received, extract action items, and leverage tool calling to directly send calendar invites for follow-up meetings.</p>
+<p>Running these models locally comes with two major advantages. First, prompts and responses can feel instantaneous, since processing is done locally. Second, running models locally maintains privacy by not sending data such as messages and calendar information to the cloud, making the overall application more private. Since processing is handled locally, the application can clearly control which queries stay on the device and which may need to be processed by a larger model in the cloud.</p>
+<p>Model evaluations</p>
+<p>Our evaluation suggests that the Llama 3.2 vision models are competitive with leading foundation models, Claude 3 Haiku and GPT4o-mini on image recognition and a range of visual understanding tasks. The 3B model outperforms the Gemma 2 2.6B and Phi 3.5-mini models on tasks such as following instructions, summarization, prompt rewriting, and tool-use, while the 1B is competitive with Gemma.</p>
+<p>We evaluated performance on over 150 benchmark datasets that span a wide range of languages. For the vision LLMs, we evaluated performance on benchmarks for image understanding and visual reasoning.</p>
+<p>Vision models</p>
+<p>As the first Llama models to support vision tasks, the 11B and 90B models required an entirely new model architecture that supports image reasoning.</p>
+<p>To add image input support, we trained a set of adapter weights that integrate the pre-trained image encoder into the pre-trained language model. The adapter consists of a series of cross-attention layers that feed image encoder representations into the language model. We trained the adapter on text-image pairs to align the image representations with the language representations. During adapter training, we also updated the parameters of the image encoder, but intentionally did not update the language-model parameters. By doing that, we keep all the text-only capabilities intact, providing developers a drop-in replacement for Llama 3.1 models.</p>
+<p>Our training pipeline consists of multiple stages, starting from pretrained Llama 3.1 text models. First, we add image adapters and encoders, then pretrain on large-scale noisy (image, text) pair data. Next, we train on medium-scale high quality in-domain and knowledge-enhanced (image, text) pair data.</p>
+<p>In post-training, we use a similar recipe as the text models by doing several rounds of alignment on supervised fine-tuning, rejection sampling, and direct preference optimization. We leverage synthetic data generation by using the Llama 3.1 model to filter and augment question and answers on top of in-domain images, and use a reward model to rank all the candidate answers to provide high quality fine-tuning data. We also add safety mitigation data to produce a model with a high level of safety while retaining helpfulness of the mode</p>
+<p>The end result is a set of models that can take in both image and text prompts, and deeply understand and reason on the combination. This is another step toward Llama models having even richer agentic capabilities.</p>
+<p>Lightweight models</p>
+<p>As we talked about with Llama 3.1, powerful teacher models can be leveraged to create smaller models that have improved performance. We used two methods—pruning and distillation—on the 1B and 3B models, making them the first highly capable lightweight Llama models that can fit on devices efficiently.</p>
+<p>Pruning enabled us to reduce the size of extant models in the Llama herd while recovering as much knowledge and performance as possible. For the 1B and 3B models, we took the approach of using structured pruning in a single shot manner from the Llama 3.1 8B. This involved systematically removing parts of the network and adjusting the magnitude of the weights and gradients to create a smaller, more efficient model that retains the performance of the original network.</p>
+<p>Knowledge distillation uses a larger network to impart knowledge on a smaller network, with the idea that a smaller model can achieve better performance using a teacher than it could from scratch. For the 1B and 3B in Llama 3.2, we incorporated logits from the Llama 3.1 8B and 70B models into the pre-training stage of the model development, where outputs (logits) from these larger models were used as token-level targets. Knowledge distillation was used after pruning to recover performance.</p>
+<p>In post-training, we use a similar recipe as Llama 3.1 and produce final chat models by doing several rounds of alignment on top of the pre-trained model. Each round involves supervised fine-tuning (SFT), rejection sampling (RS), and direct preference optimization (DPO).</p>
+<p>In post-training, we scale context length support to 128K tokens, while maintaining the same quality as the pre-trained model. We also engage in synthetic data generation that goes through careful data processing and filtering to ensure high quality. We carefully blend the data to optimize for high quality across multiple capabilities like summarization, rewriting, instruction following, language reasoning, and tool use.</p>
+<p>To enable the community to innovate on these models, we worked closely with Qualcomm and Mediatek, the top two mobile system on a chip (SoC) companies in the world, and Arm, who provides the foundational compute platform for</p>
+<p>99</p>
+<p>%</p>
+<p>of mobile devices. The weights being released today are based on BFloat16 numerics. Our teams are actively exploring quantized variants that will run even faster, and we hope to share more on that soon.</p>
+<p>This demo is based on an unreleased quantized model.</p>
+<p>This demo is based on an unreleased quantized model.</p>
+<p>Llama Stack distributions</p>
+<p>In July, we released a request for comment on the Llama Stack API, a standardized interface for canonical toolchain components (fine-tuning, synthetic data generation) to customize Llama models and build agentic applications. The engagement has been great.</p>
+<p>Since then, we have been working hard to make the API real. We built a reference implementation of the APIs for inference, tool use, and RAG. In addition, we have been working with partners to adapt them to become providers for the APIs. Finally, we have introduced Llama Stack Distribution as a way to package multiple API Providers that work well together to provide a single endpoint for developers. We are now sharing with the community a simplified and consistent experience that will enable them to work with Llama models in multiple environments, including on-prem, cloud, single-node, and on-device.</p>
+<p>The full set of releases includes:</p>
+<p>Llama CLI (command line interface) to build, configure, and run Llama Stack distributions</p>
+<p>Client code in multiple languages, including python, node, kotlin, and swift</p>
+<p>Docker containers for Llama Stack Distribution Server and Agents API Provider</p>
+<p>Multiple distributions</p>
+<p>Single-node Llama Stack Distribution via Meta internal implementation and Ollama</p>
+<p>Cloud Llama Stack distributions via AWS, Databricks, Fireworks, and Together</p>
+<p>On-device Llama Stack Distribution on iOS implemented via PyTorch ExecuTorch</p>
+<p>On-prem Llama Stack Distribution supported by Dell</p>
+<p>We look forward to working with developers and partners to simplify all aspects of building with Llama models and welcome feedback.</p>
+<p>System level safety</p>
+<p>Taking an open approach has many benefits. It helps ensure that more people around the world can access the opportunities that AI provides, guards against concentrating power in the hands of a small few, and deploys technology more equitably and safely across society. As we continue to innovate, we also want to make sure we’re empowering developers to build safe and responsible systems.</p>
+<p>Building on our previous release and continuous effort to support responsible innovation, today we’re adding new updates to our family of safeguards:</p>
+<p>First, we’re releasing Llama Guard 3 11B Vision, which is designed to support Llama 3.2’s new image understanding capability and filter text+image input prompts or text output responses to these prompts.</p>
+<p>Second, as we released 1B and 3B Llama models to be used in more constrained environments like on-device, we also optimized Llama Guard to drastically reduce its deployment cost. Llama Guard 3 1B is based on the Llama 3.2 1B model and has been pruned and quantized bringing its size from 2,858 MB down to 438 MB, making it more efficient than ever to deploy.</p>
+<p>These new solutions are integrated into our reference implementations, demos, and applications and are ready for the open source community to use on day one.</p>
+<p>Try Llama 3.2 today</p>
+<p>Llama 3.2 is poised to reach more people than ever before and enable exciting new use cases. We believe sharing these models with the open source community isn’t enough. We want to make sure developers also have the tools they need to build with Llama responsibly. As part of our continued responsible release efforts, we’re offering developers new</p>
+<p>tools and resources</p>
+<p>, and as always, we’ll update best practices in our</p>
+<p>Responsible Use Guide</p>
+<p>.</p>
+<p>We continue to share the latest advancements in the Llama ecosystem because we believe openness drives innovation and is good for developers, Meta, and the world. We’re excited to continue the conversations we’re having with our partners and the open source community, and as always, we can’t wait to see what the community builds using Llama 3.2 and Llama Stack.</p>
+<p>This work was supported by our partners across the AI community. We’d like to thank and acknowledge (in alphabetical order): Accenture, AMD, Arm, AWS, Cloudflare, Databricks, Dell, Deloitte, Fireworks.ai, Google Cloud, Groq, Hugging Face, IBM watsonx, Infosys, Intel, Kaggle, Lenovo, LMSYS, MediaTek, Microsoft Azure, NVIDIA, OctoAI, Ollama, Oracle Cloud, PwC, Qualcomm, Sarvam AI, Scale AI, Snowflake, Together AI, and UC Berkeley - vLLM Project.</p>
+<p>Learn more on the Llama website</p>
+<p>Visit Hugging Face</p>
+<p>Share:</p>
+<p>Our latest updates delivered to your inbox</p>
+<p>Subscribe</p>
+<p>to our newsletter to keep up with Meta AI news, events, research breakthroughs, and more.</p>
+<p>Join us in the pursuit of what’s possible with AI.</p>
+<p>See all open positions</p>
+<p>Related Posts</p>
+<p>Responsible AI</p>
+<p>Connect 2024: The responsible approach we’re taking to generative AI</p>
+<p>September 25, 2024</p>
+<p>Read post</p>
+<p>With 10x growth since 2023, Llama is the leading engine of AI innovation</p>
+<p>August 29, 2024</p>
+<p>Read post</p>
+<p>Open Source</p>
+<p>Generate an entire app from a prompt using Together AI’s LlamaCoder</p>
+<p>September 18, 2024</p>
+<p>Read post</p>
+<p>Meta AI</p>
+<p>Assistant</p>
+<p>Media Generation</p>
+<p>Muse</p>
+<p>Agent</p>
+<p>AI agents explained</p>
+<p>What is agentic AI</p>
+<p>Agentic AI examples</p>
+<p>AI Research</p>
+<p>Overview</p>
+<p>Projects</p>
+<p>Resources &amp; tools</p>
+<p>Publications</p>
+<p>GitHub</p>
+<p>Resources</p>
+<p>Blog</p>
+<p>Learning Hub</p>
+<p>Demos</p>
+<p>About</p>
+<p>Overview</p>
+<p>Open Source</p>
+<p>Careers</p>
+<p>Meta AI</p>
+<p>Meta AI</p>
+<p>Assistant</p>
+<p>Media Generation</p>
+<p>Muse</p>
+<p>Muse</p>
+<p>Agent</p>
+<p>AI agents explained</p>
+<p>What is agentic AI</p>
+<p>Agentic AI examples</p>
+<p>AI Research</p>
+<p>AI Research</p>
+<p>Overview</p>
+<p>Projects</p>
+<p>Resources &amp; tools</p>
+<p>Publications</p>
+<p>GitHub</p>
+<p>Resources</p>
+<p>Blog</p>
+<p>Learning Hub</p>
+<p>Demos</p>
+<p>About</p>
+<p>About</p>
+<p>Overview</p>
+<p>Open Source</p>
+<p>Careers</p>
+<p>Privacy Policy</p>
+<p>Terms</p>
+<p>Cookies</p>
+<p>Meta © 2026</p>
+</body></html>

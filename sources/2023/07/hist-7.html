@@ -1,0 +1,282 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>GPT code editing benchmarks | aider</title></head><body>
+<p>GPT code editing benchmarks | aider</p>
+<p>Skip to main content</p>
+<p>Menu</p>
+<p>Expand</p>
+<p>(external link)</p>
+<p>Document</p>
+<p>Search</p>
+<p>Copy</p>
+<p>Copied</p>
+<p>aider</p>
+<p>Installation</p>
+<p>Optional steps</p>
+<p>Aider with docker</p>
+<p>GitHub Codespaces</p>
+<p>Replit</p>
+<p>Usage</p>
+<p>Tips</p>
+<p>In-chat commands</p>
+<p>Chat modes</p>
+<p>Tutorial videos</p>
+<p>Voice-to-code with aider</p>
+<p>Images &amp; web pages</p>
+<p>Prompt caching</p>
+<p>Aider in your IDE</p>
+<p>Notifications</p>
+<p>Aider in your browser</p>
+<p>Specifying coding conventions</p>
+<p>Copy/paste with web chat</p>
+<p>Linting and testing</p>
+<p>Editing config &amp; text files</p>
+<p>Connecting to LLMs</p>
+<p>OpenAI</p>
+<p>Anthropic</p>
+<p>Gemini</p>
+<p>GROQ</p>
+<p>LM Studio</p>
+<p>xAI</p>
+<p>Azure</p>
+<p>Cohere</p>
+<p>DeepSeek</p>
+<p>Ollama</p>
+<p>OpenAI compatible APIs</p>
+<p>OpenRouter</p>
+<p>GitHub Copilot</p>
+<p>Vertex AI</p>
+<p>Amazon Bedrock</p>
+<p>Other LLMs</p>
+<p>Model warnings</p>
+<p>Configuration</p>
+<p>API Keys</p>
+<p>Options reference</p>
+<p>YAML config file</p>
+<p>Config with .env</p>
+<p>Editor configuration</p>
+<p>Reasoning models</p>
+<p>Advanced model settings</p>
+<p>Model Aliases</p>
+<p>Troubleshooting</p>
+<p>File editing problems</p>
+<p>Model warnings</p>
+<p>Token limits</p>
+<p>Aider not found</p>
+<p>Dependency versions</p>
+<p>Models and API keys</p>
+<p>Using /help</p>
+<p>Screen recordings</p>
+<p>Add language support via tree-sitter-language-pack</p>
+<p>Add –auto-accept-architect feature</p>
+<p>Don’t /drop read-only files added at launch</p>
+<p>Warn when users apply unsupported reasoning settings</p>
+<p>Example chat transcripts</p>
+<p>Create a simple flask app with aider</p>
+<p>Modify an open source 2048 game with aider</p>
+<p>A complex multi-file change, with debugging</p>
+<p>Create a “black box” test case</p>
+<p>Automatically update docs with aider</p>
+<p>Build pong with aider and pygame.</p>
+<p>Complete a css exercise with aider</p>
+<p>Download, analyze and plot US Census data</p>
+<p>Editing an asciinema cast file with aider</p>
+<p>Hello aider!</p>
+<p>Honor the NO_COLOR environment variable</p>
+<p>Improve css styling of chat transcripts</p>
+<p>Semantic search &amp; replace code with aider</p>
+<p>More info</p>
+<p>Git integration</p>
+<p>Supported languages</p>
+<p>Repository map</p>
+<p>Scripting aider</p>
+<p>Infinite output</p>
+<p>Edit formats</p>
+<p>Analytics</p>
+<p>Privacy policy</p>
+<p>FAQ</p>
+<p>Release history</p>
+<p>Aider LLM Leaderboards</p>
+<p>Code editing leaderboard</p>
+<p>Refactoring leaderboard</p>
+<p>Scores by release date</p>
+<p>Benchmark notes</p>
+<p>Contributing results</p>
+<p>Aider blog</p>
+<p>GitHub</p>
+<p>Discord</p>
+<p>Aider is AI pair programming in your terminal. Aider is on</p>
+<p>GitHub</p>
+<p>and</p>
+<p>Discord</p>
+<p>.</p>
+<p>GitHub</p>
+<p>Discord</p>
+<p>Blog</p>
+<p>July 02, 2023</p>
+<p>GPT code editing benchmarks</p>
+<p>Aider is an open source command line chat tool that lets you work with GPT to edit code in your local git repo. To do this, aider needs to be able to reliably recognize when GPT wants to edit local files, determine which files it wants to modify and what changes to save. Such automated code editing hinges on using the system prompt to tell GPT how to structure code edits in its responses.</p>
+<p>Aider currently asks GPT to use simple text based “edit formats”, but</p>
+<p>OpenAI’s new function calling API</p>
+<p>looks like a promising way to create more structured edit formats. After implementing a couple of function based edit formats, I wanted to measure the potential benefits of switching aider to use them by default.</p>
+<p>With this in mind, I developed a benchmark based on the</p>
+<p>Exercism python</p>
+<p>coding exercises. This benchmark evaluates how effectively aider and GPT can translate a natural language coding request into executable code saved into files that pass unit tests. It provides an end-to-end evaluation of not just GPT’s coding ability, but also its capacity to</p>
+<p>edit existing code</p>
+<p>and</p>
+<p>format those code edits</p>
+<p>so that aider can save the edits to the local source files.</p>
+<p>I ran the benchmark on all the ChatGPT models (except</p>
+<p>gpt-4-32k</p>
+<p>), using a variety of edit formats. The results were interesting:</p>
+<p>Plain text edit formats worked best.</p>
+<p>Asking GPT to return an updated copy of the whole file in a standard markdown fenced code block proved to be the most reliable and effective edit format across all GPT-3.5 and GPT-4 models. The results for this</p>
+<p>whole</p>
+<p>edit format are shown in solid blue in the graph.</p>
+<p>Function calls performed worse.</p>
+<p>Using the new functions API for edits performed worse than the above whole file method, for all the models. GPT-3.5 especially produced inferior code and frequently mangled this output format. This was surprising, as the functions API was introduced to enhance the reliability of structured outputs. The results for these</p>
+<p>...-func</p>
+<p>edit methods are shown as patterned bars in the graph (both green and blue).</p>
+<p>The new June GPT-3.5 models did a bit worse than the old June model.</p>
+<p>The performance of the new June (</p>
+<p>0613</p>
+<p>) versions of GPT-3.5 appears to be a bit worse than the February (</p>
+<p>0301</p>
+<p>) version. This is visible if you look at the “first attempt” markers on the first three solid blue bars and also by comparing the first three solid green</p>
+<p>diff</p>
+<p>bars.</p>
+<p>GPT-4 does better than GPT-3.5,</p>
+<p>as expected.</p>
+<p>The quantitative benchmark results agree with my intuitions about prompting GPT for complex tasks like coding. It’s beneficial to minimize the “cognitive overhead” of formatting the response, allowing GPT to concentrate on the coding task at hand.</p>
+<p>As a thought experiment, imagine a slack conversation with a editor developer where you ask them to write the code to add some new feature to your app. They’re going to type the response back to you by hand in the chat. Should they type out the code and wrap it in a normal markdown code block? Or should they type up a properly escaped and syntactically correct json data structure that contains the text of the new code?</p>
+<p>Using more complex output formats with GPT seems to cause two issues:</p>
+<p>It makes GPT write worse code. Keeping the output format simple seems to allow GPT to devote more attention to the actual coding task.</p>
+<p>It reduces GPT’s adherence to the output format, making it more challenging for tools like aider to accurately identify and apply the edits GPT is attempting to make.</p>
+<p>I was expecting to start using function call based edits in aider for both GPT-3.5 and GPT-4. But given these benchmark results, I won’t be adopting the functions API at this time. I will certainly plan to benchmark functions again with future versions of the models.</p>
+<p>More details on the benchmark, edit formats and results are discussed below.</p>
+<p>The benchmark</p>
+<p>The benchmark uses</p>
+<p>133 practice exercises from the Exercism python repository</p>
+<p>. These exercises were designed to help individuals learn Python and hone their coding skills.</p>
+<p>Each exercise includes:</p>
+<p>Instructions</p>
+<p>, provided in markdown files.</p>
+<p>Stub python code</p>
+<p>in an</p>
+<p>implementation file</p>
+<p>, specifying the functions or classes that need to be implemented.</p>
+<p>Unit tests</p>
+<p>in a separate python file.</p>
+<p>The goal is for GPT to read the instructions, implement the provided function/class skeletons and pass all the unit tests. The benchmark measures what percentage of the 133 exercises are completed successfully, causing all the associated unit tests to pass.</p>
+<p>To start each exercise, aider sends GPT the initial contents of the implementation file, the Exercism instructions and a final instruction:</p>
+<p>Use the above instructions to modify the supplied files: &lt;implementation file&gt; Keep and implement the existing function or class stubs, they will be called from unit tests. Only use standard python libraries, don&#x27;t suggest installing any packages.</p>
+<p>Aider updates the implementation file based on GPT’s reply and runs the unit tests. If all tests pass, the exercise is considered complete. If some tests fail, aider sends GPT a second message with the test error output. It only sends the first 50 lines of test errors to try and avoid exceeding the context window of the smaller models. Aider also includes this final instruction:</p>
+<p>See the testing errors above. The tests are correct. Fix the code in &lt;implementation file&gt; to resolve the errors.</p>
+<p>Requiring GPT to fix its first implementation in response to test failures is another way in which this benchmark stresses code editing skill. This second chance is also important because it gives GPT the opportunity to adjust if the instructions were imprecise with respect to the specific requirements of the unit tests. Many of the exercises have multiple paragraphs of instructions, and most human coders would likely fail some tests on their first try.</p>
+<p>The bars in the graph show the percent of exercises that were completed by each model and edit format combination. The full bar height represents the final outcome following both coding attempts. Each bar also has a horizontal mark that shows the intermediate performance after the first coding attempt, without the benefit of the second try that includes the test error output.</p>
+<p>It’s worth noting that GPT never gets to see the source code of the unit tests during the benchmark. It only sees the error output from failed tests. Of course, all of this code was probably part of its original training data!</p>
+<p>In summary, passing an exercise means GPT was able to:</p>
+<p>Write the required code (possibly after reviewing test error output),</p>
+<p>Correctly package all of the code edits into the edit format so that aider can process and save it to the implementation file.</p>
+<p>Conversely, failing an exercise only requires a breakdown in one of those steps. In practice, GPT fails at different steps in different exercises. Sometimes it simply writes the wrong code. Other times, it fails to format the code edits in a way that conforms to the edit format, resulting in the code not being saved correctly.</p>
+<p>It’s worth keeping in mind that changing the edit format often affects both aspects of GPT’s performance. Complex edit formats often lead GPT to write worse code</p>
+<p>and</p>
+<p>make it less successful at formatting the edits correctly.</p>
+<p>Edit formats</p>
+<p>I benchmarked 4 different edit formats, described below. Each description includes a sample response that GPT might provide to a user who requests: “Change the print from hello to goodbye.”</p>
+<p>whole</p>
+<p>The</p>
+<p>whole</p>
+<p>format asks GPT to return an updated copy of the entire file, including any changes. The file should be formatted with normal markdown triple-backtick fences, inlined with the rest of its response text.</p>
+<p>This format is very similar to how ChatGPT returns code snippets during normal chats, except with the addition of a filename right before the opening triple-backticks.</p>
+<p>Here is the updated copy of your file demo.py: demo.py ```python def main(): print(&quot;goodbye&quot;) ```</p>
+<p>diff</p>
+<p>The</p>
+<p>diff</p>
+<p>format also asks GPT to return edits as part of the normal response text, in a simple diff format. Each edit is a fenced code block that specifies the filename and a chunk of ORIGINAL and UPDATED code. GPT provides some original lines from the file and then a new updated set of lines.</p>
+<p>Here are the changes you requested to demo.py: ```python demo.py &lt;&lt;&lt;&lt;&lt;&lt;&lt; ORIGINAL print(&quot;hello&quot;) ======= print(&quot;goodbye&quot;) &gt;&gt;&gt;&gt;&gt;&gt;&gt; UPDATED ```</p>
+<p>whole-func</p>
+<p>The</p>
+<p>whole-func</p>
+<p>format requests updated copies of whole files to be returned using the function call API.</p>
+<p>{ &quot;explanation&quot;: &quot;Changed hello to goodbye.&quot;, &quot;files&quot;: [ { &quot;path&quot;: &quot;demo.py&quot;, &quot;content&quot;: &quot;def main():\n print(\&quot;goodbye\&quot;)\n&quot; } }</p>
+<p>diff-func</p>
+<p>The</p>
+<p>diff-func</p>
+<p>format requests a list of original/updated style edits to be returned using the function call API.</p>
+<p>{ &quot;explanation&quot;: &quot;Changed hello to goodbye.&quot;, &quot;edits&quot;: [ { &quot;path&quot;: &quot;demo.py&quot;, &quot;original_lines&quot;: [ &quot; print(\&quot;hello\&quot;)&quot; ], &quot;updated_lines&quot;: [ &quot; print(\&quot;goodbye\&quot;)&quot; ], } ] }</p>
+<p>GPT-3.5’s performance</p>
+<p>The</p>
+<p>0613</p>
+<p>models seem worse?</p>
+<p>The GPT-3.5 benchmark results have me fairly convinced that the new</p>
+<p>gpt-3.5-turbo-0613</p>
+<p>and</p>
+<p>gpt-3.5-16k-0613</p>
+<p>models are a bit worse at code editing than the older</p>
+<p>gpt-3.5-turbo-0301</p>
+<p>model.</p>
+<p>This is visible in the “first attempt” portion of each result, before GPT gets a second chance to edit the code. Look at the horizontal white line in the middle of the first three blue bars. Performance with the</p>
+<p>whole</p>
+<p>edit format was 46% for the February model and only 39% for the June models.</p>
+<p>But also note how much the solid green</p>
+<p>diff</p>
+<p>bars degrade between the February and June GPT-3.5 models. They drop from 30% down to about 19%.</p>
+<p>I saw other signs of this degraded performance in earlier versions of the benchmark as well.</p>
+<p>Pathological use of</p>
+<p>diff</p>
+<p>When GPT-3.5 is able to correctly generate the</p>
+<p>diff</p>
+<p>edit format, it often uses it in a pathological manner. It places the</p>
+<p>entire</p>
+<p>original source file in the ORIGINAL block and the entire updated file in the UPDATED block. This is strictly worse than just using the</p>
+<p>whole</p>
+<p>edit format, as GPT is sending two full copies of the file.</p>
+<p>Hallucinated function calls</p>
+<p>When GPT-3.5 uses the functions API it is prone to ignoring the JSON Schema that specifies valid functions. It often returns a completely novel and semantically invalid</p>
+<p>function_call</p>
+<p>fragment with</p>
+<p>&quot;name&quot;: &quot;python&quot;</p>
+<p>.</p>
+<p>The</p>
+<p>arguments</p>
+<p>attribute is supposed to be a set of key/value pairs with the arguments to the function specified in the</p>
+<p>name</p>
+<p>field. Instead, GPT-3.5 frequently just stuffs an entire python file into that field.</p>
+<p>&quot;function_call&quot;: { &quot;name&quot;: &quot;python&quot;, &quot;arguments&quot;: &quot;def main():\n print(\&quot;hello\&quot;)\n&quot; },</p>
+<p>It seems like it might be getting confused by fine-tuning that was done for the ChatGPT code interpreter plugin?</p>
+<p>Randomness</p>
+<p>The benchmark attempts to be deterministic, always sending identical requests for each exercise on repeated runs. As part of this effort, when sending test error output to GPT, it removes the wall-clock timing information that is normally included by the</p>
+<p>unittest</p>
+<p>module.</p>
+<p>The benchmark harness also logs SHA hashes of all the OpenAI API requests and replies. This makes it possible to detect randomness or nondeterminism in the benchmarking process.</p>
+<p>It turns out that the OpenAI chat APIs are not deterministic, even at</p>
+<p>temperature=0</p>
+<p>. The same identical request will produce multiple distinct responses, usually less than 5-10 variations. This suggests that OpenAI may be load balancing their API across a number of slightly different instances of the model?</p>
+<p>For certain exercises, some of these variable responses pass the unit tests while other variants do not. Results for exercises like this, which are “on the bubble”, are therefore a bit random, depending on which variant OpenAI returns.</p>
+<p>Given that, it would be ideal to run all 133 exercises many times for each model/edit-format combination and report an average performance. This would average away the effect of the API variance. It would also significantly increase the cost of this sort of benchmarking. So I didn’t do that.</p>
+<p>Benchmarking against 133 exercises already provides some robustness, since we are measuring the performance across many exercises.</p>
+<p>But to get a sense of how much the API variance impacts the benchmark outcomes, I ran all 133 exercises 10 times each against</p>
+<p>gpt-3.5-turbo-0613</p>
+<p>with the</p>
+<p>whole</p>
+<p>edit format. You’ll see one set of error bars in the graph, which show the range of results from those 10 runs.</p>
+<p>The OpenAI API randomness doesn’t seem to cause a large variance in the overall benchmark results.</p>
+<p>Conclusions</p>
+<p>Based on these benchmark results, aider will continue to use the</p>
+<p>whole</p>
+<p>edit format for GPT-3.5, and</p>
+<p>diff</p>
+<p>for GPT-4.</p>
+<p>GPT-4 gets comparable results with the</p>
+<p>whole</p>
+<p>and</p>
+<p>diff</p>
+<p>edit formats, but using</p>
+<p>whole</p>
+<p>significantly increases costs and latency compared to</p>
+<p>diff</p>
+<p>.</p>
+<p>The latency of streaming back the entire updated copy of each edited file is a real challenge with the</p>
+<p>whole</p>
+<p>format. The GPT-3.5 models are quite responsive, and can stream back entire files at reasonable speed. Aider displays a progress bar and live diffs of the files as they stream in, which helps pass the time.</p>
+<p>The GPT-4 models are much slower, and waiting for even small files to be completely “retyped” on each request is probably unacceptable.</p>
+</body></html>

@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Announcing Grok-1.5 | SpaceX Super Intelligence</title></head><body>
+<p>Announcing Grok-1.5 | SpaceX Super Intelligence</p>
+<p>Enterprise</p>
+<p>Government</p>
+<p>Trust</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Contact sales</p>
+<p>Try Grok</p>
+<p>Products</p>
+<p>Grok</p>
+<p>Grok Bot</p>
+<p>Grok Build</p>
+<p>Grok Voice</p>
+<p>Download</p>
+<p>iOS</p>
+<p>Android</p>
+<p>Grok on X</p>
+<p>Developers</p>
+<p>API Console</p>
+<p>Documentation</p>
+<p>Try Grok</p>
+<p>News</p>
+<p>2024-03-28</p>
+<p>Mar 28, 2024</p>
+<p>5 min</p>
+<p>read</p>
+<p>Announcing Grok-1.5</p>
+<p>Grok-1.5 comes with improved reasoning capabilities and a context length of 128,000 tokens. Available on 𝕏 soon.</p>
+<p>Introducing Grok-1.5, our latest model capable of long context understanding and advanced reasoning. Grok-1.5 will be available to our early testers and existing Grok users on the 𝕏 platform in the coming days.</p>
+<p>By releasing the model weights and network architecture of Grok-1 two weeks ago, we presented a glimpse into the progress xAI had made up until last November. Since then, we have improved reasoning and problem-solving capabilities in our latest model, Grok-1.5.</p>
+<p>Capabilities and Reasoning</p>
+<p>One of the most notable improvements in Grok-1.5 is its performance in coding and math-related tasks. In our tests, Grok-1.5 achieved a 50.6% score on the MATH benchmark and a 90% score on the GSM8K benchmark, two math benchmarks covering a wide range of grade school to high school competition problems. Additionally, it scored 74.1% on the HumanEval benchmark, which evaluates code generation and problem-solving abilities.</p>
+<p>Benchmark</p>
+<p>Grok-1</p>
+<p>Grok-1.5</p>
+<p>Mistral Large</p>
+<p>Claude 2</p>
+<p>Claude 3 Sonnet</p>
+<p>Gemini Pro 1.5</p>
+<p>GPT-4</p>
+<p>Claude 3 Opus</p>
+<p>MMLU</p>
+<p>73%</p>
+<p>5-shot</p>
+<p>81.3%</p>
+<p>5-shot</p>
+<p>81.2%</p>
+<p>5-shot</p>
+<p>75%</p>
+<p>5-shot</p>
+<p>79%</p>
+<p>5-shot</p>
+<p>83.7%</p>
+<p>5-shot</p>
+<p>86.4%</p>
+<p>5-shot</p>
+<p>86.8</p>
+<p>5-shot</p>
+<p>MATH</p>
+<p>23.9%</p>
+<p>4-shot</p>
+<p>50.6%</p>
+<p>4-shot</p>
+<p>—</p>
+<p>—</p>
+<p>40.5%</p>
+<p>4-shot</p>
+<p>58.5%</p>
+<p>4-shot</p>
+<p>52.9%</p>
+<p>4-shot</p>
+<p>61%</p>
+<p>4-shot</p>
+<p>GSM8K</p>
+<p>62.9</p>
+<p>8-shot</p>
+<p>90%</p>
+<p>8-shot</p>
+<p>81%</p>
+<p>5-shot</p>
+<p>88%</p>
+<p>0-shot CoT</p>
+<p>92.3%</p>
+<p>0-shot CoT</p>
+<p>91.7%</p>
+<p>11-shot</p>
+<p>92%</p>
+<p>5-shot</p>
+<p>95%</p>
+<p>0-shot CoT</p>
+<p>HumanEval</p>
+<p>63.2%</p>
+<p>0-shot</p>
+<p>74.1%</p>
+<p>0-shot</p>
+<p>45.1%</p>
+<p>0-shot</p>
+<p>70%</p>
+<p>0-shot</p>
+<p>73%</p>
+<p>0-shot</p>
+<p>71.9%</p>
+<p>0-shot</p>
+<p>67%</p>
+<p>0-shot</p>
+<p>84.9%</p>
+<p>0-shot</p>
+<p>Note that the GPT-4 scores are taken from the March 2023 release. For MATH and GSM8K, we present maj@1 results. For HumanEval, we report pass@1 benchmark scores.</p>
+<p>Long Context Understanding</p>
+<p>A new feature in Grok-1.5 is the capability to process long contexts of up to 128K tokens within its context window. This allows Grok to have an increased memory capacity of up to 16 times the previous context length, enabling it to utilize information from substantially longer documents.</p>
+<p>Needle in a haystack</p>
+<p>Recall rate by context length and the fact’s depth in the document</p>
+<p>100% recall</p>
+<p>0</p>
+<p>%</p>
+<p>14</p>
+<p>%</p>
+<p>29</p>
+<p>%</p>
+<p>43</p>
+<p>%</p>
+<p>57</p>
+<p>%</p>
+<p>71</p>
+<p>%</p>
+<p>86</p>
+<p>%</p>
+<p>100</p>
+<p>%</p>
+<p>16K</p>
+<p>32K</p>
+<p>48K</p>
+<p>64K</p>
+<p>80K</p>
+<p>96K</p>
+<p>112K</p>
+<p>128K</p>
+<p>Context length, tokens</p>
+<p>Furthermore, the model can handle longer and more complex prompts, while still maintaining its instruction-following capability as its context window expands. In the Needle In A Haystack (NIAH) evaluation, Grok-1.5 demonstrated powerful retrieval capabilities for embedded text within contexts of up to 128K tokens in length, achieving perfect retrieval results.</p>
+<p>Grok-1.5 Infra</p>
+<p>Cutting-edge Large Language Model (LLMs) research that runs on massive GPU clusters demands robust and flexible infrastructure. Grok-1.5 is built on a custom distributed training framework based on JAX, Rust, and Kubernetes. This training stack enables our team to prototype ideas and train new architectures at scale with minimal effort. A major challenge of training LLMs on large compute clusters is maximizing reliability and uptime of the training job. Our custom training orchestrator ensures that problematic nodes are automatically detected and ejected from the training job. We also optimized checkpointing, data loading, and training job restarts to minimize downtime in the event of a failure. If working on our training stack sounds interesting to you,</p>
+<p>apply to join the team</p>
+<p>.</p>
+<p>Looking Ahead</p>
+<p>Grok-1.5 will soon be available to early testers, and we look forward to receiving your feedback to help us improve Grok. As we gradually roll out Grok-1.5 to a wider audience, we are excited to introduce several new features over the coming days.</p>
+<p>Latest news</p>
+<p>Keep reading.</p>
+<p>All posts</p>
+<p>Product</p>
+<p>2026-09-21</p>
+<p>Sep 21, 2026</p>
+<p>Introducing Grok 4.7</p>
+<p>Read post</p>
+<p>:</p>
+<p>Introducing Grok 4.7</p>
+<p>Company</p>
+<p>2026-10-22</p>
+<p>Oct 22, 2026</p>
+<p>Introducing the SpaceX Super Intelligence Partner Network</p>
+<p>Read post</p>
+<p>:</p>
+<p>Introducing the SpaceX Super Intelligence Partner Network</p>
+<p>Company</p>
+<p>2026-09-01</p>
+<p>Sep 1, 2026</p>
+<p>Biosecurity at the frontier</p>
+<p>Read post</p>
+<p>:</p>
+<p>Biosecurity at the frontier</p>
+<p>Product</p>
+<p>2026-08-26</p>
+<p>Aug 26, 2026</p>
+<p>Grok 4.6 on Microsoft Foundry</p>
+<p>Read post</p>
+<p>:</p>
+<p>Grok 4.6 on Microsoft Foundry</p>
+<p>We build super intelligence to understand the universe.</p>
+<p>Grok</p>
+<p>Chat</p>
+<p>Voice</p>
+<p>Build</p>
+<p>Bot</p>
+<p>Pricing</p>
+<p>Grokipedia</p>
+<p>Enterprise</p>
+<p>Enterprise</p>
+<p>Government</p>
+<p>Startups</p>
+<p>Grok for business</p>
+<p>Customer stories</p>
+<p>Contact sales</p>
+<p>Developers</p>
+<p>API</p>
+<p>Docs</p>
+<p>Changelog</p>
+<p>Console</p>
+<p>Status</p>
+<p>Bot guides</p>
+<p>Company</p>
+<p>About</p>
+<p>Colossus</p>
+<p>Careers</p>
+<p>News</p>
+<p>Partners</p>
+<p>Contact</p>
+<p>Trust</p>
+<p>Safety</p>
+<p>Security</p>
+<p>Privacy portal</p>
+<p>Subprocessors</p>
+<p>BAA</p>
+<p>DPA</p>
+<p>© 2026</p>
+<p>SpaceX Super Intelligence LLC</p>
+<p>Terms and Policies</p>
+<p>Privacy</p>
+<p>Cookies</p>
+<p>AUP</p>
+<p>Brand</p>
+<p>@SpaceXSI</p>
+<p>@grok</p>
+<p>Discord</p>
+</body></html>

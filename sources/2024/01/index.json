@@ -1,0 +1,129 @@
+{
+  "month": "2024-01",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "url": "https://www.moonshot.cn/",
+      "title": "月之暗面 (Moonshot AI), 官方网站.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^1]"
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~zhiliny/",
+      "title": "月之暗面 (Moonshot AI), 官方网站.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^1]"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moonshot_AI",
+      "title": "维基百科, \"Moonshot AI\".",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^2]"
+    },
+    {
+      "url": "https://www.moonshot.cn/",
+      "title": "维基百科, \"Moonshot AI\".",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^2]"
+    },
+    {
+      "url": "https://kimi.moonshot.cn/",
+      "title": "月之暗面, \"Kimi 智能助手升级\", 2024-03-18.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^3]"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2401.02954] DeepSeek LLM: Scaling Open-Source Language Models with Longtermism",
+      "url": "https://arxiv.org/abs/2401.02954",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0079d24c75ffc2842479e96e02c7975f7fa766153d341ba3f3458b1f482428b3"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2401.04088] Mixtral of Experts",
+      "url": "https://arxiv.org/abs/2401.04088",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6bec50126d9dbf64008f9114e33ebcad60c6b2ea86dec7f65c28e3980c46afff"
+    },
+    {
+      "ref": "[^6]",
+      "title": "OpenAI，Introducing the GPT Store",
+      "url": "https://openai.com/index/introducing-the-gpt-store",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ef3a5ed2afa4e20ad5d877b3cdd1e2c71e382b42711d2d58932457454ada0aa4"
+    },
+    {
+      "ref": "[^7]",
+      "title": "OpenAI，Introducing ChatGPT Team",
+      "url": "https://openai.com/index/introducing-chatgpt-team",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f235fc0e95aec0aa91715cf298bdb9887dd8e27807b1f6c69ddd20cbb4f3ab80"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2401.06066] DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+      "url": "https://arxiv.org/abs/2401.06066",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "102a5b9ad6c4d8e20530e6160ef53c81f022e8b7625b9b49b372e8485c7766fa"
+    },
+    {
+      "ref": "[^9]",
+      "title": "AI in Google Search: Circle to Search and more updates",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-ai-january-2024-update/",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5c908605a1a0fef374bc2935519351c4d87249373d4cd92a1d7c8478977897e4"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Copilot Content Exclusions Feature Update - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-01-18-copilot-content-exclusions-feature-update/",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "96a192408bb127a83598d1826deb50f36fd04638efa38b380558f0632a474a64"
+    },
+    {
+      "ref": "[^11]",
+      "title": "OpenAI，New embedding models and API updates",
+      "url": "https://openai.com/index/new-embedding-models-and-api-updates",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6e4fb7367dd84f1341d4f6d373c0441cf9eb7f28843ef2c9c2a09159dcff4b44"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Introducing Qwen-VL | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen-vl/",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b17759e71aa52e08d62ebd6a8d8710c51c9cc18e18c2ba7aef92bb2891e3d376"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2401.14196] DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence",
+      "url": "https://arxiv.org/abs/2401.14196",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4d25a61926cf4e26c6f2ea666c989a4fecec0db0dc9a35f944049353908e4687"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Black-Box Access is Insufficient for Rigorous AI Audits（arXiv 初稿提交于 2024-01-25）",
+      "url": "https://arxiv.org/abs/2401.14446",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "49e9f81e99bda20b1494eab630d62d712f03166afd1bf6cedafb43bafee08380"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "month": "2017-12",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "OpenAI，Block-sparse GPU kernels",
+      "url": "https://openai.com/index/block-sparse-gpu-kernels",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "da892030e35e68e4690d6d5160d48d22b1e5208c273467d57fcc2391c96914dd"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions（arXiv 初稿提交于 2017-12-16）",
+      "url": "https://arxiv.org/abs/1712.05884",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6dd8b1d80803ced4ecd162d52f533d654fccbd02487871627e37f9c4b6c1248f"
+    }
+  ]
+}

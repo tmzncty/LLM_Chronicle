@@ -1,0 +1,30 @@
+{
+  "month": "2019-05",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems（arXiv 初稿提交于 2019-05-02）",
+      "url": "https://arxiv.org/abs/1905.00537",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6ff4c57db7cba3ddfe2db066cca54d883ea8ab6d73e8c85155b3597afa2e9d86"
+    },
+    {
+      "ref": "[^2]",
+      "title": "BERT Rediscovers the Classical NLP Pipeline（arXiv 初稿提交于 2019-05-15）",
+      "url": "https://arxiv.org/abs/1905.05950",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1f6511cdeaf47873ed11bfb70c1fa4aae23a9980bfc16f31bb4befa76955af97"
+    },
+    {
+      "ref": "[^3]",
+      "title": "HellaSwag: Can a Machine Really Finish Your Sentence?（arXiv 初稿提交于 2019-05-19）",
+      "url": "https://arxiv.org/abs/1905.07830",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "48686221c6f52f8c69876f3588c56e3cc2cf969279bdf541015c7cc02f8daed3"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Separating code reasoning and editing | aider</title></head><body>
+<p>Separating code reasoning and editing | aider</p>
+<p>Skip to main content</p>
+<p>Menu</p>
+<p>Expand</p>
+<p>(external link)</p>
+<p>Document</p>
+<p>Search</p>
+<p>Copy</p>
+<p>Copied</p>
+<p>aider</p>
+<p>Installation</p>
+<p>Optional steps</p>
+<p>Aider with docker</p>
+<p>GitHub Codespaces</p>
+<p>Replit</p>
+<p>Usage</p>
+<p>Tips</p>
+<p>In-chat commands</p>
+<p>Chat modes</p>
+<p>Tutorial videos</p>
+<p>Voice-to-code with aider</p>
+<p>Images &amp; web pages</p>
+<p>Prompt caching</p>
+<p>Aider in your IDE</p>
+<p>Notifications</p>
+<p>Aider in your browser</p>
+<p>Specifying coding conventions</p>
+<p>Copy/paste with web chat</p>
+<p>Linting and testing</p>
+<p>Editing config &amp; text files</p>
+<p>Connecting to LLMs</p>
+<p>OpenAI</p>
+<p>Anthropic</p>
+<p>Gemini</p>
+<p>GROQ</p>
+<p>LM Studio</p>
+<p>xAI</p>
+<p>Azure</p>
+<p>Cohere</p>
+<p>DeepSeek</p>
+<p>Ollama</p>
+<p>OpenAI compatible APIs</p>
+<p>OpenRouter</p>
+<p>GitHub Copilot</p>
+<p>Vertex AI</p>
+<p>Amazon Bedrock</p>
+<p>Other LLMs</p>
+<p>Model warnings</p>
+<p>Configuration</p>
+<p>API Keys</p>
+<p>Options reference</p>
+<p>YAML config file</p>
+<p>Config with .env</p>
+<p>Editor configuration</p>
+<p>Reasoning models</p>
+<p>Advanced model settings</p>
+<p>Model Aliases</p>
+<p>Troubleshooting</p>
+<p>File editing problems</p>
+<p>Model warnings</p>
+<p>Token limits</p>
+<p>Aider not found</p>
+<p>Dependency versions</p>
+<p>Models and API keys</p>
+<p>Using /help</p>
+<p>Screen recordings</p>
+<p>Add language support via tree-sitter-language-pack</p>
+<p>Add –auto-accept-architect feature</p>
+<p>Don’t /drop read-only files added at launch</p>
+<p>Warn when users apply unsupported reasoning settings</p>
+<p>Example chat transcripts</p>
+<p>Create a simple flask app with aider</p>
+<p>Modify an open source 2048 game with aider</p>
+<p>A complex multi-file change, with debugging</p>
+<p>Create a “black box” test case</p>
+<p>Automatically update docs with aider</p>
+<p>Build pong with aider and pygame.</p>
+<p>Complete a css exercise with aider</p>
+<p>Download, analyze and plot US Census data</p>
+<p>Editing an asciinema cast file with aider</p>
+<p>Hello aider!</p>
+<p>Honor the NO_COLOR environment variable</p>
+<p>Improve css styling of chat transcripts</p>
+<p>Semantic search &amp; replace code with aider</p>
+<p>More info</p>
+<p>Git integration</p>
+<p>Supported languages</p>
+<p>Repository map</p>
+<p>Scripting aider</p>
+<p>Infinite output</p>
+<p>Edit formats</p>
+<p>Analytics</p>
+<p>Privacy policy</p>
+<p>FAQ</p>
+<p>Release history</p>
+<p>Aider LLM Leaderboards</p>
+<p>Code editing leaderboard</p>
+<p>Refactoring leaderboard</p>
+<p>Scores by release date</p>
+<p>Benchmark notes</p>
+<p>Contributing results</p>
+<p>Aider blog</p>
+<p>GitHub</p>
+<p>Discord</p>
+<p>Aider is AI pair programming in your terminal. Aider is on</p>
+<p>GitHub</p>
+<p>and</p>
+<p>Discord</p>
+<p>.</p>
+<p>GitHub</p>
+<p>Discord</p>
+<p>Blog</p>
+<p>September 26, 2024</p>
+<p>Separating code reasoning and editing</p>
+<p>Aider now has experimental support for using two models to complete each coding task:</p>
+<p>An Architect model is asked to describe how to solve the coding problem.</p>
+<p>An Editor model is given the Architect’s solution and asked to produce specific code editing instructions to apply those changes to existing source files.</p>
+<p>Splitting up “code reasoning” and “code editing” in this manner has produced SOTA results on</p>
+<p>aider’s code editing benchmark</p>
+<p>. Using o1-preview as the Architect with either DeepSeek or o1-mini as the Editor produced the SOTA score of 85%. Using the Architect/Editor approach also significantly improved the benchmark scores of many models, compared to their previous “solo” baseline scores (striped bars).</p>
+<p>Motivation</p>
+<p>This approach was motivated by the release of OpenAI’s o1 models. They are strong at reasoning, but often fail to output properly formatted code editing instructions. It helps to instead let them describe the solution however they prefer and then pass that output to a more traditional LLM. This second Editor LLM can then interpret the solution description and produce the code editing instructions needed to update the existing source code.</p>
+<p>This approach has recently become attractive for aider due to rapid improvements in the speed and costs of frontier models. In particular, chaining older LLMs would have been quite slow and incompatible with aider’s goal of providing an interactive, pair programming AI coding experience.</p>
+<p>Code reasoning and code editing</p>
+<p>Normally aider asks the model to solve a coding problem in one prompt, asking the LLM to explain the solution and return a well formatted series of file edits. All of</p>
+<p>aider’s editing formats</p>
+<p>require the LLM to return source code edits in a specific text format, so that aider can process the edits and apply them to the local source files.</p>
+<p>Because this all happens in a single prompt/response round trip to the LLM, the model has to split its attention between solving the coding problem and conforming to the edit format.</p>
+<p>The Architect/Editor approach splits this into two inference steps, possibly using two different LLMs:</p>
+<p>Solve the coding problem (Architect).</p>
+<p>Turn the proposed solution into a series of well formed code edits (Editor).</p>
+<p>The Architect/Editor approach allows the Architect to focus on solving the coding problem and</p>
+<p>describe the solution however comes naturally to it</p>
+<p>. Similarly, the Editor can focus all of its attention on properly formatting the edits without needing to reason much about how to solve the coding problem.</p>
+<p>We can assign the Architect and Editor roles to LLMs which are well suited to their needs. Strong reasoning model like o1-preview make excellent Architects, while the Editor role can be assigned to an appropriate model based on cost, speed and code editing skill.</p>
+<p>Results</p>
+<p>The graph above and the table below show the</p>
+<p>aider’s code editing benchmark</p>
+<p>score for various combinations of Architect and Editor models.</p>
+<p>Some noteworthy observations:</p>
+<p>Pairing o1-preview as Architect with either Deepseek or o1-mini as Editor sets a SOTA significantly above the previous best score. This result is obtained with the “whole” editing format, requiring the Editor to output a full update copy of each edited source file. Both of these steps are therefore quite slow, so probably not practical for interactive use with aider.</p>
+<p>Pairing OpenAI’s o1-preview with Anthropic’s Sonnet as the Editor produces the second best result. This is an entirely practical configuration for users able to work with both providers.</p>
+<p>Pairing many models with themselves in the Architect/Editor configuration can provide significant benefits. Sonnet, GPT-4o and GPT-4o-mini all scored higher when used as an Architect/Editor pair.</p>
+<p>Deepseek is surprisingly effective as an Editor model. It seems remarkably capable at turning proposed coding solutions into new, updated versions of the source files. Using the efficient “diff” editing format, Deepseek helps all the Architect models except for Sonnet.</p>
+<p>Try it!</p>
+<p>The development version of aider has built in defaults to support Architect/Editor coding with o1-preview, o1-mini, GPT-4o and Claude 3.5 Sonnet. Run aider with</p>
+<p>--architect</p>
+<p>or get started quickly like this:</p>
+<p>pip install -U aider-chat # Change directory into a git repo cd /to/your/git/repo # Work with Claude 3.5 Sonnet as the Architect and Editor export ANTHROPIC_API_KEY=your-key-goes-here aider --sonnet --architect # Work with OpenAI models, using gpt-4o as the Editor export OPENAI_API_KEY=your-key-goes-here aider --4o --architect aider --o1-mini --architect aider --o1-preview --architect</p>
+<p>More info</p>
+<p>Aider has a number of “chat modes”, and “architect” is available as a new chat mode. The</p>
+<p>--architect</p>
+<p>switch is a shortcut for</p>
+<p>--chat-mode architect</p>
+<p>. For more details, see documentation on</p>
+<p>aider’s chat modes</p>
+<p>.</p>
+<p>Full results</p>
+<p>Below are the benchmark results using various models as the Architect, paired with various models as the Editor. Each section includes a “baseline” result, where the model works by itself in aider’s normal “code” editing mode (not as part of an Architect/Editor configuration). This “solo” baseline represents the performance previously available when using this model with aider.</p>
+<p>Architect</p>
+<p>Editor</p>
+<p>Edit Format</p>
+<p>Pass Rate</p>
+<p>o1-preview</p>
+<p>o1-mini</p>
+<p>whole</p>
+<p>85.0%</p>
+<p>o1-preview</p>
+<p>deepseek</p>
+<p>whole</p>
+<p>85.0%</p>
+<p>o1-preview</p>
+<p>claude-3-5-sonnet</p>
+<p>diff</p>
+<p>82.7%</p>
+<p>o1-preview</p>
+<p>deepseek</p>
+<p>diff</p>
+<p>80.5%</p>
+<p>o1-preview</p>
+<p>gpt-4o</p>
+<p>diff</p>
+<p>80.5%</p>
+<p>o1-preview</p>
+<p>Baseline</p>
+<p>diff</p>
+<p>79.7%</p>
+<p>claude-3.5-sonnet</p>
+<p>claude-3.5-sonnet</p>
+<p>diff</p>
+<p>80.5%</p>
+<p>claude-3.5-sonnet</p>
+<p>deepseek</p>
+<p>diff</p>
+<p>78.9%</p>
+<p>claude-3.5-sonnet</p>
+<p>deepseek</p>
+<p>whole</p>
+<p>78.9%</p>
+<p>claude-3.5-sonnet</p>
+<p>Baseline</p>
+<p>diff</p>
+<p>77.4%</p>
+<p>gpt-4o</p>
+<p>gpt-4o</p>
+<p>diff</p>
+<p>75.2%</p>
+<p>gpt-4o</p>
+<p>deepseek</p>
+<p>diff</p>
+<p>74.4%</p>
+<p>gpt-4o</p>
+<p>deepseek</p>
+<p>whole</p>
+<p>73.7%</p>
+<p>gpt-4o</p>
+<p>Baseline</p>
+<p>diff</p>
+<p>71.4%</p>
+<p>o1-mini</p>
+<p>deepseek</p>
+<p>whole</p>
+<p>71.4%</p>
+<p>o1-mini</p>
+<p>gpt-4o</p>
+<p>diff</p>
+<p>70.7%</p>
+<p>o1-mini</p>
+<p>deepseek</p>
+<p>diff</p>
+<p>69.2%</p>
+<p>o1-mini</p>
+<p>Baseline</p>
+<p>diff</p>
+<p>61.1%</p>
+<p>gpt-4o-mini</p>
+<p>gpt-4o-mini</p>
+<p>whole</p>
+<p>60.2%</p>
+<p>gpt-4o-mini</p>
+<p>Baseline</p>
+<p>whole</p>
+<p>55.6%</p>
+</body></html>

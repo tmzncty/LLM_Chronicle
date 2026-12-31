@@ -42,6 +42,174 @@
       "url": "https://arxiv.org/abs/2407.21783",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2412.03603] HunyuanVideo: A Systematic Framework For Large Video Generative Models",
+      "url": "https://arxiv.org/abs/2412.03603",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aef1d1ef623e17599bd1923c21e05a13e8dcbb698f9744567ca6fb428a1f0ae0"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，Introducing ChatGPT Pro",
+      "url": "https://openai.com/index/introducing-chatgpt-pro",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5667d821f44fba88024bd6abc9ad7fa7b020dbab9a75c7a0d70cd4b90b3645e6"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI，Sora is here",
+      "url": "https://openai.com/index/sora-is-here",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "92daa1c1de4eeba7ee74772e1ab288f5f0efb07f7a6d1e846b6c98681d4044a7"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[2412.06769] Training Large Language Models to Reason in a Continuous Latent Space",
+      "url": "https://arxiv.org/abs/2412.06769",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "34fdc1444eea202f844b8262a0120f8612b1ad436f7c519a2b31e6c512627e7e"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Devin is now generally available | Cognition",
+      "url": "https://cognition.ai/blog/devin-generally-available",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e724d76e80bb77b6fae180b860db043512898eb24fe77f5c26e657e93c4bf21"
+    },
+    {
+      "ref": "[^12]",
+      "title": "DeepSeek V2 系列收官，联网搜索上线官网 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news1210/",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9a1c9d0b7ec54872671eabb06c13c99a744fdd9b1e5d9ccd786e24c2e12b742d"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Google introduces Gemini 2.0: A new AI model for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8d184d54800822523f91f68192afe95000c632e2a17b83766bbf9134e410f97d"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Gemini: Try Deep Research and Gemini 2.0 Flash Experimental",
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-deep-research/",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6aa3b3d48ad5228837b0593c8418cf876ab38a6b797c53cebf7e24bc5f2f2a89"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Apple Intelligence now features Image Playground, Genmoji, and more - Apple",
+      "url": "https://www.apple.com/newsroom/2024/12/apple-intelligence-now-features-image-playground-genmoji-and-more/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "933e94062666ae0b9c7719981f8ce7eb2b8aa11c3695fe1969e63072f16548b6"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2412.08905] Phi-4 Technical Report",
+      "url": "https://arxiv.org/abs/2412.08905",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18f54dea17f158998520e5456a6eb7f38076decceb780e205f7b742e0e182226"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Bringing Grok to Everyone | Grok",
+      "url": "https://x.ai/news/grok-1212",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "642550e87fddeab069e489ae9c86530195a18cc06a2ff7588495016b1f2c0ef1"
+    },
+    {
+      "ref": "[^18]",
+      "title": "NotebookLM announces NotebookLM Plus and other new features",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f0006730e1a970426f7c288a8542836ec28a05dee51a4312350bb85aa9fe1388"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Anthropic，Alignment faking in large language models",
+      "url": "https://www.anthropic.com/research/alignment-faking",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "16e8bd85c40a7eb20de43a75c5ceef12f2d15075d8f640242bc99e3059663bb4"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Announcing 150M developers and a new free tier for GitHub Copilot in VS Code - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-in-vscode-free/",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "005177f11587d8b77865fd929f72858146d5cdb2a1539515f371dc86c1154273"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Finally, a Replacement for BERT: Introducing ModernBERT",
+      "url": "https://huggingface.co/blog/modernbert",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b356322943cb53c2e72fcbfaecfd46450d1b8a8f783c8a96aeb5654feed1e534"
+    },
+    {
+      "ref": "[^22]",
+      "title": "OpenAI，Deliberative alignment: reasoning enables safer language models",
+      "url": "https://openai.com/index/deliberative-alignment",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ef3b1f280343be4fd7eff9f71bffd477dee3385ea8f59ce3d5b2195fea633296"
+    },
+    {
+      "ref": "[^23]",
+      "title": "[2412.15701] Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration",
+      "url": "https://arxiv.org/abs/2412.15701",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f0e6be19e849694488480a6acb8c11efff8c81288df6a22a3f6da0955f1fdc5f"
+    },
+    {
+      "ref": "[^24]",
+      "title": "o1 tops aider’s new polyglot leaderboard | aider",
+      "url": "https://aider.chat/2024/12/21/polyglot.html",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aa3d5eb54dae17cb2b55318fc39e0dafdc2c5e248d46a8436f742dc035630701"
+    },
+    {
+      "ref": "[^25]",
+      "title": "QVQ: To See the World with Wisdom | Qwen",
+      "url": "https://qwenlm.github.io/blog/qvq-72b-preview/",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0b630293000c7f287ed64089516cdfe3bc9ef42f0d96710b9c2a99e906beca09"
+    },
+    {
+      "ref": "[^26]",
+      "title": "OpenAI，Why OpenAI’s structure must evolve to advance our mission",
+      "url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e5a346b201df26d4f552efdaafc9f3367e68194f1095ee7751e1ef5ecd3b0b3e"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Expanding Access to the GitHub Copilot Workspace Technical Preview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-12-30-expanding-access-to-the-github-copilot-workspace-technical-preview/",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7e859e800fcf08f1b1208989bfc4660d5d6c33f29344c3fe9e2571c2e899af98"
     }
   ],
   "updated_at": "2026-12-31",

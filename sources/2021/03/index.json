@@ -15,6 +15,22 @@
       "title": "On the Dangers of Stochastic Parrots",
       "snapshot": "../../志/鹦鹉之争/crossref.json",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "title": "OpenAI，GPT-3 powers the next generation of apps",
+      "url": "https://openai.com/index/gpt-3-apps",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b55bb18609f68d7e30814eaf8127fb74e748b054f5b4022a4737dacd44c36d1b"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows（arXiv 初稿提交于 2021-03-25）",
+      "url": "https://arxiv.org/abs/2103.14030",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "32302d1f98bab20a72e94a60bd780af897c68318ef2eec65c1f65cb25366ad74"
     }
   ],
   "updated_at": "2026-12-31"

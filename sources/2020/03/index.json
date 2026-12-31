@@ -8,6 +8,14 @@
       "snapshot": "arxiv-2003-10555.html",
       "archived_at": "2026-12-31",
       "file_size": 43007
+    },
+    {
+      "ref": "[^2]",
+      "title": "ymcui/Chinese-ELECTRA 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-ELECTRA/master/README.md",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a9d2097a3b243c7e0a40abdc48a19c055dc477d96d10ef295c4acb9402cf9f63"
     }
   ],
   "updated_at": "2026-12-31"

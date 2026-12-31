@@ -23,6 +23,134 @@
       "title": "[2310.09550] Can Large Language Model Comprehend Ancient Chinese? A Preliminary Test on ACLUE",
       "snapshot": "../../志/中文考卷/arxiv-2310-09550.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2310.01783] Can large language models provide useful feedback on research papers? A large-scale empirical analysis（日期取 arXiv 初稿提交记录）",
+      "url": "https://arxiv.org/abs/2310.01783",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "17953b0fec771a37741f7bef2567d31a38b928cfeba0a88f4cc2d7d925da6c6e"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context（arXiv 初稿提交于 2023-10-03）",
+      "url": "https://arxiv.org/abs/2310.01889",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ae00dc81baa85978b781617f848c821711acc809bf1783c67f5746b28438ef49"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Anthropic，Towards monosemanticity",
+      "url": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c5bbd011b5e2044957c5e85f8e4cd41261be851e45f5012e2771474f6ed92b18"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2310.03744] Improved Baselines with Visual Instruction Tuning（初稿递交于2023-10-05）",
+      "url": "https://arxiv.org/abs/2310.03744",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d24d030c1fff3257daf6fa9d66b0d57726b29befe33297c10bd9727cf1b6dd71"
+    },
+    {
+      "ref": "[^8]",
+      "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines（arXiv 初稿提交于 2023-10-05）",
+      "url": "https://arxiv.org/abs/2310.03714",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "10d4523129cf1d6a548f45b67547b9085213302f9a3f06d2b512c61b4633a732"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Announcing Replit AI for All | Replit",
+      "url": "https://blog.replit.com/ai4all",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "014aa00c5ee23d4a35640e5bcd599bf9b0f3d814ed19f86b5b3c22d328cf51fd"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Anthropic，Collective Constitutional AI",
+      "url": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "96c480062af9e3e646273b75bd57d21e06dde3a93c8e0886bb7b297d38250a49"
+    },
+    {
+      "ref": "[^11]",
+      "title": "QwenLM/Qwen 项目更新记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen/main/README_CN.md",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbf766559e14cf0cd12515b685fdf9132186ec650bce9dff6ec4d30307d851ba"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection（arXiv 初稿提交于 2023-10-17）",
+      "url": "https://arxiv.org/abs/2310.11511",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "038154244cf05ba62006f682e7ab0785773a015c2651fdcd1b8ee7edb6d2b0fa"
+    },
+    {
+      "ref": "[^13]",
+      "title": "OpenAI，DALL·E 3 is now available in ChatGPT Plus and Enterprise",
+      "url": "https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c31efaeea0ec9d5c76725e47b6e040755b98440407b0529baf8017f79396dba2"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2310.12931] Eureka: Human-Level Reward Design via Coding Large Language Models（初稿递交于2023-10-19）",
+      "url": "https://arxiv.org/abs/2310.12931",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f9060bd4eeb26849fa8f2213c7ea849ba1b4a03f5a89544fc39040e0357ce7f4"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Building a better repository map with tree sitter | aider",
+      "url": "https://aider.chat/2023/10/22/repomap.html",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6aead1ca350028a4dc731bc923d8389b3fe37ae1685ea92c44735ff2fc4f59f0"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2310.16944] Zephyr: Direct Distillation of LM Alignment（初稿递交于2023-10-25）",
+      "url": "https://arxiv.org/abs/2310.16944",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ada4cf55baf099993d7429b1daaa3d16f98c6e86a2afeeac398140d9689cb97e"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Federal Register, Volume 88 Issue 210 (Wednesday, November 1, 2023)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-01/html/2023-24283.htm",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fa5b79c8c9f62975492b2293c494cf967a5a641d5cc9a02e663df664dad21702"
+    },
+    {
+      "ref": "[^18]",
+      "title": "SkyworkAI/Skywork 项目更新记录",
+      "url": "https://raw.githubusercontent.com/SkyworkAI/Skywork/main/README.md",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e041bd77a5f9a3e1c1bb2ba28a8182cc829a308f66ff80bfa99632171a42ca78"
+    },
+    {
+      "ref": "[^19]",
+      "title": "[2310.19341] Skywork: A More Open Bilingual Foundation Model（初稿递交于2023-10-30）",
+      "url": "https://arxiv.org/abs/2310.19341",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b8f535329d2b8b5d7f3069fa009699ba57ac579d42e8649c5796b0471fdfe70a"
     }
   ],
   "updated_at": "2026-12-31"

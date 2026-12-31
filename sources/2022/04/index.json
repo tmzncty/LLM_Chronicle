@@ -94,6 +94,14 @@
       "snapshot": "arxiv-2204-14198.html",
       "archived_at": "2026-12-31",
       "file_size": 46044
+    },
+    {
+      "ref": "[^11]",
+      "title": "GPT-NeoX-20B: An Open-Source Autoregressive Language Model（arXiv 初稿提交于 2022-04-14）",
+      "url": "https://arxiv.org/abs/2204.06745",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "14bed9b1fed2cbda9920ec9ddc89b09a30b396788df511add81ffbe6ef089d9b"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,30 @@
+{
+  "month": "2019-08",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks（arXiv 初稿提交于 2019-08-06）",
+      "url": "https://arxiv.org/abs/1908.02265",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2fb67d5879bce291e1fca36a750d5442e90621b7914fffaccbe7b95d3280ecf2"
+    },
+    {
+      "ref": "[^2]",
+      "title": "OpenAI，GPT-2: 6-month follow-up",
+      "url": "https://openai.com/index/gpt-2-6-month-follow-up",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "92e3d6e0308f61a4436a533ee582b953c53cc1a67110c33a09d0e8772a7f1339"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Revealing the Dark Secrets of BERT（arXiv 初稿提交于 2019-08-21）",
+      "url": "https://arxiv.org/abs/1908.08593",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1fafbab5c5abd212c5c468ae6a380a5757e3d9cc224da541f3bb97cf91f12dbe"
+    }
+  ]
+}

@@ -16,6 +16,22 @@
       "snapshot": "arxiv-2010-14701.html",
       "archived_at": "2026-12-31",
       "file_size": 48158
+    },
+    {
+      "ref": "[^3]",
+      "title": "Denoising Diffusion Implicit Models（arXiv 初稿提交于 2020-10-06）",
+      "url": "https://arxiv.org/abs/2010.02502",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c94532444a130fecfaa420c86e6785383f6775e52b6d92c53d7e4d865e2d3d26"
+    },
+    {
+      "ref": "[^4]",
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale（arXiv 初稿提交于 2020-10-22）",
+      "url": "https://arxiv.org/abs/2010.11929",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e223f6fba6650914708e5615e4c6ccbb8e59317c8a21837ffa0c588480c83190"
     }
   ],
   "updated_at": "2026-12-31"

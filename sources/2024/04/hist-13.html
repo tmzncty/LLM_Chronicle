@@ -1,0 +1,250 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Grok-1.5 Vision Preview | SpaceX Super Intelligence</title></head><body>
+<p>Grok-1.5 Vision Preview | SpaceX Super Intelligence</p>
+<p>Enterprise</p>
+<p>Government</p>
+<p>Trust</p>
+<p>Developers</p>
+<p>Company</p>
+<p>Contact sales</p>
+<p>Try Grok</p>
+<p>Products</p>
+<p>Grok</p>
+<p>Grok Bot</p>
+<p>Grok Build</p>
+<p>Grok Voice</p>
+<p>Download</p>
+<p>iOS</p>
+<p>Android</p>
+<p>Grok on X</p>
+<p>Developers</p>
+<p>API Console</p>
+<p>Documentation</p>
+<p>Try Grok</p>
+<p>News</p>
+<p>2024-04-12</p>
+<p>Apr 12, 2024</p>
+<p>5 min</p>
+<p>read</p>
+<p>Grok-1.5 Vision Preview</p>
+<p>Connecting the digital and physical worlds with our first multimodal model.</p>
+<p>Introducing Grok-1.5V, our first-generation multimodal model. In addition to its strong text capabilities, Grok can now process a wide variety of visual information, including documents, diagrams, charts, screenshots, and photographs. Grok-1.5V will be available soon to our early testers and existing Grok users.</p>
+<p>Capabilities</p>
+<p>Grok-1.5V is competitive with existing frontier multimodal models in a number of domains, ranging from multi-disciplinary reasoning to understanding documents, science diagrams, charts, screenshots, and photographs. We are particularly excited about Grok’s capabilities in understanding our physical world. Grok outperforms its peers in our new RealWorldQA benchmark that measures real-world spatial understanding. For all datasets below, we evaluate Grok in a zero-shot setting without chain-of-thought prompting.</p>
+<p>Grok-1.5V</p>
+<p>GPT-4V</p>
+<p>Claude</p>
+<p>3</p>
+<p>Sonnet</p>
+<p>Claude</p>
+<p>3</p>
+<p>Opus</p>
+<p>Gemini</p>
+<p>Pro</p>
+<p>1.5</p>
+<p>MMMU</p>
+<p>Multi-discipline</p>
+<p>53.6%</p>
+<p>56.8%</p>
+<p>53.1%</p>
+<p>59.4%</p>
+<p>58.5%</p>
+<p>Mathvista</p>
+<p>Math</p>
+<p>52.8%</p>
+<p>49.9%</p>
+<p>47.9%</p>
+<p>50.5%</p>
+<p>52.1%</p>
+<p>AI2D*</p>
+<p>Diagrams</p>
+<p>88.3%</p>
+<p>78.2%</p>
+<p>88.7%</p>
+<p>88.1%</p>
+<p>80.3%</p>
+<p>TextVQA</p>
+<p>Text reading</p>
+<p>78.1%</p>
+<p>78.0%</p>
+<p>—</p>
+<p>—</p>
+<p>73.5%</p>
+<p>ChartQA</p>
+<p>Charts</p>
+<p>76.1%</p>
+<p>78.5%</p>
+<p>81.1%</p>
+<p>80.8%</p>
+<p>81.3%</p>
+<p>DocVQA</p>
+<p>Documents</p>
+<p>85.6%</p>
+<p>88.4%</p>
+<p>89.5%</p>
+<p>89.3%</p>
+<p>86.5%</p>
+<p>RealWorldQA</p>
+<p>Real-world understanding</p>
+<p>68.7%</p>
+<p>61.4%</p>
+<p>51.9%</p>
+<p>49.8%</p>
+<p>67.5%</p>
+<p>* For samples missing annotations such as A, B, C, etc., we render bounding boxes and corresponding letters at the relevant areas in the image.</p>
+<p>Grok-1.5V against other multimodal models on seven benchmarks</p>
+<p>Example</p>
+<p>Writing code from a diagram</p>
+<p>User</p>
+<p>Can you translate this into Python code?</p>
+<p>Grok</p>
+<p>Certainly! The flowchart you’ve provided describes a simple guessing game where the computer generates a random number, and the user has to guess it. Here’s the Python code that represents the logic in the flowchart:</p>
+<p>python</p>
+<p>Copy</p>
+<p>import</p>
+<p>random</p>
+<p>def</p>
+<p>guess_number</p>
+<p>():</p>
+<p># Generate a random number between 1 and 10</p>
+<p>target</p>
+<p>=</p>
+<p>random.randint(</p>
+<p>1</p>
+<p>,</p>
+<p>10</p>
+<p>)</p>
+<p>while</p>
+<p>True</p>
+<p>:</p>
+<p>guess</p>
+<p>=</p>
+<p>int</p>
+<p>(</p>
+<p>input</p>
+<p>(</p>
+<p>&quot;Guess a number between 1 and 10: &quot;</p>
+<p>))</p>
+<p>if</p>
+<p>guess</p>
+<p>==</p>
+<p>target:</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;You won!&quot;</p>
+<p>)</p>
+<p>break</p>
+<p>else</p>
+<p>:</p>
+<p>print</p>
+<p>(</p>
+<p>&quot;Wrong guess, try again!&quot;</p>
+<p>)</p>
+<p>if</p>
+<p>__name__</p>
+<p>==</p>
+<p>&quot;__main__&quot;</p>
+<p>:</p>
+<p>guess_number()</p>
+<p>python</p>
+<p>This code will run the guessing game as described in the flowchart. The user will be prompted to enter their guess until they guess the correct number.</p>
+<p>Real-World Understanding</p>
+<p>In order to develop useful real-world AI assistants, it is crucial to advance a model&#x27;s understanding of the physical world. Towards this goal, we are introducing a new benchmark, RealWorldQA. This benchmark is designed to evaluate basic real-world spatial understanding capabilities of multimodal models. While many of the examples in the current benchmark are relatively easy for humans, they often pose a challenge for frontier models.</p>
+<p>Which object is larger the pizza cutter or the scissors? A. The pizza cutter is larger. B. The scissors is larger.</p>
+<p>C. They are about the same size.</p>
+<p>Where can we go from the current lane?</p>
+<p>A. Turn left.</p>
+<p>B. Go straight. C. Turn left and go straight. D. Turn right.</p>
+<p>Given this front camera view from our sedan, do we have enough space to drive around the gray car in front of us?</p>
+<p>A. Yes.</p>
+<p>B. No.</p>
+<p>Given the picture, in which cardinal direction is the dinosaur facing? A. North. B. South.</p>
+<p>C. East.</p>
+<p>D. West.</p>
+<p>The initial release of the RealWorldQA consists of over 700 images, with a question and easily verifiable answer for each image. The dataset consists of anonymized images taken from vehicles, in addition to other real-world images. We are excited to release RealWorldQA to the community, and we intend to expand it as our multimodal models improve. RealWorldQA is released under</p>
+<p>CC BY-ND 4.0</p>
+<p>. Click</p>
+<p>here (677MB)</p>
+<p>to download the dataset.</p>
+<p>Into the Future</p>
+<p>Advancing both our multimodal understanding and generation capabilities are important steps in building beneficial AGI that can understand the universe. In the coming months, we anticipate to make significant improvements in both capabilities, across various modalities such as images, audio, and video.</p>
+<p>If you want to be a part of this journey, we are</p>
+<p>hiring</p>
+<p>.</p>
+<p>Latest news</p>
+<p>Keep reading.</p>
+<p>All posts</p>
+<p>Product</p>
+<p>2026-09-21</p>
+<p>Sep 21, 2026</p>
+<p>Introducing Grok 4.7</p>
+<p>Read post</p>
+<p>:</p>
+<p>Introducing Grok 4.7</p>
+<p>Company</p>
+<p>2026-10-22</p>
+<p>Oct 22, 2026</p>
+<p>Introducing the SpaceX Super Intelligence Partner Network</p>
+<p>Read post</p>
+<p>:</p>
+<p>Introducing the SpaceX Super Intelligence Partner Network</p>
+<p>Company</p>
+<p>2026-09-01</p>
+<p>Sep 1, 2026</p>
+<p>Biosecurity at the frontier</p>
+<p>Read post</p>
+<p>:</p>
+<p>Biosecurity at the frontier</p>
+<p>Product</p>
+<p>2026-08-26</p>
+<p>Aug 26, 2026</p>
+<p>Grok 4.6 on Microsoft Foundry</p>
+<p>Read post</p>
+<p>:</p>
+<p>Grok 4.6 on Microsoft Foundry</p>
+<p>We build super intelligence to understand the universe.</p>
+<p>Grok</p>
+<p>Chat</p>
+<p>Voice</p>
+<p>Build</p>
+<p>Bot</p>
+<p>Pricing</p>
+<p>Grokipedia</p>
+<p>Enterprise</p>
+<p>Enterprise</p>
+<p>Government</p>
+<p>Startups</p>
+<p>Grok for business</p>
+<p>Customer stories</p>
+<p>Contact sales</p>
+<p>Developers</p>
+<p>API</p>
+<p>Docs</p>
+<p>Changelog</p>
+<p>Console</p>
+<p>Status</p>
+<p>Bot guides</p>
+<p>Company</p>
+<p>About</p>
+<p>Colossus</p>
+<p>Careers</p>
+<p>News</p>
+<p>Partners</p>
+<p>Contact</p>
+<p>Trust</p>
+<p>Safety</p>
+<p>Security</p>
+<p>Privacy portal</p>
+<p>Subprocessors</p>
+<p>BAA</p>
+<p>DPA</p>
+<p>© 2026</p>
+<p>SpaceX Super Intelligence LLC</p>
+<p>Terms and Policies</p>
+<p>Privacy</p>
+<p>Cookies</p>
+<p>AUP</p>
+<p>Brand</p>
+<p>@SpaceXSI</p>
+<p>@grok</p>
+<p>Discord</p>
+</body></html>

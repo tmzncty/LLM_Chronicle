@@ -8,6 +8,14 @@
       "snapshot": "arxiv-1808-06226.html",
       "archived_at": "2026-12-31",
       "file_size": 40482
+    },
+    {
+      "ref": "[^2]",
+      "title": "OpenAI，The International 2018: Results",
+      "url": "https://openai.com/index/the-international-2018-results",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "15a9e234e25b8bac781698e92250d01a69fe4a6c3daf6fde339666ad1ae97e3b"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,22 @@
+{
+  "month": "2020-11",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Long Range Arena: A Benchmark for Efficient Transformers（arXiv 初稿提交于 2020-11-08）",
+      "url": "https://arxiv.org/abs/2011.04006",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b66a0b1f432adbbfb8183757594c1f7480930e057a25edc02aa2555a609a3c25"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Score-Based Generative Modeling through Stochastic Differential Equations（arXiv 初稿提交于 2020-11-26）",
+      "url": "https://arxiv.org/abs/2011.13456",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "576a96ee657625b0e7654008d804d515a52202c6cccc80dab7d65a802d503622"
+    }
+  ]
+}

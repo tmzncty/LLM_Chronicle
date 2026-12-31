@@ -1,0 +1,46 @@
+{
+  "month": "2019-04",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "OpenAI，OpenAI Five defeats Dota 2 world champions",
+      "url": "https://openai.com/index/openai-five-defeats-dota-2-world-champions",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e8ae3f61717c9b7933caa00efbc6d4a7d499975d20ad6629fb3ab28fb2e746a9"
+    },
+    {
+      "ref": "[^2]",
+      "title": "[1904.09679] Investigating Prior Knowledge for Challenging Chinese Machine Reading Comprehension（初稿递交于2019-04-21）",
+      "url": "https://arxiv.org/abs/1904.09679",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f9b56247758f080a6b45403156bed38c40237ef015319c740b4889b5443395a2"
+    },
+    {
+      "ref": "[^3]",
+      "title": "SocialIQA: Commonsense Reasoning about Social Interactions（arXiv 初稿提交于 2019-04-22）",
+      "url": "https://arxiv.org/abs/1904.09728",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ea0f28bb905a8d143c532f1ed1caf277026b6db6dfa852465c3fc0a6af5d7cf6"
+    },
+    {
+      "ref": "[^4]",
+      "title": "The Curious Case of Neural Text Degeneration（arXiv 初稿提交于 2019-04-22）",
+      "url": "https://arxiv.org/abs/1904.09751",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ba6884dd24135e9337479727c491d2a28cd6a539962d7d1a9da3c7d7a6681618"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Generating Long Sequences with Sparse Transformers（arXiv 初稿提交于 2019-04-23）",
+      "url": "https://arxiv.org/abs/1904.10509",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b001f7a835c95d774c711d9599bd07ab7ff3efb2b16928279d882fd7434c0dea"
+    }
+  ]
+}

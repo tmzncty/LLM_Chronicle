@@ -117,6 +117,206 @@
       "url": "https://blog.google/technology/ai/try-bard/",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "OpenAI，Introducing ChatGPT and Whisper APIs（原页已于 2024-04-24 更新，初发日另据同期记录）",
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d1410e4b293ed7b4a7b080ebeb321ae7d2f848ed61d4c573cda60294b7f65898"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Simon Willison，2023-03-01 开发者日志",
+      "url": "https://simonwillison.net/2023/Mar/1/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "178654a13c0a7acbcd764a467c64ae8152baa1e90f4fbfaa54f94517d58b3118"
+    },
+    {
+      "ref": "[^16]",
+      "title": "openai · PyPI",
+      "url": "https://pypi.org/project/openai/0.27.0/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e0239471c02fdac8596d5660b5eaf3ea0a64781d73df82efd1b24de9a99b5537"
+    },
+    {
+      "ref": "[^17]",
+      "title": "[2303.03378] PaLM-E: An Embodied Multimodal Language Model（初稿递交于2023-03-06）",
+      "url": "https://arxiv.org/abs/2303.03378",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d909f866a07f7d4e5844bfd8fc7bc3d723310000b66a104d5de54ca9f3625755"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Initial release · ggml-org/llama.cpp@26c0846 · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/commit/26c084662903ddaca19bef982831bfb0856e8257",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ca06c638e3054294e4aeb35413a4e27aba205e9838a9174b4f0b4e85993f40f3"
+    },
+    {
+      "ref": "[^19]",
+      "title": "ggml-org/llama.cpp 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/18ebda34d67c05f4f5584a9209e7efb949f5fd56/README.md",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fc3da72ed2aea94e95dbbd459149c40eacfc13fe27a4f02c14a7b3db5e859d17"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Stanford CRFM",
+      "url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a161693c73bf85895adab86b6b46cf2a4af52f853783b3d3badbb3097f739e29"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Stanford CRFM",
+      "url": "https://crfm.stanford.edu/blog.html",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "13dc224c44e52c12846b5eb9756853118a3229eb8be73fb736f193b1670c24da"
+    },
+    {
+      "ref": "[^22]",
+      "title": "PyTorch 2.0: Our next generation release that is faster, more Pythonic and Dynamic as ever - PyTorch",
+      "url": "https://pytorch.org/blog/pytorch-2.0-release/",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "841709498ae0d504c5de1944c9d3176f9e207a78508b7bbdfb923b3b5e30a5b8"
+    },
+    {
+      "ref": "[^23]",
+      "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models（arXiv 初稿提交于 2023-03-15）",
+      "url": "https://arxiv.org/abs/2303.08896",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "956dc8d15fead946998ef8ac7ca631275cda654b16bde249cdf6951cdd2c7c78"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Federal Register, Volume 88 Issue 51 (Thursday, March 16, 2023)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-16/html/2023-05321.htm",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de7b771809956ee69424c6fb44da330a7681df4c7d113051683ce63e67f0336c"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Introducing Microsoft 365 Copilot – your copilot for work - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b4e36e57d2cf9579a39142d72a9a410a30bd4770ccf216cd8a079386c2aa472f"
+    },
+    {
+      "ref": "[^26]",
+      "title": "OpenAI，GPTs are GPTs: An early look at the labor market impact potential of large language models",
+      "url": "https://openai.com/index/gpts-are-gpts",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fce5b0384b2eeb2e7777fead4549b82655117408ee579ece6f6cbd2c1c2eae11"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Create images with your words - Bing Image Creator comes to the new Bing - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2023/03/21/create-images-with-your-words-bing-image-creator-comes-to-the-new-bing/",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "320492c1e8382fcf2afad1ce6d90c099259c5e1b480c3e2b367e9aabba04f960"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Adobe Unveils Firefly, a Family of new Creative Generative AI",
+      "url": "https://news.adobe.com/news/news-details/2023/Adobe-Unveils-Firefly-a-Family-of-new-Creative-Generative-AI/default.aspx",
+      "snapshot": "hist-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18fb263e354e1843540389337c4a1549a4f5992f146e5d26b6f976af22e7e581"
+    },
+    {
+      "ref": "[^29]",
+      "title": "GitHub Copilot X: The AI-powered developer experience - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "snapshot": "hist-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2ca052cd3ba2e949ece3bde6ffb24dd3e636d044e7f3850fd70438cd22a32a02"
+    },
+    {
+      "ref": "[^30]",
+      "title": "[2303.12712] Sparks of Artificial General Intelligence: Early experiments with GPT-4（初稿递交于2023-03-22）",
+      "url": "https://arxiv.org/abs/2303.12712",
+      "snapshot": "hist-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1156d0b3148c0803c42f8220f3a03008c785639eb8a9a24ffed534e4917d8bb4"
+    },
+    {
+      "ref": "[^31]",
+      "title": "OpenAI，ChatGPT plugins",
+      "url": "https://openai.com/index/chatgpt-plugins",
+      "snapshot": "hist-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f66b9a73ffbc588f7f99a33b75a4c9b80a0dbecdd13563c510e55f2993c895f"
+    },
+    {
+      "ref": "[^32]",
+      "title": "OpenAI，March 20 ChatGPT outage: Here’s what happened",
+      "url": "https://openai.com/index/march-20-chatgpt-outage",
+      "snapshot": "hist-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b6f86961e23bf6382b9c83684892c85b6e172dc408cfb4990ee7696847935174"
+    },
+    {
+      "ref": "[^33]",
+      "title": "[2303.16434] TaskMatrix.AI: Completing Tasks by Connecting Foundation Models with Millions of APIs（初稿递交于2023-03-29）",
+      "url": "https://arxiv.org/abs/2303.16434",
+      "snapshot": "hist-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "977a169a8e7a03e2b17302e4eb4bc085c632343feadc363b0d4d9a24be0a1763"
+    },
+    {
+      "ref": "[^34]",
+      "title": "Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality - LMSYS Org",
+      "url": "https://lmsys.org/blog/2023-03-30-vicuna/",
+      "snapshot": "hist-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "32a3d6365faa3936d28111aa4b130d95910143fcb120472546634398be23c8b6"
+    },
+    {
+      "ref": "[^35]",
+      "title": "[2303.17580] HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face（初稿递交于2023-03-30）",
+      "url": "https://arxiv.org/abs/2303.17580",
+      "snapshot": "hist-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "56ab88054df16cae45237f7f990e50797985b67479ecca5d7511031fe4a491b8"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback（arXiv 初稿提交于 2023-03-30）",
+      "url": "https://arxiv.org/abs/2303.17651",
+      "snapshot": "hist-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "11f44432843767bee1820bdfff90cc9140251475ab6309dfefded4b43cfdbd3d"
+    },
+    {
+      "ref": "[^37]",
+      "title": "Intelligenza artificiale: il Garante blocca ChatGPT. Raccolta illecita di... - Garante Privacy",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9870847",
+      "snapshot": "hist-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f18e62cc5759fef116b599bfb5d8386b0de656d1b5400b4d6ad44f758159b60b"
+    },
+    {
+      "ref": "[^38]",
+      "title": "[2303.18223] A Survey of Large Language Models（初稿递交于2023-03-31）",
+      "url": "https://arxiv.org/abs/2303.18223",
+      "snapshot": "hist-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a85fcbebdbc32124b139bbdcc6c438800ad24f42ab0b2a076ed5411e73fe87e4"
     }
   ],
   "updated_at": "2026-12-31",

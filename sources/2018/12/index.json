@@ -1,0 +1,14 @@
+{
+  "month": "2018-12",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "A Style-Based Generator Architecture for Generative Adversarial Networks（arXiv 初稿提交于 2018-12-12）",
+      "url": "https://arxiv.org/abs/1812.04948",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fad9c8deda266ee3376b89553193a04d30f2dd74e0c05547e8cd96ef6c07a935"
+    }
+  ]
+}

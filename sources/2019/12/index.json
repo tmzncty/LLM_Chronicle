@@ -1,0 +1,30 @@
+{
+  "month": "2019-12",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "OpenAI，Deep double descent",
+      "url": "https://openai.com/index/deep-double-descent",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18a560888d8c93465a3b1f2ad26e4cc322a2e19e01810d6b963633a2711f847e"
+    },
+    {
+      "ref": "[^2]",
+      "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization（arXiv 初稿提交于 2019-12-18）",
+      "url": "https://arxiv.org/abs/1912.08777",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d0a4a3aa14adee0643219999d5e83eadfd1f86f4a1fa8e6f2710bad54eada2d6"
+    },
+    {
+      "ref": "[^3]",
+      "title": "ymcui/Chinese-BERT-wwm 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-BERT-wwm/master/README.md",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "acc15528d3e9d7d1799a32f45610cd3f45e288b71c4fd24477b7beaf582682f6"
+    }
+  ]
+}

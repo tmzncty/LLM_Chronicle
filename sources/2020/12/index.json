@@ -15,6 +15,46 @@
       "title": "A Prominent AI Ethics Researcher Says Google Fired Her",
       "snapshot": "../../志/鹦鹉之争/wired.html",
       "archived_at": "2026-12-31"
+    },
+    {
+      "ref": "[^3]",
+      "title": "[2012.00413] CPM: A Large-scale Generative Chinese Pre-trained Language Model（初稿递交于2020-12-01）",
+      "url": "https://arxiv.org/abs/2012.00413",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "54a4d0ef2555624fe359939edfa6b98c195713f4dbaed3361592c33c42dd1eea"
+    },
+    {
+      "ref": "[^4]",
+      "title": "TsinghuaAI/CPM-Generate 项目更新记录",
+      "url": "https://raw.githubusercontent.com/TsinghuaAI/CPM-Generate/master/README.md",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0fbc7f870d2a1176d1e14404297f50dcc564dd723e91d2076330806f7f77bf0f"
+    },
+    {
+      "ref": "[^5]",
+      "title": "ymcui/Chinese-ELECTRA 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/Chinese-ELECTRA/master/README.md",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a9d2097a3b243c7e0a40abdc48a19c055dc477d96d10ef295c4acb9402cf9f63"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Taming Transformers for High-Resolution Image Synthesis（arXiv 初稿提交于 2020-12-17）",
+      "url": "https://arxiv.org/abs/2012.09841",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "70e662b16902111a6fd1469e6174cc83844da1f4e9545a800d90b7e5973509e2"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Training data-efficient image transformers & distillation through attention（arXiv 初稿提交于 2020-12-23）",
+      "url": "https://arxiv.org/abs/2012.12877",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "10d87a1f33c2bd41edff8b945f495966d3816887fdeecfcf5b45679bce98d436"
     }
   ],
   "updated_at": "2026-12-31"

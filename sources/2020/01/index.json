@@ -16,6 +16,22 @@
       "snapshot": "arxiv-2001-09977.html",
       "archived_at": "2026-12-31",
       "file_size": 42741
+    },
+    {
+      "ref": "[^3]",
+      "title": "Reformer: The Efficient Transformer（arXiv 初稿提交于 2020-01-13）",
+      "url": "https://arxiv.org/abs/2001.04451",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b4ed76094dd203bd514d94359bc155771eebbe23177ef760c837dc31995e7624"
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，OpenAI standardizes on PyTorch",
+      "url": "https://openai.com/index/openai-pytorch",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f74ecb48b7664ba7deb02e38e2b7b0017e4d41bab78835de0ce165276f8b9ed"
     }
   ],
   "updated_at": "2026-12-31"

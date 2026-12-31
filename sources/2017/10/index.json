@@ -1,0 +1,46 @@
+{
+  "month": "2017-10",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Mixed Precision Training（arXiv 初稿提交于 2017-10-10）",
+      "url": "https://arxiv.org/abs/1710.03740",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fce6f42ba45ec1784eedeafa5a04cdd372c3ced2141b218792295c3efc60c692"
+    },
+    {
+      "ref": "[^2]",
+      "title": "OpenAI，Competitive self-play",
+      "url": "https://openai.com/index/competitive-self-play",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d8aa31ebe1ef375eb159a0e2b052b214f7ef6ee9404d4b559961b687bbaac496"
+    },
+    {
+      "ref": "[^3]",
+      "title": "Progressive Growing of GANs for Improved Quality, Stability, and Variation（arXiv 初稿提交于 2017-10-27）",
+      "url": "https://arxiv.org/abs/1710.10196",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dffb82f5320ed7ffa45394110050ab2b350aac8bbd5c985d793268ad7a1f4fa9"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Graph Attention Networks（arXiv 初稿提交于 2017-10-30）",
+      "url": "https://arxiv.org/abs/1710.10903",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "594c704ca080ca818c9bd1ac4407eb1f0e33a6f66ec1efe39cc4b0cf0787f80a"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Unsupervised Machine Translation Using Monolingual Corpora Only（arXiv 初稿提交于 2017-10-31）",
+      "url": "https://arxiv.org/abs/1711.00043",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c453c60357e0df7bb80936a745d6ff2fed02ebad3091d93af55e643e9ce48ad3"
+    }
+  ]
+}

@@ -29,6 +29,14 @@
       "snapshot": "arxiv-1909-11942.html",
       "archived_at": "2026-12-31",
       "file_size": 42512
+    },
+    {
+      "ref": "[^4]",
+      "title": "CTRL: A Conditional Transformer Language Model for Controllable Generation（arXiv 初稿提交于 2019-09-11）",
+      "url": "https://arxiv.org/abs/1909.05858",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e8ec3749176621a7ef1a1e1ae4b127aabc9e71ff2e60b5679e19874cbca8687d"
     }
   ],
   "updated_at": "2026-12-31"

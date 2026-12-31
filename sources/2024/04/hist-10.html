@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qwen1.5-32B: Fitting the Capstone of the Qwen1.5 Language Model Series | Qwen</title></head><body>
+<p>Qwen1.5-32B: Fitting the Capstone of the Qwen1.5 Language Model Series | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Qwen1.5-32B: Fitting the Capstone of the Qwen1.5 Language Model Series</p>
+<p>April 2, 2024</p>
+<p>· 4 min · 663 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>DEMO</p>
+<p>DISCORD</p>
+<p>Introduction</p>
+<p>#</p>
+<p>The open-source community has long sought a model that strikes an ideal balance between performance, efficiency, and memory footprint. Despite the emergence of cutting-edge models like Qwen1.5-72B and DBRX, the models have faced persistent challenges such as large memory consumption, slow inference speed, and substantial finetuning costs.</p>
+<p>A growing consensus within the field now points to a model with approximately 30 billion parameters as the optimal “sweet spot” for achieving both strong performance and manageable resource requirements. In response to this trend, we are proud to unveil the latest additions to our Qwen1.5 language model series: Qwen1.5-32B and Qwen1.5-32B-Chat.</p>
+<p>Over the past months, we have meticulously developed the Qwen1.5-32B base model, striving to match or even surpass the performance benchmarks set by state-of-the-art 30B models. Simultaneously, we have made advancements in our post-training techniques, particularly in RLHF, to elevate the conversational capabilities of Qwen1.5-32B-Chat.</p>
+<p>Model Quality</p>
+<p>#</p>
+<p>Qwen1.5-32B is a new member of the Qwen1.5 language model series, and besides model sizes, there is almost nothing different in model architecture except for the inclusion grouped query attention (GQA). Thus it has better potential of more efficient inference performance in model serving.</p>
+<p>Here we provide the performance comparison with the SOTA of around 30B parameters or larger model sizes, in terms of the base capability evaluation, chat evaluation, and multilingual evaluation. Below, we report the evaluation of capabilities of base language models:</p>
+<p>Model</p>
+<p>MMLU</p>
+<p>C-Eval</p>
+<p>GSM8K</p>
+<p>MATH</p>
+<p>HumanEval</p>
+<p>MBPP</p>
+<p>BBH</p>
+<p>CMMLU</p>
+<p>Llama2-34B</p>
+<p>62.6</p>
+<p>-</p>
+<p>42.2</p>
+<p>6.2</p>
+<p>22.6</p>
+<p>33.0</p>
+<p>44.1</p>
+<p>-</p>
+<p>Yi-34B</p>
+<p>76.3</p>
+<p>81.4</p>
+<p>67.2</p>
+<p>14.4</p>
+<p>23.2</p>
+<p>41.0</p>
+<p>54.3</p>
+<p>83.7</p>
+<p>Mixtral-8x7B</p>
+<p>70.6</p>
+<p>-</p>
+<p>74.4</p>
+<p>28.4</p>
+<p>40.2</p>
+<p>60.7</p>
+<p>-</p>
+<p>-</p>
+<p>Qwen1.5-72B</p>
+<p>77.5</p>
+<p>84.1</p>
+<p>79.5</p>
+<p>34.1</p>
+<p>41.5</p>
+<p>53.4</p>
+<p>65.5</p>
+<p>83.5</p>
+<p>Qwen1.5-32B</p>
+<p>73.4</p>
+<p>83.5</p>
+<p>77.4</p>
+<p>36.1</p>
+<p>37.2</p>
+<p>49.4</p>
+<p>66.8</p>
+<p>82.3</p>
+<p>Our 32B model demonstrates competitive performance across a variety of tasks, including MMLU, GSM8K, HumanEval, and BBH. Compared with the 72B parameter model, Qwen1.5-32B exhibits a slight decrease in performance, yet it still outperforms other 30B models, such as Llama2-34B and Mixtral-8x7B, in most tasks.</p>
+<p>In terms of the chat models, we follow the evaluation recipe of Qwen1.5 to test their performance on MT-Bench and Alpaca-Eval 2.0. The results are shown below:</p>
+<p>Models</p>
+<p>MT-Bench</p>
+<p>AlpacaEval 2.0</p>
+<p>Avg. Score</p>
+<p>LC Win Rate</p>
+<p>Qwen1.5-72B-Chat</p>
+<p>8.61</p>
+<p>36.60</p>
+<p>Qwen1.5-32B-Chat</p>
+<p>8.30</p>
+<p>27.49</p>
+<p>Significantly, Qwen1.5-32B-Chat achieves a score of over 8 points, and the gap between Qwen1.5-32B-Chat and Qwen1.5-72B-Chat is relatively small. This result indicates that the 32B model is a viable alternative for users who require a more efficient and cost-effective solution for chat applications.</p>
+<p>We also test the multilingual capabilities of Qwen1.5-32B on a diverse set of 12 languages, including Arabic, Spanish, French, Portuguese, German, Italian, Russian, Japanese, Korean, Vietnamese, Thai, and Indonesian, covering domains including exams, understanding, math, and translation. Results are shown below:</p>
+<p>The detailed results are demonstrated below:</p>
+<p>Models</p>
+<p>Exams</p>
+<p>Understanding</p>
+<p>Math</p>
+<p>Translation</p>
+<p>Average</p>
+<p>Mixtral-8x7B</p>
+<p>56.08</p>
+<p>70.70</p>
+<p>45.00</p>
+<p>29.78</p>
+<p>50.39</p>
+<p>Qwen1.5-72B</p>
+<p>66.35</p>
+<p>78.16</p>
+<p>61.67</p>
+<p>35.57</p>
+<p>60.44</p>
+<p>Qwen1.5-32B</p>
+<p>61.57</p>
+<p>76.48</p>
+<p>56.13</p>
+<p>33.46</p>
+<p>56.91</p>
+<p>Similar to other Qwen1.5 models, the 32B one also has decent multiplingual capabilities and it is also slightly behind the 72B model.</p>
+<p>Finally we come to take a look at its performance in the long-context evaluation, Needle in a Haystack. We are happy to see that it is able to achieve a top-level performance in the context of 32K tokens.</p>
+<p>Develop with Qwen1.5-32B</p>
+<p>#</p>
+<p>We advise you to read our blog for</p>
+<p>Qwen1.5</p>
+<p>to figure out the usages with Transformers, vLLM, llama.cpp, Ollama, etc.</p>
+<p>Conclusion</p>
+<p>#</p>
+<p>We release the medium-size model Qwen1.5-32B as well as its chat counterpart. The models require much less memory footprint and run significantly faster than the 72B model. We hope that this release can help our users to figure out a better solution for their downstream application to tackle the problems of weak capabilities of 14B models (especially in agent playing scenarios) and high inference costs of 72B models.</p>
+<p>Citation</p>
+<p>#</p>
+<p>@misc{qwen1.5, title = {Introducing Qwen1.5}, url = {https://qwenlm.github.io/blog/qwen1.5/}, author = {Qwen Team}, month = {February}, year = {2024} }</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

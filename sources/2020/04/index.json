@@ -16,6 +16,54 @@
       "snapshot": "arxiv-2004-05150.html",
       "archived_at": "2026-12-31",
       "file_size": 42035
+    },
+    {
+      "ref": "[^3]",
+      "title": "[2004.03116] A Sentence Cloze Dataset for Chinese Machine Reading Comprehension（初稿递交于2020-04-07）",
+      "url": "https://arxiv.org/abs/2004.03116",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8cce27d94d22ae8c22c9558d21acc2ff41f9cb643fe7947d0040654ce22d34e8"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2004.05986] CLUE: A Chinese Language Understanding Evaluation Benchmark（初稿递交于2020-04-13）",
+      "url": "https://arxiv.org/abs/2004.05986",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ee0930526b85d6e608e961bea5d9c4b6f8f5ef5d9ad25f76d9db6bfeb4f5cc6a"
+    },
+    {
+      "ref": "[^5]",
+      "title": "CLUEbenchmark/CLUE 项目更新记录",
+      "url": "https://raw.githubusercontent.com/CLUEbenchmark/CLUE/master/README.md",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7a5e0c7b549d68c8547957e3cdc45f1f11e3dc69bf866369a0b75b27d9a1dd76"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Recipes for building an open-domain chatbot（arXiv 初稿提交于 2020-04-28）",
+      "url": "https://arxiv.org/abs/2004.13637",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "16f214faf9eb6d68c6672bd14e68fbae2195453539a5bf9ac0e21d9ec21a53c8"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2004.13922] Revisiting Pre-Trained Models for Chinese Natural Language Processing（初稿递交于2020-04-29）",
+      "url": "https://arxiv.org/abs/2004.13922",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c31f5d8d6746214516b0b71b8e3cb5678b08abe99cf211849f38353f64bbef97"
+    },
+    {
+      "ref": "[^8]",
+      "title": "ymcui/MacBERT 项目更新记录",
+      "url": "https://raw.githubusercontent.com/ymcui/MacBERT/master/README.md",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "00379e02737a79e29a6197e490f4e67cb7fba37723dd0546c49f7d7657a7b641"
     }
   ],
   "updated_at": "2026-12-31"

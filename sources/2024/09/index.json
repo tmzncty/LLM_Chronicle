@@ -2,6 +2,158 @@
   "month": "2024-09",
   "sources": [
     {
+      "url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "title": "OpenAI Blog, \"Learning to Reason with LLMs\", 2024-09-12.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^1]"
+    },
+    {
+      "url": "https://www.theverge.com/2023/11/22/23967223/sam-altman-returns-openai-q-star",
+      "title": "The Verge, \"Sam Altman to return as CEO of OpenAI\", 2023-11-22.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^2]"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/OpenAI_o1",
+      "title": "Wikipedia, \"OpenAI o1\".",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^3]"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Iterating with shadow workspaces · Cursor",
+      "url": "https://cursor.com/blog/shadow-workspace",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cbd885ebf2efa25aa9d55c92a68a1baf659226551a73c701afbcd939fefac3ab"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2409.02060] OLMoE: Open Mixture-of-Experts Language Models",
+      "url": "https://arxiv.org/abs/2409.02060",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "57915d1d6cc124d581890ff93fdd4ad1ba27750dc5fcb4964bd6f6f997c75ffc"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Training on the Benchmark Is Not All You Need（arXiv 初稿提交于 2024-09-03）",
+      "url": "https://arxiv.org/abs/2409.01790",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0f0b49e7337075a3dfa74a8d181db625b8c2845ab5ef4efdef6a85befce30ee6"
+    },
+    {
+      "ref": "[^7]",
+      "title": "DeepSeek-V2.5：融合通用与代码能力的全新开源模型 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news0905/",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "914996a9231703692dd4497eb931b705023af45b974764ac884f99be71b544bc"
+    },
+    {
+      "ref": "[^8]",
+      "title": "NotebookLM now lets you listen to a conversation about your sources",
+      "url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3d23c7d1f5247cb5f9a9a6674cdbbdd5241e307cf87a6a04cfa479164878fecd"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Introducing Replit Agent | Replit",
+      "url": "https://blog.replit.com/introducing-replit-agent",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "26a764018222ca044e577004a19ec2c7aac7293d71ed60e36b0d4435c0e8e8b6"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[Deprecated] Pixtral 12B | Mistral AI",
+      "url": "https://mistral.ai/news/pixtral-12b/",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "66d5c9ad8259fddf7ae9a76cf8e196980a974518dec9e9d5fd629768904d1e6b"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Announcing the Public Beta of GitHub Copilot Extensions 🎉 - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-09-17-announcing-the-public-beta-of-github-copilot-extensions/",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2b6c41f852292052a76941d05bd6a3f9d6541b83d8631c48e8aa2a7c18865760"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Anthropic，Contextual retrieval in AI systems",
+      "url": "https://www.anthropic.com/research/contextual-retrieval",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b8dd50dae064ecaa2c3b0899b6fed21255e426bd2e8371d962ec9a36ba6b7739"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Qwen2.5-Math: The world's leading open-sourced mathematical LLMs | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen2.5-math/",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "94c993cb9d9adc50b3ebfbc8b9e6610798444e05196161284bc1d4a19b20ffc6"
+    },
+    {
+      "ref": "[^14]",
+      "title": "THUDM/CogVideo 项目更新记录",
+      "url": "https://raw.githubusercontent.com/THUDM/CogVideo/main/README_zh.md",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d2ff0401dfdcc98ae9a41eb9d9fd4e13cfe3aa1aab3f2c17d0cfe97ddef78a1f"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Llama 3.2: Revolutionizing edge AI and vision with open, customizable models",
+      "url": "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5f02ff7e3547fd0a0389a93e694e069820289a6c6ebc919050a23a023bc0cd09"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Molmo | Ai2",
+      "url": "https://allenai.org/blog/molmo",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "76d8a2633f919de1bbc293359239262d197d0ba09334e85ec7e5f7212a6e0171"
+    },
+    {
+      "ref": "[^17]",
+      "title": "NotebookLM adds audio and YouTube support, plus easier sharing of Audio Overviews",
+      "url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-video-sources/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ae583e3025fbbeee24d5e687c326168d581fba2363bcda520f4af6d8672c54e8"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Separating code reasoning and editing | aider",
+      "url": "https://aider.chat/2024/09/26/architect.html",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "12c0d88e2a794ce4fe68ee1e03a0827008d1d048f8b422c23cd3fb81a5d2d089"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Code referencing now generally available in GitHub Copilot and with Microsoft Azure AI - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/code-referencing-now-generally-available-in-github-copilot-and-with-microsoft-azure-ai/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b75cd15b969839a407bfa759bed223c550d99a869e542ce0dd1e891937865217"
+    }
+  ],
+  "updated_at": "2026-12-31",
+  "legacy_unmatched_sources": [
+    {
       "url": "https://openai.com/research/learning-to-reason-with-llms",
       "title": null,
       "snapshot": null,
@@ -13,6 +165,5 @@
       "file_size_human": "N/A",
       "curl_status": "unknown"
     }
-  ],
-  "updated_at": "2026-05-25"
+  ]
 }

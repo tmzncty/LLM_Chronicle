@@ -29,6 +29,30 @@
       "snapshot": "arxiv-2112-09332.html",
       "archived_at": "2026-12-31",
       "file_size": 43980
+    },
+    {
+      "ref": "[^4]",
+      "title": "OpenAI，Customizing GPT-3 for your application",
+      "url": "https://openai.com/index/customizing-gpt-3",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c4543d89deaecc4478e955fbd75ac9c806866b51db0c4ce70b94acbb133c03a"
+    },
+    {
+      "ref": "[^5]",
+      "title": "GLIDE: Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models（arXiv 初稿提交于 2021-12-20）",
+      "url": "https://arxiv.org/abs/2112.10741",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "358ea7d41decc3d0115052c19f046104f3ec24612a1e300410847442c013408d"
+    },
+    {
+      "ref": "[^6]",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models（arXiv 初稿提交于 2021-12-20）",
+      "url": "https://arxiv.org/abs/2112.10752",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "34f529e6a6afbde5541f8c674d79eb586750db45234ace421c692412b200213d"
     }
   ],
   "updated_at": "2026-12-31"

@@ -1,0 +1,697 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qwen2-Audio: Chat with Your Voice! | Qwen</title></head><body>
+<p>Qwen2-Audio: Chat with Your Voice! | Qwen</p>
+<p>We have a new blog!</p>
+<p>View this page at</p>
+<p>qwen.ai</p>
+<p>.</p>
+<p>This page will automatically redirect in</p>
+<p>5</p>
+<p>seconds.</p>
+<p>If you are not redirected automatically, please click the button below.</p>
+<p>Go Now</p>
+<p>Blog</p>
+<p>Publication</p>
+<p>About</p>
+<p>Try Qwen Chat</p>
+<p>Qwen2-Audio: Chat with Your Voice!</p>
+<p>August 9, 2024</p>
+<p>· 10 min · 1999 words · Qwen Team | Translations:</p>
+<p>简体中文</p>
+<p>DEMO</p>
+<p>PAPER</p>
+<p>GITHUB</p>
+<p>HUGGING FACE</p>
+<p>MODELSCOPE</p>
+<p>DISCORD</p>
+<p>To achieve the objective of building an AGI system, the model should be capable of understanding information from different modalities. Thanks to the rapid development of large language models, LLMs are now capable of understanding language and reasoning. Previously we have taken a step forward to extend our LLM, i.e., Qwen, to more modalities, including vision and audio, and built Qwen-VL and Qwen-Audio. Today, we release Qwen2-Audio, the next version of Qwen-Audio, which is capable of accepting audio and text inputs and generating text outputs. Qwen2-Audio has the following features:</p>
+<p>Voice Chat: for the first time, users can use the voice to give instructions to the audio-language model without ASR modules.</p>
+<p>Audio Analysis: the model is capable of analyzing audio information, including speech, sound, music, etc., with text instructions.</p>
+<p>Multilingual: the model supports more than 8 languages and dialects, e.g., Chinese, English, Cantonese, French, Italian, Spanish, German, and Japanese.</p>
+<p>We open-weight Qwen2-Audio-7B and Qwen2-Audio-7B-Instruct in Hugging Face and ModelScope, and we have built a demo for users to interact with. Below are some examples to show the model performance:</p>
+<p>Voice Chat</p>
+<p>#</p>
+<p>Voice Chat: Identify speaker information and respond</p>
+<p>Next</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>Yes, the speaker is female and in her twenties.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>I&#x27;m sorry to hear that you&#x27;re feeling stressed about your exam. It&#x27;s completely normal to feel anxious when you&#x27;re preparing for an important test. Here are some tips that might help you: 1. Start studying early: Don&#x27;t leave everything until the last minute. Break up your study sessions into smaller chunks of time, and try to stick to a regular schedule. 2. Find a quiet place to study: A quiet environment can help you concentrate better. If possible, find a library or a study room where you can work without distractions. 3.Take breaks: It&#x27;s important to take breaks during your study sessions. This will give your brain a chance to rest and recharge. Try taking short breaks every hour or so. 4. Get enough sleep: Lack of sleep can make it harder to focus and retain information. Make sure you&#x27;re getting enough sleep each night, ideally around 7-8 hours. 5. Practice relaxation techniques: Deep breathing exercises, meditation, or yoga can all help you relax and reduce stress. Remember, it&#x27;s okay if you&#x27;re not feeling well-prepared. Just do your best, and trust yourself. Good luck with your exam!</p>
+<p>Voice Chat: Speech translation</p>
+<p>Next</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>每个人都希望被欣赏，所以如果你欣赏某人，不要把它保密。</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>Jeder möchte geschätzt werden, also wenn du jemanden schätzt, lass es nicht als Geheimnis verbergen.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>Chacun veut être apprecié, alors si tu apprécies quelqu&#x27;un, ne le gardes pas secret.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>1. 每个人都喜欢被赞美，所以如果你喜欢一个人，不要隐藏你的赞赏。 2. 所有人都渴望得到认可，因此如果你欣赏某人，请不要独自享用这种感觉。 3. 人们都希望被欣赏，所以如果你喜欢某人，不要独自保密欣赏他人是一种美德，所以不要让别人知道你对他们的赞赏是秘密的。 4. 人们都希望受到赞扬，所以如果你欣赏某人，不妨公开表达出来。 5. 如果你喜欢某人，不要犹豫告诉他们，因为每个人都有权利享受他人的赞赏。</p>
+<p>Voice Chat: Detecting background noise and responding accordingly</p>
+<p>Next</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>Use headphones to block out external noise and find a quiet place to study. Prioritize your tasks and set realistic goals for yourself. Use active learning techniques such as summarizing, note-taking, and quizzing to help you retain information. Take breaks and practice self-care to avoid burnout.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>Yes, you can try negotiating with them to reach a mutually beneficial agreement. You could also consider seeking help from a mediator or professional negotiator if needed.</p>
+<p>Audio Analysis</p>
+<p>#</p>
+<p>Audio Analysis : Speech transcription and story telling</p>
+<p>Next</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The original content of this audio is: &#x27;Stop all the clocks, cut off the telephone, prevent the dog from barking, silence the pianos and with muffled drum bring out the coffin, let the mourners come.&#x27;</p>
+<p>User</p>
+<p>No less than 50 words and no more than 200 words, add scenes such as rain and thunder to the poem. Finally, give the verses you created in lines.</p>
+<p>Qwen2-Audio</p>
+<p>In the midst of an eerie stormy night, With raindrops falling heavy and bright, The world seemed to hush its voice, As winds howled through the darkened space. Stop all the clocks, the time stood still, As the lightning flashed through the sky, The telephone&#x27;s ring was drowned out, By the roaring thunder that shook the ground. Prevent the dog from barking, its cries were silenced, By the fear that gripped it in the night, Silence the pianos, their keys were muted, As the mournful sound of raindrops beat on wood. With muffled drums, a slow march began, A solemn procession through the storm, The coffin was carried, heavy and solemn, Let the mourners come, to pay their final respects. As the storm slowly passed, the world emerged, A new day dawned, but memories lingered, Of the night when time stood still, And the mourners came, to say goodbye.</p>
+<p>Audio Analysis: Sound analysis</p>
+<p>Next</p>
+<p>User</p>
+<p>What do you hear?</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>I heard the sound of an alarm and a truck&#x27;s air brake mixed with the noise of a heavy engine running and shifting gears.</p>
+<p>User</p>
+<p>Under what circumstances can you hear such sounds?</p>
+<p>Qwen2-Audio</p>
+<p>These types of sounds might be commonly heard in industrial settings like construction sites or factories where machinery is operated, or during emergency situations like traffic accidents where sirens are triggered.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>It&#x27;s understandable to feel scared under any situation that makes you feel uncomfortable. It&#x27;s important to remember that it&#x27;s okay to be scared. Here are some things you can do: 1. Take deep breaths: Inhale deeply through your nose and exhale slowly through your mouth. This can help calm your mind and body. 2. Find a safe place: If possible, move to a safe location away from the source of the fear. If you&#x27;re in a car, pull over to a parking lot or a safe spot on the side of the road. 3. Stay informed: If you have access to information about the situation, stay informed but don&#x27;t overdo it. Too much information can create more anxiety. 4. Talk to someone: Talking to someone you trust can help you process your feelings and gain perspective. You can call a friend, family member, or even a professional counselor if needed. 5. Practice relaxation techniques: Listening to music, doing yoga or meditation, or engaging in other relaxing activities can help reduce stress and anxiety. Remember, it&#x27;s okay to take time for yourself to process your emotions and come up with a plan that works best for you.</p>
+<p>Audio Analysis: Music analysis</p>
+<p>Next</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>This is a pop punk music piece. There is a male vocalist singing melodically in the lead. The tune is being played by the guitar with the bass guitar playing in the background. The rhythmic background consists of loud and aggressive sounding drums. The atmosphere is rebellious. This piece could be used in the soundtrack of a high school drama movie or TV show during scenes where the characters are rebelling against authority.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The key of this music is F# major.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The tempo of this music is 104.17 bpm.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The time signature of this music is 4/4.</p>
+<p>Audio Analysis: Robustness of mixed audio analysis</p>
+<p>Next</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The old man laid down his hand to light a cigar.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The old man laid down his hand to light a cigar.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The old man laid down his hand to light a cigar.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The old man laid down his hand to light a cigar.</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The lyrics of the singing are &#x27;Waiting for my favorite song.&#x27;</p>
+<p>User</p>
+<p>Your browser does not support the audio element.</p>
+<p>Qwen2-Audio</p>
+<p>The lyrics of the singing are &#x27;Waiting for my favorite song.&#x27;</p>
+<p>Performance</p>
+<p>#</p>
+<p>We have conducted a series of experiments on benchmark datasets, including LibriSpeech, Common Voice 15, Fleurs, Aishell2, CoVoST2, Meld, Vocalsound, and AIR-Benchmark, to evaluate the performance of Qwen2-Audio in comparison with our previously released Qwen-Audio as well as the state-of-the-art models in each tasks. Below we demonstrate a figure to show how Qwen2-Audio performs against the competitors. In all the tasks, Qwen2-Audio significantly surpasses either previous SOTAs or Qwen-Audio.</p>
+<p>More specific results on the datasets are listed below in the table.</p>
+<p>Architecture</p>
+<p>#</p>
+<p>Below is a demonstration of the training architecture. Specifically, we start from the Qwen language model and an audio encoder as the foundation models. We sequentially apply multi-task pretraining for the audio language alignment, and supervised finetuning as well as direct preference optimization to grasp the capabilities of downstream tasks and model human preference.</p>
+<p>How to Use</p>
+<p>#</p>
+<p>Now Qwen2-Audio is officially supported by Hugging Face Transfomers. We advise you install the latest version of</p>
+<p>transformers</p>
+<p>from source:</p>
+<p>pip install git+https://github.com/huggingface/transformers</p>
+<p>We demonstrate how to use</p>
+<p>Qwen2-Audio-7B-Instruct</p>
+<p>to play with voice chat and audio analysis. Here is an example of voice chat:</p>
+<p>from</p>
+<p>io</p>
+<p>import</p>
+<p>BytesIO</p>
+<p>from</p>
+<p>urllib.request</p>
+<p>import</p>
+<p>urlopen</p>
+<p>import</p>
+<p>librosa</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>Qwen2AudioForConditionalGeneration</p>
+<p>,</p>
+<p>AutoProcessor</p>
+<p>processor</p>
+<p>=</p>
+<p>AutoProcessor</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen2-Audio-7B-Instruct&quot;</p>
+<p>)</p>
+<p>model</p>
+<p>=</p>
+<p>Qwen2AudioForConditionalGeneration</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen2-Audio-7B-Instruct&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>)</p>
+<p>conversation</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;audio&quot;</p>
+<p>,</p>
+<p>&quot;audio_url&quot;</p>
+<p>:</p>
+<p>&quot;https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2-Audio/audio/guess_age_gender.wav&quot;</p>
+<p>},</p>
+<p>]},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;assistant&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>&quot;Yes, the speaker is female and in her twenties.&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;audio&quot;</p>
+<p>,</p>
+<p>&quot;audio_url&quot;</p>
+<p>:</p>
+<p>&quot;https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2-Audio/audio/translate_to_chinese.wav&quot;</p>
+<p>},</p>
+<p>]},</p>
+<p>]</p>
+<p>text</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>apply_chat_template</p>
+<p>(</p>
+<p>conversation</p>
+<p>,</p>
+<p>add_generation_prompt</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>tokenize</p>
+<p>=</p>
+<p>False</p>
+<p>)</p>
+<p>audios</p>
+<p>=</p>
+<p>[]</p>
+<p>for</p>
+<p>message</p>
+<p>in</p>
+<p>conversation</p>
+<p>:</p>
+<p>if</p>
+<p>isinstance</p>
+<p>(</p>
+<p>message</p>
+<p>[</p>
+<p>&quot;content&quot;</p>
+<p>],</p>
+<p>list</p>
+<p>):</p>
+<p>for</p>
+<p>ele</p>
+<p>in</p>
+<p>message</p>
+<p>[</p>
+<p>&quot;content&quot;</p>
+<p>]:</p>
+<p>if</p>
+<p>ele</p>
+<p>[</p>
+<p>&quot;type&quot;</p>
+<p>]</p>
+<p>==</p>
+<p>&quot;audio&quot;</p>
+<p>:</p>
+<p>audios</p>
+<p>.</p>
+<p>append</p>
+<p>(</p>
+<p>librosa</p>
+<p>.</p>
+<p>load</p>
+<p>(</p>
+<p>BytesIO</p>
+<p>(</p>
+<p>urlopen</p>
+<p>(</p>
+<p>ele</p>
+<p>[</p>
+<p>&#x27;audio_url&#x27;</p>
+<p>])</p>
+<p>.</p>
+<p>read</p>
+<p>()),</p>
+<p>sr</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>feature_extractor</p>
+<p>.</p>
+<p>sampling_rate</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>)</p>
+<p>inputs</p>
+<p>=</p>
+<p>processor</p>
+<p>(</p>
+<p>text</p>
+<p>=</p>
+<p>text</p>
+<p>,</p>
+<p>audios</p>
+<p>=</p>
+<p>audios</p>
+<p>,</p>
+<p>return_tensors</p>
+<p>=</p>
+<p>&quot;pt&quot;</p>
+<p>,</p>
+<p>padding</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>=</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>.</p>
+<p>to</p>
+<p>(</p>
+<p>&quot;cuda&quot;</p>
+<p>)</p>
+<p>generate_ids</p>
+<p>=</p>
+<p>model</p>
+<p>.</p>
+<p>generate</p>
+<p>(</p>
+<p>**</p>
+<p>inputs</p>
+<p>,</p>
+<p>max_length</p>
+<p>=</p>
+<p>256</p>
+<p>)</p>
+<p>generate_ids</p>
+<p>=</p>
+<p>generate_ids</p>
+<p>[:,</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>.</p>
+<p>size</p>
+<p>(</p>
+<p>1</p>
+<p>):]</p>
+<p>response</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>batch_decode</p>
+<p>(</p>
+<p>generate_ids</p>
+<p>,</p>
+<p>skip_special_tokens</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>clean_up_tokenization_spaces</p>
+<p>=</p>
+<p>False</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>In voice chat mode, the user input is simply the audio without text, and the instructions from the users are inside the audio. Next is an example of audio analysis:</p>
+<p>from</p>
+<p>io</p>
+<p>import</p>
+<p>BytesIO</p>
+<p>from</p>
+<p>urllib.request</p>
+<p>import</p>
+<p>urlopen</p>
+<p>import</p>
+<p>librosa</p>
+<p>from</p>
+<p>transformers</p>
+<p>import</p>
+<p>Qwen2AudioForConditionalGeneration</p>
+<p>,</p>
+<p>AutoProcessor</p>
+<p>processor</p>
+<p>=</p>
+<p>AutoProcessor</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen2-Audio-7B-Instruct&quot;</p>
+<p>)</p>
+<p>model</p>
+<p>=</p>
+<p>Qwen2AudioForConditionalGeneration</p>
+<p>.</p>
+<p>from_pretrained</p>
+<p>(</p>
+<p>&quot;Qwen/Qwen2-Audio-7B-Instruct&quot;</p>
+<p>,</p>
+<p>device_map</p>
+<p>=</p>
+<p>&quot;auto&quot;</p>
+<p>)</p>
+<p>conversation</p>
+<p>=</p>
+<p>[</p>
+<p>{</p>
+<p>&#x27;role&#x27;</p>
+<p>:</p>
+<p>&#x27;system&#x27;</p>
+<p>,</p>
+<p>&#x27;content&#x27;</p>
+<p>:</p>
+<p>&#x27;You are a helpful assistant.&#x27;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;audio&quot;</p>
+<p>,</p>
+<p>&quot;audio_url&quot;</p>
+<p>:</p>
+<p>&quot;https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2-Audio/audio/glass-breaking-151256.mp3&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;text&quot;</p>
+<p>,</p>
+<p>&quot;text&quot;</p>
+<p>:</p>
+<p>&quot;What&#x27;s that sound?&quot;</p>
+<p>},</p>
+<p>]},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;assistant&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>&quot;It is the sound of glass shattering.&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;text&quot;</p>
+<p>,</p>
+<p>&quot;text&quot;</p>
+<p>:</p>
+<p>&quot;What can you do when you hear that?&quot;</p>
+<p>},</p>
+<p>]},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;assistant&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>&quot;Stay alert and cautious, and check if anyone is hurt or if there is any damage to property.&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;role&quot;</p>
+<p>:</p>
+<p>&quot;user&quot;</p>
+<p>,</p>
+<p>&quot;content&quot;</p>
+<p>:</p>
+<p>[</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;audio&quot;</p>
+<p>,</p>
+<p>&quot;audio_url&quot;</p>
+<p>:</p>
+<p>&quot;https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2-Audio/audio/1272-128104-0000.flac&quot;</p>
+<p>},</p>
+<p>{</p>
+<p>&quot;type&quot;</p>
+<p>:</p>
+<p>&quot;text&quot;</p>
+<p>,</p>
+<p>&quot;text&quot;</p>
+<p>:</p>
+<p>&quot;What does the person say?&quot;</p>
+<p>},</p>
+<p>]},</p>
+<p>]</p>
+<p>text</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>apply_chat_template</p>
+<p>(</p>
+<p>conversation</p>
+<p>,</p>
+<p>add_generation_prompt</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>tokenize</p>
+<p>=</p>
+<p>False</p>
+<p>)</p>
+<p>audios</p>
+<p>=</p>
+<p>[]</p>
+<p>for</p>
+<p>message</p>
+<p>in</p>
+<p>conversation</p>
+<p>:</p>
+<p>if</p>
+<p>isinstance</p>
+<p>(</p>
+<p>message</p>
+<p>[</p>
+<p>&quot;content&quot;</p>
+<p>],</p>
+<p>list</p>
+<p>):</p>
+<p>for</p>
+<p>ele</p>
+<p>in</p>
+<p>message</p>
+<p>[</p>
+<p>&quot;content&quot;</p>
+<p>]:</p>
+<p>if</p>
+<p>ele</p>
+<p>[</p>
+<p>&quot;type&quot;</p>
+<p>]</p>
+<p>==</p>
+<p>&quot;audio&quot;</p>
+<p>:</p>
+<p>audios</p>
+<p>.</p>
+<p>append</p>
+<p>(</p>
+<p>librosa</p>
+<p>.</p>
+<p>load</p>
+<p>(</p>
+<p>BytesIO</p>
+<p>(</p>
+<p>urlopen</p>
+<p>(</p>
+<p>ele</p>
+<p>[</p>
+<p>&#x27;audio_url&#x27;</p>
+<p>])</p>
+<p>.</p>
+<p>read</p>
+<p>()),</p>
+<p>sr</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>feature_extractor</p>
+<p>.</p>
+<p>sampling_rate</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>)</p>
+<p>inputs</p>
+<p>=</p>
+<p>processor</p>
+<p>(</p>
+<p>text</p>
+<p>=</p>
+<p>text</p>
+<p>,</p>
+<p>audios</p>
+<p>=</p>
+<p>audios</p>
+<p>,</p>
+<p>return_tensors</p>
+<p>=</p>
+<p>&quot;pt&quot;</p>
+<p>,</p>
+<p>padding</p>
+<p>=</p>
+<p>True</p>
+<p>)</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>=</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>.</p>
+<p>to</p>
+<p>(</p>
+<p>&quot;cuda&quot;</p>
+<p>)</p>
+<p>generate_ids</p>
+<p>=</p>
+<p>model</p>
+<p>.</p>
+<p>generate</p>
+<p>(</p>
+<p>**</p>
+<p>inputs</p>
+<p>,</p>
+<p>max_length</p>
+<p>=</p>
+<p>256</p>
+<p>)</p>
+<p>generate_ids</p>
+<p>=</p>
+<p>generate_ids</p>
+<p>[:,</p>
+<p>inputs</p>
+<p>.</p>
+<p>input_ids</p>
+<p>.</p>
+<p>size</p>
+<p>(</p>
+<p>1</p>
+<p>):]</p>
+<p>response</p>
+<p>=</p>
+<p>processor</p>
+<p>.</p>
+<p>batch_decode</p>
+<p>(</p>
+<p>generate_ids</p>
+<p>,</p>
+<p>skip_special_tokens</p>
+<p>=</p>
+<p>True</p>
+<p>,</p>
+<p>clean_up_tokenization_spaces</p>
+<p>=</p>
+<p>False</p>
+<p>)[</p>
+<p>0</p>
+<p>]</p>
+<p>In comparison, in audio analysis mode, there is additional text instructions. However, switching between either mode only needs to modify your user inputs and there is no need to worry about others such as system prompt.</p>
+<p>Next Step</p>
+<p>#</p>
+<p>This time we bring a new audio language model, Qwen2-Audio, which supports voice chat and audio analysis at the same time and understands more than 8 languages and dialects. In the near future, we plan to train improved Qwen2-Audio models on larger pretraining datasets, enabling the model to support longer audio (over 30s). We also plan to build larger Qwen2-Audio models to explore the scaling laws of audio language models.</p>
+<p>© 2026</p>
+<p>Qwen</p>
+<p>Powered by</p>
+<p>Hugo</p>
+</body></html>

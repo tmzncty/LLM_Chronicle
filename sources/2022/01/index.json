@@ -50,6 +50,22 @@
       "url": "https://web.archive.org/web/20220127203232/https://openai.com/blog/instruction-following/",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "互联网信息服务算法推荐管理规定_中央网络安全和信息化委员会办公室",
+      "url": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7ef8a2f4e4ed4577792e49e9ee278a7f4b0f273d5ad248f6bff4a0e17ec45485"
+    },
+    {
+      "ref": "[^7]",
+      "title": "LaMDA: Language Models for Dialog Applications（arXiv 初稿提交于 2022-01-20）",
+      "url": "https://arxiv.org/abs/2201.08239",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "338797172827c7a822c3261d17c39aba29465b87c0f85a1c365341b63fa9c214"
     }
   ],
   "updated_at": "2026-12-31"

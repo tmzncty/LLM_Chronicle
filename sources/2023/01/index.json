@@ -21,7 +21,103 @@
       "url": "https://github.com/google-research/FLAN/tree/main/flan/v2",
       "snapshot": null,
       "status": "primary_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[2301.00774] SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot（初稿递交于2023-01-02）",
+      "url": "https://arxiv.org/abs/2301.00774",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4dd025cfbb3ef46b5b9e3624a5192ce521ae7e39c78e0d9599283fd51fe2373c"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2301.02111] Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers（初稿递交于2023-01-05）",
+      "url": "https://arxiv.org/abs/2301.02111",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1870d2a911ff0128dda737fe70372cc81aeb5d5bbed40055477687a034f092e9"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2301.08243] Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture（初稿递交于2023-01-19）",
+      "url": "https://arxiv.org/abs/2301.08243",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "447bb238d2a161a13dbda48801db30eb336570337a3fd095ff4ab7979ed1899a"
+    },
+    {
+      "ref": "[^7]",
+      "title": "OpenAI，OpenAI and Microsoft extend partnership",
+      "url": "https://openai.com/index/openai-and-microsoft-extend-partnership",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2b8c515878f02a2e2d2767407480416574b32ed50bbfc294e0d213ed7036940d"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Microsoft and OpenAI extend partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "95ac2404c8b4e26f099ff088cee06bbdab0214f70bed999dccbc790fea147932"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Tools such as ChatGPT threaten transparent science; here are our ground rules for their use | Nature",
+      "url": "https://www.nature.com/articles/d41586-023-00191-1",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f61e97bb57d5ce0edd038777d84699fda4754ba0fe3e04fdfe4a684a51082403"
+    },
+    {
+      "ref": "[^10]",
+      "title": "ICML 2023 征稿启事，全文提交期限",
+      "url": "https://icml.cc/Conferences/2023/CallForPapers",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1059a55966a1724199e9ab8c6a6319cec6bb0bf4cf5d662c2841b82be37ce3d7"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Clarification on Large Language Model Policy 2023",
+      "url": "https://icml.cc/Conferences/2023/llm-policy",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "af4be1f61c4483c343df559490c2d0d0e9a74a74160e2a49ae6ea23f71a01b47"
+    },
+    {
+      "ref": "[^12]",
+      "title": "NIST Risk Management Framework Aims to Improve Trustworthiness of Artificial Intelligence | NIST",
+      "url": "https://www.nist.gov/news-events/news/2023/01/nist-risk-management-framework-aims-improve-trustworthiness-artificial",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e14b3a8d87c61dc887284dc0a4ebf07c443285419efc3183b99196b858c9d95"
+    },
+    {
+      "ref": "[^13]",
+      "title": "[2301.11305] DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature（初稿递交于2023-01-26）",
+      "url": "https://arxiv.org/abs/2301.11305",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4b9bcde75eebc533cbbb84aa370af8ff9b3ad140abc9b50cb5b93a7d431e62a8"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2301.12597] BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models（初稿递交于2023-01-30）",
+      "url": "https://arxiv.org/abs/2301.12597",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d6afae867b22e1885468b1b51272b1383faa530b30588e2f8e359ffd3fb9a552"
+    },
+    {
+      "ref": "[^15]",
+      "title": "OpenAI，New AI classifier for indicating AI-written text",
+      "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "369bfb1864b83880fd57fa1b385f63bdcc9defa1d7bf64638bcdd6303ba875e0"
     }
   ],
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-31"
 }

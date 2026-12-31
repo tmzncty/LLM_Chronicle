@@ -42,6 +42,150 @@
       "snapshot": "arxiv-2402-17764.html",
       "archived_at": "2026-12-31",
       "file_size": 40484
+    },
+    {
+      "ref": "[^5]",
+      "title": "OLMo: Open Language Model | Ai2",
+      "url": "https://allenai.org/blog/olmo-open-language-model-87ccfc95f580",
+      "snapshot": "hist-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9fed50edc6485b5903727e21e9f33a3dd339fdb8c0a28ee26c311d113e341d41"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2402.00838] OLMo: Accelerating the Science of Language Models",
+      "url": "https://arxiv.org/abs/2402.00838",
+      "snapshot": "hist-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "96a45551a2a761a0d4adc68b7cfa4fa443fd50d2c37a58f8dcf408107ae9eeec"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Google Bard update: Image generation and Gemini Pro adds more languages",
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation/",
+      "snapshot": "hist-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a36fe42a7911766098030dde08f9779468a3b1809bc091f234b7a770eeb90ecf"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenBMB/MiniCPM 项目更新记录",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dea981a16be06c944fa27dc59bd56d47b46f03ed062fb288743ed1fb70021d7d"
+    },
+    {
+      "ref": "[^9]",
+      "title": "[2404.06395] MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies（初稿递交于2024-04-09）",
+      "url": "https://arxiv.org/abs/2404.06395",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c63a945f475f82a783c709c3b19e6a2ed32df9af10114e28535ec6ceb8cc18d6"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Introducing Qwen1.5 | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen1.5/",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "45fbf19952b727d8f9492844ac67a15764722dba76394448a7e011c3b8d7732f"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2402.03216] M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2402.03216",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "491aee6547bdf028bbe9747fc6357ae0db98d6ed0ae53b920d13431a4aceb0ac"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Google Bard is now Gemini: How to try Ultra 1.0 and new mobile app",
+      "url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "374571285cacc1f7c3958d61bc4ae1d4e816a39ea548c103a23dca6472692784"
+    },
+    {
+      "ref": "[^13]",
+      "title": "OpenAI，Memory and new controls for ChatGPT",
+      "url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2db6fa1f9a14f3c479927fefd346da0a85b0ca855cbe67c17340c2e6d37dc621"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models（arXiv 初稿提交于 2024-02-19）",
+      "url": "https://arxiv.org/abs/2402.14848",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f0693ac71e59621a4f4dc6b82425660922c311fb142bba099a82935b23d4e3e6"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Gemma: Google introduces new state-of-the-art open models",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-open-models/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "093ed31d786618d4935e8bdc5fa89f1f05845f775abad4ee98620c10edcca5ab"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2402.14207] Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+      "url": "https://arxiv.org/abs/2402.14207",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a3acf0a4c7ae09dd3980381ef6372cef651fbefdbe58afe4cc139960759f27d8"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Au Large | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-large/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2d46e47cd06bb5bad3390afcffcd838c3e272d3525c7907dd766d80e714c6d17"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Le Chat | Mistral AI",
+      "url": "https://mistral.ai/news/le-chat-mistral/",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0c2d99768e5ff56c42bf1ba0dac83d851deeeedabb892f581b3e37fb94f53069"
+    },
+    {
+      "ref": "[^19]",
+      "title": "GitHub Copilot Enterprise is now generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-02-27-copilot-enterprise-is-now-generally-available/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d7711fb31a21be6f971b09ef73de2725efec67b222b5ee3e4b7f6c9c4512576d"
+    },
+    {
+      "ref": "[^20]",
+      "title": "GitHub Copilot Enterprise is now generally available - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-enterprise-is-now-generally-available/",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "72c6d5d8d6618ddf5214faad897e8a18b6ab437dc4ee513c9bafd5bed62b37bc"
+    },
+    {
+      "ref": "[^21]",
+      "title": "StarCoder2 and The Stack v2",
+      "url": "https://huggingface.co/blog/starcoder2",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4121c676dd0bb170a2524be69844b9c154316790ef7f66ce1bf1246147b19cda"
+    },
+    {
+      "ref": "[^22]",
+      "title": "[2402.19173] StarCoder 2 and The Stack v2: The Next Generation",
+      "url": "https://arxiv.org/abs/2402.19173",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "830fec7aca0257f16ef547ec18f4c4d40685102e8ae8ee7bfc17bf1621ba33f4"
     }
   ],
   "updated_at": "2026-12-31"

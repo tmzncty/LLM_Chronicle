@@ -1,0 +1,22 @@
+{
+  "month": "2018-07",
+  "updated_at": "2026-12-31",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Representation Learning with Contrastive Predictive Coding（arXiv 初稿提交于 2018-07-10）",
+      "url": "https://arxiv.org/abs/1807.03748",
+      "snapshot": "hist-1.html",
+      "archived_at": "2026-12-31",
+      "sha256": "77c43cbcc554fd7ebd281e7ca3b62b391d29de6c4d4d4c19394cabf8e1903d7b"
+    },
+    {
+      "ref": "[^2]",
+      "title": "Universal Transformers（arXiv 初稿提交于 2018-07-10）",
+      "url": "https://arxiv.org/abs/1807.03819",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "61c5af5e714d2e6f00f1ace97c757292ae1be2c318453084616abb921efb78fc"
+    }
+  ]
+}

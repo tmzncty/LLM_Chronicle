@@ -1,12 +1,235 @@
 {
   "month": "2024-10",
-  "updated_at": "2026-08-28",
+  "updated_at": "2026-12-31",
   "archive_note": "2026-08 Agent 主线补订增加 AutoGLM Phone Use。当前连接器无法执行 HTML snapshot 抓取，新增来源暂登记待归档。",
   "sources": [
-    {"ref":"[^1]","url":"https://www.nobelprize.org/prizes/physics/2024/summary/","title":"The Nobel Prize in Physics 2024","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^3]","url":"https://www.anthropic.com/news/3-5-models-and-computer-use","title":"Claude 3.5 Sonnet and Computer Use — Anthropic","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^4]","url":"https://docs.anthropic.com/en/docs/agents-and-tools/computer-use","title":"Computer Use — Anthropic Docs","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^6]","url":"https://docs.x.ai/","title":"xAI API Docs","snapshot":null,"status":"live_verified_snapshot_pending"},
-    {"ref":"[^8]","url":"https://www.zhipuai.cn/zh/research/145","title":"AutoGLM technology / product history — Z.ai","snapshot":null,"status":"live_verified_snapshot_pending"}
+    {
+      "ref": "[^1]",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/summary/",
+      "title": "The Nobel Prize in Physics 2024",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "local_note": "Karen Hao, “The Godfather of AI Wins Nobel Prize in Physics”, WSJ, 2024-10-08.",
+      "status": "旧稿书目，未附网址",
+      "ref": "[^2]"
+    },
+    {
+      "ref": "[^3]",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "title": "Claude 3.5 Sonnet and Computer Use — Anthropic",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/computer-use",
+      "title": "Computer Use — Anthropic Docs",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "url": "https://docs.anthropic.com/en/docs/about-claude/models",
+      "title": "Anthropic model documentation.",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "ref": "[^5]"
+    },
+    {
+      "ref": "[^6]",
+      "url": "https://docs.x.ai/",
+      "title": "xAI API Docs",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "local_note": "TechCrunch, “Elon Musk's xAI launches an API”, 2024-10-17.",
+      "status": "旧稿书目，未附网址",
+      "ref": "[^7]"
+    },
+    {
+      "ref": "[^8]",
+      "url": "https://www.zhipuai.cn/zh/research/145",
+      "title": "AutoGLM technology / product history — Z.ai",
+      "snapshot": null,
+      "status": "live_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "OpenAI，Introducing the Realtime API",
+      "url": "https://openai.com/index/introducing-the-realtime-api",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "de0c39030a48e6a46d0165064f66ac5d25f04ac2152998e8e74c90270c8b8a6a"
+    },
+    {
+      "ref": "[^10]",
+      "title": "OpenAI，Introducing vision to the fine-tuning API",
+      "url": "https://openai.com/index/introducing-vision-to-the-fine-tuning-api",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ac294b64260086edebaed60078f696e80c9a8ff4599951baf7575ea044095725"
+    },
+    {
+      "ref": "[^11]",
+      "title": "OpenAI，Prompt Caching in the API",
+      "url": "https://openai.com/index/api-prompt-caching",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "57ce890d647bb14a092696b8d339e111b603fcb5b1166568993c639fd033347a"
+    },
+    {
+      "ref": "[^12]",
+      "title": "OpenAI，Model Distillation in the API",
+      "url": "https://openai.com/index/api-model-distillation",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8a46974a5966f203d8685f32888c150dab3847c75f11b4b8014615cf3c879096"
+    },
+    {
+      "ref": "[^13]",
+      "title": "OpenAI，Introducing canvas, a new way to write and code with ChatGPT.",
+      "url": "https://openai.com/index/introducing-canvas",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6885ecdce497080cc7bb5c99aba0c04fa19b8dbb898f845ca91c949fc55bff19"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Google Gemini update: Expanding Gemini Live and extensions to over 40 languages",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-extensions-language-expansion/",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "68450eabe62c74db0ee44bc6edb99da844fdb72d31efd74dd09524cc36db1161"
+    },
+    {
+      "ref": "[^15]",
+      "title": "How Meta Movie Gen could usher in a new AI-enabled era for content creators",
+      "url": "https://ai.meta.com/blog/movie-gen-media-foundation-models-generative-ai-video/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f8a186e7527366aa7a205f538653a02906c9b8d7d2eaa04346c1710226f1ddd0"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2410.05258] Differential Transformer",
+      "url": "https://arxiv.org/abs/2410.05258",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1cf22d827585300f265a2baae12a794d565b935a99e7447ba58db6bd3fe1d56c"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Press release: The Nobel Prize in Chemistry 2024 - NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ab9d853353cf279cd052e0cc82f8b2999f4bcd3fbb55ba0a2ec326357db3c3ba"
+    },
+    {
+      "ref": "[^18]",
+      "title": "OpenAI，MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+      "url": "https://openai.com/index/mle-bench",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2993493f29aaab259ab943ed5b7612746a4c65a6c6ee37c93dd4b34fe3e04ffe"
+    },
+    {
+      "ref": "[^19]",
+      "title": "OpenAI，Evaluating fairness in ChatGPT",
+      "url": "https://openai.com/index/evaluating-fairness-in-chatgpt",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8ab270a4557959e1a0ab55e1145c11038a449b546e1b135d8a08171b92316ec5"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Un Ministral, des Ministraux | Mistral AI",
+      "url": "https://mistral.ai/news/ministraux/",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "bc2c6cc6533ad9eb2250875a1cca9e23045e3a19d2dbba4b3f9df9234f6f12b0"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Introducing Stable Diffusion 3.5 — Stability AI",
+      "url": "https://stability.ai/news/introducing-stable-diffusion-3-5",
+      "snapshot": "hist-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8827187ca227b41ab30d7e06a7b816e73ff6f32568b40d6dfde52440db7ed4ea"
+    },
+    {
+      "ref": "[^22]",
+      "title": "SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement（arXiv 初稿提交于 2024-10-26）",
+      "url": "https://arxiv.org/abs/2410.20285",
+      "snapshot": "hist-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a382bd9f3d8c23bf1fc10e8b2239e9b9d1a02fb36096d2d4c5220d96c2c4d07f"
+    },
+    {
+      "ref": "[^23]",
+      "title": "The Open Source Initiative Announces the Release of the Industry’s First Open Source AI Definition – Open Source Initiative",
+      "url": "https://opensource.org/blog/the-open-source-initiative-announces-the-release-of-the-industrys-first-open-source-ai-definition",
+      "snapshot": "hist-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3d15716a93f3163662062dc3039b2aea58cfb11da357184c223ff171e9e25608"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Apple Intelligence is available today on iPhone, iPad, and Mac - Apple",
+      "url": "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/",
+      "snapshot": "hist-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0f7230976562bb8f64327d1706d4a32b8a6bca318f7598b10b14ae9a3ffb43ea"
+    },
+    {
+      "ref": "[^25]",
+      "title": "AI Overviews in Google Search expanding to more than 100 countries",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/",
+      "snapshot": "hist-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dbd0e35147e653c5871e5db0ffbfdeabecf8967ba7f934ef4e74e8407e0177a5"
+    },
+    {
+      "ref": "[^26]",
+      "title": "New from Universe 2024: Get the latest previews and releases - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/universe-2024-previews-releases/",
+      "snapshot": "hist-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4d12ac0a20e64a1bd6069cff4631aa7e69012271804860f29c158ae1bcfe5b7d"
+    },
+    {
+      "ref": "[^27]",
+      "title": "GitHub Copilot code review in GitHub.com (private preview) - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-10-29-github-copilot-code-review-in-github-com-private-preview/",
+      "snapshot": "hist-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a1d2a2d2e916efb912ef784e733f29e70e98de65eba199e388e0977c13f6eebe"
+    },
+    {
+      "ref": "[^28]",
+      "title": "GitHub Copilot code review in Visual Studio Code (public preview) - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-10-29-github-copilot-code-review-in-visual-studio-code-public-preview/",
+      "snapshot": "hist-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f6b9b9379ed9ef5272fbe81c615fccba9dc13d1f5749355a689350ea25fecc68"
+    },
+    {
+      "ref": "[^29]",
+      "title": "GitHub Copilot Metrics API GA release now available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-10-30-github-copilot-metrics-api-ga-release-now-available/",
+      "snapshot": "hist-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b9ee295baf3f0228830aa260981f478496b99c621b551c78cec6a5deaaba73ed"
+    },
+    {
+      "ref": "[^30]",
+      "title": "OpenAI，Introducing ChatGPT search",
+      "url": "https://openai.com/index/introducing-chatgpt-search",
+      "snapshot": "hist-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8f0cdfdfd131df9fbf8b551811fa62b1e595be5d27b6ffd38d955ecf43ec7924"
+    }
   ]
 }

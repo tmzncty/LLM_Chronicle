@@ -44,6 +44,110 @@
       "url": "https://en.wikipedia.org/wiki/Mistral_AI",
       "snapshot": null,
       "status": "snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，Start using ChatGPT instantly",
+      "url": "https://openai.com/index/start-using-chatgpt-instantly",
+      "snapshot": "hist-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "684dbf93f1d6a15bb44342b61913c6815f6e53d5d034c7acf72680b56bbf1bb4"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data（arXiv 初稿提交于 2024-04-01）",
+      "url": "https://arxiv.org/abs/2404.01413",
+      "snapshot": "hist-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c2935a9bc1bf31a64e316ef6a7a4f0385c66824d97a9be95868e8665492e0722"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Qwen1.5-32B: Fitting the Capstone of the Qwen1.5 Language Model Series | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen1.5-32b/",
+      "snapshot": "hist-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fd4e0661ac8591e8888608ddda8c2a8534e5bbe757f864cc62682dd260d29c0b"
+    },
+    {
+      "ref": "[^11]",
+      "title": "LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders（arXiv 初稿提交于 2024-04-09）",
+      "url": "https://arxiv.org/abs/2404.05961",
+      "snapshot": "hist-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "edeec57cf0eda63b6d031104bef1c6e118c2abdbbd3ed52c702b90be00947d43"
+    },
+    {
+      "ref": "[^12]",
+      "title": "OpenBMB/MiniCPM 项目更新记录",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/main/README.md",
+      "snapshot": "hist-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dea981a16be06c944fa27dc59bd56d47b46f03ed062fb288743ed1fb70021d7d"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Grok-1.5 Vision Preview | SpaceX Super Intelligence",
+      "url": "https://x.ai/news/grok-1.5v",
+      "snapshot": "hist-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "034358568732d31bcd081bcab9f1683eaa27c298ad94b50401250deb674dfd5a"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Code with CodeQwen1.5 | Qwen",
+      "url": "https://qwenlm.github.io/blog/codeqwen1.5/",
+      "snapshot": "hist-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "175af07ed25844a0a6209bb7c18d1ffbd254aa4e71401b56cc81512e3b3b78d4"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Cheaper, Better, Faster, Stronger | Mistral AI",
+      "url": "https://mistral.ai/news/mixtral-8x22b/",
+      "snapshot": "hist-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "19ffb444aee5f5809790736f43ec6334648473d98510c2fca713df298612e47a"
+    },
+    {
+      "ref": "[^16]",
+      "title": "GitHub Copilot Metrics API now available in public beta - GitHub Changelog",
+      "url": "https://github.blog/changelog/2024-04-23-github-copilot-metrics-api-now-available-in-public-beta/",
+      "snapshot": "hist-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "021f9c2f034cbb041e98fcea5b8b1a8ce9aa1f1d5c4f6ee744dbee4ce4db367b"
+    },
+    {
+      "ref": "[^17]",
+      "title": "[2404.16130] From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "url": "https://arxiv.org/abs/2404.16130",
+      "snapshot": "hist-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b2c87bc1bbc770ec3b32ad201d83a053ac0241bf0f7c85724ee35e44cfb29ace"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Qwen1.5-110B: The First 100B+ Model of the Qwen1.5 Series | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen1.5-110b/",
+      "snapshot": "hist-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d83e5969e01dcc0fbaacfc5c705dbb8b446173511ba84020ea9e843aafe36562"
+    },
+    {
+      "ref": "[^19]",
+      "title": "GitHub Copilot Workspace: Welcome to the Copilot-native developer environment - The GitHub Blog",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-workspace/",
+      "snapshot": "hist-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18b3191cab5895f58a6bc2fca0c8e0db5b954473b8a8bf874bc74a0f4ae141c2"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Amazon Q Developer, now generally available, includes previews of new capabilities to reimagine developer experience | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-q-developer-now-generally-available-includes-new-capabilities-to-reimagine-developer-experience/",
+      "snapshot": "hist-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5cd85e318a7ca67f0f371eccc2d4c17ec488b6692bac0e5d238b89e8e7bcd1cb"
     }
   ],
   "updated_at": "2026-12-31"

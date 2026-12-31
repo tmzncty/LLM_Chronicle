@@ -11,8 +11,33 @@
       "wayback_url": null,
       "file_size": 48913,
       "file_size_human": "47.8 KB",
-      "curl_status": 200
+      "curl_status": 200,
+      "ref": "[^1]"
+    },
+    {
+      "ref": "[^2]",
+      "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter（arXiv 初稿提交于 2019-10-02）",
+      "url": "https://arxiv.org/abs/1910.01108",
+      "snapshot": "hist-2.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eec09ef986e8d0ef4a61dbdf8b26e80620d3702c08eace4d1e402ca9dd8ee60a"
+    },
+    {
+      "ref": "[^3]",
+      "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models（arXiv 初稿提交于 2019-10-04）",
+      "url": "https://arxiv.org/abs/1910.02054",
+      "snapshot": "hist-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "922c382a6ad27d0d4e1e0c416153ce0643ca37b735d9631f50d1410ab83bd55d"
+    },
+    {
+      "ref": "[^4]",
+      "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension（arXiv 初稿提交于 2019-10-29）",
+      "url": "https://arxiv.org/abs/1910.13461",
+      "snapshot": "hist-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b87e0bf52915c46473691201c0b21447e4ea306ada71bedc06185350f2593cc7"
     }
   ],
-  "updated_at": "2026-05-25"
+  "updated_at": "2026-12-31"
 }
