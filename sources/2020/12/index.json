@@ -71,6 +71,14 @@
       "snapshot": "sw-9.html",
       "archived_at": "2026-12-31",
       "sha256": "3a5195f05dd715e9667b7afaa832fe9d2fb92ba38a4c7434bb30ca037ccb0a55"
+    },
+    {
+      "ref": "[^10]",
+      "title": "[2012.03411v1] MLS: A Large-Scale Multilingual Dataset for Speech Research",
+      "url": "https://arxiv.org/abs/2012.03411v1",
+      "snapshot": "ds-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b19dc4f8a398b63bfeb1212c36c776ae43b598c940be197eb5e7052dad7e6151"
     }
   ],
   "updated_at": "2026-12-31"

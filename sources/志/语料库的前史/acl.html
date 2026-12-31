@@ -1,0 +1,135 @@
+<!doctype html><html lang=en-us><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><title>Building a Large Annotated Corpus of English: The Penn Treebank - ACL Anthology</title><meta name=generator content="Hugo 0.160.0"><link href=/aclicon.ico rel="shortcut icon" type=image/x-icon><link rel=preconnect href=https://cdn.jsdelivr.net crossorigin><link rel=preconnect href=https://use.fontawesome.com crossorigin><link rel=stylesheet href=/css/main.min.2dd1c25bd8d43ede75ad09e1d5e914acc421c60c569aeec1c1ee95284e3734eb.css media=screen><link rel=stylesheet href=https://use.fontawesome.com/releases/v5.11.0/css/all.css integrity=sha384-XLYVh3ZsmvjnjODXg/qvDYjcINmPLORACP+Tk6qA3jNLbStl84PzAeEz2Su02511 crossorigin=anonymous media=print><link rel=stylesheet href=/css/academicons.min.css media=print><meta content="Building a Large Annotated Corpus of English: The Penn Treebank" name=citation_title><meta content="Mitch Marcus" name=citation_author><meta content="Beatrice Santorini" name=citation_author><meta content="Mary Ann Marcinkiewicz" name=citation_author><meta content="Computational Linguistics" name=citation_journal_title><meta content="19" name=citation_volume><meta content="2" name=citation_issue><meta content="1993" name=citation_publication_date><meta content="https://aclanthology.org/J93-2004.pdf" name=citation_pdf_url><meta content="313" name=citation_firstpage><meta content="330" name=citation_lastpage><meta property="og:title" content="Building a Large Annotated Corpus of English: The Penn Treebank"><meta property="og:image" content="https://aclanthology.org/thumb/J93-2004.jpg"><meta property="og:image:alt" content="First page of paper PDF."><meta property="og:type" content="article"><meta property="og:site_name" content="ACL Anthology"><meta property="og:url" content="https://aclanthology.org/J93-2004/"><meta property="og:description" content="Mitchell P. Marcus, Beatrice Santorini, Mary Ann Marcinkiewicz. Computational Linguistics, Volume 19, Number 2, June 1993, Special Issue on Using Large Corpora: II. 1993."><link rel=canonical href=https://aclanthology.org/J93-2004/></head><body><nav class="navbar navbar-expand-md navbar-light bg-light bg-gradient border-bottom shadow-sm py-0 mb-3 mb-md-4 mb-xl-5"><div id=navbar-container class="container-xl col-xl-11 mx-auto"><a class=navbar-brand href=https://aclanthology.org/><img src=https://aclanthology.org/images/acl-logo.svg width=56 alt="ACL Logo">
+<span class="d-inline ps-2">ACL Anthology</span>
+</a><button class="navbar-toggler border-secondary" type=button data-bs-toggle=collapse data-bs-target=#navbarSupportedContent aria-controls=navbarSupportedContent aria-expanded=false aria-label="Toggle navigation">
+<span class=navbar-toggler-icon></span></button><div class="collapse navbar-collapse" id=navbarSupportedContent><ul class="navbar-nav flex-grow-1 pe-md-2"><li class="nav-item dropdown"><a class="nav-link text-nowrap" href=# id=aboutDropdown role=button data-bs-toggle=dropdown aria-expanded=false aria-label="Open About menu">About<i class="ps-1 fas fa-caret-down"></i></a><ul class=dropdown-menu aria-labelledby=aboutDropdown><li><a class=dropdown-item href=/posts/>Announcements</a></li><li><a class=dropdown-item href=/faq/news/>Communication channels</a></li><li><a class=dropdown-item href=/faq/related-work/>Related work</a></li><li><a class=dropdown-item href=/honors/>ACL Honors</a></li><li><a class=dropdown-item href=/faq/copyright/>Copyright</a></li><li><hr class=dropdown-divider></li><li><a class=dropdown-item href=/info/credits/>Credits</a></li><li><a class=dropdown-item href=/faq/volunteer/>Volunteer</a></li><li><a class=dropdown-item href=/info/development/>Development</a></li><li><a class=dropdown-item href=/faq/feedback/>Feedback</a></li></ul></li><li class="nav-item dropdown"><a class="nav-link text-nowrap" href=# id=usingDropdown role=button data-bs-toggle=dropdown aria-expanded=false aria-label="Open Using menu">Using<i class="ps-1 fas fa-caret-down"></i></a><ul class=dropdown-menu aria-labelledby=usingDropdown><li><a class=dropdown-item href=/people/>Author directory</a></li><li><a class=dropdown-item href=/faq/bib/>Citing papers</a></li><li><a class=dropdown-item href=/faq/linking/>Links in the Anthology</a></li><li><a class=dropdown-item href=/faq/api/>Data access</a></li><li><hr class=dropdown-divider></li><li><a class=dropdown-item href=/faq/>All FAQs</a></li><li><hr class=dropdown-divider></li><li><h6 class=dropdown-header>Details</h6></li><li><a class=dropdown-item href=/info/ids/>Anthology identifiers</a></li><li><a class=dropdown-item href=/info/names/>Names</a></li><li><a class=dropdown-item href=/info/orcid/>ORCID iDs</a></li><li><a class=dropdown-item href=/faq/doi/>DOIs</a></li><li><a class=dropdown-item href=/info/verification/>Verified authors</a></li><li><a class=dropdown-item href=/faq/indexing/>Scientific indexing</a></li></ul></li><li class="nav-item dropdown"><a class="nav-link text-nowrap" href=# id=contribDropdown role=button data-bs-toggle=dropdown aria-expanded=false aria-label="Open Contributions menu">Contributions<i class="ps-1 fas fa-caret-down"></i></a><ul class=dropdown-menu aria-labelledby=contribDropdown><li><a class=dropdown-item href=/info/contrib/>Submissions</a></li><li><a class=dropdown-item href=/info/corrections/>Corrections</a></li><li><a class=dropdown-item href=/info/author-pages/>Maintain author pages</a></li><li><a class=dropdown-item href=/faq/attachments/>Attachments</a></li></ul></li><li class=nav-item><a class="nav-link text-nowrap" href=https://github.com/acl-org/acl-anthology/><i class="fab fa-github pe-1"></i>GitHub</a></li></ul><form class="acl-navbar-search d-flex d-md-none align-items-center my-2 flex-nowrap w-100" action=/search/ method=get role=search data-navbar-search data-index-base=/people/index/ data-people-base=/people/ data-venue-index=/venues/index.json data-venues-base=/venues/><input class="form-control acl-search-box me-sm-2 shadow-sm" name=q type=search placeholder=Search... aria-label="Search papers, authors, or venues" autocomplete=off spellcheck=false aria-controls=acl-navbar-search-results-mobile>
+<button class="btn btn-outline-primary" type=submit aria-label="Submit search"><i class="fas fa-search"></i></button><ul class=acl-navbar-search__results id=acl-navbar-search-results-mobile aria-label="Author, venue, and full-search suggestions" data-navbar-author-results hidden></ul><span class=visually-hidden role=status aria-live=polite data-navbar-author-status></span></form></div><form class="acl-navbar-search d-none d-md-flex align-items-center flex-nowrap" action=/search/ method=get role=search data-navbar-search data-index-base=/people/index/ data-people-base=/people/ data-venue-index=/venues/index.json data-venues-base=/venues/><input class="form-control acl-search-box me-sm-2 shadow-sm" name=q type=search placeholder=Search... aria-label="Search papers, authors, or venues" autocomplete=off spellcheck=false aria-controls=acl-navbar-search-results-desktop>
+<button class="btn btn-outline-primary" type=submit aria-label="Submit search"><i class="fas fa-search"></i></button><ul class=acl-navbar-search__results id=acl-navbar-search-results-desktop aria-label="Author, venue, and full-search suggestions" data-navbar-author-results hidden></ul><span class=visually-hidden role=status aria-live=polite data-navbar-author-status></span></form></div></nav><div id=main-container class=container><section id=main><div><h2 id=title><a href=https://aclanthology.org/J93-2004.pdf>Building a Large Annotated Corpus of <span class=acl-fixed-case>E</span>nglish: The <span class=acl-fixed-case>P</span>enn <span class=acl-fixed-case>T</span>reebank</a></h2><p class=lead><a href=/people/mitch-marcus/>Mitchell P. Marcus</a>,
+<a href=/people/beatrice-santorini/>Beatrice Santorini</a>,
+<a href=/people/mary-ann-marcinkiewicz/unverified/>Mary Ann Marcinkiewicz</a></p></div><div class="modal fade" id=metadataModal tabindex=-1 aria-labelledby=metadataModalLabel aria-hidden=true><div class="modal-dialog modal-lg"><div class=modal-content><div class=modal-header><h5 class=modal-title>Correct Metadata for <span id=paperIdSpan></span></h5><button type=button class=btn-close data-bs-dismiss=modal aria-label=Close></button></div><div class=modal-body><form id=metadataForm><div class=mb-3>Use this form to create a GitHub issue with structured data describing the correction. You will need a GitHub account.
+Once you create that issue, the correction will be reviewed by a staff member.</div><div class="alert alert-danger d-lg-none">⚠️ Mobile Users: Submitting this form to create a new issue will only work with github.com, not the GitHub Mobile app.</div><div class="alert alert-warning" role=alert><b>Important</b>: The Anthology treat PDFs as authoritative. Please use this form only to correct data
+that is out of line with the PDF. See <a href=https://aclanthology.org/info/corrections/>our corrections
+guidelines</a> if you need to change the PDF.</div><div class=mb-3><label for=paperTitle class="form-label d-block">Title</label>
+<small id=paperTitleHelp class="form-text text-muted d-block mb-2">Adjust the title. Retain tags such as
+&lt;fixed-case>.</small>
+<input type=text class=form-control id=paperTitle></div><label class="form-label d-block">Authors</label>
+<small id=authorTitleHelp class="form-text text-muted d-block mb-2">Adjust author names and order to match the
+PDF.</small><div id=authorsContainer class=px-3></div><button type=button class="btn btn-secondary btn-sm mb-3">Add Author</button><div class=mb-3><label for=paperAbstract class="form-label d-block">Abstract</label>
+<small id=abstractTitleHelp class="form-text text-muted d-block mb-2">Correct abstract if needed. Retain XML formatting tags such as &lt;tex-math>. You may use &lt;b>...&lt;/b> for <b>bold</b>, &lt;i>...&lt;/i> for <i>italic</i>, &lt;u>...&lt;/u> for <u>underline</u>, &lt;sc>...&lt;/sc> for <span style=font-variant:small-caps>small-caps</span>, &lt;tt>...&lt;tt> for <tt>typewriter text</tt>, &lt;url>...&lt;/url> for URLs, &lt;a href=...> for hyperlinks, and &lt;par/> for paragraph breaks.</small>
+<textarea class=form-control id=paperAbstract rows=6></textarea></div><div class=mb-3><label for=paperResources class="form-label d-block">Code and data</label>
+<small id=resourcesHelp class="form-text text-muted d-block mb-2">Links to code or data released with this
+paper, one per line. Each must be a GitHub repository (https://github.com/…), a Zenodo record
+(https://zenodo.org/…), or a Zenodo DOI (https://doi.org/10.5281/zenodo.…).</small>
+<textarea class="form-control font-monospace" id=paperResources rows=2 aria-describedby=resourcesHelp></textarea></div><div class=mb-3><label class="form-label d-block">Verification against PDF</label>
+<small class="form-text text-muted d-block mb-2">Ensure that the new title/authors match the snapshot below. (If there
+is no snapshot or it is too small, consult <a href=# id=paperPDF>the PDF</a>.)</small><div style=max-height:150px class="overflow-hidden w-100" style=text-align:center><a id=paperSnapshot href=#><img id=paperSnapshotImg src style=min-width:80%;max-width:100%></a></div><small class="form-text text-muted">Authors concatenated from the text boxes above:</small><div class="card card-body bg-light" id=paperAuthorList></div></div></form></div><div class="modal-footer justify-content-between flex-nowrap"><div class="form-check mb-0"><input type=checkbox class=form-check-input id=pdfCorrectionCheck>
+<label class=form-check-label for=pdfCorrectionCheck>ALL author names match the snapshot above—including
+middle initials, hyphens, and accents.</label></div><button type=button class="btn btn-primary">Create GitHub issue for&nbsp;staff review</button></div></div></div></div><hr><div class="row acl-paper-details"><div class="col col-lg-10 order-2"><dl><dt>Anthology ID:</dt><dd>J93-2004</dd><dt>Volume:</dt><dd><a href=/volumes/J93-2/>Computational Linguistics, Volume 19, Number 2, June 1993, Special Issue on Using Large Corpora: II</a></dd><dt>Month:</dt><dd></dd><dt>Year:</dt><dd>1993</dd><dt>Address:</dt><dd>Cambridge, MA</dd><dt>Editor:</dt><dd><a href=/people/julia-hirschberg/>Julia Hirschberg</a></dd><dt>Venue:</dt><dd><a href=/venues/cl/ title="Computational Linguistics">CL</a></dd><dt>SIG:</dt><dd></dd><dt>Publisher:</dt><dd>MIT Press</dd><dt>Note:</dt><dd></dd><dt>Pages:</dt><dd>313–330</dd><dt>Language:</dt><dd></dd><dt>URL:</dt><dd><a href=https://aclanthology.org/J93-2004/>https://aclanthology.org/J93-2004/</a></dd><dt>DOI:</dt><dd></dd><dt class=acl-button-row>Bibkey:</dt><dd class=acl-button-row><button type=button class="btn btn-clipboard-outside btn-secondary btn-sm d-none" data-clipboard-target=#citePaperBibkey aria-label="Copy Bibkey to clipboard"><i class="far fa-clipboard"></i><span id=citePaperBibkey class="ps-2 font-monospace">marcus-etal-1993-building</span></button></dd><dt>Cite (ACL):</dt><dd><span id=citeACL>Mitchell P. Marcus, Beatrice Santorini, and Mary Ann Marcinkiewicz. 1993. <a href=https://aclanthology.org/J93-2004/>Building a Large Annotated Corpus of English: The Penn Treebank</a>. <i>Computational Linguistics</i>, 19(2):313–330.</span><button type=button class="btn btn-clipboard btn-secondary btn-sm d-none ms-2" data-clipboard-target=#citeACL aria-label="Copy ACL citation to clipboard"><i class="far fa-clipboard"></i></button></dd><dt>Cite (Informal):</dt><dd><span id=citeRichText><a href=https://aclanthology.org/J93-2004/>Building a Large Annotated Corpus of English: The Penn Treebank</a> (Marcus et al., CL 1993)</span><button type=button class="btn btn-clipboard btn-secondary btn-sm d-none ms-2" data-clipboard-target=#citeRichText aria-label="Copy informal citation to clipboard"><i class="far fa-clipboard"></i></button></dd><dt class=acl-button-row>Copy Citation:</dt><dd class=acl-button-row><button type=button class="btn btn-clipboard-outside btn-secondary btn-sm d-none" data-clipboard-target=#citeBibtexContent aria-label="Copy BibTeX to clipboard"><i class="far fa-clipboard pe-2"></i>BibTeX</button>
+<button type=button class="btn btn-clipboard-outside btn-secondary btn-sm d-none" data-clipboard-target=#citeMarkdownContent aria-label="Copy Markdown to clipboard"><i class="far fa-clipboard pe-2"></i>Markdown</button>
+<button type=button class="btn btn-clipboard-outside btn-secondary btn-sm d-none" data-clipboard-target=#citeModsContent aria-label="Copy MODS XML to clipboard"><i class="far fa-clipboard pe-2"></i>MODS XML</button>
+<button type=button class="btn btn-clipboard-outside btn-secondary btn-sm d-none" data-clipboard-target=#citeEndnoteContent aria-label="Copy Endnote to clipboard"><i class="far fa-clipboard pe-2"></i>Endnote</button>
+<button type=button class="btn btn-secondary btn-sm" data-bs-toggle=modal data-bs-target=#citeModal>More
+options…</button></dd><dt>PDF:</dt><dd><a href=https://aclanthology.org/J93-2004.pdf>https://aclanthology.org/J93-2004.pdf</a></dd></dl></div><div class="acl-paper-link-block order-lg-last"><a class="btn btn-primary" href=https://aclanthology.org/J93-2004.pdf title="Open PDF of 'Building a Large Annotated Corpus of English: The Penn Treebank'"><i class="far fa-file-pdf"></i><span class=ps-2>PDF</span>
+</a><a class="btn btn-secondary" title="Open dialog for exporting citations" data-bs-toggle=modal data-bs-target=#citeModal href=#><i class="fas fa-quote-left"></i><span class=ps-2>Cite</span>
+</a><a class="btn btn-secondary" href="https://www.semanticscholar.org/search?+q=Building+a+Large+Annotated+Corpus+of+English%3A+The+Penn+Treebank" title="Search for 'Building a Large Annotated Corpus of English: The Penn Treebank' on Semantic Scholar" aria-label="Search for this paper on Semantic Scholar"><i class="ai ai-semantic-scholar"></i><span class="ps-sm-2 d-none d-sm-inline">Search</span>
+</a><a class="btn btn-warning d-flex flex-wrap justify-content-center" href=# title="Correct problems with title, author list, abstract, and code/data links" aria-label="Suggest a correction for this paper's metadata"><span class="d-none d-sm-inline"><i class="fas fa-edit"></i></span>
+<span class=ps-md-2>Fix data</span></a></div></div><hr><div class="modal fade" id=citeModal tabindex=-1 role=dialog aria-labelledby=citeModalLabel aria-hidden=true><div class="modal-dialog modal-lg" role=document><div class=modal-content><div class=modal-header><h5 class=modal-title id=citeModalLabel>Export citation</h5><button type=button class=btn-close data-bs-dismiss=modal aria-label=Close></button></div><div class=modal-body><ul class="nav nav-tabs mb-2" id=citeFormats role=tablist><li class=nav-item><a class="nav-link active" data-bs-toggle=list href=#citeBibtex role=tab aria-controls=citeBibtex aria-selected=true>BibTeX</a></li><li class=nav-item><a class=nav-link data-bs-toggle=list href=#citeMods role=tab aria-controls=citeMods aria-selected=false>MODS XML</a></li><li class=nav-item><a class=nav-link data-bs-toggle=list href=#citeEndnote role=tab aria-controls=citeEndnote aria-selected=false>Endnote</a></li><li class=nav-item><a class=nav-link data-bs-toggle=list href=#citeMarkdown role=tab aria-controls=citeMarkdown aria-selected=false>Preformatted</a></li></ul><div class=tab-content id=citeFormatsContent><div class="tab-pane active" id=citeBibtex role=tabpanel><pre id=citeBibtexContent class="bg-light border p-2" style=max-height:50vh>@article{marcus-etal-1993-building,
+    title = &#34;Building a Large Annotated Corpus of {E}nglish: The {P}enn {T}reebank&#34;,
+    author = &#34;Marcus, Mitchell P.  and
+      Santorini, Beatrice  and
+      Marcinkiewicz, Mary Ann&#34;,
+    editor = &#34;Hirschberg, Julia&#34;,
+    journal = &#34;Computational Linguistics&#34;,
+    volume = &#34;19&#34;,
+    number = &#34;2&#34;,
+    year = &#34;1993&#34;,
+    address = &#34;Cambridge, MA&#34;,
+    publisher = &#34;MIT Press&#34;,
+    url = &#34;https://aclanthology.org/J93-2004/&#34;,
+    pages = &#34;313--330&#34;
+}</pre><div class="modal-footer pb-1"><a class="btn btn-secondary btn-filesaver disabled" data-filesaver-target=#citeBibtexContent data-filesaver-name=J93-2004.bib><i class="fas fa-download pe-2"></i>Download as
+File</a>
+<button class="btn btn-clipboard btn-primary d-none" data-clipboard-target=#citeBibtexContent aria-label="Copy BibTeX to clipboard"><i class="far fa-clipboard pe-2"></i>Copy to Clipboard</button></div></div><div class=tab-pane id=citeMods role=tabpanel><pre id=citeModsContent class="bg-light border p-2" style=max-height:50vh>&lt;?xml version=&#34;1.0&#34; encoding=&#34;UTF-8&#34;?&gt;
+&lt;modsCollection xmlns=&#34;http://www.loc.gov/mods/v3&#34;&gt;
+&lt;mods ID=&#34;marcus-etal-1993-building&#34;&gt;
+    &lt;titleInfo&gt;
+        &lt;title&gt;Building a Large Annotated Corpus of English: The Penn Treebank&lt;/title&gt;
+    &lt;/titleInfo&gt;
+    &lt;name type=&#34;personal&#34;&gt;
+        &lt;namePart type=&#34;given&#34;&gt;Mitchell&lt;/namePart&gt;
+        &lt;namePart type=&#34;given&#34;&gt;P&lt;/namePart&gt;
+        &lt;namePart type=&#34;family&#34;&gt;Marcus&lt;/namePart&gt;
+        &lt;role&gt;
+            &lt;roleTerm authority=&#34;marcrelator&#34; type=&#34;text&#34;&gt;author&lt;/roleTerm&gt;
+        &lt;/role&gt;
+    &lt;/name&gt;
+    &lt;name type=&#34;personal&#34;&gt;
+        &lt;namePart type=&#34;given&#34;&gt;Beatrice&lt;/namePart&gt;
+        &lt;namePart type=&#34;family&#34;&gt;Santorini&lt;/namePart&gt;
+        &lt;role&gt;
+            &lt;roleTerm authority=&#34;marcrelator&#34; type=&#34;text&#34;&gt;author&lt;/roleTerm&gt;
+        &lt;/role&gt;
+    &lt;/name&gt;
+    &lt;name type=&#34;personal&#34;&gt;
+        &lt;namePart type=&#34;given&#34;&gt;Mary&lt;/namePart&gt;
+        &lt;namePart type=&#34;given&#34;&gt;Ann&lt;/namePart&gt;
+        &lt;namePart type=&#34;family&#34;&gt;Marcinkiewicz&lt;/namePart&gt;
+        &lt;role&gt;
+            &lt;roleTerm authority=&#34;marcrelator&#34; type=&#34;text&#34;&gt;author&lt;/roleTerm&gt;
+        &lt;/role&gt;
+    &lt;/name&gt;
+    &lt;originInfo&gt;
+        &lt;dateIssued&gt;1993&lt;/dateIssued&gt;
+    &lt;/originInfo&gt;
+    &lt;typeOfResource&gt;text&lt;/typeOfResource&gt;
+    &lt;genre authority=&#34;bibutilsgt&#34;&gt;journal article&lt;/genre&gt;
+    &lt;relatedItem type=&#34;host&#34;&gt;
+        &lt;titleInfo&gt;
+            &lt;title&gt;Computational Linguistics&lt;/title&gt;
+        &lt;/titleInfo&gt;
+        &lt;originInfo&gt;
+            &lt;issuance&gt;continuing&lt;/issuance&gt;
+            &lt;publisher&gt;MIT Press&lt;/publisher&gt;
+            &lt;place&gt;
+                &lt;placeTerm type=&#34;text&#34;&gt;Cambridge, MA&lt;/placeTerm&gt;
+            &lt;/place&gt;
+        &lt;/originInfo&gt;
+        &lt;genre authority=&#34;marcgt&#34;&gt;periodical&lt;/genre&gt;
+        &lt;genre authority=&#34;bibutilsgt&#34;&gt;academic journal&lt;/genre&gt;
+    &lt;/relatedItem&gt;
+    &lt;identifier type=&#34;citekey&#34;&gt;marcus-etal-1993-building&lt;/identifier&gt;
+    &lt;location&gt;
+        &lt;url&gt;https://aclanthology.org/J93-2004/&lt;/url&gt;
+    &lt;/location&gt;
+    &lt;part&gt;
+        &lt;date&gt;1993&lt;/date&gt;
+        &lt;detail type=&#34;volume&#34;&gt;&lt;number&gt;19&lt;/number&gt;&lt;/detail&gt;
+        &lt;detail type=&#34;issue&#34;&gt;&lt;number&gt;2&lt;/number&gt;&lt;/detail&gt;
+        &lt;extent unit=&#34;page&#34;&gt;
+            &lt;start&gt;313&lt;/start&gt;
+            &lt;end&gt;330&lt;/end&gt;
+        &lt;/extent&gt;
+    &lt;/part&gt;
+&lt;/mods&gt;
+&lt;/modsCollection&gt;
+</pre><div class="modal-footer pb-1"><a class="btn btn-secondary btn-filesaver disabled" data-filesaver-target=#citeModsContent data-filesaver-name=J93-2004.xml><i class="fas fa-download pe-2"></i>Download as
+File</a>
+<button class="btn btn-clipboard btn-primary d-none" data-clipboard-target=#citeModsContent aria-label="Copy MODS XML to clipboard"><i class="far fa-clipboard pe-2"></i>Copy to Clipboard</button></div></div><div class=tab-pane id=citeEndnote role=tabpanel><pre id=citeEndnoteContent class="bg-light border p-2" style=max-height:50vh>%0 Journal Article
+%T Building a Large Annotated Corpus of English: The Penn Treebank
+%A Marcus, Mitchell P.
+%A Santorini, Beatrice
+%A Marcinkiewicz, Mary Ann
+%J Computational Linguistics
+%D 1993
+%V 19
+%N 2
+%I MIT Press
+%C Cambridge, MA
+%F marcus-etal-1993-building
+%U https://aclanthology.org/J93-2004/
+%P 313-330</pre><div class="modal-footer pb-1"><a class="btn btn-secondary btn-filesaver disabled" data-filesaver-target=#citeEndnoteContent data-filesaver-name=J93-2004.endf><i class="fas fa-download pe-2"></i>Download as
+File</a>
+<button class="btn btn-clipboard btn-primary d-none" data-clipboard-target=#citeEndnoteContent aria-label="Copy Endnote to clipboard"><i class="far fa-clipboard pe-2"></i>Copy to Clipboard</button></div></div><div class=tab-pane id=citeMarkdown role=tabpanel><h5>Markdown (Informal)</h5><p id=citeMarkdownContent class="font-monospace small bg-light border p-2">[Building a Large Annotated Corpus of English: The Penn Treebank](https://aclanthology.org/J93-2004/) (Marcus et al., CL 1993)</p><ul class=mt-2><li><a href=https://aclanthology.org/J93-2004/>Building a Large Annotated Corpus of English: The Penn Treebank</a> (Marcus et al., CL 1993)</li></ul><h5>ACL</h5><ul class=mt-2><li id=citeACLstyleContent>Mitchell P. Marcus, Beatrice Santorini, and Mary Ann Marcinkiewicz. 1993. <a href=https://aclanthology.org/J93-2004/>Building a Large Annotated Corpus of English: The Penn Treebank</a>. <i>Computational Linguistics</i>, 19(2):313–330.</li></ul><div class="modal-footer pb-1"><button type=button class="btn btn-clipboard btn-primary d-none" data-clipboard-target=#citeMarkdownContent aria-label="Copy Markdown to clipboard"><i class="far fa-clipboard pe-2"></i>Copy Markdown to
+Clipboard</button>
+<button type=button class="btn btn-clipboard btn-primary d-none" data-clipboard-target=#citeACLstyleContent aria-label="Copy ACL citation to clipboard"><i class="far fa-clipboard pe-2"></i>Copy ACL to
+Clipboard</button></div></div></div></div></div></div></div></section></div><footer class="bg-light bg-gradient py-2 py-xl-3 mt-3 mt-md-4 mt-xl-5"><div class=container><p class="text-muted small px-1"><span class="float-end mt-2 ms-2"><a rel=license href=http://creativecommons.org/licenses/by/4.0/><img alt="Creative Commons License" style=border-width:0 src=https://i.creativecommons.org/l/by/4.0/88x31.png></a></span>
+ACL materials are Copyright ©&nbsp;1963&ndash;2026 ACL; other materials are copyrighted by their respective copyright holders. Materials prior to 2016 here are licensed under the <a href=https://creativecommons.org/licenses/by-nc-sa/3.0/>Creative Commons Attribution-NonCommercial-ShareAlike 3.0 International License</a>. Permission is granted to make copies for the purposes of teaching and research. Materials published in or after 2016 are licensed on a <a href=https://creativecommons.org/licenses/by/4.0/>Creative Commons Attribution 4.0 International License</a>.</p><p class="text-muted small px-1">The ACL Anthology is managed and built by the <a href=/info/credits/>ACL Anthology team</a> of volunteers.</p><p class="text-muted small px-1"><i>Site last built on 28 December 2026 at 00:29 UTC with <a href=https://github.com/acl-org/acl-anthology/tree/e338cafdb85b80593a280a03b1a7ad5ba6a8764d>commit e338caf</a>.</i></p></div></footer></body></html>

@@ -40,6 +40,14 @@
       "snapshot": "sw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "013d18c07748d70d2fdb1e45e42f1baff454bf7a0b93c14fc347915bba9f129d"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2002.10957v1] MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+      "url": "https://arxiv.org/abs/2002.10957v1",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9aa0b4047001f3623da2011edc837e3d05de3b54b2c3ed6945b4a083dab44cb0"
     }
   ],
   "updated_at": "2026-12-31"

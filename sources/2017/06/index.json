@@ -29,6 +29,14 @@
       "snapshot": "hist-3.html",
       "archived_at": "2026-12-31",
       "sha256": "44033b60868b8377e0eed74f6ac2baeb8747f70cdb6a9b0d1fb7e58d61fb432a"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[1706.08612v1] VoxCeleb: a large-scale speaker identification dataset",
+      "url": "https://arxiv.org/abs/1706.08612v1",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3e95e317caa307ea39a3795dcaebbf76bb02b76cdc264dd07a09c8bb59950ff7"
     }
   ],
   "updated_at": "2026-12-31"

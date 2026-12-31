@@ -214,6 +214,102 @@
       "snapshot": "sw-26.html",
       "archived_at": "2026-12-31",
       "sha256": "48b8bc7d61bd089fc10f0ea46a55c69bf9a3c57d0fd559ca19c6cc8e52d654a5"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Hugging Face · BelleGroup/school_math_0.25M",
+      "url": "https://huggingface.co/api/datasets/BelleGroup/school_math_0.25M",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "92b443146b45f5d936c8671daa14b7c901944177b62202ce519801d63e8d170a"
+    },
+    {
+      "ref": "[^28]",
+      "title": "数据卡 · BelleGroup/school_math_0.25M",
+      "url": "https://huggingface.co/datasets/BelleGroup/school_math_0.25M/raw/main/README.md",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c742cc3f266ccdb3b0fe981bb64cb38caf46bfdf406830347281b47b6b51a1bb"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Hugging Face · YeungNLP/firefly-train-1.1M",
+      "url": "https://huggingface.co/api/datasets/YeungNLP/firefly-train-1.1M",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "45bba47a067c10ee178da0eaadad0aa8c739f696dca1113c94093a3614358619"
+    },
+    {
+      "ref": "[^30]",
+      "title": "数据卡 · YeungNLP/firefly-train-1.1M",
+      "url": "https://huggingface.co/datasets/YeungNLP/firefly-train-1.1M/raw/main/README.md",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ad74407f0edc9a51af55edbf822503047505f30dafef255feffca37331f0c552"
+    },
+    {
+      "ref": "[^31]",
+      "title": "[2304.05977] ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation（arXiv 初稿提交于 2023-04-12，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2304.05977",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9abad372390a285709518d3054ee7faac8968b1cce6c1ee3155e71f5baca5497"
+    },
+    {
+      "ref": "[^32]",
+      "title": "[2304.06939] Multimodal C4: An Open, Billion-scale Corpus of Images Interleaved with Text",
+      "url": "https://arxiv.org/abs/2304.06939",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2e6370e37308e1fec0dcf2431ecfd58a74dfd3aa94ecc7fda427040992ed9339"
+    },
+    {
+      "ref": "[^33]",
+      "title": "[2304.07327] OpenAssistant Conversations -- Democratizing Large Language Model Alignment（arXiv 初稿提交于 2023-04-14，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2304.07327",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0e80ab8afec8498e59156a4f8d11877df5ddc47188a16d017348f8ed482309e1"
+    },
+    {
+      "ref": "[^34]",
+      "title": "[2304.08460v1] LongForm: Optimizing Instruction Tuning for Long Text Generation with Corpus Extraction",
+      "url": "https://arxiv.org/abs/2304.08460v1",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9c632acc25fc5a42da4dfef386a5d5d1b456b2ade795898df79a2744ea8220e3"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Hugging Face · OpenMOSS-Team/moss-002-sft-data",
+      "url": "https://huggingface.co/api/datasets/fnlp/moss-002-sft-data",
+      "snapshot": "ds-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0673babb581cdce9a06c75aaa355a9abe355d2f0a8dc42a659b53f1db524ff21"
+    },
+    {
+      "ref": "[^36]",
+      "title": "数据卡 · fnlp/moss-002-sft-data",
+      "url": "https://huggingface.co/datasets/fnlp/moss-002-sft-data/raw/main/README.md",
+      "snapshot": "ds-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dc67d0ff78b5e9285acf8784e52315c3bce54848c95724680f62aa344b683a0f"
+    },
+    {
+      "ref": "[^37]",
+      "title": "New ways to manage your data in ChatGPT | OpenAI",
+      "url": "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt/",
+      "snapshot": "ds-37.html",
+      "archived_at": "2026-12-31",
+      "sha256": "06ba92af1709db2a2df36e0865a11958470621482d52bef919b846d312773a96"
+    },
+    {
+      "ref": "[^38]",
+      "title": "[2304.14108] DataComp: In search of the next generation of multimodal datasets",
+      "url": "https://arxiv.org/abs/2304.14108",
+      "snapshot": "ds-38.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b7760a906a376f55eecebf22c4b13fa8643be6620e57d04c948dd976aa6f5fb1"
     }
   ],
   "updated_at": "2026-12-31"

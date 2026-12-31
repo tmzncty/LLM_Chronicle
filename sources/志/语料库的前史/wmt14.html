@@ -1,0 +1,619 @@
+<html lang="en">
+  <HEAD>
+    <title>Translation Task - ACL 2014 Ninth Workshop on Statistical Machine Translation</title>
+    
+  </HEAD>
+  <body>
+
+    <center>
+      <h4><a href="index.html">ACL 2014 NINTH WORKSHOP<br>ON STATISTICAL MACHINE TRANSLATION</a></h4>
+      <p><h2>Shared Task: Machine Translation </h2></p>
+      <h4>
+        26-27 June 2014<br>
+        Baltimore, USA
+      </h4>
+      [<A HREF="index.html">HOME</A>]
+     | [TRANSLATION TASK]  
+      | [<A HREF="metrics-task/">METRICS TASK</A>]
+      | [<A HREF="quality-estimation-task.html">QUALITY ESTIMATION TASK</A>]
+      | [<A HREF="medical-task/">MEDICAL TRANSLATION TASK</A>]
+      | [<A HREF="program.html">SCHEDULE</A>]
+      | [<A HREF="papers.html">PAPERS</A>]
+      | [<A HREF="authors.html">AUTHORS</A>] 
+      | [<A HREF="results.html">RESULTS</A>]
+    </center>
+
+
+
+    <P>
+      The recurring translation task of the <A HREF="index.html">WMT workshops</A> focuses mainly on
+      European language pairs, but this year we have introduced English-Hindi as an experimental,
+      low resource language pair. Translation quality will be evaluated on a
+      shared, unseen test set of news stories. We provide a parallel corpus as
+      training data, a baseline system, and additional resources
+      <A HREF="#download">for download</A>. Participants may augment the
+      baseline system or use their own system.
+    </p>
+
+    <H3>GOALS</H3>
+
+    <p>
+      The goals of the shared translation task are:
+      <UL>
+        <LI>To investigate the applicability of current MT techniques when translating into languages other than English</LI>
+        <LI>To examine special challenges in translating between European languages, including word order differences and morphology</LI>
+        <LI>To investigate the translation of low-resource, morphologically rich languages</LI>
+        <LI>To create publicly available corpora for machine translation and machine translation evaluation</LI>
+        <LI>To generate up-to-date performance numbers for European languages in order to provide a basis of comparison in future research</LI>
+        <LI>To offer newcomers a smooth start with hands-on experience in state-of-the-art statistical machine translation methods</LI>
+      </UL>
+
+      We hope that both beginners and established research groups will participate in this task.
+    </p>
+
+    <H3>TASK DESCRIPTION</H3>
+
+    <p>
+      We provide training data for five  language pairs, and a common
+      framework (including a baseline system). The task is to improve methods
+      current methods. This can be done in many ways. For instance participants
+      could try to:
+      <ul>
+        <li> improve word alignment quality, phrase extraction, phrase scoring
+        <li> add new components to the open source software of the baseline system
+        <li> augment the system otherwise (e.g. by preprocessing, reranking, etc.)
+        <li> build an entirely new translation systems
+      </ul>
+
+      Participants will use their systems to translate a test set of unseen
+      sentences in the source language. The translation quality is measured by
+      a manual evaluation and various automatic evaluation metrics.
+      Participants agree to contribute to the manual evaluation about eight
+      hours of work.
+    </P>
+
+    <p>
+      You may participate in any or all of the following language pairs:
+      <ul>
+        <li> French-English
+        <li> Hindi-English
+        <li> German-English
+        <li> Czech-English
+        <li> Russian-English
+      </ul>
+      For all language pairs we will test translation in both directions. To
+      have a common framework that allows for comparable results, and also to
+      lower the barrier to entry, we provide a common training set and baseline
+      system.
+    </p>
+
+    <P>
+      We also strongly encourage your participation, if you use your own
+      training corpus, your own sentence alignment, your own language model, or
+      your own decoder.
+    </p>
+
+    <P>
+      If you use additional training data or existing translation systems, you
+      must flag that your system uses additional data. We will distinguish
+      system submissions that used the provided training data (constrained)
+      from submissions that used significant additional data resources. Note
+      that basic linguistic tools such as taggers, parsers, or morphological
+      analyzers are allowed in the constrained condition.
+    </p>
+
+    <p>
+      Your submission report should highlight in which ways your own methods
+      and data differ from the standard task. We may break down submitted
+      results in different tracks, based on what resources were used. We are
+      mostly interested in submission that are constraint to the provided
+      training data, so that the comparison is focused on the methods, not on
+      the data used. You may submit contrastive runs to demonstrate the benefit
+      of additional training data.
+      </p>
+
+    <H3><a name="training">TRAINING DATA</a></H3>
+
+    <p>
+      The provided data is mainly taken from version 7 of
+      the <A HREF="/europarl/">Europarl corpus</A>, which is freely available.
+      Please click on the links below to download the sentence-aligned data, or
+      go to <a href="/europarl/">the Europarl website</a> for the source
+      release.
+      Note that this the same data as last year, since Europarl is not anymore 
+      translted across all 23 official European languages.
+    </p>
+
+    <P>
+      Additional training data is taken from the new News Commentary corpus.
+      There are about 50 million words of training data per language from the
+      Europarl corpus and 3 million words from the News Commentary corpus.
+    </p>
+
+    <p>
+      A new data resource from 2013 is the Common Crawl corpus which was collected
+      from web sources. Each parallel corpus comes with a annotation file that
+      gives the source of each sentence pair.
+    </p>
+
+    <p>
+      For English-Hindi the parallel training data will consist of the new 
+      <a href="http://ufallab.ms.mff.cuni.cz/~bojar/hindencorp/">HindEnCorp</a>, collected by Charles University, Prague.
+      <strike>In addition, there will be a new, improved release of the English-Hindi section of the JHU Indic corpus, before
+      the end of 2013.</strike> For development we supply a corpus of news data translated specifically for the
+      task. 
+
+    <p>
+      You may also use the following monolingual corpora released by the LDC:
+
+      <UL>
+        <LI>LDC2011T07 <a href="http://www.ldc.upenn.edu/Catalog/catalogEntry.jsp?catalogId=LDC2011T07">English Gigaword Fifth Edition</a>
+        <LI>LDC2009T13 <a href="http://www.ldc.upenn.edu/Catalog/catalogEntry.jsp?catalogId=LDC2009T13">English Gigaword Fourth Edition</a>
+        <LI>LDC2007T07 <a href="http://www.ldc.upenn.edu/Catalog/catalogEntry.jsp?catalogId=LDC2007T07">English Gigaword Third Edition</a>
+        <LI>LDC2006T17 <a href="http://www.ldc.upenn.edu/Catalog/catalogEntry.jsp?catalogId=LDC2006T17">French Gigaword First Edition</a>
+        <LI>LDC2009T28 <a href="http://www.ldc.upenn.edu/Catalog/catalogEntry.jsp?catalogId=LDC2009T28">French Gigaword Second Edition</a>
+        <li>LDC2011T10 <a href="http://www.ldc.upenn.edu/Catalog/catalogEntry.jsp?catalogId=LDC2011T10">French Gigaword Third Edition</a>
+      </UL>
+    </p>
+
+    <p>
+      Note that the released data is not tokenized and includes sentences of
+      any length (including empty sentences). All data is in Unicode (UTF-8)
+      format. The following tools allow the processing of the training data
+      into tokenized format:
+
+      <UL>
+        <LI>Tokenizer <CODE>tokenizer.perl</CODE>
+        <LI>Detokenizer <CODE>detokenizer.perl</CODE>
+        <LI>Lowercaser <CODE>lowercase.perl</CODE>
+        <LI>SGML Wrapper <CODE>wrap-xml.perl</CODE>
+      </UL>
+
+      These tools are available in the <a href="https://github.com/moses-smt/mosesdecoder">Moses git repository</a>.
+    </p>
+
+    <H3><a name="dev">DEVELOPMENT DATA</a></H3>
+
+    <p>
+      To evaluate your system during development, we suggest using the 
+      2013 test set. The data is provided in raw text format and in an
+      SGML format that suits the NIST scoring tool. We also release other
+      test sets from previous years.
+    </P>
+
+    <TABLE CELLPADDING=5 CELLSPACING=0 BORDER=1>
+      <tr>
+        <TD VALIGN=TOP width=250>
+          <B>News news-test2008</B>
+          <UL>
+            <LI> English
+            <LI> French
+            <LI> Spanish
+            <LI> German
+            <LI> Czech
+            <LI> Hungarian
+          </UL>
+          Cleaned version of the 2008 test set.<br>
+          2051 sentences.
+        </TD>
+        <TD VALIGN=TOP width=250>
+          <B>News news-test2009</B>
+          <UL>
+            <LI> English
+            <LI> French
+            <LI> Spanish
+            <LI> German
+            <LI> Czech
+            <LI> Hungarian
+            <LI> Italian
+          </UL>
+          2525+502 sentences.
+        </TD>
+        <TD VALIGN=TOP width=250>
+          <B>News news-test2010</B>
+          <UL>
+            <LI> English
+            <LI> French
+            <LI> Spanish
+            <LI> German
+            <LI> Czech
+          </UL>
+          2489 sentences.
+        </TD>
+        <TD VALIGN=TOP width=250>
+          <B>News news-test2011</B>
+          <UL>
+            <LI> English
+            <LI> French
+            <LI> Spanish
+            <LI> German
+            <LI> Czech
+          </UL>
+          3003 sentences.
+        </TD>
+        <TD VALIGN=TOP width=250>
+          <B>News news-test2012</B>
+          <UL>
+            <LI> English
+            <LI> French
+            <LI> Spanish
+            <LI> German
+            <LI> Czech
+            <LI> Russian
+          </UL>
+          3003 sentences.
+        </TD>
+      <TD VALIGN=TOP width=250>
+          <B>News news-test2013</B>
+          <UL>
+            <LI> English
+            <LI> French
+            <LI> Spanish
+            <LI> German
+            <LI> Czech
+            <LI> Russian
+          </UL>
+          3000 sentences.
+        </TD>
+      <TD VALIGN=TOP width=250>
+          <B>News news-dev2014</B>
+          <UL>
+            <LI> English
+            <LI> Hindi
+          </UL>
+          520 sentences.
+        </TD>
+ </TR>
+    </TABLE>
+
+    <p>
+      The news-test2011 set has three additional Czech translations that you may want to use. You can download them
+      from <a href="https://ufal-point.mff.cuni.cz/xmlui/handle/11858/00-097C-0000-0008-D259-7">Charles University</a>.
+    </p>
+
+    <H3><A NAME="download">DOWNLOAD</a></H3>
+
+    <UL>
+      <LI>Parallel data:
+      <p></p>
+      <table border=1 cellpadding=2>
+        <tr>
+          <th>File</th>
+          <th>Size</th>
+          <th>CS-EN</th>
+          <th>DE-EN</th>
+          <th>HI-EN</th>
+          <th>FR-EN</th>
+          <th>RU-EN</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td><A HREF="../wmt13/training-parallel-europarl-v7.tgz">Europarl v7</A></td>
+          <td>628MB</td>
+          <td align=center>&#x2713;</td> <!-- cs-en -->
+          <td align=center>&#x2713;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&#x2713;</td> <!-- fr-en -->
+          <td align=center>&nbsp;</td> <!-- ru-en -->
+          <td>same as previous year, <a href="/europarl/">corpus home page</a></td>
+        </tr>
+        <tr>
+          <td><A HREF="../wmt13/training-parallel-commoncrawl.tgz"><nobr>Common Crawl corpus</nobr></A></td>
+          <td>876MB</td>
+          <td align=center>&#x2713;</td> <!-- cs-en -->
+          <td align=center>&#x2713;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&#x2713;</td> <!-- fr-en -->
+          <td align=center>&#x2713;</td> <!-- ru-en -->
+          <td>same as previous year</td>
+        </tr>
+        <tr>
+          <td><A HREF="../wmt13/training-parallel-un.tgz">UN corpus</A></td>
+          <td>2.3GB</td>
+          <td align=center>&nbsp;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&#x2713;</td> <!-- fr-en -->
+          <td align=center>&nbsp;</td> <!-- ru-en -->
+          <td>same as previous year, <a href="http://www.euromatrixplus.net/multi-un/">corpus home page</a></td>
+        </tr>
+        <tr>
+          <td><A HREF="training-parallel-nc-v9.tgz">News Commentary</A></td>
+          <td>77MB</td>
+          <td align=center>&#x2713;</td> <!-- cs-en -->
+          <td align=center>&#x2713;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&#x2713;</td> <!-- fr-en -->
+          <td align=center>&#x2713;</td> <!-- ru-en -->
+          <td>updated, <a href="news-commentary-v9-by-document.tgz">data with document boundaries</a></td>
+        </tr>
+        <tr>
+          <td><A HREF="../wmt10/training-giga-fren.tar"><nobr>10<SUP>9</SUP>French-English corpus</nobr></A></td>
+          <td>2.3 GB</td>
+          <td align=center>&nbsp;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&#x2713;</td> <!-- fr-en -->
+          <td align=center>&nbsp;</td> <!-- ru-en -->
+          <td><nobr>
+            same as previous year
+	        [<A HREF="../wmt10/training-giga-fren.tar.md5">md5</A>|<A HREF="../wmt10/training-giga-fren.tar.sha1">sha1</A>]
+          </nobr></td>
+        </tr>
+        <tr>
+          <td>CzEng 1.0</td>
+          <td>115MB</td>
+          <td align=center>&#x2713;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&nbsp;</td> <!-- fr-en -->
+          <td align=center>&nbsp;</td> <!-- ru-en -->
+          <td>same as previous year, <a href="http://ufal.mff.cuni.cz/czeng/">corpus home page</a> (avoid sections 98 and 99)</td>
+        </tr>
+        <tr>
+          <td><nobr>Yandex 1M corpus</nobr></td>
+          <td>121MB</td>
+          <td align=center>&nbsp;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+          <td align=center>&nbsp;</td> <!-- hi-en -->
+          <td align=center>&nbsp;</td> <!-- fr-en -->
+          <td align=center>&#x2713;</td> <!-- ru-en -->
+          <td><a href="https://translate.yandex.ru/corpus?lang=en">corpus home page</a>; v1.3 now in original case</td>
+        </tr>
+        <tr>
+          <td><nobr><a href="wiki-titles.tgz">Wiki Headlines</a></nobr></td>
+          <td>7.8MB</td>
+          <td align=center>&nbsp;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+          <td align=center>&#x2713;</td> <!-- hi-en -->
+          <td align=center>&nbsp;</td> <!-- fr-en -->
+          <td align=center>&#x2713;</td> <!-- ru-en -->
+          <td>Provided by CMU. The ru-en is unchanged from last year.</td>
+        </tr>
+        <tr>
+          <td><nobr><a href="http://ufallab.ms.mff.cuni.cz/~bojar/hindencorp/">HindEnCorp</a></nobr></td>
+          <td>25MB</td>
+          <td align=center>&nbsp;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+          <td align=center>&#x2713;</td> <!-- hi-en -->
+          <td align=center>&nbsp;</td> <!-- fr-en -->
+          <td align=center>&nbsp;</td> <!-- ru-en -->
+          <td>Collected by Charles University</td>
+        </tr>
+        <tr>
+  	  <td><nobr><strike>The JHU Corpus</strike></a></nobr></td>
+          <td>&nbsp;</td>
+          <td align=center>&nbsp;</td> <!-- cs-en -->
+          <td align=center>&nbsp;</td> <!-- de-en -->
+	  <td align=center><strike>&#x2713;</strike></td> <!-- hi-en -->
+          <td align=center>&nbsp;</td> <!-- fr-en -->
+          <td align=center>&nbsp;</td> <!-- ru-en -->
+          <td>This is fully contained in HindEnCorp, so not made available here.</td>
+        </tr>
+
+
+      </table>
+      <p></p>
+      <LI>Monolingual language model training data:
+      <p></p>
+      <table border=1 cellpadding=2>
+        <tr>
+          <th>Corpus</th>
+          <th>CS</th>
+          <th>DE</th>
+          <th>EN</th>
+          <th>HI</th>
+          <th>FR</th>
+          <th>RU</th>
+          <th>All languages<br>combined</th>
+          <th>Notes</th>
+        </tr>
+        <tr>
+          <td><a href="/europarl/">Europarl v7</a></td>
+          <td align=center><a href="training-monolingual-europarl-v7/europarl-v7.cs.gz">32MB</a></td>
+          <td align=center><a href="training-monolingual-europarl-v7/europarl-v7.de.gz">107MB</a></td>
+          <td align=center><a href="training-monolingual-europarl-v7/europarl-v7.en.gz">99MB</a></td>
+          <td align=center>&nbsp;</td> <!-- hi -->
+          <td align=center><a href="training-monolingual-europarl-v7/europarl-v7.fr.gz">107MB</a></td>
+          <td align=center>&nbsp;</td> <!-- ru -->
+          <td align=center><A HREF="../wmt13/training-monolingual-europarl-v7.tgz">446MB</A></td>
+          <td>&nbsp;</td>
+        </tr>
+        <tr>
+          <td>News Commentary</A></td>
+          <td align=center><a href="training-monolingual-nc-v9/news-commentary-v8.cs.gz">11MB</a></td>
+          <td align=center><a href="training-monolingual-nc-v9/news-commentary-v8.de.gz">14MB</a></td>
+          <td align=center><a href="training-monolingual-nc-v9/news-commentary-v8.en.gz">15MB</a></td>
+          <td align=center>&nbsp;</td> <!-- hi -->
+          <td align=center><a href="training-monolingual-nc-v9/news-commentary-v8.fr.gz">13MB</a></td>
+          <td align=center><a href="training-monolingual-nc-v9/news-commentary-v8.ru.gz">14MB</a></td>
+          <td align=center><A HREF="training-monolingual-nc-v9.tgz">64MB</A></td>
+          <td>&nbsp;</td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2007</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2007.cs.shuffled.gz">3.7MB</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2007.de.shuffled.gz">92MB</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2007.en.shuffled.gz">198MB</td>
+          <td align=center>&nbsp;</td> <!-- hi -->
+          <td align=center><a href="training-monolingual-news-crawl/news.2007.fr.shuffled.gz">6.0MB</td>
+          <td align=center>&nbsp;</td> <!-- ru -->
+          <td align=center><a href="../wmt13/training-monolingual-news-2007.tgz">302MB</a></td>
+          <td rowspan="8">
+            <p>News Crawl</p>
+            <p>Extracted article text from various online news publications.</p>
+            <p>The data sets from 2007-2012 are the same
+            as <a href="../wmt13/translation-task.html">last year's</a>.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2008</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2008.cs.shuffled.gz">191MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2008.de.shuffled.gz">313MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2008.en.shuffled.gz">672MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2008.hi.shuffled.gz">1.2MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2008.fr.shuffled.gz">244MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2008.ru.shuffled.gz">2.3MB</a></td>
+          <td align=center><a href="../wmt13/training-monolingual-news-2008.tgz">1.5GB</a></td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2009</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2009.cs.shuffled.gz">194MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2009.de.shuffled.gz">296MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2009.en.shuffled.gz">757MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2009.hi.shuffled.gz">2.8MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2009.fr.shuffled.gz">233MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2009.ru.shuffled.gz">5.1MB</a></td>
+          <td align=center><a href="../wmt13/training-monolingual-news-2009.tgz">1.6GB</a></td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2010</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2010.cs.shuffled.gz">107MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2010.de.shuffled.gz">135MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2010.en.shuffled.gz">345MB</a></td>
+          <td align=center>&nbsp;</td> <!-- hi -->
+          <td align=center><a href="training-monolingual-news-crawl/news.2010.fr.shuffled.gz">99MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2010.ru.shuffled.gz">2.5MB</a></td>
+          <td align=center><a href="../wmt13/training-monolingual-news-2010.tgz">727MB</a></td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2011</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2011.cs.shuffled.gz">389MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2011.de.shuffled.gz">746MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2011.en.shuffled.gz">784MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2011.hi.shuffled.gz">9.9MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2011.fr.shuffled.gz">317MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2011.ru.shuffled.gz">564MB</a></td>
+          <td align=center><a href="../wmt13/training-monolingual-news-2011.tgz">3.1GB</a></td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2012</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2012.cs.shuffled.gz">337MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2012.de.shuffled.gz">946MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2012.en.shuffled.gz">751MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2012.hi.shuffled.gz">4.0KB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2012.fr.shuffled.gz">218MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2012.ru.shuffled.gz">568MB</a></td>
+          <td align=center><a href="../wmt13/training-monolingual-news-2012.tgz">3.1GB</a></td>
+        </tr>
+        <tr>
+          <td>News Crawl: articles from 2013</td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2013.cs.shuffled.gz">395MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2013.de.shuffled.gz">1.6GB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2013.en.shuffled.gz">1.1GB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2013.hi.shuffled.gz">62MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2013.fr.shuffled.gz">474MB</a></td>
+          <td align=center><a href="training-monolingual-news-crawl/news.2013.ru.shuffled.gz">730MB</a></td>
+          <td align=center><a href="training-monolingual-news-2013.tgz">4.3GB</a></td>
+        </tr>
+
+      </table>
+      <p></p>
+      <LI><A HREF="dev.tgz">Development sets</A> (17 MB)
+      <LI><A HREF="../wmt11/normalize-punctuation.perl">Script to normalize unicode punctuation encoding</A> (2KB)
+      <LI><A HREF="test.tgz">Test sets</A> (5.2 MB) These are the source sgm files with extra "filler" sentences. They were the actual files released for the campaign.
+      <LI><A HREF="test-filtered.tgz">Filtered Test sets</A> (3.2 MB) These are the source and reference sgm files used to evaluate, i.e. the Test sets without the "filler" sentences. If you want to reproduce results from the campaign, use these.</li>
+      <LI><font color=red><b>NEW:</b></font> <A HREF="test-full.tgz">Cleaned Test sets</A> (3.2 MB) These include fixes to minor encoding errors, and reinstate around 10% of the en-de data which was excluded from the evaluation. For further research, use these. </li>
+
+    <H3><a name="submission">TEST SET SUBMISSION</a></H3>
+
+      Punctuation in the official test sets will be encoded with ASCII characters (not complex Unicode characters) as much as possible. You may want to <A HREF="../wmt11/normalize-punctuation.perl">normalize</A> your system's output before submission. You are able able to use a rawer version of the test sets that does not have this normalization.
+    <p>
+      To submit your results, please first convert into into SGML format as
+      required by the NIST BLEU scorer, and then upload it to the
+      website <A HREF="http://matrix.statmt.org/">matrix.statmt.org</A>.
+    </p>
+
+    <H4>SGML Format</H4>
+
+    <p>
+      Each submitted file has to be in a format that is used by standard
+      scoring scripts such as NIST BLEU or TER.
+    </p>
+
+    <P>
+      This format is similar to the one used in the source test set files that
+      were released, except for:
+
+      <UL>
+        <LI>
+          First line is <CODE>&lt;tstset trglang="en" setid="newstest2014"
+          srclang="any"&gt;</CODE>, with trglang set to
+          either <CODE>en</CODE>, <CODE>de</CODE>, <CODE>fr</CODE>, <CODE>es</CODE>,
+          <CODE>cs</CODE> or <CODE>ru</CODE>. Important: srclang is
+          always <CODE>any</CODE>.
+        <LI>
+          Each document tag also has to include the system name,
+          e.g. <CODE>sysid="uedin"</CODE>.
+        <LI>
+          CLosing tag (last line) is <CODE>&lt;/tstset&gt;</CODE>
+      </UL>
+    </p>
+
+    <p>
+      The script <A HREF="../wmt11/wrap-xml.perl">wrap-xml.perl</A> makes the conversion
+      of a output file in one-segment-per-line format into the required SGML
+      file very easy:
+    </p>
+
+    <P>
+      Format: <CODE>wrap-xml.perl LANGUAGE SRC_SGML_FILE SYSTEM_NAME &lt; IN &gt; OUT</CODE><BR>
+      Example: <CODE>wrap-xml.perl en newstest2014-src.de.sgm Google &lt; decoder-output &gt; decoder-output.sgm</CODE>
+    </p>
+
+    <H4>Upload to Website</H4>
+
+    <p>Upload happens in three easy steps:</p>
+
+    <OL>
+      <LI>Go to the website <A HREF="http://matrix.statmt.org/">matrix.statmt.org</A>.
+      <LI>Create an account under the menu item Account -&gt; Create Account.
+      <LI>Go to Account -&gt; upload/edit content, and follow the link "Submit a system run"
+        <UL><LI>select as test set "newstest2014" and the language pair you are submitting
+          <LI>select "create new system"
+          <LI>click "continue"
+          <LI>on the next page, upload your file and add some description
+        </UL>
+    </OL>
+
+    <p>
+      If you are submitting contrastive runs, please submit your primary system
+      first and mark it clearly as the primary submission.
+    </p>
+
+
+    <H3>EVALUATION</H3>
+
+    <p>Evaluation will be done both automatically as well as by human judgement.</p>
+
+    <UL>
+      <LI>
+        Manual Scoring: We will collect subjective judgments about translation
+        quality from human annotators. If you participate in the shared task,
+        we ask you to perform a defined amount of evaluation per language pair
+        submitted. The judgements will be collected in "HITs", where each HIT
+        consists of ranking the outputs of 5 different systems for 3 sentences. Each
+        team will be expected to complete 100 HITs per language pair. 
+        The evaluation will be done with an online tool.
+      <LI>
+        As in previous years, we expect the translated submissions to be in
+        recased, detokenized, XML format, just as in most other translation
+        campaigns (NIST, TC-Star).
+    </UL>
+
+
+<!--    <p align=right>
+      <a href="http://www.euromatrixplus.net/"><img align=right src="EMplus_100px.png" border=0 width=100 height=100></a>
+      supported by the <a href="http://www.euromatrixplus.net/">EuroMatrixPlus</a> project<BR>P7-IST-231720-STP<BR> funded by the European Commission<BR> under Framework Programme 7
+    </p> -->
+
+<p align="right">
+Supported by the European Commision<br>
+ under the
+<a href="http://www.mosescore.eu"><img align=right src="http://www.statmt.org/mosescore/pub/img/mosescore-logo-transp.png" border=0 width=100 height=20></a> <!-- <a href="http://www.mosescore.eu/">MosesCore</a> project --><br>project (grant number 288487) <p>
+&nbsp;
+
+
+  </BODY>
+</HTML>
+

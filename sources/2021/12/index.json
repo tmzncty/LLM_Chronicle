@@ -53,6 +53,22 @@
       "snapshot": "hist-6.html",
       "archived_at": "2026-12-31",
       "sha256": "34f529e6a6afbde5541f8c674d79eb586750db45234ace421c692412b200213d"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2112.02255] In Search of Ambiguity: A Three-Stage Workflow Design to Clarify Annotation Guidelines for Crowd Workers（arXiv 初稿提交于 2021-12-04，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2112.02255",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "25277e9b141b3fb317001823adeaf4125d58c3f16ba87b6c713d949bc564a244"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Training CodeParrot 🦜 from Scratch",
+      "url": "https://huggingface.co/blog/codeparrot",
+      "snapshot": "ds-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "00086f52e7dd4a9c1cc282186101b53d04013006b3b85f162936ab228125f8fe"
     }
   ],
   "updated_at": "2026-12-31"

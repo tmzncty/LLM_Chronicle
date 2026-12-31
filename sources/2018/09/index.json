@@ -25,6 +25,22 @@
       "snapshot": "sw-3.html",
       "archived_at": "2026-12-31",
       "sha256": "a2504a073ae33cd0978d45adb4334466c45b0e4f696b25ce1837774c9d2dad45"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[1809.00197] Dual Conditional Cross-Entropy Filtering of Noisy Parallel Corpora（按初稿提交日）",
+      "url": "https://arxiv.org/abs/1809.00197",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c06577334f79305e9b38921450ac52f9fa65239487f086720bee9ad04417b4c8"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Dual Conditional Cross-Entropy Filtering of Noisy Parallel Corpora - ACL Anthology",
+      "url": "https://aclanthology.org/W18-6478/",
+      "snapshot": "ds-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "849f13d73d73bc15764dadc86bdc08d9e5213ecc761803ba5d6eb76b22264ffe"
     }
   ]
 }

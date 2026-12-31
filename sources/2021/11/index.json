@@ -57,6 +57,14 @@
       "snapshot": "sw-7.html",
       "archived_at": "2026-12-31",
       "sha256": "9d36e0b902c06696bb2763a27fae4d5e888a00b2b3a63779846a0f29a0c096bd"
+    },
+    {
+      "ref": "[^8]",
+      "title": "[2111.07997] Annotators with Attitudes: How Annotator Beliefs And Identities Bias Toxic Language Detection（arXiv 初稿提交于 2021-11-15，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2111.07997",
+      "snapshot": "ds-8.html",
+      "archived_at": "2026-12-31",
+      "sha256": "99c8ae6c9662b5dfad4c66b7190871694618b4fd1dcc32d47123599f64a11444"
     }
   ]
 }

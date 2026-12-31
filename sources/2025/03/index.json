@@ -153,6 +153,46 @@
       "snapshot": "sw-18.html",
       "archived_at": "2026-12-31",
       "sha256": "75f5b2804df5abdd61b87d5486c7f4f84e919e23b38b7b7aa785fd9033671177"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Common Crawl - Blog - Submission to the UK’s Copyright and AI Consultation",
+      "url": "https://commoncrawl.org/blog/submission-to-the-uks-copyright-and-ai-consultation",
+      "snapshot": "ds-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "367612f00a058345e45b074f7a2214f291a28f817246668e3db160965ce56cfc"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Copyright and Artificial Intelligence - GOV.UK",
+      "url": "https://www.gov.uk/government/consultations/copyright-and-artificial-intelligence",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4dbc6cbe6e65d5289076a2cea7bf7311bdeca0abf7a629bbaec82bada75c14a1"
+    },
+    {
+      "ref": "[^21]",
+      "title": "NeMo-Curator v0.7.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v0.7.0",
+      "snapshot": "ds-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e878524dcced408ccd2660ce8e41ee5dad81c5ebceb49d42e1ecedce6e30d06a"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Hugging Face · HuggingFaceTB/stack-edu",
+      "url": "https://huggingface.co/api/datasets/HuggingFaceTB/stack-edu",
+      "snapshot": "ds-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e953a5f769539be623aea21a3613b0fa0d715247a3275b2bfedc04962aaefd31"
+    },
+    {
+      "ref": "[^23]",
+      "title": "[2503.14734v1] GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+      "url": "https://arxiv.org/abs/2503.14734v1",
+      "snapshot": "ds-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fb755f5056c4ff18aaeae37f87c864b169e7f3af3370a515b0f3086948944bcb"
     }
   ]
 }

@@ -214,6 +214,38 @@
       "snapshot": "sw-26.html",
       "archived_at": "2026-12-31",
       "sha256": "2295cc9b7a1477b4bda0958825ffdd5472b6f102c415d7d0066f83d01ed6dba3"
+    },
+    {
+      "ref": "[^27]",
+      "title": "[2407.16883] A Standardized Machine-readable Dataset Documentation Format for Responsible AI（arXiv 初稿提交于 2024-06-04，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2407.16883",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "889d6e439e7cc5b76d63cb5362980dd7994c874d44ef97c78b3c54bcef5fb06a"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2406.08464v1] Magpie: Alignment Data Synthesis from Scratch by Prompting Aligned LLMs with Nothing",
+      "url": "https://arxiv.org/abs/2406.08464v1",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "041f1cb954a78234c7b304bab22e26a4d9a4ec544967bfeec209b5b413c87aaa"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2406.17557] The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+      "url": "https://arxiv.org/abs/2406.17557",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f4c927d82fedbbcc89967fcc0c8f4ccb67ba3e6a6a3fd911c755087a2c22926d"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Strategic Content Partnership with TIME | OpenAI",
+      "url": "https://openai.com/index/strategic-content-partnership-with-time",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6ab2d98ee0ffa17fdf0f29286e03590eeb100611a45a96eb07dc9899ade90139"
     }
   ],
   "updated_at": "2026-12-31"

@@ -323,6 +323,62 @@
       "snapshot": "sw-39.html",
       "archived_at": "2026-12-31",
       "sha256": "9010210844d388772d42652f966bd190c01a9f427dc89b7d76581800246cfdca"
+    },
+    {
+      "ref": "[^40]",
+      "title": "[2305.01569] Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation（arXiv 初稿提交于 2023-05-02，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2305.01569",
+      "snapshot": "ds-40.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dd55fce13b7188355b0301820203b5fa40af1b12c1d1f10fd72995b60f9296dd"
+    },
+    {
+      "ref": "[^41]",
+      "title": "[2305.01526] Huatuo-26M, a Large-scale Chinese Medical QA Dataset",
+      "url": "https://arxiv.org/abs/2305.01526",
+      "snapshot": "ds-41.html",
+      "archived_at": "2026-12-31",
+      "sha256": "593976dbef265ef5333bad0452e4d54006c268d4f23064ba1f0291b7249048aa"
+    },
+    {
+      "ref": "[^42]",
+      "title": "[2305.02301v1] Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+      "url": "https://arxiv.org/abs/2305.02301v1",
+      "snapshot": "ds-42.html",
+      "archived_at": "2026-12-31",
+      "sha256": "164ea770f6656b9fbac590adf73360309d2fc3cacfc3712e90496ecc50d4a629"
+    },
+    {
+      "ref": "[^43]",
+      "title": "Hugging Face · OpenMOSS-Team/moss-003-sft-data",
+      "url": "https://huggingface.co/api/datasets/fnlp/moss-003-sft-data",
+      "snapshot": "ds-43.html",
+      "archived_at": "2026-12-31",
+      "sha256": "6879092e79ff8bd853d4530edf7babc84d312336635444de0e37fa733d16fbb0"
+    },
+    {
+      "ref": "[^44]",
+      "title": "数据卡 · fnlp/moss-003-sft-data",
+      "url": "https://huggingface.co/datasets/fnlp/moss-003-sft-data/raw/main/README.md",
+      "snapshot": "ds-44.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e58ff3b375125954fde818e0aa823cf2d09b53ce68b3ad26ff34f1bed3b2fb4f"
+    },
+    {
+      "ref": "[^45]",
+      "title": "[2305.14233v1] Enhancing Chat Language Models by Scaling High-quality Instructional Conversations",
+      "url": "https://arxiv.org/abs/2305.14233v1",
+      "snapshot": "ds-45.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dad6b708889637752807daf17d6d37417284b7fe9223766dbe733d3033c53844"
+    },
+    {
+      "ref": "[^46]",
+      "title": "[2305.15075] HuatuoGPT, towards Taming Language Model to Be a Doctor",
+      "url": "https://arxiv.org/abs/2305.15075",
+      "snapshot": "ds-46.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fb6081fd40d2ae5d32f05b435485d482553a1392046d20aeaf0def08330a6b76"
     }
   ],
   "updated_at": "2026-12-31"

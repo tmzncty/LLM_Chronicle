@@ -88,6 +88,14 @@
       "snapshot": "sw-10.html",
       "archived_at": "2026-12-31",
       "sha256": "9d25ac282ca40f638ea9bcfbf581c67e518dfc6c3f5b884511c20d151de9dfcb"
+    },
+    {
+      "ref": "[^11]",
+      "title": "[2211.15533] The Stack: 3 TB of permissively licensed source code",
+      "url": "https://arxiv.org/abs/2211.15533",
+      "snapshot": "ds-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3ae13461f3dd61c23e10591c53c4df15c1a18509b8154a1f02dbb20da624df08"
     }
   ],
   "updated_at": "2026-12-31",

@@ -190,6 +190,38 @@
       "snapshot": "sw-22.html",
       "archived_at": "2026-12-31",
       "sha256": "841b1990430d0d99dfdbd02288cf0f60bc5f9fa889f88e0076a2cf60c31efba4"
+    },
+    {
+      "ref": "[^23]",
+      "title": "NeMo-Curator v1.0.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v1.0.0",
+      "snapshot": "ds-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "57f7a197f68069677067b94458a47b10c7fd478b2067725eef44f7d8d69ee7eb"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Is Your Book in the Anthropic Settlement Class? Find Out and File a Claim - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-settlement-search-works-list-and-file-a-claim/",
+      "snapshot": "ds-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4e8f5ef0fba185b59cc1de12f3501f7a4743474ba48a963a1d8a55959acbcc82"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Key Updates on the $1.5 Billion Anthropic Settlement - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-settlement-key-updates/",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ea88db2b69fb806fec56ec262d66fe4508cc7f31887268326b12e0d805d38172"
+    },
+    {
+      "ref": "[^26]",
+      "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy | OpenAI",
+      "url": "https://openai.com/index/response-to-nyt-data-demands/",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "18c10be8a2123a47db7a1f4bb7f9f13a5cc7c3b1591ebd765090041a422875d5"
     }
   ],
   "updated_at": "2026-12-31"

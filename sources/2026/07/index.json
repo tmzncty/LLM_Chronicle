@@ -194,6 +194,30 @@
       "snapshot": "sw-26.html",
       "archived_at": "2026-12-31",
       "sha256": "841b1990430d0d99dfdbd02288cf0f60bc5f9fa889f88e0076a2cf60c31efba4"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Common Crawl - Blog - Turning 30,000 Arabic Domains Into a Better Crawl",
+      "url": "https://commoncrawl.org/blog/turning-30-000-arabic-domains-into-a-better-crawl",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fa3b4f1eda035a427ea7c4ca8f3f79ca11767c04145fb37fe92d225061ee9bc1"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Court Grants Final Approval of $1.5 Billion Anthropic Copyright Settlement - The Authors Guild",
+      "url": "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9d157dead9742d0636e1a668e1d49211c7f349250e79153a3f4d34c6b6378fbe"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2607.20767] Rushes: A Human Preference Dataset for Pluralistic Alignment（arXiv 初稿提交于 2026-07-22，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2607.20767",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3796198430f95c0675d437e25ee81f201d9c2c18fe1b856635f4ec3dcce6e9e0"
     }
   ],
   "updated_at": "2026-12-31"

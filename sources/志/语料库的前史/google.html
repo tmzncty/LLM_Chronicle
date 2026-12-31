@@ -1,0 +1,5240 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    
+        
+<meta name="description" content="Posted by Alex Franz and Thorsten Brants, Google Machine Translation TeamHere at Google Research we have been using word n-gram models for a variet..."><link rel="canonical" href="https://research.google/blog/all-our-n-gram-are-belong-to-you/" /><meta property="og:title" content="All Our N-gram are Belong to You"><meta property="og:url" content="https://research.google/blog/all-our-n-gram-are-belong-to-you/"><meta property="og:description" content="Posted by Alex Franz and Thorsten Brants, Google Machine Translation TeamHere at Google Research we have been using word n-gram models for a variet..."><meta property="og:image" content="https://storage.googleapis.com/gweb-research2023-media/images/53f67c7f3ba7c094ad0b59ab3f986902-g.width-800.format-jpeg.jpg"><meta property="og:image:secure_url" content="https://storage.googleapis.com/gweb-research2023-media/images/53f67c7f3ba7c094ad0b59ab3f986902-g.width-800.format-jpeg.jpg"><meta property="og:type" content="Website">
+
+    
+    
+    <title>All Our N-gram are Belong to You</title>
+    
+    <meta name="description" content="Posted by Alex Franz and Thorsten Brants, Google Machine Translation TeamHere at Google Research we have been using word n-gram models for a variet..." />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1 viewport-fit=cover"/>
+
+    
+    
+
+    <link rel="icon" type="image/png" href="https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Product+Sans&display=swap"
+        as="style">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Product+Sans&display=swap">
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Product+Sans&family=Google+Sans+Display:ital@0;1&family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Google+Sans+Text:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        as="style">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Product+Sans&family=Google+Sans+Display:ital@0;1&family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Google+Sans+Text:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Google+Symbols:opsz,wght,FILL,GRAD,ROND@48,100..300,0..1,0,100&display=swap" as="style" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Symbols:opsz,wght,FILL,GRAD,ROND@48,100..300,0..1,0,100&display=swap">
+
+    
+    <link href="https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.css" rel="stylesheet" />
+    <link href="https://www.gstatic.com/glue/v27_1/glue-material.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="/gr/static/css/googleresearch.css?id=f0ed45885d00deeaea97cf487b73b24f">
+    
+    
+    
+
+    
+    
+      
+    
+
+    <!-- Google Tag Manager -->
+    
+    <!-- End Google Tag Manager -->
+</head>
+
+<body class=" js-google-tag-wrapper" data-gt-page-path="https://research.google/blog/all-our-n-gram-are-belong-to-you/" data-env="production">
+    
+    <div class="button-group skip-link">
+      <a href="#page-content" class="glue-button glue-button--high-emphasis">Skip to main content</a>
+    </div>
+    <!-- Google Tag Manager (noscript) -->
+    
+    <!-- End Google Tag Manager (noscript) -->
+    
+    
+      
+
+
+
+
+  
+    
+    
+      
+        
+  <site-nav>
+    <header class="site-navigation-isolation header glue-header glue-header--no-cta deepai-header js-header js-site-navigation">
+      <div class="header-container">
+        <div class="header__background mobile tablet"></div>
+        
+          <div class="header flyout__desktop-container">
+            
+              
+                
+<nav class="header flyout desktop"
+    data-section="Research"
+    aria-labelledby="Research">
+  <div class="flyout__container grid">
+    
+    <div class="flyout__intro">
+      <div>
+        <h2 class="headline-6">Explore our many areas of focus</h2>
+        
+      </div>
+      
+        <div class="button-group button-group--compact">
+          <div class="button-group__buttons">
+            
+              
+
+
+
+  
+  
+    <a href="/research-areas/"
+      
+      
+       class="glue-button glue-button--medium-emphasis cta-small"
+      
+      
+        data-gtm-event="nav_select"
+        data-event-nav-type="subheader"
+        data-event-nav-name="Research - Explore all research areas"
+      
+      
+      >
+      <div class="button__label">
+        
+          Explore all research areas
+        
+      </div>
+    </a>
+  
+
+
+            
+          </div>
+        </div>
+      
+    </div>
+
+    
+    <div class="flyout__content-desktop">
+      <div class="flyout__subnav subnav subnav--3-column">
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+                <div class="subnav__header">
+                  
+                    <div class="cta-small">Applied AI &amp; sciences</div>
+                  
+                  
+                </div>
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/ai-for-education/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/ai_for_education_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="blue outline of a graduation hat with AI spark to the right">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">AI for Education</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/google-earth-ai/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/earth_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="earth_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Earth AI</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/health-ai/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/health_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="health_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Health AI</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/science-ai/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/science_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="science_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Science AI</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/sustainability-crisis-resilience/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/sustainability_crisis_resilience_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="sustainability_crisis_resilience_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Sustainability &amp; crisis resilience</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+                <div class="subnav__header">
+                  
+                    <div class="cta-small">Foundational ML &amp; algorithms</div>
+                  
+                  
+                </div>
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/algorithms-and-theory/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/algorithms_theory_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="algorithms_theory_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Algorithms &amp; theory</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/information-retrieval/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/information_retrieval_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="information_retrieval_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Information retrieval</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/machine-intelligence/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/machine_intelligence_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="machine_intelligence_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Machine intelligence</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/machine-perception/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/machine_perception_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="machine_perception_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Machine perception</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/natural-language-processing/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/NLP_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="NLP_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Natural language processing</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+                <div class="subnav__header">
+                  
+                    <div class="cta-small">People, systems &amp; quantum AI</div>
+                  
+                  
+                </div>
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/human-computer-interaction-and-visualization/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/human_computer_interaction_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="human_computer_interaction_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Human-computer interaction and visualization</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/networking/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/networking_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="networking_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Networking</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/quantum-computing/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/quantum_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="quantum_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Quantum AI</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/responsible-ai/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/responsible_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="responsible_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Responsible AI</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/anti-abuse/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/anti_abuse_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="anti_abuse_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Anti abuse</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/software-engineering/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/software_engineering_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="software_engineering_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Software engineering</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/research-areas/software-systems/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/software_systems_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="software_systems_nav1">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Software systems</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+                <div class="subnav__header">
+                  
+                    <div class="cta-small">Learn More</div>
+                  
+                  
+                </div>
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/pubs/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/publications_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="publications_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Publications</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small "
+                          href="/resources/our-projects/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--small">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/projects_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="projects_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Projects</div>
+                          <div class="small-text"></div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+              
+            
+              
+                
+<nav class="header flyout desktop"
+    data-section="Resources"
+    aria-labelledby="Resources">
+  <div class="flyout__container grid">
+    
+    <div class="flyout__intro">
+      <div>
+        <h2 class="headline-6">Building a collaborative ecosystem</h2>
+        
+      </div>
+      
+    </div>
+
+    
+    <div class="flyout__content-desktop">
+      <div class="flyout__subnav subnav subnav--2-column">
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="https://research.google/resources/#datasets-1"
+                          
+                            target="_self"
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/dataset_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="dataset_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Datasets</div>
+                          <div class="small-text">Access high-quality datasets to accelerate your research.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="https://research.google/resources/#tools-services-2"
+                          
+                            target="_self"
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/models_products_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="models_products_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Tools &amp; services</div>
+                          <div class="small-text">Explore our latest AI models and products.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="https://research.google/resources/#open-source-3"
+                          
+                            target="_self"
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/software_engineering_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="software_engineering_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Open source</div>
+                          <div class="small-text">Discover open-source code and collaborate with the community.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="https://research.google/deepreview"
+                          
+                            target="_blank" rel="noopener noreferrer"
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/deep_review_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="deep review">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Try Deep Review</div>
+                          <div class="small-text">Get detailed AI feedback on complex documents</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+              
+            
+              
+            
+              
+                
+<nav class="header flyout desktop"
+    data-section="Careers"
+    aria-labelledby="Careers">
+  <div class="flyout__container grid">
+    
+    <div class="flyout__intro">
+      <div>
+        <h2 class="headline-6">Shaping the future together</h2>
+        
+      </div>
+      
+        <div class="button-group button-group--compact">
+          <div class="button-group__buttons">
+            
+              
+
+
+
+  
+  
+    <a href="/programs-and-events/"
+      
+      
+       class="glue-button glue-button--medium-emphasis cta-small"
+      
+      
+        data-gtm-event="nav_select"
+        data-event-nav-type="subheader"
+        data-event-nav-name="Careers - See all programs"
+      
+      
+      >
+      <div class="button__label">
+        
+          See all programs
+        
+      </div>
+    </a>
+  
+
+
+            
+          </div>
+        </div>
+      
+    </div>
+
+    
+    <div class="flyout__content-desktop">
+      <div class="flyout__subnav subnav subnav--2-column">
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="/programs-and-events/faculty-engagement/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/faculty_programs_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="faculty_programs_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Faculty programs</div>
+                          <div class="small-text">Participating in the academic research community through meaningful engagement with university faculty.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="/programs-and-events/student-engagement/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/student_programs_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="student_programs_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Student programs</div>
+                          <div class="small-text">Supporting the next generation of researchers through a wide range of programming.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="/programs-and-events/2026-google-carbon-removal-and-superpollutant-elimination-rd-awards/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/RD-programs_nav_f.svg" class="image image--svg picture__image " loading="lazy"  alt="R&amp;D-programs_nav_f">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">R&amp;D programs</div>
+                          <div class="small-text">Collaborating with industry and academic experts to support foundational science and innovation.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="/careers/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/locations_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="locations_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Locations</div>
+                          <div class="small-text">Find your place in our global offices and research labs.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+              
+            
+              
+            
+              
+                
+<nav class="header flyout desktop"
+    data-section="About"
+    aria-labelledby="About">
+  <div class="flyout__container grid">
+    
+    <div class="flyout__intro">
+      <div>
+        <h2 class="headline-6">Translating discovery into real-world impact</h2>
+        
+      </div>
+      
+    </div>
+
+    
+    <div class="flyout__content-desktop">
+      <div class="flyout__subnav subnav subnav--2-column">
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="/people/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/earth_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="earth_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">People</div>
+                          <div class="small-text">Our researchers drive advancements in computer science through both fundamental and applied research.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+          <div class="subnav__column">
+            <div class="subnav__content">
+              
+
+              
+              
+                <div class="subnav__links">
+                  
+                    
+                      
+                      <a class="subnav__link cta-small  subnav__link--has-icon"
+                          href="/teams/"
+                          
+                            
+                          >
+                        
+                          <div class="subnav__link-image subnav__link-image--large">
+                            <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/teams_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="teams_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                          </div>
+                        
+                        <div class="subnav__link-text">
+                          <div class="cta-small">Teams</div>
+                          <div class="small-text">Collaborative groups tackling the world&#x27;s most challenging AI problems.</div>
+                        </div>
+                      </a>
+                      
+                    
+                  
+                </div>
+              
+
+              
+              
+            </div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+              
+            
+          </div>
+        
+
+        
+
+<nav class="header flyout mobile">
+  <div class="flyout__container">
+    <div class="flyout__content-mobile">
+      
+        
+          <div class="flyout__accordion">
+            
+            <button type="button" data-title="Research"
+                class="main-menu__label-tablet flyout__accordion__toggle text-call-to-action"
+                aria-expanded="false" aria-controls="submenu-1">
+              <span class="flyout__accordion__label cta">Research</span>
+              <span class="button-group button-group--compact" aria-hidden="true">
+                <span class="button-group__buttons">
+                  
+                  <span class="button flyout__accordion__icon open">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                  <span class="button flyout__accordion__icon close">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                </span>
+              </span>
+            </button>
+            
+            <div id="submenu-1" class="flyout__accordion__content"
+                data-section="Research" hidden>
+              <div class="flyout__accordion__content-inner">
+                <div class="flyout__intro">
+                  <div>
+                    <h2 class="flyout__title headline-5">Explore our many areas of focus</h2>
+                    
+                  </div>
+                  
+                    <div class="button-group button-group--row_start button-group--compact">
+                      <div class="button-group__buttons">
+                        
+                          
+
+
+
+  
+  
+    <a href="/research-areas/"
+      
+      
+       class="glue-button glue-button--medium-emphasis cta-small"
+      
+      
+        data-gtm-event="nav_select"
+        data-event-nav-type="subheader"
+        data-event-nav-name="Research - Explore all research areas"
+      
+      
+      >
+      <div class="button__label">
+        
+          Explore all research areas
+        
+      </div>
+    </a>
+  
+
+
+                        
+                      </div>
+                    </div>
+                  
+                </div>
+                <div class="flyout__subnav subnav subnav--3-column">
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                            <div class="subnav__header">
+                              
+                                <div class="subnav__title">Applied AI &amp; sciences</div>
+                              
+                              
+                            </div>
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/ai-for-education/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/ai_for_education_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="blue outline of a graduation hat with AI spark to the right">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">AI for Education</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/google-earth-ai/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/earth_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="earth_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Earth AI</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/health-ai/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/health_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="health_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Health AI</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/science-ai/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/science_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="science_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Science AI</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/sustainability-crisis-resilience/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/sustainability_crisis_resilience_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="sustainability_crisis_resilience_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Sustainability &amp; crisis resilience</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                            <div class="subnav__header">
+                              
+                                <div class="subnav__title">Foundational ML &amp; algorithms</div>
+                              
+                              
+                            </div>
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/algorithms-and-theory/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/algorithms_theory_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="algorithms_theory_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Algorithms &amp; theory</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/information-retrieval/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/information_retrieval_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="information_retrieval_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Information retrieval</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/machine-intelligence/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/machine_intelligence_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="machine_intelligence_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Machine intelligence</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/machine-perception/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/machine_perception_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="machine_perception_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Machine perception</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/natural-language-processing/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/NLP_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="NLP_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Natural language processing</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                            <div class="subnav__header">
+                              
+                                <div class="subnav__title">People, systems &amp; quantum AI</div>
+                              
+                              
+                            </div>
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/human-computer-interaction-and-visualization/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/human_computer_interaction_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="human_computer_interaction_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Human-computer interaction and visualization</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/networking/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/networking_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="networking_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Networking</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/quantum-computing/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/quantum_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="quantum_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Quantum AI</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/responsible-ai/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/responsible_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="responsible_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Responsible AI</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/anti-abuse/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/anti_abuse_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="anti_abuse_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Anti abuse</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/software-engineering/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/software_engineering_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="software_engineering_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Software engineering</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/research-areas/software-systems/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/software_systems_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="software_systems_nav1">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Software systems</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                            <div class="subnav__header">
+                              
+                                <div class="subnav__title">Learn More</div>
+                              
+                              
+                            </div>
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/pubs/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/publications_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="publications_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Publications</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link"
+                                    href="/resources/our-projects/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--small">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/projects_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="projects_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Projects</div>
+                                    <div class="subnav__link-description small-text"></div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        
+      
+        
+          <div class="flyout__accordion">
+            
+            <button type="button" data-title="Resources"
+                class="main-menu__label-tablet flyout__accordion__toggle text-call-to-action"
+                aria-expanded="false" aria-controls="submenu-2">
+              <span class="flyout__accordion__label cta">Resources</span>
+              <span class="button-group button-group--compact" aria-hidden="true">
+                <span class="button-group__buttons">
+                  
+                  <span class="button flyout__accordion__icon open">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                  <span class="button flyout__accordion__icon close">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                </span>
+              </span>
+            </button>
+            
+            <div id="submenu-2" class="flyout__accordion__content"
+                data-section="Resources" hidden>
+              <div class="flyout__accordion__content-inner">
+                <div class="flyout__intro">
+                  <div>
+                    <h2 class="flyout__title headline-5">Building a collaborative ecosystem</h2>
+                    
+                  </div>
+                  
+                </div>
+                <div class="flyout__subnav subnav subnav--2-column">
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="https://research.google/resources/#datasets-1"
+                                    
+                                      target="_self"
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/dataset_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="dataset_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Datasets</div>
+                                    <div class="subnav__link-description small-text">Access high-quality datasets to accelerate your research.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="https://research.google/resources/#tools-services-2"
+                                    
+                                      target="_self"
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/models_products_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="models_products_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Tools &amp; services</div>
+                                    <div class="subnav__link-description small-text">Explore our latest AI models and products.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="https://research.google/resources/#open-source-3"
+                                    
+                                      target="_self"
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/software_engineering_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="software_engineering_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Open source</div>
+                                    <div class="subnav__link-description small-text">Discover open-source code and collaborate with the community.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="https://research.google/deepreview"
+                                    
+                                      target="_blank" rel="noopener noreferrer"
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/deep_review_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="deep review">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Try Deep Review</div>
+                                    <div class="subnav__link-description small-text">Get detailed AI feedback on complex documents</div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        
+      
+        
+          <a href="/conferences-and-events/"
+              class="main-menu__label-tablet text-call-to-action cta"
+              data-title="Conferences &amp; events"
+              
+                
+              >
+            Conferences &amp; events
+          </a>
+        
+      
+        
+          <div class="flyout__accordion">
+            
+            <button type="button" data-title="Careers"
+                class="main-menu__label-tablet flyout__accordion__toggle text-call-to-action"
+                aria-expanded="false" aria-controls="submenu-4">
+              <span class="flyout__accordion__label cta">Careers</span>
+              <span class="button-group button-group--compact" aria-hidden="true">
+                <span class="button-group__buttons">
+                  
+                  <span class="button flyout__accordion__icon open">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                  <span class="button flyout__accordion__icon close">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                </span>
+              </span>
+            </button>
+            
+            <div id="submenu-4" class="flyout__accordion__content"
+                data-section="Careers" hidden>
+              <div class="flyout__accordion__content-inner">
+                <div class="flyout__intro">
+                  <div>
+                    <h2 class="flyout__title headline-5">Shaping the future together</h2>
+                    
+                  </div>
+                  
+                    <div class="button-group button-group--row_start button-group--compact">
+                      <div class="button-group__buttons">
+                        
+                          
+
+
+
+  
+  
+    <a href="/programs-and-events/"
+      
+      
+       class="glue-button glue-button--medium-emphasis cta-small"
+      
+      
+        data-gtm-event="nav_select"
+        data-event-nav-type="subheader"
+        data-event-nav-name="Careers - See all programs"
+      
+      
+      >
+      <div class="button__label">
+        
+          See all programs
+        
+      </div>
+    </a>
+  
+
+
+                        
+                      </div>
+                    </div>
+                  
+                </div>
+                <div class="flyout__subnav subnav subnav--2-column">
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="/programs-and-events/faculty-engagement/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/faculty_programs_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="faculty_programs_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Faculty programs</div>
+                                    <div class="subnav__link-description small-text">Participating in the academic research community through meaningful engagement with university faculty.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="/programs-and-events/student-engagement/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/student_programs_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="student_programs_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Student programs</div>
+                                    <div class="subnav__link-description small-text">Supporting the next generation of researchers through a wide range of programming.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="/programs-and-events/2026-google-carbon-removal-and-superpollutant-elimination-rd-awards/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/RD-programs_nav_f.svg" class="image image--svg picture__image " loading="lazy"  alt="R&amp;D-programs_nav_f">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">R&amp;D programs</div>
+                                    <div class="subnav__link-description small-text">Collaborating with industry and academic experts to support foundational science and innovation.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="/careers/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/locations_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="locations_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Locations</div>
+                                    <div class="subnav__link-description small-text">Find your place in our global offices and research labs.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        
+      
+        
+          <a href="/blog/"
+              class="main-menu__label-tablet text-call-to-action cta"
+              data-title="Blog"
+              
+                
+              >
+            Blog
+          </a>
+        
+      
+        
+          <div class="flyout__accordion">
+            
+            <button type="button" data-title="About"
+                class="main-menu__label-tablet flyout__accordion__toggle text-call-to-action"
+                aria-expanded="false" aria-controls="submenu-6">
+              <span class="flyout__accordion__label cta">About</span>
+              <span class="button-group button-group--compact" aria-hidden="true">
+                <span class="button-group__buttons">
+                  
+                  <span class="button flyout__accordion__icon open">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                  <span class="button flyout__accordion__icon close">
+                    <span class="icon-md-outlined">
+                      
+
+
+                    </span>
+                  </span>
+                </span>
+              </span>
+            </button>
+            
+            <div id="submenu-6" class="flyout__accordion__content"
+                data-section="About" hidden>
+              <div class="flyout__accordion__content-inner">
+                <div class="flyout__intro">
+                  <div>
+                    <h2 class="flyout__title headline-5">Translating discovery into real-world impact</h2>
+                    
+                  </div>
+                  
+                </div>
+                <div class="flyout__subnav subnav subnav--2-column">
+                  
+                    <div class="subnav__column">
+                      <div class="subnav__content">
+                        
+                        
+                          
+                        
+                        <div class="subnav__links">
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="/people/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/earth_AI_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="earth_AI_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">People</div>
+                                    <div class="subnav__link-description small-text">Our researchers drive advancements in computer science through both fundamental and applied research.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                          
+                          
+                            
+                              
+                                <a class="subnav__link subnav__link--has-icon"
+                                    href="/teams/"
+                                    
+                                      
+                                    >
+                                  
+                                    <div class="subnav__link-image subnav__link-image--large">
+                                      <div class="block-icon">
+
+
+  
+  <div class="media-image-block no-light-mode-mobile no-dark-mode no-dark-mode-mobile has-default-media">
+    
+      
+      
+      
+
+
+
+  
+    
+      
+      
+        <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/teams_nav.svg" class="image image--svg picture__image " loading="lazy"  alt="teams_nav">
+      
+      
+    
+  
+
+
+      
+    
+  </div>
+
+</div>
+                                    </div>
+                                  
+                                  <div class="subnav__link-text">
+                                    <div class="subnav__link-label caption">Teams</div>
+                                    <div class="subnav__link-description small-text">Collaborative groups tackling the world&#x27;s most challenging AI problems.</div>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        
+                        </div> 
+
+                        
+                          
+                        
+                          
+                        
+                      </div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        
+      
+      <div class="divider"></div>
+      <div class="flyout__accordion__right-ctas">
+        
+      </div>
+    </div>
+  </div>
+</nav>
+        <div class="header-bar__background"></div>
+        
+<div class="header-bar">
+  <div class="header-bar__blur" aria-hidden="true">
+    <span class="header-bar__blur-layer header-bar__blur-layer--1"></span>
+    <span class="header-bar__blur-layer header-bar__blur-layer--2"></span>
+    <span class="header-bar__blur-layer header-bar__blur-layer--3"></span>
+    <span class="header-bar__blur-layer header-bar__blur-layer--4"></span>
+    <span class="header-bar__blur-layer header-bar__blur-layer--5"></span>
+  </div>
+  <div class="left-menu">
+    <div class="hamburger-mobile">
+      <div class="button-group button-group--compact">
+        <div class="button-group__buttons">
+          <button class="button open button--background-blur icon-center icon-center--wide"
+                  aria-label="Open the site navigation">
+            <span class="icon-md-outlined">
+              
+
+
+            </span>
+          </button>
+          <button class="button close button--outlined icon-center icon-center--wide"
+                  aria-label="Close the site navigation">
+            <span class="icon-md-outlined">
+              
+
+
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="site-switcher">
+      <div class="site-switcher__bar">
+        <a class="site-switcher__home"
+           href="/"
+           data-gtm-tag="header-selection"
+           data-event-io="nav_select"
+           data-event-nav-type="header"
+           data-event-nav-name="Site Home logo">
+          <span class="sr-only">Google</span>
+          
+            
+              
+
+
+
+  
+
+
+
+              <span class="site-switcher__title">Research</span>
+            
+          
+        </a>
+        
+          <div class="button-group button-group--micro site-switcher__toggle">
+            <div class="button-group__buttons site-switcher__toggle">
+              <button class="open button button--background-blur icon-center icon-center--wide"
+                      aria-label="Open the website selector panel"
+                      data-gtm-event="nav_select"
+                      data-event-nav-type="site selector"
+                      data-event-nav-name="open"
+                      data-event-interaction-type="expand">
+                      <span class="icon-md-outlined">
+                        
+
+
+                      </span>
+              </button>
+              <button class="close button button--outlined icon-center icon-center--wide"
+                      aria-label="Close the website selector panel"
+                      data-gtm-event="nav_select"
+                      data-event-nav-type="site selector"
+                      data-event-nav-name="close"
+                      data-event-interaction-type="collapse">
+                      <span class="icon-md-outlined">
+                        
+
+
+                      </span>
+              </button>
+            </div>
+          </div>
+        
+      </div>
+    </div>
+    
+      <nav class="site-switcher__nav">
+  
+    <div class="site-switcher__group">
+      
+      
+        <a class="site-switcher__link"
+           aria-label="Google AI"
+           target="_blank"
+           href="https://ai.google/?utm_source=deepmind.google&amp;utm_medium=referral&amp;utm_campaign=gdm&amp;utm_content="
+           >
+          <div class="site-switcher__link-title cta-small">Google AI</div>
+          <div class="site-switcher__link-description small-text">Learn about all our AI</div>
+        </a>
+      
+        <a class="site-switcher__link"
+           aria-label="Google DeepMind"
+           target="_blank"
+           href="https://deepmind.google?utm_source=deepmind.google&amp;utm_medium=referral&amp;utm_campaign=gdm&amp;utm_content=/"
+           >
+          <div class="site-switcher__link-title cta-small">Google DeepMind</div>
+          <div class="site-switcher__link-description small-text">Explore the frontier of AI</div>
+        </a>
+      
+        <a class="site-switcher__link"
+           aria-label="Google Labs"
+           target="_blank"
+           href="https://labs.google/?utm_source=deepmind.google&amp;utm_medium=referral&amp;utm_campaign=gdm&amp;utm_content="
+           >
+          <div class="site-switcher__link-title cta-small">Google Labs</div>
+          <div class="site-switcher__link-description small-text">Try our AI experiments</div>
+        </a>
+      
+    </div>
+  
+</nav>
+
+    
+  </div>
+  <div class="main-menu">
+
+<nav class="main-menu__container button-group button-group--compact" aria-label="Main menu">
+  
+    <div class="main-menu__item" data-title="Research">
+      
+        <button type="button"
+            class="main-menu__label deepai-text-call-to-action--nav button button--hover_outline cta-small"
+            data-title="Research"
+            aria-haspopup="true"
+            aria-expanded="false">
+          Research
+        </button>
+      
+
+      
+        <button type="button"
+            class="main-menu__submenu-toggle"
+            data-title="Research"
+            aria-label="Open submenu for Research"
+            aria-expanded="false"
+            aria-haspopup="true">
+          
+
+
+        </button>
+      
+    </div>
+  
+    <div class="main-menu__item" data-title="Resources">
+      
+        <button type="button"
+            class="main-menu__label deepai-text-call-to-action--nav button button--hover_outline cta-small"
+            data-title="Resources"
+            aria-haspopup="true"
+            aria-expanded="false">
+          Resources
+        </button>
+      
+
+      
+        <button type="button"
+            class="main-menu__submenu-toggle"
+            data-title="Resources"
+            aria-label="Open submenu for Resources"
+            aria-expanded="false"
+            aria-haspopup="true">
+          
+
+
+        </button>
+      
+    </div>
+  
+    <div class="main-menu__item" data-title="Conferences &amp; events">
+      
+        <a href="/conferences-and-events/"
+            class="main-menu__label deepai-text-call-to-action--nav button button--hover_outline cta-small"
+            data-title="Conferences &amp; events"
+            default
+            
+              
+            >
+          Conferences &amp; events
+        </a>
+      
+
+      
+    </div>
+  
+    <div class="main-menu__item" data-title="Careers">
+      
+        <button type="button"
+            class="main-menu__label deepai-text-call-to-action--nav button button--hover_outline cta-small"
+            data-title="Careers"
+            aria-haspopup="true"
+            aria-expanded="false">
+          Careers
+        </button>
+      
+
+      
+        <button type="button"
+            class="main-menu__submenu-toggle"
+            data-title="Careers"
+            aria-label="Open submenu for Careers"
+            aria-expanded="false"
+            aria-haspopup="true">
+          
+
+
+        </button>
+      
+    </div>
+  
+    <div class="main-menu__item" data-title="Blog">
+      
+        <a href="/blog/"
+            class="main-menu__label deepai-text-call-to-action--nav button button--hover_outline cta-small"
+            data-title="Blog"
+            default
+            
+              
+            >
+          Blog
+        </a>
+      
+
+      
+    </div>
+  
+    <div class="main-menu__item" data-title="About">
+      
+        <button type="button"
+            class="main-menu__label deepai-text-call-to-action--nav button button--hover_outline cta-small"
+            data-title="About"
+            aria-haspopup="true"
+            aria-expanded="false">
+          About
+        </button>
+      
+
+      
+        <button type="button"
+            class="main-menu__submenu-toggle"
+            data-title="About"
+            aria-label="Open submenu for About"
+            aria-expanded="false"
+            aria-haspopup="true">
+          
+
+
+        </button>
+      
+    </div>
+  
+</nav>
+</div>
+  <div class="right-menu">
+    <div class="right-menu__ctas button-group button-group--compact">
+      <div class="button-group__buttons">
+      
+      </div>
+    </div>
+    
+      
+    
+    
+      <div class="header-bar__search glue-header__search js-header-search">
+        <div class="glue-header__search__input">
+          
+
+
+
+
+
+
+
+
+<div class="search-input " data-type="header">
+  <input type="search" class="caption --empty-search js-search-bar js-gt-search-input"
+    aria-label="Search" placeholder="Search" name="search-input">
+  <button class="search-input__button --search js-gt-search-btn" aria-label="Submit search">
+    
+
+
+
+  
+
+
+
+  </button>
+  <button class="search-input__button --clear" aria-label="Clear search">
+    
+
+
+
+  
+
+
+
+  </button>
+</div>
+
+        </div>
+        <button type="button" class="glue-header__search__btn js-header-search-btn cta-small" aria-label="Search">
+          
+
+
+
+  
+
+
+
+          
+
+
+
+  
+
+
+
+          <span class="glue-header__search__label js-header-search-sr-text">Search</span>
+        </button>
+      </div>
+    
+  </div>
+</div>
+
+      </div>
+    </header>
+  </site-nav>
+
+
+      
+    
+  
+
+
+    
+
+    <main id="page-content" tabindex="-1">
+        
+  <div class="blog-detail-page --legacy ">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+<section data-gt-id="basic_hero"
+    class="basic-hero bhoig --theme-light --large-image"
+    data-gt-component-name="">
+  <div class="glue-page">
+    <div class="glue-grid">
+      <div class="bhoig__image-wrapper glue-grid__col--span-4 glue-grid__col--span-5-md glue-grid__col--span-4-lg">
+        
+          
+          
+            
+            <div
+                class="bhoig__image-bg"
+                style="">
+              
+                <picture>
+                  <img src="https://storage.googleapis.com/gweb-research2023-media/original_images/53f67c7f3ba7c094ad0b59ab3f986902-google-ai-fallback.png"
+                      alt="All Our N-gram are Belong to You"
+                      class="" />
+                </picture>
+              
+            </div>
+          
+        
+      </div>
+
+      
+      <div
+          class="bhoig__breadcrumb-wrapper glue-grid__col--span-10 glue-grid__col--span-9-md glue-grid__col--span-10-lg">
+        
+
+
+
+
+<nav class="glue-breadcrumbs" aria-label="Breadcrumbs">
+    
+    <ol class="glue-breadcrumbs__list">
+        
+        
+        
+        
+        <li class="glue-breadcrumbs__item">
+            <a class="glue-breadcrumbs__link attribution" href="/">Home</a>
+            
+
+
+
+  
+
+
+
+        </li>
+        
+        
+        
+        <li class="glue-breadcrumbs__item">
+            <a class="glue-breadcrumbs__link attribution" href="/blog/">Blog</a>
+            
+
+
+
+  
+
+
+
+        </li>
+        
+        
+    </ol>
+    
+</nav>
+
+      </div>
+
+      
+        <h1 class="headline-1 bhoig__headline glue-grid__col--span-8 glue-grid__col--span-7-md glue-grid__col--span-8-lg">
+          All Our N-gram are Belong to You
+        </h1>
+      
+
+      
+        <div
+            class="basic-hero__description bhoig__description glue-grid__col--span-8 glue-grid__col--span-7-md glue-grid__col--span-8-lg">
+          <div class="basic-hero--blog-detail__description"><p>August 3, 2006</p><span class="dot-separator"></span><p>Posted by Alex Franz and Thorsten Brants, Google Machine Translation Team</p></div>
+        </div>
+      
+
+      <div class="bhoig__cta glue-grid__col--span-8 glue-grid__col--span-7-md glue-grid__col--span-8-lg">
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <div class="glue-page">
+      <div class="glue-grid blog-detail-page__grid">
+        <div
+            class="glue-grid__col glue-grid__col--span-4-sm glue-grid__col--span-12-md  glue-grid__col--span-9-lg">
+          
+
+
+
+
+          
+
+          <div class="quicklinks-wrapper--mobile">
+            <div class="block-quick_links">
+
+
+<section class="quicklinks">
+    
+        <h2 class="eyebrow">Quick links</h2>
+        <ul class="quicklinks__list">
+            
+            
+            <li class="quicklinks__item quicklinks__item--share js-quicklinks-share">
+                
+                <button
+                    class="quicklinks__share-button js-quicklinks-share__button"
+                    aria-expanded="false"
+                    aria-controls="js-quicklinks-share__list-8acdba16">
+                    <span class="icon icon--share"></span>
+                    <span class="quicklinks__item__text">Share</span>
+                </button>
+                
+
+
+
+<section id="js-quicklinks-share__list-8acdba16" class="glue-social glue-social--monochrome quicklinks__share-list js-quicklinks-share__list glue-elevation-level-1 js-gt-share-wrapper">
+  <div class="glue-social__group">
+    <ul class="glue-social__list" role="list">
+
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="https://twitter.com/intent/tweet?text=https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/"
+            title="Share on Twitter" target="_blank" rel="noopener" data-gt-method="x">
+            
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/"
+            title="Share on Facebook" target="_blank" rel="noopener" data-gt-method="facebook">
+          
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="https://www.linkedin.com/shareArticle?url=https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/&amp;mini=true" title="Share on LinkedIn" target="_blank" rel="noopener" data-gt-method="linkedin">
+          
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="mailto:name@example.com?subject=Check%20out%20this%20site&body=Check%20out%20https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/" title="Send via Email" data-gt-method="email">
+          
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <div class="glue-social__popover">
+          <div class="glue-social__icon-trigger" aria-label="Get shareable link" title="Get shareable link" id="share-static-popover-trigger-8acdba16">
+            
+          </div>
+
+          <div class="glue-social__dialog" id="share-popover-dialog-8acdba16">
+            
+            <div class="glue-social__copy" glue-copy-success="Copied to clipboard"
+                glue-copy-fail="Press Ctrl+C or ⌘+C to copy">
+              <input class="glue-social__copy-input" readonly="" type="text"
+                  value="https://research.google/blog/all-our-n-gram-are-belong-to-you/" aria-label="URL" name="glue-social__copy-input">
+              <button class="glue-social__copy-btn" id="share-copy-btn-8acdba16" data-gt-method="link-copied">Copy link</button>
+            </div>
+            <div aria-label="Close" class="glue-social__close-btn">
+              ×
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+            </li>
+            
+        </ul>
+    
+</section>
+</div>
+          </div>
+
+          <div class="blog-detail-wrapper js-gt-blog-detail-wrapper"
+              data-gt-publish-date="20060803">
+            
+              
+    
+
+
+<div class="rich-text --theme- --mode-" data-gt-id="rich_text"
+    data-gt-component-name="">
+  
+
+
+
+
+  <a name='more'></a><br /><br />Here at Google Research we have been using word <a href="http://en.wikipedia.org/wiki/N-gram" target="_blank" rel="noopener noreferrer">n-gram models</a> for a variety of R&amp;D projects, such as <a href="http://googleresearch.blogspot.com/2006/04/statistical-machine-translation-live.html">statistical machine translation</a>, speech recognition, <a href="http://www.google.com/jobs/britney.html" target="_blank" rel="noopener noreferrer">spelling correction</a>, entity detection, information extraction, and others.  While such models have usually been estimated from training corpora containing at most a few billion words, we have been harnessing the vast power of Google's datacenters and distributed processing <a href="http://labs.google.com/papers/mapreduce.html" target="_blank" rel="noopener noreferrer">infrastructure</a> to process larger and larger training corpora. We found that there's no data like more data, and scaled up the size of our data by one order of magnitude, and then another, and then one more - resulting in a training corpus of <i>one trillion words</i> from public Web pages.<br /><br />We believe that the entire research community can benefit from access to such massive amounts of data. It will advance the state of the art, it will focus research in the promising direction of large-scale, data-driven approaches, and it will allow all research groups, no matter how large or small their computing resources, to play together. That's why we decided to share this enormous dataset with everyone. We processed 1,024,908,267,229 words of running text and are publishing the counts for all 1,176,470,663 five-word sequences that appear at least 40 times. There are 13,588,391 unique words, after discarding words that appear less than 200 times.<br /><br />Watch for an announcement at the Linguistics Data Consortium (<a href="http://www.ldc.upenn.edu" target="_blank" rel="noopener noreferrer">LDC</a>), who will be distributing it soon, and then order your set of 6 DVDs. And <a href="mailto:ngrams@google.com">let us hear from you</a> - we're excited to hear what you will do with the data, and we're always interested in feedback about this dataset, or other potential datasets that might be useful for the research community.<br /><br /><b>Update (22 Sept. 2006):</b> The LDC now has the <a href="http://www.ldc.upenn.edu/Catalog/CatalogEntry.jsp?catalogId=LDC2006T13" target="_blank" rel="noopener noreferrer">data available</a> in their catalog. The counts are as follows:<br /><pre><br />File sizes: approx. 24 GB compressed (gzip'ed) text files<br /><br />Number of tokens:    1,024,908,267,229<br />Number of sentences:    95,119,665,584<br />Number of unigrams:         13,588,391<br />Number of bigrams:         314,843,401<br />Number of trigrams:        977,069,902<br />Number of fourgrams:     1,313,818,354<br />Number of fivegrams:     1,176,470,663<br /></pre><br />The following is an example of the 3-gram data contained this corpus:<br /><pre><br />ceramics collectables collectibles 55<br />ceramics collectables fine 130<br />ceramics collected by 52<br />ceramics collectible pottery 50<br />ceramics collectibles cooking 45<br />ceramics collection , 144<br />ceramics collection . 247<br />ceramics collection &lt;/S&gt; 120<br />ceramics collection and 43<br />ceramics collection at 52<br />ceramics collection is 68<br />ceramics collection of 76<br />ceramics collection | 59<br />ceramics collections , 66<br />ceramics collections . 60<br />ceramics combined with 46<br />ceramics come from 69<br />ceramics comes from 660<br />ceramics community , 109<br />ceramics community . 212<br />ceramics community for 61<br />ceramics companies . 53<br />ceramics companies consultants 173<br />ceramics company ! 4432<br />ceramics company , 133<br />ceramics company . 92<br />ceramics company &lt;/S&gt; 41<br />ceramics company facing 145<br />ceramics company in 181<br />ceramics company started 137<br />ceramics company that 87<br />ceramics component ( 76<br />ceramics composed of 85<br />ceramics composites ferrites 56<br />ceramics composition as 41<br />ceramics computer graphics 51<br />ceramics computer imaging 52<br />ceramics consist of 92<br /></pre><br />The following is an example of the 4-gram data in this corpus:<br /><pre><br />serve as the incoming 92<br />serve as the incubator 99<br />serve as the independent 794<br />serve as the index 223<br />serve as the indication 72<br />serve as the indicator 120<br />serve as the indicators 45<br />serve as the indispensable 111<br />serve as the indispensible 40<br />serve as the individual 234<br />serve as the industrial 52<br />serve as the industry 607<br />serve as the info 42<br />serve as the informal 102<br />serve as the information 838<br />serve as the informational 41<br />serve as the infrastructure 500<br />serve as the initial 5331<br />serve as the initiating 125<br />serve as the initiation 63<br />serve as the initiator 81<br />serve as the injector 56<br />serve as the inlet 41<br />serve as the inner 87<br />serve as the input 1323<br />serve as the inputs 189<br />serve as the insertion 49<br />serve as the insourced 67<br />serve as the inspection 43<br />serve as the inspector 66<br />serve as the inspiration 1390<br />serve as the installation 136<br />serve as the institute 187<br />serve as the institution 279<br />serve as the institutional 461<br />serve as the instructional 173<br />serve as the instructor 286<br />serve as the instructors 161<br />serve as the instrument 614<br />serve as the instruments 193<br />serve as the insurance 52<br />serve as the insurer 82<br />serve as the intake 70<br />serve as the integral 68<br /></pre>
+  
+</div>
+
+
+            
+          </div>
+
+          
+          
+    
+
+
+<section aria-label="List of footnotes" data-gt-id="footnotes" data-gt-component-name="Footnotes">
+  <ol class="js-footnotes footnotes">
+    
+  </ol>
+</section>
+
+
+        </div>
+        
+          <div
+              class="glue-grid__col glue-grid__col--span-4-sm glue-grid__col--span-12-md glue-grid__col--span-3-lg">
+            <div class="quicklinks-wrapper--desktop quicklinks-wrapper--sticky">
+              <div class="block-quick_links">
+
+
+<section class="quicklinks">
+    
+        <h2 class="eyebrow">Quick links</h2>
+        <ul class="quicklinks__list">
+            
+            
+            <li class="quicklinks__item quicklinks__item--share js-quicklinks-share">
+                
+                <button
+                    class="quicklinks__share-button js-quicklinks-share__button"
+                    aria-expanded="false"
+                    aria-controls="js-quicklinks-share__list-e39ced34">
+                    <span class="icon icon--share"></span>
+                    <span class="quicklinks__item__text">Share</span>
+                </button>
+                
+
+
+
+<section id="js-quicklinks-share__list-e39ced34" class="glue-social glue-social--monochrome quicklinks__share-list js-quicklinks-share__list glue-elevation-level-1 js-gt-share-wrapper">
+  <div class="glue-social__group">
+    <ul class="glue-social__list" role="list">
+
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="https://twitter.com/intent/tweet?text=https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/"
+            title="Share on Twitter" target="_blank" rel="noopener" data-gt-method="x">
+            
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/"
+            title="Share on Facebook" target="_blank" rel="noopener" data-gt-method="facebook">
+          
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="https://www.linkedin.com/shareArticle?url=https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/&amp;mini=true" title="Share on LinkedIn" target="_blank" rel="noopener" data-gt-method="linkedin">
+          
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <a class="glue-social__link" href="mailto:name@example.com?subject=Check%20out%20this%20site&body=Check%20out%20https%3A//research.google/blog/all-our-n-gram-are-belong-to-you/" title="Send via Email" data-gt-method="email">
+          
+        </a>
+      </li>
+      <li class="glue-social__item">
+        <div class="glue-social__popover">
+          <div class="glue-social__icon-trigger" aria-label="Get shareable link" title="Get shareable link" id="share-static-popover-trigger-e39ced34">
+            
+          </div>
+
+          <div class="glue-social__dialog" id="share-popover-dialog-e39ced34">
+            
+            <div class="glue-social__copy" glue-copy-success="Copied to clipboard"
+                glue-copy-fail="Press Ctrl+C or ⌘+C to copy">
+              <input class="glue-social__copy-input" readonly="" type="text"
+                  value="https://research.google/blog/all-our-n-gram-are-belong-to-you/" aria-label="URL" name="glue-social__copy-input">
+              <button class="glue-social__copy-btn" id="share-copy-btn-e39ced34" data-gt-method="link-copied">Copy link</button>
+            </div>
+            <div aria-label="Close" class="glue-social__close-btn">
+              ×
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+            </li>
+            
+        </ul>
+    
+</section>
+</div>
+            </div>
+          </div>
+        
+      </div>
+    </div>
+    
+
+    
+  </div>
+
+    </main>
+
+    
+    
+      
+        
+          
+            
+
+
+  <div class="gweb-footer__border-top"></div>
+  <footer class="gweb-footer" role="contentinfo">
+    
+      <div class="gweb-footer-wrapper-main">
+        
+          <div class="gweb-footer-social_links">
+            
+
+
+  <section class="glue-social">
+    <div class="glue-social__group glue-social--monochrome">
+      <h2 class="glue-social__title glue-social__title--inline caption">
+        Follow us
+      </h2>
+      <nav class="js-gt-follow-us-wrapper" aria-label="Social media links">
+        <ul class="glue-social__list" role="list">
+            
+              
+                  <li class="glue-social__item">
+                    <a class="glue-social__link"
+                        href="https://x.com/GoogleResearch"
+                        aria-label="x"
+                        title="Follow us on x"
+                        target="_blank"
+                        rel="noopener"
+                        data-gtm-event="social"
+                        data-gt-method="x">
+                      
+                    </a>
+                  </li>
+              
+                  <li class="glue-social__item">
+                    <a class="glue-social__link"
+                        href="https://www.linkedin.com/showcase/googleresearch/"
+                        aria-label="linkedin"
+                        title="Follow us on linkedin"
+                        target="_blank"
+                        rel="noopener"
+                        data-gtm-event="social"
+                        data-gt-method="linkedin">
+                      
+                    </a>
+                  </li>
+              
+                  <li class="glue-social__item">
+                    <a class="glue-social__link"
+                        href="https://www.youtube.com/c/GoogleResearch"
+                        aria-label="youtube"
+                        title="Follow us on youtube"
+                        target="_blank"
+                        rel="noopener"
+                        data-gtm-event="social"
+                        data-gt-method="youtube">
+                      
+                    </a>
+                  </li>
+              
+                  <li class="glue-social__item">
+                    <a class="glue-social__link"
+                        href="https://github.com/google-research"
+                        aria-label="github"
+                        title="Follow us on github"
+                        target="_blank"
+                        rel="noopener"
+                        data-gtm-event="social"
+                        data-gt-method="github">
+                      
+                    </a>
+                  </li>
+              
+            
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+
+          </div>
+        
+        <div class="gweb-footer-main_links">
+          
+
+
+  <div class="gweb-footer-main-links__wrapper">
+    <div class="gweb-footer-main-links__title-wrapper">
+      
+        <h2 class="headline">Explore our other initiatives</h2>
+      
+    </div>
+    <div class="gweb-footer-main-links__content-wrapper">
+      
+        <div class="gweb-footer-main-links__link-group align-auto">
+          <div class="gweb-footer-main-links__group-heading-wrapper">
+            
+              <h3 class="gweb-footer-main-links__group-title headline-6">Google AI</h3>
+            
+            
+              <div class="gweb-footer-main-links__group-description text-body">
+                <span>Discover how Google AI is committed to enriching knowledge and solving complex challenges</span>
+              </div>
+            
+          </div>
+          <ul class="gweb-footer-main-links__group-links-wrapper" role="list">
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://ai.google/products/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Products"
+        
+        >
+      <div class="link__label">
+        
+          Products
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://ai.google/build/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Build"
+        
+        >
+      <div class="link__label">
+        
+          Build
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://ai.google/research/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Research"
+        
+        >
+      <div class="link__label">
+        
+          Research
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://ai.google/public-policy-perspectives/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Responsibility"
+        
+        >
+      <div class="link__label">
+        
+          Responsibility
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://ai.google/societal-impact/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Societal Impact"
+        
+        >
+      <div class="link__label">
+        
+          Societal Impact
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://ai.google/our-ai-journey/?section=intro"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="About"
+        
+        >
+      <div class="link__label">
+        
+          About
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+          </ul>
+          
+        </div>
+      
+        <div class="gweb-footer-main-links__link-group align-auto">
+          <div class="gweb-footer-main-links__group-heading-wrapper">
+            
+              <h3 class="gweb-footer-main-links__group-title headline-6">Google Cloud</h3>
+            
+            
+              <div class="gweb-footer-main-links__group-description text-body">
+                <span>High-performance infrastructure for cloud computing, data analytics &amp; machine learning</span>
+              </div>
+            
+          </div>
+          <ul class="gweb-footer-main-links__group-links-wrapper" role="list">
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://cloud.google.com/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Overview"
+        
+        >
+      <div class="link__label">
+        
+          Overview
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://cloud.google.com/solutions"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Solutions"
+        
+        >
+      <div class="link__label">
+        
+          Solutions
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://cloud.google.com/products"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Products"
+        
+        >
+      <div class="link__label">
+        
+          Products
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://cloud.google.com/pricing"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Pricing"
+        
+        >
+      <div class="link__label">
+        
+          Pricing
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://cloud.google.com/resources"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Resources"
+        
+        >
+      <div class="link__label">
+        
+          Resources
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+          </ul>
+          
+        </div>
+      
+        <div class="gweb-footer-main-links__link-group align-auto">
+          <div class="gweb-footer-main-links__group-heading-wrapper">
+            
+              <h3 class="gweb-footer-main-links__group-title headline-6">Google DeepMind</h3>
+            
+            
+              <div class="gweb-footer-main-links__group-description text-body">
+                <span>Our mission is to build AI responsibly to benefit humanity</span>
+              </div>
+            
+          </div>
+          <ul class="gweb-footer-main-links__group-links-wrapper" role="list">
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://deepmind.google/models/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Models"
+        
+        >
+      <div class="link__label">
+        
+          Models
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://deepmind.google/research/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Research"
+        
+        >
+      <div class="link__label">
+        
+          Research
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://deepmind.google/science/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Science"
+        
+        >
+      <div class="link__label">
+        
+          Science
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://deepmind.google/about/"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="About"
+        
+        >
+      <div class="link__label">
+        
+          About
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+          </ul>
+          
+        </div>
+      
+        <div class="gweb-footer-main-links__link-group align-auto">
+          <div class="gweb-footer-main-links__group-heading-wrapper">
+            
+              <h3 class="gweb-footer-main-links__group-title headline-6">Google Labs</h3>
+            
+            
+              <div class="gweb-footer-main-links__group-description text-body">
+                <span>Explore the future of AI responsibly with Google Labs</span>
+              </div>
+            
+          </div>
+          <ul class="gweb-footer-main-links__group-links-wrapper" role="list">
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://labs.google/#about"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="About"
+        
+        >
+      <div class="link__label">
+        
+          About
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://labs.google/#experiments"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Experiments"
+        
+        >
+      <div class="link__label">
+        
+          Experiments
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+              
+                <li>
+                  
+
+
+
+  
+  
+    <a href="https://labs.google/#stay-connected"
+        target="_blank" rel="noopener noreferrer"
+        
+        class="not-glue"
+        
+        data-gtm-event="select_content"
+        data-event-content-type="outbound"
+        data-event-content-name="Stay connected"
+        
+        >
+      <div class="link__label">
+        
+          Stay connected
+        
+      </div>
+    </a>
+  
+
+
+                </li>
+              
+            
+          </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+
+
+        </div>
+      </div>
+    
+    <div class="gweb-footer-wrapper-legal">
+      <div class="gweb-footer-google_links">
+        
+
+
+  <div class="gweb-footer-google-links__wrapper">
+    <div class="gweb-footer-google-links__title-wrapper">
+      <a class="gweb-footer-google-links__brand"
+          target="_blank"
+          aria-label="Google"
+          title="Google"
+          href="https://www.google.com/?utm_source=research.google&utm_medium=referral"
+          data-gtm-event="nav_select"
+          data-event-nav-type="footer"
+          data-event-nav-name="https://www.google.com/?utm_source=research.google&utm_medium=referral">
+        
+      </a>
+    </div>
+    <div class="gweb-footer-google-links__content-wrapper">
+      
+        <div class="gweb-footer-google-links__link">
+          <a class="not-glue"
+              href="https://about.google/"
+              aria-label="About Google"
+              data-gtm-event="nav_select"
+              data-event-nav-type="footer"
+              data-event-nav-name="About Google"
+              target="_blank" rel="noopener noreferrer"
+              >
+            <span>About Google</span>
+          </a>
+        </div>
+      
+        <div class="gweb-footer-google-links__link">
+          <a class="not-glue"
+              href="https://about.google/intl/en/products/"
+              aria-label="Google Products"
+              data-gtm-event="nav_select"
+              data-event-nav-type="footer"
+              data-event-nav-name="Google Products"
+              target="_blank" rel="noopener noreferrer"
+              >
+            <span>Google Products</span>
+          </a>
+        </div>
+      
+        <div class="gweb-footer-google-links__link">
+          <a class="not-glue"
+              href="https://policies.google.com/privacy"
+              aria-label="Privacy"
+              data-gtm-event="nav_select"
+              data-event-nav-type="footer"
+              data-event-nav-name="Privacy"
+              target="_blank" rel="noopener noreferrer"
+              >
+            <span>Privacy</span>
+          </a>
+        </div>
+      
+        <div class="gweb-footer-google-links__link">
+          <a class="not-glue"
+              href="https://policies.google.com/terms"
+              aria-label="Terms"
+              data-gtm-event="nav_select"
+              data-event-nav-type="footer"
+              data-event-nav-name="Terms"
+              target="_blank" rel="noopener noreferrer"
+              >
+            <span>Terms</span>
+          </a>
+        </div>
+      
+      
+      <div class="gweb-footer-google-links__link">
+        <button type="button"
+            aria-hidden="true"
+            class="not-glue glue-cookie-notification-bar-control">
+          Cookies management controls
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+      </div>
+    </div>
+  </footer>
+
+
+          
+        
+      
+    
+
+    <div id="dynamicImageModal" class="image-modal">
+  <span class="image-modal-close">&times;</span>
+  <div class="image-modal-content">
+    <div class="dynamic-modal-image">
+      <img width="800" height="540">
+    </div>
+  </div>
+</div>
+
+    <div id="videoLightboxModal"
+    class="video-lightbox-modal"
+    aria-hidden="true"
+    hidden>
+  <div role="dialog"
+      class="video-lightbox-modal__dialog --theme-light
+      js-video-lightbox-dialog"
+      aria-modal="true"
+      aria-label="Video player"
+      tabindex="-1">
+    <div class="video-lightbox-modal__header">
+      <div class="video-lightbox-modal__nav-group js-video-lightbox-nav"
+          hidden>
+        <button type="button"
+            class="video-lightbox-modal__icon-btn js-video-lightbox-prev
+            js-video-lightbox-control"
+            aria-label="Previous video">
+          
+
+
+
+  
+
+
+
+        </button>
+        <span class="video-lightbox-modal__counter js-video-lightbox-counter"
+            aria-live="polite"
+            aria-atomic="true">
+        </span>
+        <button type="button"
+            class="video-lightbox-modal__icon-btn js-video-lightbox-next
+            js-video-lightbox-control"
+            aria-label="Next video">
+          
+
+
+
+  
+
+
+
+        </button>
+      </div>
+
+      <button type="button"
+          class="video-lightbox-modal__icon-btn video-lightbox-modal__close-btn
+          js-video-lightbox-close js-video-lightbox-control"
+          aria-label="Close video modal">
+        
+
+
+
+  
+
+
+
+      </button>
+    </div>
+
+    <div class="video-lightbox-modal__player-wrap">
+      <div class="video-lightbox-modal__player js-video-lightbox-player"></div>
+    </div>
+
+    <div class="video-lightbox-modal__body js-video-lightbox-body" hidden>
+      <p class="video-lightbox-modal__eyebrow label js-video-lightbox-eyebrow"
+          hidden>
+      </p>
+      <h2 id="videoLightboxModalTitle"
+          class="video-lightbox-modal__title headline-5 js-video-lightbox-title"
+          hidden>
+      </h2>
+      <div class="video-lightbox-modal__description body rich-text
+          js-video-lightbox-description-slot"
+          hidden>
+      </div>
+
+      
+      <div class="video-lightbox-modal__transcript-accordion
+          js-video-lightbox-transcript-wrapper"
+          hidden>
+        <div class="glue-expansion-panels">
+          <div class="glue-expansion-panel js-video-lightbox-transcript-panel">
+            <div class="glue-expansion-panel__toggle">
+              <button type="button"
+                  id="video-lightbox-transcript-toggle"
+                  class="glue-expansion-panel__button
+                  video-lightbox-modal__transcript-toggle
+                  js-video-lightbox-transcript-toggle js-video-lightbox-control"
+                  aria-expanded="false"
+                  aria-controls="video-lightbox-transcript-content">
+                <span class="glue-expansion-panel__header-text">
+                  Transcript
+                </span>
+                
+
+
+
+  
+
+
+
+              </button>
+            </div>
+            <div id="video-lightbox-transcript-content"
+                class="glue-expansion-panel__content
+                video-lightbox-modal__transcript-content
+                js-video-lightbox-transcript-content"
+                hidden>
+              <div class="accordion__item__content
+                  video-lightbox-modal__transcript body rich-text
+                  js-video-lightbox-transcript-slot">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    
+    
+    
+    
+    
+
+    
+    
+    
+
+    
+</body>
+
+</html>
+

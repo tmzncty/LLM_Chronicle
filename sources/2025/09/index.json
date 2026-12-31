@@ -162,6 +162,62 @@
       "snapshot": "sw-19.html",
       "archived_at": "2026-12-31",
       "sha256": "dd239108706c4a04afc879d9005cf78b5f46e3a408b63f81c491cf1bb73f2cfa"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Key Updates on the $1.5 Billion Anthropic Settlement - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-settlement-key-updates/",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ea88db2b69fb806fec56ec262d66fe4508cc7f31887268326b12e0d805d38172"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Anthropic Lawsuit Update: Settlement Reached with Pay-Out to Authors - The Authors Guild",
+      "url": "https://authorsguild.org/news/anthropic-lawsuit-update-settlement-reached-with-pay-out-to-authors/",
+      "snapshot": "ds-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4e9f3253d8e67aad1340d82c3dd65b0273ddc14e4427551ce005ac358e6340af"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Hugging Face · HuggingFaceFW/finepdfs",
+      "url": "https://huggingface.co/api/datasets/HuggingFaceFW/finepdfs",
+      "snapshot": "ds-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d0bf44c9889f2ebeab081eee02c986585aece7187f72e73d0f934120b29badf3"
+    },
+    {
+      "ref": "[^23]",
+      "title": "Common Crawl - Blog - Common Crawl Foundation Opt-Out Registry",
+      "url": "https://commoncrawl.org/blog/common-crawl-foundation-opt-out-registry",
+      "snapshot": "ds-23.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7a3617fc9ed490063192ccd25d5da3ed1659d61fac5acd0ec1c690c58b2fd2cc"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Giving users choice with Cloudflare’s new Content Signals Policy | Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/content-signals-policy/",
+      "snapshot": "ds-24.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f17e0a2173be2e4a839cc141c85d249cefdb07e576a22ee3ccfe9ff3730eae76"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Authors Guild Welcomes Approval of Anthropic Settlement - The Authors Guild",
+      "url": "https://authorsguild.org/news/authors-guild-statement-on-approval-of-anthropic-settlement/",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e6c4117ae4dd50310728ffd030f96cfe881c6932d03b7da4775335cf59fb8d6b"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Common Crawl - Blog - Web Languages Needing Review by Native Speakers",
+      "url": "https://commoncrawl.org/blog/web-languages-needing-review-by-native-speakers",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "0a70bb5c7715e5941172713c250f3028a1a0e5328c39600fed140724e718d33a"
     }
   ],
   "updated_at": "2026-12-31"

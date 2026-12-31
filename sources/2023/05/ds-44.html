@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><title>数据卡 · fnlp/moss-003-sft-data</title></head><body><pre style="white-space:pre-wrap">---
+license: cc-by-4.0
+---
+# moss-003-sft-data
+** More information: [MOSS Paper](https://www.mi-research.net/article/doi/10.1007/s11633-024-1502-8)**
+
+## Conversation Without Plugins
+### Categories
+| Category             | \# samples |
+|----------------------|-----------:|
+| Brainstorming        | 99,162     |
+| Complex Instruction  | 95,574     |
+| Code                 | 198,079    |
+| Role Playing         | 246,375    |
+| Writing              | 341,087    |
+| Harmless             | 74,573     |
+| Others               | 19,701     |
+| Total                | 1,074,551  |
+
+**Others** contains two categories: **Continue**(9,839) and **Switching**(9,862).  
+The **Continue** category refers to instances in a conversation where the user asks the system to continue outputting the response from the previous round that was not completed.  
+The **Switching** category refers to instances in a conversation where the user switches the language they are using.  
+We remove the data for honesty because it contains private information.
+
+## Conversation With Plugins
+### Categories
+| Category             | \# samples |
+|----------------------|-----------:|
+| Search Engine, Calculator, Equation Solver       | about 300k    |
+| Instruction To Image  | about 50k     |
+| Total  | about 350k     |</pre></body></html>

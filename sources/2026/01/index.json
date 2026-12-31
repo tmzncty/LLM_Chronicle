@@ -207,6 +207,38 @@
       "snapshot": "sw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "1e16a13342164c8181a62282788b86ed2c32cb65f486ca34948e76e45f082e91"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2601.10305v1] DanQing: An Up-to-Date Large-Scale Chinese Vision-Language Pre-training Dataset",
+      "url": "https://arxiv.org/abs/2601.10305v1",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "029e137cfe67a0f5a0cc3fd3dd425db1910e7223d6e303d760f6a2937802cf77"
+    },
+    {
+      "ref": "[^26]",
+      "title": "[2601.10592v1] Action100M: A Large-scale Video Action Dataset",
+      "url": "https://arxiv.org/abs/2601.10592v1",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d86ce4193645467c3fc86327332a2ef73869d13251d9a3d41bcbed1504d98bdc"
+    },
+    {
+      "ref": "[^27]",
+      "title": "datatrove v0.7.0",
+      "url": "https://github.com/huggingface/datatrove/releases/tag/v0.7.0",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "54fe1e66973dcf40db9e98780c2482d0abf4ae0f2c97e275c6fcf5f1f4e592d9"
+    },
+    {
+      "ref": "[^28]",
+      "title": "datatrove v0.3.0",
+      "url": "https://github.com/huggingface/datatrove/releases/tag/v0.3.0",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c0203bb8ea2a630ed836ed7e2c445ed2b29c1bbc8bfb77f8b064a3195f32416d"
     }
   ]
 }

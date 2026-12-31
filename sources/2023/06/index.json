@@ -220,6 +220,30 @@
       "snapshot": "sw-27.html",
       "archived_at": "2026-12-31",
       "sha256": "b3c1d0b2f190f5413051429b6e03a3765b8cc1dfe56a91e27a23b5e8a105de6c"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2306.01116] The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only",
+      "url": "https://arxiv.org/abs/2306.01116",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "553377c6ec4c7f443a16ca9ccaa9652486bac53a767f1d4cd653d41665f8af78"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2306.06826] When Do Annotator Demographics Matter? Measuring the Influence of Annotator Demographics with the POPQUORN Dataset（arXiv 初稿提交于 2023-06-12，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2306.06826",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f5c1d9e4058d7dc97e2e3ef8c819296c02d923d01e593ee2677b593e3571fabb"
+    },
+    {
+      "ref": "[^30]",
+      "title": "[2306.16527] OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents",
+      "url": "https://arxiv.org/abs/2306.16527",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d7e9eb0bec9afa2b1c3261f68bcba71bf0c740c575fed75203f578c6aff1f792"
     }
   ]
 }

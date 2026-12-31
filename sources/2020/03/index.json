@@ -32,6 +32,22 @@
       "snapshot": "sw-4.html",
       "archived_at": "2026-12-31",
       "sha256": "e8874048b72c6f4b053588bcc87ed170391ef5b1694ab1f7bd4607dc85a6dfa6"
+    },
+    {
+      "ref": "[^5]",
+      "title": "[2003.01355] CLUECorpus2020: A Large-scale Chinese Corpus for Pre-training Language Model",
+      "url": "https://arxiv.org/abs/2003.01355",
+      "snapshot": "ds-5.html",
+      "archived_at": "2026-12-31",
+      "sha256": "455ae38c91b4027e50ee7f96d330405cfe5cfa257f1f1de3db34710a46c0d013"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Parallel Corpus Filtering and Alignment for Low-Resource Conditions Task - ACL 2019 Fourth Conference on Machine Translation",
+      "url": "https://www.statmt.org/wmt20/parallel-corpus-filtering.html",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "881c8e19f1570a8995a7799ee63abca2311ccb258467649c42c54bc179301e75"
     }
   ],
   "updated_at": "2026-12-31"

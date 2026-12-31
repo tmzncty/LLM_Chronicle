@@ -133,6 +133,14 @@
       "snapshot": "sw-15.html",
       "archived_at": "2026-12-31",
       "sha256": "fb28d6ad9b0646a99deb5eb71887b0b29605e27d8f010cabdb188aff2899d03c"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2212.10071v1] Large Language Models Are Reasoning Teachers",
+      "url": "https://arxiv.org/abs/2212.10071v1",
+      "snapshot": "ds-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "09e9177d04017f6d6537069ca1ecb674e470a52f4ed13b421b4bf1592e8f6df9"
     }
   ],
   "updated_at": "2026-12-31"

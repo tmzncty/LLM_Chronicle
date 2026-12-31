@@ -349,6 +349,54 @@
       "snapshot": "sw-42.html",
       "archived_at": "2026-12-31",
       "sha256": "897fa47d40263608ce1f88fc568a7c809f9516e1238e97c04994aff83a5d6731"
+    },
+    {
+      "ref": "[^43]",
+      "title": "[2303.09540] SemDeDup: Data-efficient learning at web-scale through semantic deduplication（按初稿提交日）",
+      "url": "https://arxiv.org/abs/2303.09540",
+      "snapshot": "ds-43.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1c91ba8aa2599edacdbf9889e62287b3662986d6d2dd88449b0da056bc2b7195"
+    },
+    {
+      "ref": "[^44]",
+      "title": "[2303.10721] Right the docs: Characterising voice dataset documentation practices used in machine learning（arXiv 初稿提交于 2023-03-19，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2303.10721",
+      "snapshot": "ds-44.html",
+      "archived_at": "2026-12-31",
+      "sha256": "534c737966ad68dde40b3b16ba1c3add4d5d450871a22102bb92228b0f7dae14"
+    },
+    {
+      "ref": "[^45]",
+      "title": "[2303.15056] ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks（arXiv 初稿提交于 2023-03-27，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2303.15056",
+      "snapshot": "ds-45.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9945e00d4eb7f83b13ec26d2c7c1258cfe8281e9039213f9c3a0ce1300ccbef6"
+    },
+    {
+      "ref": "[^46]",
+      "title": "[2303.17395v1] WavCaps: A ChatGPT-Assisted Weakly-Labelled Audio Captioning Dataset for Audio-Language Multimodal Research",
+      "url": "https://arxiv.org/abs/2303.17395v1",
+      "snapshot": "ds-46.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9864793c543d96fc773f0c8438fd5c800ddf495c699d7ec0057bdcd65df2e728"
+    },
+    {
+      "ref": "[^47]",
+      "title": "Hugging Face · BelleGroup/train_0.5M_CN",
+      "url": "https://huggingface.co/api/datasets/BelleGroup/train_0.5M_CN",
+      "snapshot": "ds-47.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e236c173763986a80ca00f910790afe51b114091c1991ce4d4166bc1bb91d774"
+    },
+    {
+      "ref": "[^48]",
+      "title": "数据卡 · BelleGroup/train_0.5M_CN",
+      "url": "https://huggingface.co/datasets/BelleGroup/train_0.5M_CN/raw/main/README.md",
+      "snapshot": "ds-48.html",
+      "archived_at": "2026-12-31",
+      "sha256": "314d6dfc3887fa869c010b43f3dd08cbb74cf99108da8a8aa64a2b19fbc2097f"
     }
   ],
   "updated_at": "2026-12-31",

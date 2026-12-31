@@ -331,6 +331,22 @@
       "snapshot": "sw-39.html",
       "archived_at": "2026-12-31",
       "sha256": "ef55a647ca8e079a3ec949425b62589a0b0a1b9aa65f9a5dc4f21faf175fe14c"
+    },
+    {
+      "ref": "[^40]",
+      "title": "Our approach to data and AI | OpenAI",
+      "url": "https://openai.com/index/approach-to-data-and-ai/",
+      "snapshot": "ds-40.html",
+      "archived_at": "2026-12-31",
+      "sha256": "5fe91a894e9c299565327bcae5764b701e9d6fe6f2ca2cced897553d6fdc8ecc"
+    },
+    {
+      "ref": "[^41]",
+      "title": "TDM Reservation Protocol (TDMRep)",
+      "url": "https://www.w3.org/2022/tdmrep/",
+      "snapshot": "ds-41.html",
+      "archived_at": "2026-12-31",
+      "sha256": "3782cf15f89dc1992ad399bc145d6c697c27364f05d3816982a7acc476dde79b"
     }
   ],
   "updated_at": "2026-12-31"

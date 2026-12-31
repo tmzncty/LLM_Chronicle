@@ -40,6 +40,14 @@
       "snapshot": "sw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "f317b03e23d1c7325ffe3351e778e6d95ed36b786f21f1609bd4936afa70079a"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2010.06122] Asking Crowdworkers to Write Entailment Examples: The Best of Bad Options（arXiv 初稿提交于 2020-10-13，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2010.06122",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f987013b5c096bacfd27bd1db2ca68b26ae628104597e30e663172bfdbcf7144"
     }
   ],
   "updated_at": "2026-12-31"

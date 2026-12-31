@@ -104,6 +104,22 @@
       "snapshot": "sw-13.html",
       "archived_at": "2026-12-31",
       "sha256": "cecd515fc4039108a6d4d5eb28afaff3f54c033ae45e3174960eea83ae001c1e"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2110.07058v1] Ego4D: Around the World in 3,000 Hours of Egocentric Video",
+      "url": "https://arxiv.org/abs/2110.07058v1",
+      "snapshot": "ds-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2c335e7baf9ff7bd0a63c0346968574d709ae6e03db2bb5268946de12e484ab7"
+    },
+    {
+      "ref": "[^15]",
+      "title": "[2111.00161v1] Pseudo-Labeling for Massively Multilingual Speech Recognition",
+      "url": "https://arxiv.org/abs/2111.00161v1",
+      "snapshot": "ds-15.html",
+      "archived_at": "2026-12-31",
+      "sha256": "aa6308f3d27e4ef663a7080945de659ddae38a04743b8974d055f06eb78885c8"
     }
   ],
   "updated_at": "2026-12-31"

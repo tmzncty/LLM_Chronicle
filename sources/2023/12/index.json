@@ -203,6 +203,54 @@
       "snapshot": "sw-25.html",
       "archived_at": "2026-12-31",
       "sha256": "0f9169e1d7d437df4f77cf9bbd5c28f612cd6bbc6b5101f840cb2a6bbda490ce"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Authors Guild 等诉 OpenAI 等，纽约南区法院，1:23-cv-08292，卷宗 39，修订诉状",
+      "url": "https://authorsguild.org/app/uploads/2023/12/Authors-Guild-OpenAI-Microsoft-Class-Action-Complaint-Dec-2023.pdf",
+      "snapshot": "ds-26.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9e6b5d6bddfccd9e5228ccbc1133e3f20053f9b2323844bf8bc5a98cc6c060d1"
+    },
+    {
+      "ref": "[^27]",
+      "title": "The Authors Guild, John Grisham, Jodi Picoult, David Baldacci, George R.R. Martin, and 13 Other Authors File Class-Action Suit Against OpenAI - The Authors Guild",
+      "url": "https://authorsguild.org/news/ag-and-authors-file-class-action-suit-against-openai/",
+      "snapshot": "ds-27.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9e3702489f7ea84976b6a12c93ac73a3556703e638c99212a888986f9582421c"
+    },
+    {
+      "ref": "[^28]",
+      "title": "[2312.06585v1] Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models",
+      "url": "https://arxiv.org/abs/2312.06585v1",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8b5913a7a71632fc366adb983b21208a137bc9469ade3906f2fd9bfee78f7e63"
+    },
+    {
+      "ref": "[^29]",
+      "title": "[2312.08935v1] Math-Shepherd: A Label-Free Step-by-Step Verifier for LLMs in Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2312.08935v1",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "fe669ab6749e794a25e0f38cb7d1ef9e7d2e082f45d77be1ad34e39de98384cf"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Authors Guild Supports Nonfiction Writers in Lawsuit Against OpenAI - The Authors Guild",
+      "url": "https://authorsguild.org/news/ag-supports-nonfiction-writers-in-lawsuit-against-openai/",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d542b016c9a1f9ffa0c9701e0c68a1364269a11af3255df8fc362c0a6e444ad4"
+    },
+    {
+      "ref": "[^31]",
+      "title": "[2312.17120] MathPile: A Billion-Token-Scale Pretraining Corpus for Math",
+      "url": "https://arxiv.org/abs/2312.17120",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "517e4a1cc554df3a04bf5a89f232ce62442efd57f2d2117f7bdfff5ad63c0aff"
     }
   ],
   "updated_at": "2026-12-31",

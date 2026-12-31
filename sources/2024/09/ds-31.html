@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Hugging Face · BAAI/CCI3-Data</title></head><body><pre style="white-space:pre-wrap">{
+  &quot;id&quot;: &quot;BAAI/CCI3-Data&quot;,
+  &quot;createdAt&quot;: &quot;2024-09-11T03:24:08.000Z&quot;,
+  &quot;lastModified&quot;: &quot;2024-11-11T12:28:09.000Z&quot;,
+  &quot;description&quot;: &quot;\n\t\n\t\t\n\t\n\t\n\t\tData Description\n\t\n\nTo address the scarcity of high-quality safety datasets in the Chinese, we open-sourced the CCI (Chinese Corpora Internet) dataset on November 29, 2023. Building on this foundation, we continue to expand the data source, adopt stricter data cleaning methods, and complete the construction of the CCI 3.0 dataset. This dataset is composed of high-quality, reliable Internet data from trusted sources. It has undergone strict data cleaning and de-duplication, with… See the full description on the dataset page: https://huggingface.co/datasets/BAAI/CCI3-Data.&quot;,
+  &quot;cardData&quot;: {
+    &quot;language&quot;: [
+      &quot;zh&quot;
+    ],
+    &quot;dataset_info&quot;: {
+      &quot;features&quot;: [
+        {
+          &quot;name&quot;: &quot;id&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        },
+        {
+          &quot;name&quot;: &quot;content&quot;,
+          &quot;dtype&quot;: &quot;string&quot;
+        }
+      ],
+      &quot;splits&quot;: [
+        {
+          &quot;name&quot;: &quot;train&quot;
+        }
+      ]
+    },
+    &quot;configs&quot;: [
+      {
+        &quot;config_name&quot;: &quot;default&quot;,
+        &quot;data_files&quot;: [
+          {
+            &quot;split&quot;: &quot;train&quot;,
+            &quot;path&quot;: &quot;data/part-*&quot;
+          }
+        ]
+      }
+    ],
+    &quot;license&quot;: &quot;apache-2.0&quot;,
+    &quot;extra_gated_prompt&quot;: &quot;You agree to not use the dataset to conduct experiments that cause harm to human subjects.&quot;,
+    &quot;extra_gated_fields&quot;: {
+      &quot;Company/Organization&quot;: &quot;text&quot;,
+      &quot;Country&quot;: &quot;country&quot;
+    }
+  }
+}</pre></body></html>

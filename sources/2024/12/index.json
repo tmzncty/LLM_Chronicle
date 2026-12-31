@@ -250,6 +250,38 @@
       "snapshot": "sw-32.html",
       "archived_at": "2026-12-31",
       "sha256": "1760e91f1f3b714e81651ba2124cf80f1263c12cc5d11dee91958624b5bb74b0"
+    },
+    {
+      "ref": "[^33]",
+      "title": "datatrove v0.4.0",
+      "url": "https://github.com/huggingface/datatrove/releases/tag/v0.4.0",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1390d9cbaae72f7c30d3fca5ff6b9502f4a6b2dd411245a59cd88e3f3e7c4544"
+    },
+    {
+      "ref": "[^34]",
+      "title": "Common Crawl - Blog - Expanding the Language and Cultural Coverage of Common Crawl",
+      "url": "https://commoncrawl.org/blog/expanding-the-language-and-cultural-coverage-of-common-crawl",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "e19e13e1a9f54c6aecc7b2934025a1c2d0c625961e968ad99a33e46c6dbb2c89"
+    },
+    {
+      "ref": "[^35]",
+      "title": "Copyright and Artificial Intelligence - GOV.UK",
+      "url": "https://www.gov.uk/government/consultations/copyright-and-artificial-intelligence",
+      "snapshot": "ds-35.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4dbc6cbe6e65d5289076a2cea7bf7311bdeca0abf7a629bbaec82bada75c14a1"
+    },
+    {
+      "ref": "[^36]",
+      "title": "Copyright and Artificial Intelligence - GOV.UK",
+      "url": "https://www.gov.uk/government/consultations/copyright-and-artificial-intelligence/copyright-and-artificial-intelligence",
+      "snapshot": "ds-36.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a4c1131d281dcdba4f27dbd01e4ff8afd203e8abe3723b06774a4a0e558bce8a"
     }
   ],
   "updated_at": "2026-12-31",

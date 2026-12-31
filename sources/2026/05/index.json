@@ -214,6 +214,14 @@
       "snapshot": "sw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "2841adeedfa56c39c3668c29c1017ed76f9bad39214b214adddafdb295df76c1"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Court Holds Hearing on Approval of Anthropic Settlement - The Authors Guild",
+      "url": "https://authorsguild.org/news/court-holds-hearing-on-approval-of-anthropic-settlement/",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a1ed12b2893f81f33287b0afffd8b37006b4272f562615e8158b41d0724b417a"
     }
   ]
 }

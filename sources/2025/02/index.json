@@ -83,6 +83,38 @@
       "snapshot": "sw-10.html",
       "archived_at": "2026-12-31",
       "sha256": "3a6544645a8c2cc41c6d070d2589dd7976f2994c7f2f8cff53055b02c4929bf9"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Thomson Reuters v. Ross Intelligence，20-613，2025-02-11，部分简易判决意见及命令",
+      "url": "https://www.ded.uscourts.gov/sites/ded/files/opinions/20-613_5.pdf",
+      "snapshot": "ds-11.html",
+      "archived_at": "2026-12-31",
+      "sha256": "722497a70a4a8bf11b5f7be3cd55005468382d5b7d3f0bfd0424ae87df0cdc7c"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Hugging Face · Congliu/Chinese-DeepSeek-R1-Distill-data-110k",
+      "url": "https://huggingface.co/api/datasets/congliu/Chinese-DeepSeek-R1-Distill-data-110k",
+      "snapshot": "ds-12.html",
+      "archived_at": "2026-12-31",
+      "sha256": "c17d10c7ee8b298c6f2418f2f70e9ba1e9f52b8d6e13bb0106f3d66e8352e64d"
+    },
+    {
+      "ref": "[^13]",
+      "title": "数据卡 · congliu/Chinese-DeepSeek-R1-Distill-data-110k",
+      "url": "https://huggingface.co/datasets/congliu/Chinese-DeepSeek-R1-Distill-data-110k/raw/main/README.md",
+      "snapshot": "ds-13.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b573b92cfadf71480e981e364254d6df5c015fc30a2aa3693fef0596c98bfb62"
+    },
+    {
+      "ref": "[^14]",
+      "title": "[2502.18443] olmOCR: Unlocking Trillions of Tokens in PDFs with Vision Language Models",
+      "url": "https://arxiv.org/abs/2502.18443",
+      "snapshot": "ds-14.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1a4cd77d9424fcde77e1050580449cf1ac6bd4304526eb1e21d0d6c7c87b97ae"
     }
   ]
 }

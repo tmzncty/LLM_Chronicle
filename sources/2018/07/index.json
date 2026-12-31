@@ -25,6 +25,14 @@
       "snapshot": "hw-3.html",
       "archived_at": "2026-12-31",
       "sha256": "4b3b9b6bd43bd0105c96de781824b1ccf49e73c9749a5b4e88cd1258debc679d"
+    },
+    {
+      "ref": "[^4]",
+      "title": "[1807.02478] CAIL2018: A Large-Scale Legal Dataset for Judgment Prediction",
+      "url": "https://arxiv.org/abs/1807.02478",
+      "snapshot": "ds-4.html",
+      "archived_at": "2026-12-31",
+      "sha256": "8e5b4470cca3aee46d950de8f72e1da87123a21ed98efa94d35d15d79e30a92f"
     }
   ]
 }

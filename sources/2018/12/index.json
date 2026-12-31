@@ -41,6 +41,14 @@
       "snapshot": "sw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "d3f5241af6f2153d0ab8d4525aee56a0836312f19ddad43e9445477155426202"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1812.05948] Characterizing the Global Crowd Workforce: A Cross-Country Comparison of Crowdworker Demographics（arXiv 初稿提交于 2018-12-14，内容据所引版本）",
+      "url": "https://arxiv.org/abs/1812.05948",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "7aa0b670ccfb76fc4bd83bcf58b46660d22937487961bf09bccf4dfcfd7362c9"
     }
   ]
 }

@@ -40,6 +40,22 @@
       "snapshot": "sw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "a5fe4f46b39844ff6dac832713169e2489cbfcd18f3e5330a05d3689e388d79a"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2102.05918v1] Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+      "url": "https://arxiv.org/abs/2102.05918v1",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "076bc97a490b5bc60e10054ce4a513fe82646164db54905e69114817709c7c3b"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2102.08981] Conceptual 12M: Pushing Web-Scale Image-Text Pre-Training To Recognize Long-Tail Visual Concepts",
+      "url": "https://arxiv.org/abs/2102.08981",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "42a1f43732cbedc23817ac8d4ea81d76a7c4a1511ab41f41a7ce8fc905a9ce1a"
     }
   ],
   "updated_at": "2026-12-31"

@@ -260,6 +260,22 @@
       "snapshot": "sw-32.html",
       "archived_at": "2026-12-31",
       "sha256": "37d45ea51cc902f1ecf26dc7c63ec4962928a2717df28d97e3e7ad9286caa40f"
+    },
+    {
+      "ref": "[^33]",
+      "title": "[2311.02802] Incorporating Worker Perspectives into MTurk Annotation Practices for NLP（arXiv 初稿提交于 2023-11-06，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2311.02802",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "b5b127065de0e61b5dc4b53e193b6761728d6800e429de67efeb0fb7cd1c6cce"
+    },
+    {
+      "ref": "[^34]",
+      "title": "OpenAI Data Partnerships | OpenAI",
+      "url": "https://openai.com/index/data-partnerships",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f9c07c2c2d110e6d62a777bdfb84d48ed3215b46d3fc0f3611f93a6583af0858"
     }
   ],
   "updated_at": "2026-12-31"

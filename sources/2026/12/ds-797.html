@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>datatrove</title><p>https://github.com/huggingface/datatrove/releases/tag/v0.11.0</p><pre>datatrove v0.11.0
+2026-12-10T09:13:16Z https://api.github.com/repos/huggingface/datatrove/releases/476413079
+## Breaking &amp; behaviour changes
+- **Python 3.11+ required** (#569): dropped Python 3.10 support (`requires-python &gt;= 3.11`).
+- **Core dependency bump:** `huggingface-hub&gt;=2.0.0` (up from `&gt;=1.6.0`).
+- **`JobsPipelineExecutor.run()` is now fire-and-forget (`str | None`)** (#555, #587): launches a coordinator Job on HF Jobs and returns its Job ID immediately instead of blocking locally. Use `executor.launch_job()` for local blocking supervision.
+- **`JobsPipelineExecutor.run()` token &amp; chain validation** (#587, #602): `run()` now raises `ValueError` if a stage&#x27;s `secrets[&quot;HF_TOKEN&quot;]` differs from `token=` / your local login (in `v0.10.1`, that secret overrode the worker token; use `launch_job()` if you need separate tokens). `depends=` chains also reject duplicate `logging_dir` paths (#602) and mismatched `python`/`namespace`/tokens (#587).
+- **`[inference]` switched from `httpx` to `aiohttp&gt;=3.14.4`** (#570, #602): `InferenceServer` checks `_requires_dependencies` (including `aiohttp`) upfront at init — including for `EndpointServer` readiness probes — enforces `InferenceConfig.request_timeout` on local servers, and retries dropped/truncated connections as `ConnectionError`.
+- **HTTP downloads (#600, fixes #586):** `download_file(&quot;http(s)://...&quot;)` streams via `huggingface_hub.utils.httpx` instead of `fsspec` `HTTPFileSystem`, so `datatrove[io,processing]` no longer requires `fsspec[http]`/`aiohttp` with `datasets&gt;=5.2` (HTTP errors now raise `huggingface_hub.utils.httpx.HTTPError` / `HTTPStatusError`).
+
+## Highlights
+- **HF Jobs coordinator &amp; reliability:** Run `JobsPipelineExecutor` coordinator inside HF Jobs (#555, #587), drop stale `stats.json` before rerunning ranks (#580), retry transient `inspect_job()` polling failures up to 20 consecutive polls per Job, and reject duplicate `logging_dir` / conflicting `HF_TOKEN` secrets (#602).
+- **Inference:** Pooled `aiohttp` HTTP client replacing the raw-socket client (#570), preserve `model` on `EndpointServer` retries and let `skip_bad_requests` catch `openai.BadRequestError` (#557), and fail-fast `InferenceServer` dependency checks with cleanup (#602).
+- **I/O, writers &amp; dedup:** `huggingface_hub.utils.httpx` HTTP downloads (#600), chunked Arrow string columns in `ParquetWriter` (#551), MinHash cluster metadata on zero-removal ranks (#550), zero document priority in exact dedup (#513), and default sentence dedup hash config (#549).
+- **Filters, defaults &amp; docs:** `FastTextClassifierFilter` annotate-only mode without `keep_labels`/`remove_labels` (#563), default construction across all pipeline blocks (#576; note remote executors should still pass an explicit worker-local `local_working_dir` to `HuggingFaceDatasetWriter`), `CONTRIBUTING.md` (#568), and broken README links/imports (#596, #599, #603).
+
+**Full Changelog:** https://github.com/huggingface/datatrove/compare/v0.10.1...v0.11.0
+</pre>

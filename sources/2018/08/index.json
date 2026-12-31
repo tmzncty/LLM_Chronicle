@@ -16,6 +16,14 @@
       "snapshot": "hist-2.html",
       "archived_at": "2026-12-31",
       "sha256": "15a9e234e25b8bac781698e92250d01a69fe4a6c3daf6fde339666ad1ae97e3b"
+    },
+    {
+      "ref": "[^3]",
+      "title": "[1808.09381v1] Understanding Back-Translation at Scale",
+      "url": "https://arxiv.org/abs/1808.09381v1",
+      "snapshot": "ds-3.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a48cff52d2496ded311d0441eec659fe9d38264b6ac20339f1076015aaaa9f5a"
     }
   ],
   "updated_at": "2026-12-31"

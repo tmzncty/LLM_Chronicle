@@ -41,6 +41,14 @@
       "snapshot": "hist-5.html",
       "archived_at": "2026-12-31",
       "sha256": "b001f7a835c95d774c711d9599bd07ab7ff3efb2b16928279d882fd7434c0dea"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[1904.12848v1] Unsupervised Data Augmentation",
+      "url": "https://arxiv.org/abs/1904.12848v1",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "344347635d6d8ee5050a04dfb4fd434fc0fc076762ccad7b8364a86adbde4130"
     }
   ]
 }

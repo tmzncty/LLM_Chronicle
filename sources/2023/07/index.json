@@ -196,6 +196,14 @@
       "snapshot": "sw-24.html",
       "archived_at": "2026-12-31",
       "sha256": "902c895926a24471d068f957333912de5d3ecb4a48b125baa8f8e56f2a0a5484"
+    },
+    {
+      "ref": "[^25]",
+      "title": "[2307.01850v1] Self-Consuming Generative Models Go MAD",
+      "url": "https://arxiv.org/abs/2307.01850v1",
+      "snapshot": "ds-25.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a227ae9387b89115c74e84821b6d956447772168a138c0e81355e3e1fcaf5ba9"
     }
   ],
   "updated_at": "2026-12-31"

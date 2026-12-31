@@ -39,6 +39,22 @@
       "snapshot": "sw-5.html",
       "archived_at": "2026-12-31",
       "sha256": "9565a88a0d982b069ad4bed6284443358fa1ef976bd267e3e7a614c318bcc84b"
+    },
+    {
+      "ref": "[^6]",
+      "title": "[2103.01913] WIT: Wikipedia-based Image Text Dataset for Multimodal Multilingual Machine Learning",
+      "url": "https://arxiv.org/abs/2103.01913",
+      "snapshot": "ds-6.html",
+      "archived_at": "2026-12-31",
+      "sha256": "be9996c6cadc0c3b697fde20e5249e2a086067d86c0267339b17b9ebbbecb312"
+    },
+    {
+      "ref": "[^7]",
+      "title": "[2103.06561] WenLan: Bridging Vision and Language by Large-Scale Multi-Modal Pre-Training",
+      "url": "https://arxiv.org/abs/2103.06561",
+      "snapshot": "ds-7.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1f4bb75fddb6716edc0bc688afd48522e1de63475356eb8edb23d09b1aa7e171"
     }
   ],
   "updated_at": "2026-12-31"

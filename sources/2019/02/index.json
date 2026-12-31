@@ -82,6 +82,22 @@
       "snapshot": "sw-8.html",
       "archived_at": "2026-12-31",
       "sha256": "f9ed7923afdd013727e70af7ae02d65338f2034f65f77108585a35f22629335c"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Parallel Corpus Filtering for Low-Resource Conditions Task - ACL 2019 Fourth Conference on Machine Translation",
+      "url": "https://www.statmt.org/wmt19/parallel-corpus-filtering.html",
+      "snapshot": "ds-9.html",
+      "archived_at": "2026-12-31",
+      "sha256": "cc7c71447beca9991136c87fd7eecc4967700e2e8f14530367ad4a2fe5b24724"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Findings of the WMT 2019 Shared Task on Parallel Corpus Filtering for Low-Resource Conditions - ACL Anthology",
+      "url": "https://aclanthology.org/W19-5404/",
+      "snapshot": "ds-10.html",
+      "archived_at": "2026-12-31",
+      "sha256": "2180723d1eefd72e56a6f8ee89d0e9672b37bf9b331aa5eb22650c0afac351b2"
     }
   ],
   "updated_at": "2026-12-31",

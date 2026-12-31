@@ -120,6 +120,14 @@
       "snapshot": "sw-15.html",
       "archived_at": "2026-12-31",
       "sha256": "678da2c77bfb30e4728fe9cca98a328de6d309e4838a587c5de3729b262988a5"
+    },
+    {
+      "ref": "[^16]",
+      "title": "[2601.06057] Data Work in Egypt: Who Are the Workers Behind Artificial Intelligence?（arXiv 初稿提交于 2025-12-22，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2601.06057",
+      "snapshot": "ds-16.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eb6150c23367c624f830b47da131926e171739dcc96f04382ad94ba55542465d"
     }
   ]
 }

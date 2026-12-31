@@ -1,0 +1,212 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>[2612.10488v1] Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers</title></head><body>
+<p>[2612.10488v1] Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers</p>
+<p>Skip to main content</p>
+<p>Search</p>
+<p>Submit</p>
+<p>Donate</p>
+<p>Log in</p>
+<p>Search arXiv</p>
+<p>Press Enter to search ·</p>
+<p>Advanced search</p>
+<p>Computer Science &gt; Computation and Language</p>
+<p>arXiv:2612.10488v1</p>
+<p>(cs)</p>
+<p>[Submitted on 7 Dec 2026 (this version),</p>
+<p>latest version 9 Dec 2026</p>
+<p>(</p>
+<p>v2</p>
+<p>)]</p>
+<p>Title:</p>
+<p>Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers</p>
+<p>Authors:</p>
+<p>Jiawei Xin</p>
+<p>,</p>
+<p>Minjie Chen</p>
+<p>View a PDF of the paper titled Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers, by Jiawei Xin and 1 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>Abstract:</p>
+<p>Domain-specific distillation often regenerates a teacher&#x27;s answers with a stronger model, reporting the resulting score gains as capability gains. We show that this interpretation can be misleading. Using a full-data 2x2x2 provenance ablation (SFT background x chain-of-thought source x final-answer source; 8 cells, 7,999 training rows each) on Qwen3.5-9B, with 64,000 generations scored by four LLM judges, two of which produced the training corpora (249,200 valid judgments), we find that the gain is driven primarily by output format rather than reasoning capability. Regenerated answers contain markdown in 97.0% of training rows versus 0.0% for original answers; students inherit this deterministically (95.9-98.1% vs. 0.0% in thinking mode). A classifier recovers the answer source with AUC 1.000 after removing length and 0.999 on a length-matched subsample, so the fingerprint is format, not verbosity. Crucially, the effect is invariant to question type: it is as large on factoid questions requiring no reasoning as on reasoning questions, and it vanishes entirely without thinking. A direct intervention confirms the mechanism: stripping markdown markers while preserving every character of prose collapses one judge&#x27;s measured effect from +0.192 to +0.005, while two other judges are essentially unaffected. By scoring dimension, the gain is largest on completeness and professionalism and smallest on faithfulness, where the corpus producer reports five times the others&#x27; effect; claim-level verification confirms a modest factual-grounding gain independent of formatting. We conclude with a reporting protocol: stratify by question type and decoding mode, report answer length and formatting, and avoid relying on a single judge from the model family that produced the distillation data.</p>
+<p>Comments:</p>
+<p>16 pages, 4 figures, 12 tables. Code, LoRA adapters and judge records will be released on Zenodo (DOI forthcoming)</p>
+<p>Subjects:</p>
+<p>Computation and Language (cs.CL)</p>
+<p>; Artificial Intelligence (cs.AI); Machine Learning (cs.LG)</p>
+<p>ACM</p>
+<p>classes:</p>
+<p>I.2.7</p>
+<p>Cite as:</p>
+<p>arXiv:2612.10488</p>
+<p>[cs.CL]</p>
+<p>(or</p>
+<p>arXiv:2612.10488v1</p>
+<p>[cs.CL]</p>
+<p>for this version)</p>
+<p>https://doi.org/10.48550/arXiv.2612.10488</p>
+<p>Focus to learn more</p>
+<p>arXiv-issued DOI via DataCite</p>
+<p>Submission history</p>
+<p>From: Jiawei Xin [</p>
+<p>view email</p>
+<p>]</p>
+<p>[v1]</p>
+<p>Mon, 7 Dec 2026 07:21:24 UTC (77 KB)</p>
+<p>[v2]</p>
+<p>Wed, 9 Dec 2026 05:19:16 UTC (77 KB)</p>
+<p>Full-text links:</p>
+<p>Access Paper:</p>
+<p>View a PDF of the paper titled Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers, by Jiawei Xin and 1 other authors</p>
+<p>View PDF</p>
+<p>HTML (experimental)</p>
+<p>TeX Source</p>
+<p>view license</p>
+<p>Additional Features</p>
+<p>Audio Summary</p>
+<p>Current browse context:</p>
+<p>cs.CL</p>
+<p>&lt; prev</p>
+<p>|</p>
+<p>next &gt;</p>
+<p>new</p>
+<p>|</p>
+<p>recent</p>
+<p>|</p>
+<p>2026-12</p>
+<p>Change to browse by:</p>
+<p>cs</p>
+<p>cs.AI</p>
+<p>cs.LG</p>
+<p>References &amp; Citations</p>
+<p>SciX</p>
+<p>Google Scholar</p>
+<p>Semantic Scholar</p>
+<p>export BibTeX citation</p>
+<p>Loading...</p>
+<p>BibTeX formatted citation</p>
+<p>×</p>
+<p>loading...</p>
+<p>Data provided by:</p>
+<p>Bookmark</p>
+<p>Bibliographic Tools</p>
+<p>Bibliographic and Citation Tools</p>
+<p>Bibliographic Explorer Toggle</p>
+<p>Bibliographic Explorer</p>
+<p>(</p>
+<p>What is the Explorer?</p>
+<p>)</p>
+<p>Connected Papers Toggle</p>
+<p>Connected Papers</p>
+<p>(</p>
+<p>What is Connected Papers?</p>
+<p>)</p>
+<p>Litmaps Toggle</p>
+<p>Litmaps</p>
+<p>(</p>
+<p>What is Litmaps?</p>
+<p>)</p>
+<p>scite.ai Toggle</p>
+<p>scite Smart Citations</p>
+<p>(</p>
+<p>What are Smart Citations?</p>
+<p>)</p>
+<p>Code, Data, Media</p>
+<p>Code, Data and Media Associated with this Article</p>
+<p>alphaXiv Toggle</p>
+<p>alphaXiv</p>
+<p>(</p>
+<p>What is alphaXiv?</p>
+<p>)</p>
+<p>Links to Code Toggle</p>
+<p>CatalyzeX Code Finder for Papers</p>
+<p>(</p>
+<p>What is CatalyzeX?</p>
+<p>)</p>
+<p>DagsHub Toggle</p>
+<p>DagsHub</p>
+<p>(</p>
+<p>What is DagsHub?</p>
+<p>)</p>
+<p>GotitPub Toggle</p>
+<p>Gotit.pub</p>
+<p>(</p>
+<p>What is GotitPub?</p>
+<p>)</p>
+<p>Huggingface Toggle</p>
+<p>Hugging Face</p>
+<p>(</p>
+<p>What is Huggingface?</p>
+<p>)</p>
+<p>ScienceCast Toggle</p>
+<p>ScienceCast</p>
+<p>(</p>
+<p>What is ScienceCast?</p>
+<p>)</p>
+<p>Demos</p>
+<p>Demos</p>
+<p>Replicate Toggle</p>
+<p>Replicate</p>
+<p>(</p>
+<p>What is Replicate?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>Hugging Face Spaces</p>
+<p>(</p>
+<p>What is Spaces?</p>
+<p>)</p>
+<p>Spaces Toggle</p>
+<p>TXYZ.AI</p>
+<p>(</p>
+<p>What is TXYZ.AI?</p>
+<p>)</p>
+<p>Related Papers</p>
+<p>Recommenders and Search Tools</p>
+<p>Link to Influence Flower</p>
+<p>Influence Flower</p>
+<p>(</p>
+<p>What are Influence Flowers?</p>
+<p>)</p>
+<p>Core recommender toggle</p>
+<p>CORE Recommender</p>
+<p>(</p>
+<p>What is CORE?</p>
+<p>)</p>
+<p>Author</p>
+<p>Venue</p>
+<p>Institution</p>
+<p>Topic</p>
+<p>About arXivLabs</p>
+<p>arXivLabs: experimental projects with community collaborators</p>
+<p>arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.</p>
+<p>Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.</p>
+<p>Have an idea for a project that will add value for arXiv&#x27;s community?</p>
+<p>Learn more about arXivLabs</p>
+<p>.</p>
+<p>Which authors of this paper are endorsers?</p>
+<p>|</p>
+<p>Disable MathJax</p>
+<p>(</p>
+<p>What is MathJax?</p>
+<p>)</p>
+<p>We gratefully acknowledge support from our</p>
+<p>major funders</p>
+<p>,</p>
+<p>member institutions</p>
+<p>,</p>
+<p>, and all contributors.</p>
+<p>About</p>
+<p>·</p>
+<p>Help</p>
+<p>·</p>
+<p>Contact</p>
+<p>·</p>
+<p>Subscribe</p>
+<p>·</p>
+<p>Copyright</p>
+<p>·</p>
+<p>Privacy</p>
+<p>·</p>
+<p>Accessibility</p>
+<p>·</p>
+<p>Operational Status</p>
+<p>(opens in new tab)</p>
+</body></html>

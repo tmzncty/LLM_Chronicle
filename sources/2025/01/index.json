@@ -196,6 +196,62 @@
       "snapshot": "sw-27.html",
       "archived_at": "2026-12-31",
       "sha256": "8a4d4ddff66eb7c24d19d710729dd9779efa4c40521f31598ada1e44957545fc"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Hugging Face · opencsg/UltraFeedback-chinese",
+      "url": "https://huggingface.co/api/datasets/OpenCSG/UltraFeedback-Chinese",
+      "snapshot": "ds-28.html",
+      "archived_at": "2026-12-31",
+      "sha256": "a139778b6ab0ee5ffbc8c158bd6a04383f6252c8a2948e1be79e39bf844576ef"
+    },
+    {
+      "ref": "[^29]",
+      "title": "数据卡 · OpenCSG/UltraFeedback-Chinese",
+      "url": "https://huggingface.co/datasets/OpenCSG/UltraFeedback-Chinese/raw/main/README.md",
+      "snapshot": "ds-29.html",
+      "archived_at": "2026-12-31",
+      "sha256": "976b10db273e6cf3568377a368662fcfe8b78ade51384fa38d22a99540e8a676"
+    },
+    {
+      "ref": "[^30]",
+      "title": "NeMo-Curator v0.6.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v0.6.0",
+      "snapshot": "ds-30.html",
+      "archived_at": "2026-12-31",
+      "sha256": "4c2fd42eff5b0c5e2d5a77035b0c24bfb9657acbfa660b98da1bf8b5dfd58779"
+    },
+    {
+      "ref": "[^31]",
+      "title": "[2501.06981] Data Enrichment Work and AI Labor in Latin America and the Caribbean（arXiv 初稿提交于 2025-01-13，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2501.06981",
+      "snapshot": "ds-31.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9f2570c123b9091e6cd4fa6e7963765b6fe99849303703991979b74e82a83e3f"
+    },
+    {
+      "ref": "[^32]",
+      "title": "[2501.08197] OpenCSG Chinese Corpus: A Series of High-quality Chinese Datasets for LLM Training",
+      "url": "https://arxiv.org/abs/2501.08197",
+      "snapshot": "ds-32.html",
+      "archived_at": "2026-12-31",
+      "sha256": "eb02fdf51b4a0eb4f0691fe368e3985295d8b04ee1f321bf4ddd593eddef6817"
+    },
+    {
+      "ref": "[^33]",
+      "title": "NewsNet Issue 1060 | U.S. Copyright Office",
+      "url": "https://www.copyright.gov/newsnet/2025/1060.html",
+      "snapshot": "ds-33.html",
+      "archived_at": "2026-12-31",
+      "sha256": "dfd13f801a67910caa031044606f0ee395343ebe3360b3c55bf8c052abc60f4f"
+    },
+    {
+      "ref": "[^34]",
+      "title": "美国版权局，Copyright and Artificial Intelligence, Part 2: Copyrightability",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+      "snapshot": "ds-34.html",
+      "archived_at": "2026-12-31",
+      "sha256": "9f87b5f72a482d592f341f4ea87060c10c65d92a1a45a449c09f3b9d277ece4a"
     }
   ],
   "updated_at": "2026-12-31",

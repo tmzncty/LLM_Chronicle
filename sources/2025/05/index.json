@@ -130,6 +130,54 @@
       "snapshot": "sw-16.html",
       "archived_at": "2026-12-31",
       "sha256": "bad71576865c18067951d179c78dbd3e168cd2450c5c2c076c4cb22a34f0a6c7"
+    },
+    {
+      "ref": "[^17]",
+      "title": "[2505.03335v1] Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+      "url": "https://arxiv.org/abs/2505.03335v1",
+      "snapshot": "ds-17.html",
+      "archived_at": "2026-12-31",
+      "sha256": "ce5a5cdc31bf41a84ca881be5fd0345fad6664bab372b732cc82c769b9e0e2ce"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Copyright and Artificial Intelligence | U.S. Copyright Office",
+      "url": "https://www.copyright.gov/ai/",
+      "snapshot": "ds-18.html",
+      "archived_at": "2026-12-31",
+      "sha256": "1a12f7cfa35213b70ab378199725572320f4bde215500511e9f557cd83295abc"
+    },
+    {
+      "ref": "[^19]",
+      "title": "美国版权局，Copyright and Artificial Intelligence, Part 3: Generative AI Training，预发表版本，结论部分",
+      "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf",
+      "snapshot": "ds-19.html",
+      "archived_at": "2026-12-31",
+      "sha256": "d3ce60bba549ad7e245547d76a4bc30311f0f66a8206956562102e2c14e0eefc"
+    },
+    {
+      "ref": "[^20]",
+      "title": "NeMo-Curator v0.8.0",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/releases/tag/v0.8.0",
+      "snapshot": "ds-20.html",
+      "archived_at": "2026-12-31",
+      "sha256": "f6b5f8636cafb38219b3099b8903c3c18b3202411f0e3338e891275fe9f8151a"
+    },
+    {
+      "ref": "[^21]",
+      "title": "[2505.17841] TEDI: Trustworthy and Ethical Dataset Indicators to Analyze and Compare Dataset Documentation（arXiv 初稿提交于 2025-05-23，内容据所引版本）",
+      "url": "https://arxiv.org/abs/2505.17841",
+      "snapshot": "ds-21.html",
+      "archived_at": "2026-12-31",
+      "sha256": "376a6048b8b7d91216876853f36fcbf93b43179513b0a7bb76c4e0a0ae0fa6a7"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Common Crawl - Blog - Announcing the First Workshop on Multilingual Data Quality Signals",
+      "url": "https://commoncrawl.org/blog/announcing-the-first-workshop-on-multilingual-data-quality-signals",
+      "snapshot": "ds-22.html",
+      "archived_at": "2026-12-31",
+      "sha256": "43018d2b0dc318d5bea048815567d7e6371cbbc75f007b54efbbdf05353bfe09"
     }
   ]
 }
