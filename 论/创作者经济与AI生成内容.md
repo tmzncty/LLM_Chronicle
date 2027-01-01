@@ -102,6 +102,40 @@ AI 对创作者经济的冲击不是从某一款产品发布开始的，而是�
 
 到 10 月 1 日，Epic 在编辑器里放进了一个可试玩的教学样例。这次玩家是二手车销售员，来买车的顾客由语言模型扮演。上一年，玩家得先抢着把银河帝国的维达请进队。现在轮到玩家费口舌，劝顾客多买个选装件。[^29]
 
+<a id="cnet"></a>
+
+### 把鼠标移到名字上
+
+存进一万美元，年利率 3%，一年计一次息。第一年结束，你赚了多少钱？
+
+CNET 有篇讲复利的入门文章，给的答案是 10,300 美元。要是问年底账户里有多少钱，这个数恰好答对了。可原文用的是 *earn*。存钱的人头一年只赚了 300 美元。Futurism 的记者就此问了 CNET，编辑部改了稿，附上一长段更正。[^30]
+
+读者起先看到的署名是 **CNET Money Staff**。要知道还有谁动过笔，得把鼠标移到署名上，等说明浮出来。[^30][^31]
+
+[2023 年 1 月 25 日](../编年/2023/01.md#cnet)，总编辑康妮·古列尔莫交代了这批稿子的来历。前一年十一月起，财经编辑先拟提纲，用内部开发的工具起草，再由人增补、修改。她特意说，用的不是 ChatGPT。这样发了 77 篇。复查发现有的得大改，有的只是没写全公司名。编辑部把署名改成了 **CNET Money**，参与修改的编辑一同署名。读者不用再挪鼠标，就能看见 AI 参与写作的说明。[^31]
+
+#### 谁来改下一篇
+
+那年五月，CNET 一批员工在公开信里把署名、工作量和管理层怎么用 AI 一起提了出来。筹组工会的一位代表说，他们开始组织的时间比公司试用 AI 还早。六月，员工投票选出美国东部编剧工会代表他们谈判。[^32][^33][^34]
+
+两年后，CNET 编辑们用上了一份现成的合同。替他们把条款谈下来的，是另外三家编辑部的同行。
+
+2024 年夏天，Lifehacker、Mashable 和 PCMag 的员工挑好了停工的日子：7 月 16 日和 17 日，亚马逊会员日。按谈判参与者 Anna 的回忆，这两天公司很挣钱。7 月 15 日，工会宣布与母公司 Ziff Davis 达成初步协议。那场停工没有发生。[^35][^36]
+
+Anna 记得，资方有一稿答应不因引进生成式 AI 而裁员，句子中间还夹了个 *solely*，意思是「仅仅」。照那一稿，假如公司同时说要削减开支，引进 AI 还算不算裁员的唯一理由？双方来回谈，最后删掉了这个词。工会公布的摘要里还多了一项：不得因引进生成式 AI 降低底薪。[^35][^36]
+
+她还解释了为什么审稿人的职务也得写清楚。倘若只说「有人审过」，派出去跑新闻的记者也可能从此坐在桌前，替机器逐句改稿。他们争取把这份差事交给原本就负有编辑职责的人。[^36]
+
+Ziff Davis 后来收购了 CNET 和 ZDNet。[2025 年 3 月 19 日](../编年/2025/03.md#zdcg)，纽约新闻工会宣布，两家网站的编辑人员也将受这份已经表决通过的合同保护。按工会随后引录的条文，只要刊物上有谈判单位现任或前任员工的署名，公司在这份刊物上用 AI 创作、选编或修改的内容，哪怕只涉及一部分，也得明确标出。多媒体作品也在内。[^37][^38]
+
+Anna 还记得谈判临近尾声的一个星期。参与行动的同事在 Slack 上换了同一张头像，显示名也全改成了「Fair Contract Now」。这回，想知道说话的究竟是哪一位同事，又得把鼠标移到名字上。[^36]
+
+#### 合同以外
+
+那份合同约束的是 Ziff Davis。换作纽约州别家报纸的读者，能不能也在稿子上看到这么一行字？
+
+纽约州议会通过的 FAIR News 法案另有一套写法。按提案，新闻内容若在很大程度上由生成式 AI 制作，须向读者或观众显著说明；符合版权登记条件的内容除外。2026 年 12 月 19 日，州长否决了这份法案。否决备忘录提到定义过宽，何时应当告知也不够明确。这项提案没有成为州法。[^39][^40]
+
 ### 适应：拥抱工具、提升不可替代性
 
 另一批创作者选择适应——将 AI 作为工具而非对手。在《Midjourney 列传》中记录的 Midjourney 产品化路线表明，Midjourney 最终被接受为"设计流程中的一个环节"而非"设计师的替代品"——它用于快速生成方案、激发灵感、降低初稿成本，但最终的审美判断和创意决策仍由人类完成。
@@ -176,3 +210,14 @@ AI 对创作者经济的冲击是一条不可逆的河流。技术不会倒退�
 [^27]: Epic Games，2026-07-16，创作者地图中 36 个角色的声音来源及授权说明。https://www.fortnite.com/news/publish-islands-with-llm-conversations-starting-july-30
 [^28]: Epic Games，《堡垒之夜》41.30 版说明，2026-07-30，对话功能开放发布及两项统计的定义。https://dev.epicgames.com/documentation/en-us/fortnite/41-30-fortnite-ecosystem-updates-and-release-notes
 [^29]: Epic Games，《堡垒之夜》42.30 版说明，2026-10-01，二手车销售对话模板。https://dev.epicgames.com/documentation/fortnite/42-30-fortnite-ecosystem-updates-and-release-notes?lang=en-US
+[^30]: Futurism，2023 年 1 月，复利例题原句、记者问询和 CNET 更正。https://futurism.com/cnet-ai-errors
+[^31]: Connie Guglielmo，CNET，2023-01-25，编辑部复查、署名与披露方式（Yahoo 转载）。https://tech.yahoo.com/ai/chatgpt/articles/cnet-testing-ai-engine-heres-162300931.html
+[^32]: 美国东部编剧工会，2023-05-16，CNET 员工公开信及诉求。https://www.wgaeast.org/cnet-media-workers-unionize-with-the-wga-east/
+[^33]: Futurism，2023-05-18，CNET 组委会代表谈筹组工会的时间。https://futurism.com/cnet-staff-unionize-ai
+[^34]: 美国东部编剧工会，2023-06-16，CNET 员工代表权选举结果。https://www.wgaeast.org/wga-east-wins-recognition-at-cnet/
+[^35]: The NewsGuild，2024-07-15，三家编辑部的初步协议、原定停工日期及 AI 条款摘要。https://newsguild.org/prime-day-walkout-averted-at-ziff-davis/
+[^36]: Anna，WorkersDecide.tech，《How We Won AI Protections in Our Contract》，谈判措辞、审稿分工与 Slack 行动回忆。https://www.workersdecide.tech/2025-11-26-contract/
+[^37]: 纽约新闻工会，2025-03-19，CNET、ZDNet 员工加入及已有合同的适用范围。https://nyguild.org/news/the-newsguild-of-new-york-ziff-davis-creators-guild-welcomes-new-members-cnet-and-zdnet
+[^38]: The NewsGuild，2025-05-12，Ziff Davis 合同有关标识的节录及多媒体适用范围。https://newsguild.org/guild-members-are-winning-strong-protections-from-employer-pushed-ai/
+[^39]: 纽约州参议院，S8451B，提案说明、拟议第 1153 条及否决记录。https://www.nysenate.gov/legislation/bills/2025/S8451/amendment/B
+[^40]: New York Focus，S8451，转载州长第 142 号否决备忘录。https://nysfocus.com/interactives/2026-veto-watch/bills/S8451/#hochuls-veto-message
