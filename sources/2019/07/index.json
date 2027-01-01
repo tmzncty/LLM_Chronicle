@@ -69,7 +69,15 @@
       "snapshot": "ds-8.html",
       "archived_at": "2026-12-31",
       "sha256": "8efa11962c332582d487c5748b29873fcf4a5e2cee0dc050c793e49d347bafa1"
+    },
+    {
+      "ref": "[^9]",
+      "title": "澎湃新闻，微软小冰微信公号、小程序遭停用：被指违反信息服务管理规定，附各入口截图",
+      "url": "https://www.thepaper.cn/newsDetail_forward_3811426",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
     }
   ],
-  "updated_at": "2026-12-31"
+  "updated_at": "2027-01-01"
 }

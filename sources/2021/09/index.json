@@ -40,7 +40,23 @@
       "snapshot": "ds-5.html",
       "archived_at": "2026-12-31",
       "sha256": "806761c35d547d89ce18e81c953961a04184885aa0a537afab1d7d22f4b98587"
+    },
+    {
+      "ref": "[^6]",
+      "title": "IT之家，微信小冰正式回归，含对话示例",
+      "url": "https://www.ithome.com/0/576/836.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^7]",
+      "title": "快科技，小冰回归微信！首个第一方社交平台 App“小冰岛”发布",
+      "url": "https://news.mydrivers.com/1/785/785041.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
     }
   ],
-  "updated_at": "2026-12-31"
+  "updated_at": "2027-01-01"
 }
