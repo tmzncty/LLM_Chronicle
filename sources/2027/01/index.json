@@ -1,0 +1,55 @@
+{
+  "month": "2027-01",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "Google, Gemini Developer API pricing, 2027-01-01 核读",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "snapshot": null,
+      "status": "official_pricing_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^2]",
+      "title": "ArabHardware, Gemini 3.8 Flash moves to full price in 2027, 2026-12-31",
+      "url": "https://arabhardware.net/en/news/gemini-flash-api-price-2027",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^3]",
+      "title": "California Business and Professions Code ch.25, §§22757.3—22757.3.2",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?chapter=25.&division=8.&lawCode=BPC",
+      "snapshot": null,
+      "status": "official_statute_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Digital Democracy, AB 853 chaptered text",
+      "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab853",
+      "snapshot": null,
+      "status": "legislative_crosscheck_snapshot_pending"
+    },
+    {
+      "ref": "[^5]",
+      "title": "New York Assembly Bill A6578B, Chapter 507, §1432",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B",
+      "snapshot": null,
+      "status": "official_statute_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Akerman, New York’s Newly Enacted AI Training Data Transparency Act, 2026-12-29",
+      "url": "https://www.akerman.com/en/perspectives/new-yorks-newly-enacted-ai-training-data-transparency-act-who-is-covered-and-what-must-be-disclosed-by-january-1-2027.html",
+      "snapshot": null,
+      "status": "independent_legal_analysis_snapshot_pending"
+    },
+    {
+      "ref": "[^7]",
+      "title": "GitHub Docs, About Copilot Fusion",
+      "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion?utm_campaign=copilot_fusion_usage_2026&utm_medium=banner&utm_source=github",
+      "snapshot": null,
+      "status": "official_pricing_terms_reviewed_snapshot_pending"
+    }
+  ],
+  "updated_at": "2027-01-01"
+}
