@@ -1,6 +1,6 @@
 {
   "month": "2025-03",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "archive_note": "补入 Bedrock Multi-Agent GA 与 OpenAI Responses API / Agents SDK。HTML snapshot 待本地归档。",
   "sources": [
     {
@@ -193,6 +193,30 @@
       "snapshot": "ds-23.html",
       "archived_at": "2026-12-31",
       "sha256": "fb755f5056c4ff18aaeae37f87c864b169e7f3af3370a515b0f3086948944bcb"
+    },
+    {
+      "ref": "[^24]",
+      "title": "纽约新闻工会，2025-03-19，CNET、ZDNet 员工加入及已有合同的适用范围",
+      "url": "https://nyguild.org/news/the-newsguild-of-new-york-ziff-davis-creators-guild-welcomes-new-members-cnet-and-zdnet",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^25]",
+      "title": "The NewsGuild，2025-05-12，Ziff Davis 合同有关标识的节录及多媒体适用范围",
+      "url": "https://newsguild.org/guild-members-are-winning-strong-protections-from-employer-pushed-ai/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^26]",
+      "title": "The NewsGuild，2024-07-15，三家编辑部的初步协议、原定停工日期及 AI 条款摘要",
+      "url": "https://newsguild.org/prime-day-walkout-averted-at-ziff-davis/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
     }
   ]
 }
