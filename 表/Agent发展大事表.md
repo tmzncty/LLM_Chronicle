@@ -119,6 +119,7 @@
 | 2026-12-29 | 产业政策 / Agent 商业化 | **上海模塑申城2.0** | 词元工厂、结果即服务、执行框架、组织智能试点及分级治理进入地方政策；尚非交付结果 | [^151] |
 | 2026-12-28 UTC（北京时间29日，补记） | 云端执行 / 验证环境 | **Codex Cloud iOS 交互预览** | 官方公告浏览器预览不需本地配置 Xcode；原生构建、签名、安装仍需 Mac/Xcode，不代表独立验证或发布完成 | [^152][^154] |
 | 2026-12-30 | Agent 商业计量 | **Copilot 代码审查默认组织计费** | 符合条件的未设置组织改由组织承担成员审查AI credits，明确设置及例外不变，账单未实查 | [^153] |
+| 2026-12-31 | 多智能体协作 | [Grok 5 曼哈顿演示](../编年/2026/12.md#grok-5-beta) | 作者称一次会话启动超过 29,000 个助手。峰值并发、重试和分工记录未披露，另见[代码核读记](../sources/2026/12/2026-12-31-grok5-manhattan.md) | [^161][^162] |
 
 ---
 
@@ -310,3 +311,5 @@ OpenClaw 在这里不是一种新的控制循环，而是一种**产品文化与
 [^158]: Measuring AI Ability to Complete Long Software Tasks，2025-03-18（arXiv 初稿）。https://arxiv.org/abs/2503.14499
 [^159]: τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment，2025-06-09（arXiv 初稿）。https://arxiv.org/abs/2506.07982
 [^160]: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity - METR，2025-07-10（机构公告）。https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+[^161]: SpaceX Super Intelligence，Introducing Grok 5，2026-12-31。演示及训练数字均为厂商自述。https://spacexsi.com/news/grok-5
+[^162]: Jason Ginsberg（@JasonBud）自述，2026-12-31，见马斯克转引存档。与官方演示同源。https://www.elonmuskarchive.org/posts/2138759186758684739
