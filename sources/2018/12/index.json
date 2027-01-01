@@ -1,6 +1,6 @@
 {
   "month": "2018-12",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "sources": [
     {
       "ref": "[^1]",
@@ -49,6 +49,14 @@
       "snapshot": "ds-6.html",
       "archived_at": "2026-12-31",
       "sha256": "7aa0b670ccfb76fc4bd83bcf58b46660d22937487961bf09bccf4dfcfd7362c9"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Li Zhou 等，The Design and Implementation of XiaoIce, an Empathetic Social Chatbot，初稿图 1、§4.1.1 和 §4.2",
+      "url": "https://arxiv.org/abs/1812.08989v1",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-01"
     }
   ]
 }

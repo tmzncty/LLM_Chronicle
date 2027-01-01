@@ -32,7 +32,11 @@ Azure 的企业客户基础决定了 Microsoft 的 AI 路径：不是做面向�
 
 ### 2.3 小冰与早期 AI 尝试
 
-Microsoft 在大模型时代之前就有多次 AI 尝试。2014 年在中国推出的"小冰"（Xiaoice）是一个面向消费者的聊天机器人，在中国市场积累了数亿用户。2016 年，Microsoft 的 Tay 聊天机器人在 Twitter 上线不到 24 小时就因学习用户发布的仇恨言论而被迫下线——这是 AI 安全领域的早期警示事件。[^4]
+2014 年，微软在中国推出聊天机器人小冰。人们先把她拉进微信群，后来在微博上找她，还能在触宝上给她取名。见[《志·社区文化》](../../志/社区文化.md#xiaoice)。团队在 2018 年的论文中称，小冰已在五个国家推出，累计吸引超过 6.6 亿用户。这个数字不能当作中国一地的活跃人数。[^24]
+
+2020 年 7 月，微软宣布将小冰业务分拆给独立公司，保留投资权益。中国的小冰、日本的 Rinna 均将沿用原名。见[《编年·2020年7月》](../../编年/2020/07.md#xiaoice-2020-07-13)。[^25]
+
+2016 年，Microsoft 的 Tay 聊天机器人在 Twitter 上线不到 24 小时就因学习用户发布的仇恨言论而被迫下线——这是 AI 安全领域的早期警示事件。[^4]
 
 这些早期尝试暴露了 Microsoft 在 AI 上的一个根本矛盾：它有技术和平台，但缺乏从研究到产品的高效转化机制。这个矛盾直到 OpenAI 合作才被解决。
 
@@ -219,3 +223,5 @@ Nadella 的 OpenAI 押注是科技史上最成功的战略投资之一——但�
 [^21]: Microsoft, "Microsoft announces new AI optimized silicon: Azure Maia 100 and Azure Cobalt 100", Ignite 2023, 2023-11-15. https://blogs.microsoft.com/blog/2023/11/15/microsoft-announces-custom-ai-chips-and-more-choices-for-cloud-infrastructure/
 [^22]: The Guardian，Microsoft hires former OpenAI CEO Sam Altman，2023-11-20，含 Nadella 当日后续表态。https://www.theguardian.com/technology/2023/nov/20/sam-altman-openai-ceo-wont-return-chatgpt-talks-fail-emmett-shear-twitch
 [^23]: OpenAI，Sam Altman returns as CEO, OpenAI has a new initial board，2023-11-29，Altman、Taylor 分别致员工的信。https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/
+[^24]: Li Zhou 等，The Design and Implementation of XiaoIce, an Empathetic Social Chatbot，2018-12-21，初稿第一页的引言，团队自述。https://arxiv.org/pdf/1812.08989v1
+[^25]: 微软新闻中心，微软分拆小冰业务并独立发展，2020-07-13。https://news.microsoft.com/zh-cn/%E5%BE%AE%E8%BD%AF%E5%88%86%E6%8B%86%E5%B0%8F%E5%86%B0%E4%B8%9A%E5%8A%A1%E5%B9%B6%E7%8B%AC%E7%AB%8B%E5%8F%91%E5%B1%95/
