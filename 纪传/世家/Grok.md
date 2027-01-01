@@ -8,7 +8,7 @@
 
 Grok 这个词来自海因莱因的小说《异乡异客》（*Stranger in a Strange Land*），意思是"完全理解"；xAI 官方说，它的风格"模仿《银河系漫游指南》"。[^1]
 
-从 2023 年到 2026 年底，Grok 的代际可以分成六段：
+从 2023 年到 2026 年底，Grok 的代际可以分成七段：
 
 1. **Grok-1**（2023-11）：3140 亿参数的混合专家模型，2024 年 3 月开源权重。
 2. **Grok-1.5 / 2**（2024）：长上下文、视觉、图像生成。
@@ -16,8 +16,7 @@ Grok 这个词来自海因莱因的小说《异乡异客》（*Stranger in a Str
 4. **Grok 4**（2025-07）：把强化学习推到预训练规模，原生工具调用。
 5. **Grok 4.1 / 4.1 Fast**（2025-11）：个性与工具调用，200 万 token 上下文。
 6. **Grok 4.5 / 4.6 / 4.7**（2026-07 至 09）：为编码与长程 Agent 重塑。
-
-**Grok 5 截至 2026 年 12 月 24 日仍未发布**，官方发布记录里最新的主线模型仍是 Grok 4.7。[^26]
+7. **Grok 5 测试版**（2026-12-31）：1.8 万亿参数的循环 Transformer，面向编程、工程和知识工作。[^38]
 
 > xAI 的公司史见《xAI 本纪》；同期竞争格局见《Claude 世家》《Gemini 世家》《OpenAI 本纪》《表·模型版本沿革表》。
 
@@ -42,7 +41,7 @@ Grok 这个词来自海因莱因的小说《异乡异客》（*Stranger in a Str
 | Grok 4.5 | 2026-07（API 7-08 / 公告 7-16） | 与 Cursor 联合训练；GB300；DeepSWE 62.0% | 否 |
 | Grok 4.6 | 2026-08-12 | Artificial Analysis 综合指数 61（与 GPT-5.6 Sol 持平） | 否 |
 | Grok 4.7 | 2026-09-21 | 50 万 token；2/6 美元每百万 token；新安全栈 | 否 |
-| Grok 5 | 未发布 | 2026-01 官方称"在训练" | — |
+| Grok 5 Beta | 2026-12-31 | 1.8 万亿参数，开发接口限获选企业团队 [^38][^39] | 未公布权重 |
 
 ### 2.1 Grok-1：314B 与"开放权重"的起点
 
@@ -116,11 +115,15 @@ Grok 这个词来自海因莱因的小说《异乡异客》（*Stranger in a Str
 
 **Grok 4.7**（9 月 21 日）：换用更大的基础模型；更长的强化学习，题目偏向"要跑几小时"的任务；专门训练去理解 Grok Bot 的运行框架；官方说这是"最会写代码与做知识工作"的一代，API 价 2 美元/百万输入、6 美元/百万输出，50 万 token 上下文；还换了一套新的安全栈，官方称在拒答与防越狱上最强。[^25]
 
-### 2.9 Grok 5：还在训练
+### 2.9 Grok 5 从年初的融资公告走到跨年的测试版
 
 **2026 年 1 月 6 日**，xAI 在 E 轮公告里写了一句："Grok 5 正在训练中。"[^27]
 
 此后到 2026 年 12 月 24 日，官方新闻列表与发布记录里都没有 Grok 5 的发布。[^26] 2026 年 11 月，马斯克在内部承认公司在模型竞赛中落后，方向转向出租算力（详见《xAI 本纪》）。[^28]
+
+2026 年 12 月 31 日，SpaceXSI 发布 Grok 5 测试版。公司称，使用新 C++ 训练系统的这次训练历时 11 天。年初的融资公告没有给出足以辨认这次训练的细节，不能把两份公告之间的日历天数算成训练用时。[^27][^38]
+
+演示者说，他的一次会话启动了两万九千多个助手重建曼哈顿。成品里还留着合并不同版本的痕迹。自动扶梯借道电梯的安装入口，地铁要防着后来加入的功能覆盖自己的动作。各个助手如何分派、多少个同时工作，发布方没有交出可复算的记录。详见《编年·2026年12月》[曼哈顿条](../../编年/2026/12.md#grok-5-beta)。[^38][^40]
 
 ---
 
@@ -261,3 +264,6 @@ Grok 的遗产有两面：一面是开放权重与 Agent 工程的实践；另�
 [^35]: CNBC, “Tesla adding Grok AI chatbot to its cars in the UK, Europe amid regulatory probes”, 2026-02-17（经 Google News 索引核读标题与日期，原文直链待补）. 关联检索：https://news.google.com/rss/search?q=Tesla+adding+Grok+AI+chatbot+UK+Europe+regulatory+probes+CNBC&hl=en-US&gl=US&ceid=US:en
 [^36]: Grok 产品页与文档：Chat / Bot / Build / Voice / API. https://grok.com/product/grok ；https://docs.grok.com/docs/introduction
 [^37]: CNBC, “Godfather of AI blasts Musk's xAI as 'failure,' says labs are risking a 'big bubble explosion'”, 2026-06-18. https://www.cnbc.com/2026/06/18/yann-lecun-elon-musk-xai-failure-ai-labs-bubble-risk.html
+[^38]: SpaceX Super Intelligence，Introducing Grok 5，2026-12-31。演示及训练数字均为厂商自述。https://spacexsi.com/news/grok-5
+[^39]: SpaceXSI，Grok 5 Beta 开发者指南，首发时的企业访问限制与计费分档。https://docs.grok.com/developers/grok-5-beta
+[^40]: Jason Ginsberg（@JasonBud）自述，2026-12-31，见马斯克转引存档。与官方演示同源。https://www.elonmuskarchive.org/posts/2138759186758684739

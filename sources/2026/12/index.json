@@ -5383,9 +5383,98 @@
       "snapshot": "ds-801.html",
       "archived_at": "2026-12-31",
       "sha256": "b4bf2db5650f7f7a25bfb4663eedf1467f2434db344bd18e15ace1388076e0b5"
+    },
+    {
+      "ref": "[^802]",
+      "title": "SpaceX Super Intelligence，Introducing Grok 5，2026-12-31。演示及训练数字均为厂商自述",
+      "url": "https://spacexsi.com/news/grok-5",
+      "snapshot": "grok5-grok.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "50a37f6033b3da77ccba6b8536e25ad837bf4d228bd7ec1ea3a850174e4682ff"
+    },
+    {
+      "ref": "[^803]",
+      "title": "IT之家，清源，Grok 5 测试版上线，2027-01-01 08:01（北京时间）",
+      "url": "https://www.ithome.com/1/050/682.htm",
+      "snapshot": "grok5-it.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "a3b6e0c02ffb41bd59c6318cb2685c0cb20975064fa8649c26645567a008d2ca"
+    },
+    {
+      "ref": "[^804]",
+      "title": "SpaceXSI，Grok 5 Beta 开发者指南，首发时的企业访问限制与计费分档",
+      "url": "https://docs.grok.com/developers/grok-5-beta",
+      "snapshot": "grok5-api.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "85cdcb3c1b63c69efd0eb82a59dc1f36ced71e9610d1a17b19798ada04df341c"
+    },
+    {
+      "ref": "[^805]",
+      "title": "Artificial Analysis，Grok 5 首发评测，2026-12-31",
+      "url": "https://artificialanalysis.ai/zh/articles/grok-5",
+      "snapshot": "grok5-aa.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "36613d38b2cceb03e8961369bb931907c0d9218d6015ae6f37e1aaea7ceb9f4f"
+    },
+    {
+      "ref": "[^806]",
+      "title": "Jason Ginsberg（@JasonBud）自述，2026-12-31，见马斯克转引存档。与官方演示同源",
+      "url": "https://www.elonmuskarchive.org/posts/2138759186758684739",
+      "snapshot": "grok5-jason.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "a923578f4e54996442a20ac39a161768515464b4565b7db3c0052b1c940c920f"
+    },
+    {
+      "ref": "[^807]",
+      "title": "The Manhattan Project，公开演示入口。仅核页面和前端文件",
+      "url": "https://the-manhattan-project-grok.com/index.html",
+      "snapshot": "grok5-city.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "c0aaa0b9a31e7f7bf4655c521748306c4c29df84c9878e42e43a3ea633b87ae7"
+    },
+    {
+      "ref": "[^808]",
+      "title": "Grok Build，Agents Window subagents，分派、嵌套及结果回传",
+      "url": "https://docs.grok.com/build/agents-window/subagents",
+      "snapshot": "grok5-build.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "4ff6d61cefa86ec5b343755a8a6c51b9e4aa34353925efcfca6442bba6a0713d"
+    },
+    {
+      "ref": "[^809]",
+      "title": "Grok Build，Terminal UI，Agent messaging，消息传递与限制",
+      "url": "https://docs.grok.com/build/features/agent-messaging",
+      "snapshot": "grok5-agent-messaging.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "b6d66bb5f6b97a89ed46ed82b0948d240fb2373e7887971592b1140a4a128b7a"
+    },
+    {
+      "ref": "[^810]",
+      "title": "Grok Build，Terminal UI，Workflows，后台任务与预算",
+      "url": "https://docs.grok.com/build/features/workflows",
+      "snapshot": "grok5-workflows.html",
+      "status": "text_excerpt_only",
+      "archived_at": "2027-01-01",
+      "sha256": "69a54e5d076efdbe11398eeeceae8767464debf3f7617e606855a78bef5e0ff5"
+    },
+    {
+      "ref": "[^811]",
+      "title": "曼哈顿演示核读记",
+      "local_note": "2026-12-31-grok5-manhattan.md",
+      "url": "https://the-manhattan-project-grok.com/assets/clutter/SOURCES.md",
+      "status": "public_artifacts_checked",
+      "snapshot": null
     }
   ],
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "previous_citations": [
     {
       "ref": "[^59]",

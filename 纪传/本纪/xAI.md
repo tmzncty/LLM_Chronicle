@@ -183,7 +183,7 @@ Grok-1 是 3140 亿参数的混合专家模型（MoE），每个 token 只有 25
 
 算力方面，9 月马斯克称 Colossus 2 会在年底前把 Nvidia 芯片数量再翻一倍；不同媒体转述的数字在 99 万到 121 万块之间，口径不一，本纪按存疑处理。[^51]
 
-截至 2026 年 12 月 24 日，**Grok 5 仍未发布**；官方发布记录里最新的主线模型还是 Grok 4.7。[^42]
+12 月 24 日查发布记录时，最新的主线模型还是 Grok 4.7。[^42] 12 月 31 日，SpaceXSI 开放 Grok 5 测试。公司同时展示了一次会话调度约两万九千个助手制作的曼哈顿。公众可进演示，开发接口只给获选的企业团队。[^60][^61] 见《编年·2026年12月》[曼哈顿条](../../编年/2026/12.md#grok-5-beta)。
 
 ### 5.8 年末：诉讼与动荡
 
@@ -300,3 +300,5 @@ xAI 的三年可以概括成一句话：它用马斯克的速度建起了一个�
 [^57]: xAI, “Grok goes Global with KSA”, 2025-11-19. https://spacexsi.com/news/grok-goes-global ；xAI, “Supporting the DOW's mission with AI”, 2025-12-22. https://spacexsi.com/news/us-gov-dept-of-war ；xAI, “xAI and El Salvador Pioneer the World's First Nationwide AI Education Program”, 2025-12-11. https://spacexsi.com/news/el-salvador-partnership
 [^58]: Invezz / AI Weekly 等对 2026-12-21 马斯克“3T 参数 Grok”说法的报道彼此不一致；未见 xAI 官方公告，本纪不采信具体参数。经 Google News 索引核读，原文直链待补。 关联检索：https://news.google.com/rss/search?q=Musk+teases+3T+parameter+Grok&hl=en-US&gl=US&ceid=US:en
 [^59]: TechCrunch, “Meet Black Forest Labs, the startup powering Elon Musk’s unhinged AI image generator”, 2024-08-14（经 Google News 索引核读标题与日期，原文直链待补）. https://news.google.com/rss/search?q=Black+Forest+Labs+Grok+image+generator+TechCrunch&hl=en-US&gl=US&ceid=US:en
+[^60]: SpaceX Super Intelligence，Introducing Grok 5，2026-12-31。演示及训练数字均为厂商自述。https://spacexsi.com/news/grok-5
+[^61]: SpaceXSI，Grok 5 Beta 开发者指南，首发时的企业访问限制与计费分档。https://docs.grok.com/developers/grok-5-beta
