@@ -5105,6 +5105,47 @@
       "sha256": "7daed8f19d81cbb5a1675c9871cdb0dc7d1760af08c9ffd2ced91e072911482b"
     },
     {
+      "ref": "[^828]",
+      "title": "《Neo的失业手记》分节摘记与五人对读",
+      "url": null,
+      "local_note": "2026-12-31-neo-time-to-learn-ai.md",
+      "snapshot": null,
+      "status": "user_supplied_text_reviewed_original_provenance_unknown",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^829]",
+      "title": "Will Wolf，自拟机器学习课程计划，2016-07-29",
+      "url": "https://willwolf.io/2016/07/29/my-open-source-machine-learning-masters-in-casablanca-morocco/",
+      "snapshot": null,
+      "status": "first_person_account_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^829]",
+      "title": "Will Wolf，Joining ASAPP，2017-09-09",
+      "url": "https://willwolf.io/2017/09/09/joining-asapp/",
+      "snapshot": null,
+      "status": "first_person_account_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^829]",
+      "title": "Will Wolf，全职自修复盘，2018-02-03",
+      "url": "https://willwolf.io/2018/02/03/practical-guide-open-source-ml-masters/",
+      "snapshot": null,
+      "status": "first_person_account_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^830]",
+      "title": "Barrie Segal，you're so behind，2026-04-20",
+      "url": "https://thefleshreport.substack.com/p/youre-so-behind",
+      "snapshot": null,
+      "status": "first_person_account_snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
       "ref": "[^767]",
       "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能 - IT之家",
       "url": "https://www.ithome.com/1/050/652.htm",
