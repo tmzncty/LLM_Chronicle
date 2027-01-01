@@ -5472,6 +5472,118 @@
       "url": "https://the-manhattan-project-grok.com/assets/clutter/SOURCES.md",
       "status": "public_artifacts_checked",
       "snapshot": null
+    },
+    {
+      "ref": "[^812]",
+      "title": "River AI, Introducing River-1-Base, 2026-12-31",
+      "url": "https://river.ai/river-1-base",
+      "snapshot": null,
+      "status": "official_source_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^813]",
+      "title": "River-1-Base 权重文件列表",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/tree/main",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^814]",
+      "title": "River Open Model License Agreement, 2026-12-31",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/raw/main/LICENSE",
+      "snapshot": null,
+      "status": "official_license_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^815]",
+      "title": "Runtimewire, River AI releases a 2.66-trillion-parameter model, 2026-12-31",
+      "url": "https://runtimewire.com/article/river-ai-river-1-base-open-weights",
+      "snapshot": null,
+      "status": "secondary_reporting_not_independent_benchmark_snapshot_pending"
+    },
+    {
+      "ref": "[^816]",
+      "title": "Agnes 3.1 Flash 模型卡",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^817]",
+      "title": "Agnes 3.1 Pro 模型卡",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^818]",
+      "title": "Agnes 3.1 Flash 提交历史",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash/commits/main",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^819]",
+      "title": "Agnes 3.1 Pro 提交历史",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/commits/main",
+      "snapshot": null,
+      "status": "official_repository_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^820]",
+      "title": "Agnes 3.1 Pro LICENSE（Qwen Community License 1.0）",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/LICENSE",
+      "snapshot": null,
+      "status": "official_license_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^821]",
+      "title": "LocalLLaMA，Agnes Pro 用户讨论，2026-12-31—2027-01-01",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yy0yab/agnesaiagnes31pro_moe_147b_a83b/",
+      "snapshot": null,
+      "status": "community_self_reports_snapshot_pending"
+    },
+    {
+      "ref": "[^822]",
+      "title": "LocalLLaMA，Agnes Flash 用户讨论",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yy0ae2/agnesaiagnesflash31_moe_42ba44b/",
+      "snapshot": null,
+      "status": "community_self_reports_snapshot_pending"
+    },
+    {
+      "ref": "[^823]",
+      "title": "Basalt issue #5672，Agnes Pro 部署与架构讨论",
+      "url": "https://github.com/jesdga95/basalt/issues/5672",
+      "snapshot": null,
+      "status": "independent_developer_observation_snapshot_pending"
+    },
+    {
+      "ref": "[^824]",
+      "title": "OpenAI Math, History, December 31, 2026",
+      "url": "https://github.com/openai/math/blob/main/history.md?ref=runtimewire",
+      "snapshot": null,
+      "status": "primary_repository_claim_not_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^825]",
+      "title": "OpenAI, The arithmetic tensor curve, Paper VII, December 30 edition",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/README.md",
+      "snapshot": null,
+      "status": "primary_preprint_claim_not_verified_snapshot_pending"
+    },
+    {
+      "ref": "[^826]",
+      "title": "OpenAI Status, Elevated errors with ChatGPT Work and Projects, 2026-12-31 PST",
+      "url": "https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S",
+      "snapshot": null,
+      "status": "official_incident_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^827]",
+      "title": "Claude Status，iOS 购买失败与延迟事故，2026-12-31—2027-01-01 UTC",
+      "url": "https://status.claude.com/?trk=public_post_comment-text",
+      "snapshot": null,
+      "status": "official_incident_reviewed_snapshot_pending"
     }
   ],
   "updated_at": "2027-01-01",

@@ -45,6 +45,8 @@
 | DeepSeek 原厂（12月29日） | 官方状态均已恢复 | [历史页](https://status.deepseek.com/history?month=2026-12) 三次性能下降34、28、40分钟 | [用户报告](https://downforeveryoneorjustme.com/deepseek) 有迟缓、错误及API异常，前两次归并为较长时段 | 原因、失败比例、各托管商状态未核；状态时长非全站连续停机 | **同模型不同端点的可用性须分别观察** |
 | Codex Cloud（12月28日 UTC / 29日北京时间） | Plus / Pro / Business 公告 | [官方社区](https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446) iPhone/iPad 浏览器交互预览 | 用户回帖预期省去个人 MacBook 远程常驻，非独立任务实测 | [官方帮助](https://help.openai.com/en/articles/20001545-using-codex-cloud) 说明原生构建、签名及安装仍需 Mac/Xcode；不支持 Android/Watch 预览；真机、发布、配额及可靠性未核 | **预览能力不等于生产发布完成** |
 | Copilot code review（12月30日） | Business / Enterprise 默认计费切换 | [公告](https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/) 未保存选择的合格组织承担成员审查AI credits | [官方文档](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) 列出新默认与Actions成本 | 未实查账单；已选设置及不合格账户例外；不改变访问权限 | **计费主体与访问、单位价格及成功率分开** |
+| ChatGPT Work / Projects（12月31日PST；1月1日北京时间） | 官方称恢复 | [状态报告](https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S) 部分用户发消息错误，约18分钟 | 官方事故披露；独立影响比例未核 | 未公布原因、任务状态是否受损及重试结果 | **可用性恢复与任务状态完整性分开** |
+| Claude iOS 购买（12月31日—1月1日UTC） | 官方称恢复 | [状态页](https://status.claude.com/?trk=public_post_comment-text) 购买失败或延迟，受影响6小时10分；随后发布解决公告 | 官方建议已扣款未见计划者恢复购买，非重复购买 | 退款规模、独立影响率未披露；非推理API全面停机 | **支付成功与访问权益交付是不同状态** |
 
 ---
 
