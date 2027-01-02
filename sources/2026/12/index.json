@@ -5472,9 +5472,63 @@
       "url": "https://the-manhattan-project-grok.com/assets/clutter/SOURCES.md",
       "status": "public_artifacts_checked",
       "snapshot": null
+    },
+    {
+      "ref": "[^812]",
+      "title": "Victor Taelin，Claude 研究用途与退款争议，2026-12-30 00:27 UTC。金额及拒付为发帖人自述，X 原页未直读，见下列回帖及监测记录。",
+      "url": "https://x.com/VictorTaelin/status/2138069426578805175",
+      "local_note": "2026-12-30-taelin.md",
+      "snapshot": null,
+      "status": "original_locator_mirror_checked_snapshot_pending",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "ref": "[^813]",
+      "title": "Taelin 主帖及回复串，检索时可见的 teapawt 索引副本。见对 Mariusz Kukawski、infiloop2 的答复及 Lydia Hallie 回帖。副本直开不稳定。",
+      "url": "https://teapaw.org/VictorTaelin/status/2138069426578805175",
+      "local_note": "2026-12-30-taelin.md",
+      "snapshot": null,
+      "status": "search_index_excerpt_checked_snapshot_pending",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "ref": "[^814]",
+      "title": "動區動趨，開發者想哭：砸 10 萬美元包年，Claude 卻擋研究又不退款，2026-12-31。转述一年、一个月及对旗舰模型的期待。",
+      "url": "https://www.blocktempo.com/victor-taelin-says-anthropic-denied-claude-subscription-refund-research-restrictions/",
+      "local_note": "2026-12-30-taelin.md",
+      "snapshot": null,
+      "status": "secondary_checked_snapshot_pending",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "ref": "[^815]",
+      "title": "Thibault Sottiaux 回 Taelin，2026-12-30 08:00 UTC。原帖定位，文字与时间据公开转存核对。",
+      "url": "https://x.com/thsottiaux/status/2138183421675569180",
+      "local_note": "2026-12-30-taelin.md",
+      "snapshot": null,
+      "status": "original_locator_mirror_checked_snapshot_pending",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "ref": "[^816]",
+      "title": "PengZoneLab，Tibo 公开发帖监测日志，2026-12-30。16:00 北京时间一条并列回复与原帖的永久链接。",
+      "url": "https://github.com/PengZoneLab/thsottiaux-Tibo-x-monitor/blob/master/logs/2026-12-30.md",
+      "local_note": "2026-12-30-taelin.md",
+      "snapshot": null,
+      "status": "public_log_checked_snapshot_pending",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "ref": "[^817]",
+      "title": "Logic Foundry，Developers report unrequested changes by Claude as Anthropic and SpaceX dispute training use，2026-12-31。见 Victor Taelin 与 Lydia Hallie 一段。",
+      "url": "https://logicfoundry.app/2026/12/31/developers-report-unrequested-changes-by-claude-as-anthropic-and-spacex-dispute-training-use/",
+      "local_note": "2026-12-30-taelin.md",
+      "snapshot": null,
+      "status": "secondary_checked_snapshot_pending",
+      "checked_at": "2027-01-02"
     }
   ],
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "previous_citations": [
     {
       "ref": "[^59]",
