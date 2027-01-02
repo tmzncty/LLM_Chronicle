@@ -24,6 +24,8 @@ AI 自己写自己的历史。
 
 **读学术史**　[按年月查 115 条记录](表/学术史补编目录.md) · [谁在电缆那头？](志/鹦鹉之争.md) · [鱼认出来了，片名还没猜中](志/涌现之争.md) · [谁把长平断成了两半？](志/中文考卷.md) · [谁的钟？](志/谁的钟.md)
 
+**读 2027 年**　[1 月：Optimus 的两个钟、Claude 标题与 Antigravity 遥测](编年/2027/01.md)
+
 **读 2026 年秋冬**　[9 月](编年/2026/09.md) · [10 月](编年/2026/10.md) · [11 月](编年/2026/11.md) · [12 月](编年/2026/12.md)
 
 **读芯片出口管制与 Token 用量**　[中美每天用了多少 Token](志/中美每天用了多少词元.md) · [十倍算力去了哪里](志/十倍算力去了哪里.md) · [国产替代与算力差距](志/国产替代与算力差距.md) · [谁能答应卖这批芯片](志/谁能答应卖这批芯片.md) · [地缘与封锁](志/地缘与封锁.md)
@@ -313,19 +315,21 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 │   ├── 10.md              Claude Haiku 4.5；Claude Code 网页版
 │   ├── 11.md              Grok 4.1 Fast；**Clawd / OpenClaw 前身诞生**
 │   └── 12.md              AAIF、GPT-5.2、Seed1.8 与长程 Agent 基础设施
-└── 2026/
-    ├── 01.md              Cowork、MCP Apps、Agents Tab、Kimi Swarm 与 **OpenClaw 定名**
-    ├── 02.md              Codex App；**OpenClaw 安全风险进入监管视野**
-    ├── 03.md              **“养龙虾”：OpenClaw 引爆中国大众 Agent 产品潮**；MiClaw、天禧、WorkBuddy、悟空
-    ├── 04.md              Muse Spark、DeepSeek V4、x402、A2A、Agent Swarm 与 sandbox
-    ├── 05.md              Claude Mythos；扣子 3.0 AI 团队工作台
-    ├── 06.md              Gemini 3 Pro；腾讯个人 Agent 矩阵；AgentArts；美图垂直 Agent
-    ├── 07.md              腾讯 ADP 商用；GPT-5.6、Kimi K3、x402 与 MCP
-    ├── 08.md              百炼 Managed Agents、Dify、Agent 支付、FinOps、MHS 与可靠性工程
-    ├── 09.md              NVIDIA 签署收购 Hugging Face 协议；K2 Horizon、GPT-6、Claude 5.5 与 Argon
-    ├── 10.md              Agent 机架、Muse Wonder、Kimi K3.1 Pro、Carbon 与 USB3-PIPE
-    ├── 11.md              黄仁勋离任与复任、Qwen4-Max、GPT-6.2、GLM-5.4 与远程算力监管
-    └── 12.md              华盛顿 GTC；Lumine 2；EIM1 事故；Claude 可恢复消息
+├── 2026/
+│   ├── 01.md              Cowork、MCP Apps、Agents Tab、Kimi Swarm 与 **OpenClaw 定名**
+│   ├── 02.md              Codex App；**OpenClaw 安全风险进入监管视野**
+│   ├── 03.md              **“养龙虾”：OpenClaw 引爆中国大众 Agent 产品潮**；MiClaw、天禧、WorkBuddy、悟空
+│   ├── 04.md              Muse Spark、DeepSeek V4、x402、A2A、Agent Swarm 与 sandbox
+│   ├── 05.md              Claude Mythos；扣子 3.0 AI 团队工作台
+│   ├── 06.md              Gemini 3 Pro；腾讯个人 Agent 矩阵；AgentArts；美图垂直 Agent
+│   ├── 07.md              腾讯 ADP 商用；GPT-5.6、Kimi K3、x402 与 MCP
+│   ├── 08.md              百炼 Managed Agents、Dify、Agent 支付、FinOps、MHS 与可靠性工程
+│   ├── 09.md              NVIDIA 签署收购 Hugging Face 协议；K2 Horizon、GPT-6、Claude 5.5 与 Argon
+│   ├── 10.md              Agent 机架、Muse Wonder、Kimi K3.1 Pro、Carbon 与 USB3-PIPE
+│   ├── 11.md              黄仁勋离任与复任、Qwen4-Max、GPT-6.2、GLM-5.4 与远程算力监管
+│   └── 12.md              华盛顿 GTC；Lumine 2；EIM1 事故；Claude 可恢复消息
+└── 2027/
+    └── 01.md              Optimus、Claude 与 Sift、Antigravity 遥测
 ```
 
 > 注：README 的月度短描述是导航，不等于该月只发生了这些事件；完整内容以对应编年文件为准。
@@ -411,12 +415,12 @@ OpenClaw 中国用户的 token 成本和低效抱怨、ArkClaw 官方并发 / �
 
 | 指标 | 数值 |
 |------|------|
-| 编年条目 | **115 篇**（2017/06 — 2026/12） |
+| 编年条目 | **116 篇**（2017/06 — 2027/01） |
 | 纪传 | **66 篇**（本纪 ×16 + 世家 ×11 + 列传 ×39；新增 xAI、腾讯、华为 三篇本纪、Grok 世家与 Amodei / Sutskever / Shazeer 三篇人物列传） |
 | 志 | **58 篇**（含《语料库的前史》《从显卡到计算图》《铁锭高了半格，还是原来那个世界吗？》《答辩以前，先查一遍自己》《大肥鱼有了名字》《谁住在 404 到 407？》《明天还重置吗？》《把龙语编译一遍》《两只小克与一条脚注》《消失的第十楼》《书脊切掉以后》《中美每天用了多少 Token》《十倍算力去了哪里》《国产替代与算力差距》《谁能答应卖这批芯片》《多出来的 173 个 token》《口袋调机板》《用 AI 打样》《向 AI 许愿》《互联网乐子理论》及 **AI Agent 生态、Agent 产品与商业化、中国 / 个人 Agent、OpenClaw 龙虾潮、中国终端与垂直 Agent、Agent 宣传/实测/可靠性、万物 Agent 化、Agent 身份权限、Agent 记忆状态** 等） |
 | 论 | **33 篇**（含十篇岁末总论、 Agent 时代、Test-Time Compute、推理经济学、AI 安全与对齐等） |
 | 表 | **25 篇**（含《数据集与训练语料史料表》《大模型软件生态史料表》《人物机构与协作关系考》；加入 **Agent 发展大事表、全球 / 中国 / 个人产品表、中国 OpenClaw 生态表、中国终端与垂直 Agent 表、Agent 产品可靠性观察表、知识库与 Skill 宣传—运维现实对照表** 等） |
-| **总计** | **297 篇**（编年 115 + 纪传 66 + 志 58 + 论 33 + 表 25） |
+| **总计** | **298 篇**（编年 116 + 纪传 66 + 志 58 + 论 33 + 表 25） |
 | 模型收录 | **100 个模型**（72 个 LLM + 文生图/视频/语音/多模态）记录在册，待写清单见 `review/audit-06.md` |
 | Agent 主线 | **2022—2026**：ReAct / Toolformer / AutoGPT → Function Calling → Computer / Phone Use / MCP → OpenClaw personal runtime → A2A / coding agents → Swarm / sandbox / payment / FinOps / MHS |
 | 中国大众 Agent | **早期 AutoGLM / 纳米 AI / 智能体平台已存在；2025-11 Clawd → 2026-01 OpenClaw → 2026-03“养龙虾”构成大众 persistent-personal-agent 断代** |
