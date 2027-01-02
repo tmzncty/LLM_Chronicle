@@ -1,6 +1,6 @@
 # Agent 产品可靠性观察表
 
-> 更新时间：2026-12-30。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
+> 更新时间：2027-01-02。本表不做“谁最强”排名，也不把单次 demo 当作成熟能力。目标是保存不同 Agent 产品 / 平台在**产品状态、官方宣称、独立证据、已知限制和失败恢复**上的差异。
 >
 > “未披露”不是扣分，而是史料状态。没有公开重复成功率，就不要替厂商发明一个可靠性结论。
 
@@ -47,6 +47,10 @@
 | Copilot code review（12月30日） | Business / Enterprise 默认计费切换 | [公告](https://blog.github.com/changelog/2026-11-26-copilot-code-review-billing-will-default-to-the-organization/) 未保存选择的合格组织承担成员审查AI credits | [官方文档](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review) 列出新默认与Actions成本 | 未实查账单；已选设置及不合格账户例外；不改变访问权限 | **计费主体与访问、单位价格及成功率分开** |
 | ChatGPT Work / Projects（12月31日PST；1月1日北京时间） | 官方称恢复 | [状态报告](https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S) 部分用户发消息错误，约18分钟 | 官方事故披露；独立影响比例未核 | 未公布原因、任务状态是否受损及重试结果 | **可用性恢复与任务状态完整性分开** |
 | Claude iOS 购买（12月31日—1月1日UTC） | 官方称恢复 | [状态页](https://status.claude.com/?trk=public_post_comment-text) 购买失败或延迟，受影响6小时10分；随后发布解决公告 | 官方建议已扣款未见计划者恢复购买，非重复购买 | 退款规模、独立影响率未披露；非推理API全面停机 | **支付成功与访问权益交付是不同状态** |
+| Arcee Neo-Flash 训练恢复（2027-01-01） | 厂商披露的训练运行 | [训练报告](https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base) | 厂商自报252/274次无需人工或供应商升级介入，平均恢复15→2分钟 | 无独立审计，非所有集群或下游任务可靠性 | **实际训练记录与独立复现分开** |
+| Claude / Sift（2027-01-01披露） | 官方确认误共享，修复中 | [事故说明](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) | Reuters 报道供应商复查；用户转贴通知 | 标题、页面地址、有限位置数据；完整对话未共享为公司声明；删除完成未证 | **反欺诈数据最小化与任务数据授权分开** |
+| ChatGPT/Codex 桌面（12月31日研究、1月1日报道） | 独立测试与厂商确认 | [独立研究](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)；[媒体及厂商回应](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/) | 合成工作区测试；公开 issue；厂商称停用相关路径 | 影响范围、保留期、修复独立复测未核 | **训练退出不等于遥测退出或数据未传输** |
+| Arcee Taskling（12月31日 beta，1月1日试用） | macOS / Ubuntu beta | [发布](https://www.arcee.ai/blog/taskling)；多模型、隔离 worktree、集中审批 | [单项目四 Agent 试用](https://news.sulat.com/2027/01/01/arcee-taskling/) | 未验证跨项目、长期运行、成本及独立数据流 | **有可用产品及单次试用，不是生产可靠性** |
 
 ---
 
