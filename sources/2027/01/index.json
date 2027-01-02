@@ -49,7 +49,189 @@
       "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion?utm_campaign=copilot_fusion_usage_2026&utm_medium=banner&utm_source=github",
       "snapshot": null,
       "status": "official_pricing_terms_reviewed_snapshot_pending"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Arcee AI, Introducing Neo-Flash-Base & Neo-Lite-Base, 2027-01-01",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "snapshot": null,
+      "status": "official_training_report_snapshot_pending"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Arcee AI, Neo-Flash-Base 模型卡",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "snapshot": null,
+      "status": "official_model_card_snapshot_pending"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Arcee AI, Neo-Lite-Base 模型卡",
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "snapshot": null,
+      "status": "official_model_card_snapshot_pending"
+    },
+    {
+      "ref": "[^11]",
+      "title": "Unite.AI, Arcee AI Makes Two Neo Base Models Available For Fine-Tuning, 2027-01-01",
+      "url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
+      "snapshot": null,
+      "status": "secondary_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^12]",
+      "title": "LocalLLaMA, Neo-Lite-Base 讨论，2027-01-01—02",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyzl9u/arceeaineolitebase_hugging_face/",
+      "snapshot": null,
+      "status": "community_reaction_snapshot_pending"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Anthropic, Chat titles and location data erroneously shared with our fraud prevention provider",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "snapshot": null,
+      "status": "official_incident_snapshot_pending"
+    },
+    {
+      "ref": "[^14]",
+      "title": "Reuters, Anthropic to audit data practices, vendor ties after privacy incidents, 2027-01-01",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^15]",
+      "title": "r/Anthropic，用户转贴通知，2027-01-01",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yyl58x/we_unintentionally_sent_chat_project_and_artifact/",
+      "snapshot": null,
+      "status": "community_notice_copy_snapshot_pending"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Anthropic, Age assurance on Claude，2027-01-02 核读",
+      "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
+      "snapshot": null,
+      "status": "official_access_policy_snapshot_pending"
+    },
+    {
+      "ref": "[^17]",
+      "title": "New York General Business Law §1428，登记与披露条款",
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+      "snapshot": null,
+      "status": "official_statute_snapshot_pending"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Reuters, New York’s AI safety law takes effect, 2027-01-01",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^19]",
+      "title": "纽约州长公告转载，RAISE Act now in effect, 2027-01-01",
+      "url": "https://www.einnews.com/pr_news/966098595/governor-hochul-holds-ai-developers-accountable-as-new-york-s-nation-leading-raise-act-now-in-effect",
+      "snapshot": null,
+      "status": "official_release_republication_snapshot_pending"
+    },
+    {
+      "ref": "[^20]",
+      "title": "美国政府出版局，S.6088 送呈本，2026-12-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "snapshot": null,
+      "status": "official_enrolled_bill_snapshot_pending"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Reuters, US restricts China’s access to AI chips following Nvidia scandal, 2027-01-01",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^22]",
+      "title": "SpaceXSI 2027-01-02 01:01 UTC 公告，原帖存档镜像",
+      "url": "https://elonmuskarchive.org/fr/posts/rt-2139165034978718117",
+      "snapshot": null,
+      "status": "official_statement_mirror_snapshot_pending"
+    },
+    {
+      "ref": "[^23]",
+      "title": "SpaceXSI, Acceptable Use Policy，2027-01-02 核读",
+      "url": "https://spacexsi.com/legal/acceptable-use-policy",
+      "snapshot": null,
+      "status": "official_current_policy_snapshot_pending"
+    },
+    {
+      "ref": "[^24]",
+      "title": "Kingy AI, Grok 5 terms，2027-01-02 UTC 条款复查",
+      "url": "https://kingy.ai/blog/grok-5-terms/",
+      "snapshot": null,
+      "status": "independent_terms_check_snapshot_pending"
+    },
+    {
+      "ref": "[^25]",
+      "title": "Clark Holton / Mooth, ChatGPT Desktop uploads local code with training and analytics off, 2026-12-31",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "snapshot": null,
+      "status": "independent_research_snapshot_pending"
+    },
+    {
+      "ref": "[^26]",
+      "title": "OpenAI Codex issue #71941, 2026-12-31",
+      "url": "https://github.com/openai/codex/issues/71941",
+      "snapshot": null,
+      "status": "public_issue_snapshot_pending"
+    },
+    {
+      "ref": "[^27]",
+      "title": "The Decoder, OpenAI desktop app privacy opt-outs, 2027-01-01；含负责人回应",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^28]",
+      "title": "Arcee AI, Introducing Taskling, 2026-12-31",
+      "url": "https://www.arcee.ai/blog/taskling",
+      "snapshot": null,
+      "status": "official_product_release_snapshot_pending"
+    },
+    {
+      "ref": "[^29]",
+      "title": "Arcee AI, Taskling 下载及说明仓库",
+      "url": "https://github.com/arcee-ai/taskling",
+      "snapshot": null,
+      "status": "official_distribution_snapshot_pending"
+    },
+    {
+      "ref": "[^30]",
+      "title": "Sulat, Arcee Taskling hands-on, 2027-01-01",
+      "url": "https://news.sulat.com/2027/01/01/arcee-taskling/",
+      "snapshot": null,
+      "status": "independent_single_trial_snapshot_pending"
+    },
+    {
+      "ref": "[^31]",
+      "title": "NPC Observer, China Solicits Public Comment on Draft Artificial Intelligence Law, 2026-12-31",
+      "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "snapshot": null,
+      "status": "legislative_document_mirror_snapshot_pending"
+    },
+    {
+      "ref": "[^32]",
+      "title": "AP, China calls for strict controls on AI, 2027-01-01",
+      "url": "https://apnews.com/article/e34d158cbfe2de7c2b17d6243a0eba77",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
+    },
+    {
+      "ref": "[^33]",
+      "title": "Financial Times, China calls on AI developers to control extreme risks, 2027-01-01",
+      "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946",
+      "snapshot": null,
+      "status": "independent_reporting_snapshot_pending"
     }
   ],
-  "updated_at": "2027-01-01"
+  "updated_at": "2027-01-02"
 }
