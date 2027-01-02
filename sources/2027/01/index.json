@@ -1,0 +1,186 @@
+{
+  "month": "2027-01",
+  "updated_at": "2027-01-02",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "杨立昆问 2030 年机器人靠什么作决定，1 月 1 日",
+      "url": "https://x.com/ylecun/status/2139020542518735317",
+      "snapshot": null,
+      "status": "locator_only_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "X 原帖定位，文字据下列报道核对。"
+    },
+    {
+      "ref": "[^2]",
+      "title": "马斯克答杨立昆，谈功耗、延迟与视频压缩",
+      "url": "https://x.com/elonmusk/status/2139032942047318245",
+      "snapshot": null,
+      "status": "locator_only_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "X 原帖定位。"
+    },
+    {
+      "ref": "[^3]",
+      "title": "马斯克谈卷积与自回归解码器",
+      "url": "https://x.com/elonmusk/status/2139054172116840614",
+      "snapshot": null,
+      "status": "locator_only_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "X 原帖定位。"
+    },
+    {
+      "ref": "[^4]",
+      "title": "马斯克说明两块芯片接力工作",
+      "url": "https://x.com/elonmusk/status/2139085798461042874",
+      "snapshot": null,
+      "status": "locator_only_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "X 原帖定位。"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Drive Tesla，Optimus 的动作间隔与视觉延迟",
+      "url": "https://driveteslacanada.ca/news/tesla-optimus-reaction-speed/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "2027-01-01。引述原帖，非独立测试。"
+    },
+    {
+      "ref": "[^6]",
+      "title": "AICoder，马斯克与杨立昆的问答次序及原帖链接",
+      "url": "https://aicoder.com/news/news-20270102-x-discussion-elon-musk-yann-lecun-optimus-robot-brain-architecture",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "2027-01-02。与 IT 之家据同一组发言。"
+    },
+    {
+      "ref": "[^7]",
+      "title": "IT 之家，马斯克、杨立昆谈机器人实时控制",
+      "url": "https://www.ithome.com/1/050/945.htm",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "2027-01-02。中文报道。"
+    },
+    {
+      "ref": "[^8]",
+      "title": "Kevin Black、Manuel Y. Galliker、Sergey Levine，Real-Time Execution of Action Chunking Flow Policies",
+      "url": "https://arxiv.org/abs/2506.07339",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "2025 年，见摘要。另一个研究组的方法。"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Ramirez v. Anthropic, PBC，3:27-cv-00002，文书 1",
+      "url": "https://www.courtlistener.com/docket/75597629/1/ramirez-v-anthropic-pbc/",
+      "snapshot": null,
+      "status": "locator_only_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "卷宗定位，未直接取得诉状全文；案情及诉求据下列材料转述。"
+    },
+    {
+      "ref": "[^10]",
+      "title": "AI Parabellum，Claude Users Sue Anthropic Over Chat Titles Sent to Fraud Vendor Sift",
+      "url": "https://aiparabellum.com/claude-users-sue-anthropic-chat-titles-sift/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "见当事人范围、请求救济及文末卷宗链接。"
+    },
+    {
+      "ref": "[^11]",
+      "title": "AGI Hunt，Anthropic 因 Claude 外传用户数据遭联邦集体诉讼",
+      "url": "https://agihunt.info/e/1a2d52341a33b4164858cb8a619",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "核对案号与日期，所引社交媒体材料不另计为独立证据。"
+    },
+    {
+      "ref": "[^12]",
+      "title": "Anthropic，向反欺诈服务商误传聊天标题及位置的说明",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "见各产品的时间范围、网址与位置三项。"
+    },
+    {
+      "ref": "[^13]",
+      "title": "加州刑法第 637.2 条",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=637.2",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "见 (a)，仅核金额条文，不预判本案适用。"
+    },
+    {
+      "ref": "[^14]",
+      "title": "美国法典第 18 编第 2520 条",
+      "url": "https://www.law.cornell.edu/uscode/text/18/2520",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "见 (c)(2)，法定赔偿有不同算法。"
+    },
+    {
+      "ref": "[^15]",
+      "title": "Boswell 等诉 Anthropic，3:26-cv-17205，文书 1",
+      "url": "https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "2026-12-30，起诉方律师公布的诉状，第 1、2 页。"
+    },
+    {
+      "ref": "[^16]",
+      "title": "Alexey Fateev，Antigravity Desktop 2.43.1 遥测测试",
+      "url": "https://x.com/superalesha/status/2139166841587237244",
+      "snapshot": null,
+      "status": "locator_only_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "2027-01-02。X 原帖定位；数值据后列作者署名图表核对。"
+    },
+    {
+      "ref": "[^17]",
+      "title": "Fateev，开启遥测时的请求示意图",
+      "url": "https://dl.xabcnews.com/files/bxh6xo6a6ku0zacdcjrtd0v2o.jpg",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "转载图，见平台、版本及测试标记说明。"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Fateev，开关对照表",
+      "url": "https://dl.xabcnews.com/files/lob6hjuwgg5eufyemr74aqdwe.jpg",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "转载图，见左上方统计口径、下方标记矩阵与最底行注记。"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Antigravity 遥测：.env 密钥为何会进分析流量",
+      "url": "https://xsinews.com/articles/e1ff2b57-6f92-4aaa-99c5-698b7dbf3d54?lang=en",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "两图的转载页，非另一组测量。"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Google Antigravity，Settings",
+      "url": "https://antigravity.google/docs/settings/",
+      "snapshot": null,
+      "status": "reviewed_snapshot_pending",
+      "checked_at": "2027-01-02",
+      "note": "见桌面端 Account 下的 Enable Telemetry 说明。"
+    }
+  ]
+}
