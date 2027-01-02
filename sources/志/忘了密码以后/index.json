@@ -1,0 +1,233 @@
+{
+  "topic": "忘了密码以后",
+  "checked_at": "2027-01-01",
+  "local_note": "README.md",
+  "record_extract": "records.json",
+  "sources": [
+    {
+      "ref": "[^1]",
+      "title": "CVE 项目公开记录下载说明",
+      "url": "https://www.cve.org/Downloads",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^2]",
+      "title": "kernel.org 成为 CNA，2024-02-13",
+      "url": "https://www.cve.org/Media/News/item/news/2024/02/13/kernel-org-Added-as-CNA",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^3]",
+      "title": "内核项目说明分配原则",
+      "url": "https://docs.kernel.org/process/cve.html",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^4]",
+      "title": "Stack.watch 按产品归类的年度读数",
+      "url": "https://stack.watch/product/linux/linux-kernel/",
+      "snapshot": "stack-watch-years.html",
+      "status": "partial_excerpt",
+      "checked_at": "2027-01-01",
+      "archived_at": "2027-01-01",
+      "sha256": "fee0a0888b550075e27240b642e9ac86dffbcc6e0034b98df987c3d15f5e6c14",
+      "source_response_sha256": "07c7b452330f77abbac1048d5eb00ac69cd18e5a6573772c535f6d56405cedd4"
+    },
+    {
+      "ref": "[^5]",
+      "title": "Safeguard 按 NVD 发布季度和 kernel.org 分配方统计",
+      "url": "https://safeguard.sh/resources/blog/linux-kernel-cna-how-kernel-cves-are-assigned-and-what-to-do-with-them",
+      "snapshot": "safeguard-quarter.html",
+      "status": "partial_excerpt",
+      "checked_at": "2027-01-01",
+      "archived_at": "2027-01-01",
+      "sha256": "2028e7b89f4b55164039f54c946203e873b95042f0c0a7b3fad8278b8e30320a",
+      "source_response_sha256": "4f665f0b2411758bc64d3de04758e12b0d5c2d5773a1ac081820a3b856c1eb9b"
+    },
+    {
+      "ref": "[^6]",
+      "title": "Greg Kroah-Hartman，Linux Foundation 欧洲报告前言，第 4 页",
+      "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/WorldofOS_EUSpotlight_2026_V4.pdf?hsLang=en#page=4",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^7]",
+      "title": "Jonathan Corbet，Kernel Recipes 现场报道，2026-10-01",
+      "url": "https://lwn.net/Articles/1096908/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^8]",
+      "title": "OpenAI，A thousand fewer paths to root，2026-11-04",
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^9]",
+      "title": "Microsoft FORGE Lab，Lessons from 59 Linux Kernel Bug Reports，2026-11-11",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
+      "snapshot": "microsoft-age.html",
+      "status": "partial_excerpt",
+      "checked_at": "2027-01-01",
+      "archived_at": "2027-01-01",
+      "sha256": "a1a49a9095045c2933089924067c36d2ab9156f1c5f769afc55b7ecff6ca3f74",
+      "source_response_sha256": "d2e8618dcfac00d545ea1fe5dc1441431b3c2940da0647caa67093d1a732a579"
+    },
+    {
+      "ref": "[^10]",
+      "title": "Theori 对 Copy Fail 发现过程的说明，2026-04-30",
+      "url": "https://theori.io/news/b4f3a408-ed43-441e-844d-4e59259e5a7b",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^11]",
+      "title": "depthfirst 对 AF_UNIX 问题的署名说明，2026-09-22",
+      "url": "https://depthfirst.com/research/containers-are-no-longer-safe",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^12]",
+      "title": "XFSTango 披露信，致谢部分，2026-09-03",
+      "url": "https://www.openwall.com/lists/oss-security/2026/09/03/1",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^13]",
+      "title": "Vghost 披露信，致谢部分，2026-10-14",
+      "url": "https://www.openwall.com/lists/oss-security/2026/10/14/2",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^14]",
+      "title": "PinTheft 发现者署名的邮件引文，2026-05-19",
+      "url": "https://openwall.com/lists/oss-security/2026/05/19/37",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^15]",
+      "title": "SC Media 对 Fragnesia 研究者与工具的报道",
+      "url": "https://www.scworld.com/news/new-linux-privilege-escalation-flaw-fragnesia-disclosed-poc-available",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^16]",
+      "title": "NGINX 安全公告",
+      "url": "https://nginx.org/en/security_advisories.html",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^17]",
+      "title": "NVD 的 WebITR 条目",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2025-9256",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^18]",
+      "title": "Apple，iOS 18.6 与 iPadOS 18.6 公告",
+      "url": "https://support.apple.com/en-us/124147",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^19]",
+      "title": "Apple，iOS 26.3 与 iPadOS 26.3 公告",
+      "url": "https://support.apple.com/en-is/126346",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^20]",
+      "title": "Apple，macOS Tahoe 26.4 公告",
+      "url": "https://support.apple.com/en-am/126794",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^21]",
+      "title": "Apple，iOS 27.2 与 iPadOS 27.2 公告",
+      "url": "https://support.apple.com/es-co/149230",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^22]",
+      "title": "Onapsis，ICM2SHELL 编号说明",
+      "url": "https://onapsis.com/blog/icm2shell-cve-2026-76964-cve-2026-89126-sap-netweaver-web-dispatcher-threat-advisory/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^23]",
+      "title": "BleepingComputer，MiniPlasma 后续修补报道",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-patches-yellowkey-greenplasma-miniplasma-zero-days/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^24]",
+      "title": "TuxCare，PwnEscape 与编号的对应",
+      "url": "https://support.tuxcare.com/hc/en-us/articles/31077687673756-CVE-2026-99999-Pwnescape-live-patch-ETA",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^25]",
+      "title": "内核项目的 AI 贡献说明",
+      "url": "https://docs.kernel.org/7.2/process/coding-assistants.html",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^26]",
+      "title": "Kong，PoolSlip 编号",
+      "url": "https://developer.konghq.com/support/security/security-advisory-cve-2026-9256/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^27]",
+      "title": "Ubuntu，CVE-2026-99999",
+      "url": "https://ubuntu.com/security/CVE-2026-99999",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    }
+  ]
+}

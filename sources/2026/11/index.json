@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "archive_note": "2026-11-12 首录；已访问来源网页；当前 GitHub 连接器未抓取原文 HTML 快照，全部标记 snapshot pending；NVIDIA 11 月 12 日离任官网原文待补。 2026-12-01 补录 BIS 远程算力规则、黄仁勋复任及 Fleet Intelligence 合规计划；新增来源快照待归档。 2026-12-12 合并补录 11 月 24 日审查调查及地方 AI 政策背景；十项来源的快照仍待归档。",
   "sources": [
     {
@@ -769,6 +769,22 @@
       "snapshot": "ds-96.html",
       "archived_at": "2026-12-31",
       "sha256": "0437e2c08f1f2fab67266797e452bde08b8d4f1bbd0d61fa984ec8c0c2d8bf74"
+    },
+    {
+      "ref": "[^97]",
+      "title": "OpenAI，A thousand fewer paths to root，2026-11-04",
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "ref": "[^98]",
+      "title": "Microsoft FORGE Lab，Lessons from 59 Linux Kernel Bug Reports，2026-11-11",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
+      "snapshot": null,
+      "status": "snapshot_pending",
+      "checked_at": "2027-01-01"
     }
   ]
 }

@@ -1,0 +1,1064 @@
+{
+  "checked_at": "2027-01-01",
+  "source": "CVEProject/cvelistV5",
+  "commit": "4597e1639bfeb9f90574bd9cccdfffafbb53b6e7",
+  "commit_time": "2027-01-01T10:08:49Z",
+  "records": [
+    {
+      "id": "CVE-2016-5195",
+      "path": "cves/2016/5xxx/CVE-2016-5195.json",
+      "blob": "78272fc1328ddfd680c6208c4cd9c435d78e17b5",
+      "state": "PUBLISHED",
+      "assigner": "Chrome",
+      "datePublished": "2016-11-10"
+    },
+    {
+      "id": "CVE-2022-0847",
+      "path": "cves/2022/0xxx/CVE-2022-0847.json",
+      "blob": "fb91d26705c5570e3a4294ad3015d863d9eaecef",
+      "state": "PUBLISHED",
+      "assigner": "redhat",
+      "datePublished": "2022-03-07"
+    },
+    {
+      "id": "CVE-2022-2602",
+      "path": "cves/2022/2xxx/CVE-2022-2602.json",
+      "blob": "9c58513f9702eacf7cf1358fe860edc0ac470f36",
+      "state": "PUBLISHED",
+      "assigner": "canonical",
+      "datePublished": "2024-01-08"
+    },
+    {
+      "id": "CVE-2026-31431",
+      "path": "cves/2026/31xxx/CVE-2026-31431.json",
+      "blob": "9c903de03608b05c4ac54dfeb6c813ea27e9ced4",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-04-22"
+    },
+    {
+      "id": "CVE-2026-43121",
+      "path": "cves/2026/43xxx/CVE-2026-43121.json",
+      "blob": "68d835031d3863db4e3dbd121bbd65e5f113120e",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-06"
+    },
+    {
+      "id": "CVE-2026-43284",
+      "path": "cves/2026/43xxx/CVE-2026-43284.json",
+      "blob": "b88b283a0b3b717249dafdbf8e65801564eb378a",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-08"
+    },
+    {
+      "id": "CVE-2026-43500",
+      "path": "cves/2026/43xxx/CVE-2026-43500.json",
+      "blob": "fff9f2495c406f06efa41fb24943529af01a8014",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-11"
+    },
+    {
+      "id": "CVE-2026-46300",
+      "path": "cves/2026/46xxx/CVE-2026-46300.json",
+      "blob": "ea58a3f353320cb11a7e08afd2f077b1d5329ab3",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-23"
+    },
+    {
+      "id": "CVE-2026-46333",
+      "path": "cves/2026/46xxx/CVE-2026-46333.json",
+      "blob": "3d71081ebdbd25cbf9d63e14dc02e584e378e500",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-15"
+    },
+    {
+      "id": "CVE-2026-31635",
+      "path": "cves/2026/31xxx/CVE-2026-31635.json",
+      "blob": "cb6c2e9344c232e95c618667b1016c522306c087",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-04-24"
+    },
+    {
+      "id": "CVE-2026-43494",
+      "path": "cves/2026/43xxx/CVE-2026-43494.json",
+      "blob": "f8d353765703eb61b9186224ce52abdaf619ba99",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-21"
+    },
+    {
+      "id": "CVE-2026-43503",
+      "path": "cves/2026/43xxx/CVE-2026-43503.json",
+      "blob": "9d1afb2742dabeef0c6213661815ed3c10750c8b",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-23"
+    },
+    {
+      "id": "CVE-2026-46331",
+      "path": "cves/2026/46xxx/CVE-2026-46331.json",
+      "blob": "76ac29297d3ff8c66a2e86d97a776f30e0db7df3",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-06-16"
+    },
+    {
+      "id": "CVE-2026-46242",
+      "path": "cves/2026/46xxx/CVE-2026-46242.json",
+      "blob": "133fbf7c60ebcfb26c98312ad104de96f5dd176a",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-30"
+    },
+    {
+      "id": "CVE-2026-145930",
+      "path": "cves/2026/145xxx/CVE-2026-145930.json",
+      "blob": "cfbdea7ab21f79bde2976e9c403172d33b1f7c71",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-16"
+    },
+    {
+      "id": "CVE-2026-157839",
+      "path": "cves/2026/157xxx/CVE-2026-157839.json",
+      "blob": "ab6d03d9fca6e54a561b1e94a87681408afaa140",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-29"
+    },
+    {
+      "id": "CVE-2026-157840",
+      "path": "cves/2026/157xxx/CVE-2026-157840.json",
+      "blob": "5977a42336d51bc791acd1bafe04551ed00f3e0a",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-29"
+    },
+    {
+      "id": "CVE-2026-146221",
+      "path": "cves/2026/146xxx/CVE-2026-146221.json",
+      "blob": "832b0faf562789be2fe5256b0de55cd1001afb72",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-16"
+    },
+    {
+      "id": "CVE-2026-157797",
+      "path": "cves/2026/157xxx/CVE-2026-157797.json",
+      "blob": "e1637d1edf8f039338bab17dd3fe003d9046cdeb",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-29"
+    },
+    {
+      "id": "CVE-2026-157796",
+      "path": "cves/2026/157xxx/CVE-2026-157796.json",
+      "blob": "b641e2b74bf9c7571b7b55a17715daf39b2cf987",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-29"
+    },
+    {
+      "id": "CVE-2026-143152",
+      "path": "cves/2026/143xxx/CVE-2026-143152.json",
+      "blob": "cc220c6e81dfc710543b56b3d1283b49f8b3bbaa",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "id": "CVE-2026-23240",
+      "path": "cves/2026/23xxx/CVE-2026-23240.json",
+      "blob": "ee88dc8389071e4253fca4f31d77f55887109377",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-03-10"
+    },
+    {
+      "id": "CVE-2026-80521",
+      "path": "cves/2026/80xxx/CVE-2026-80521.json",
+      "blob": "27ef080d283e66a6c32f884846089dcb063a2c2f",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-08-26"
+    },
+    {
+      "id": "CVE-2026-53359",
+      "path": "cves/2026/53xxx/CVE-2026-53359.json",
+      "blob": "03554c3f3cae9d8763201c9ee5faf411f688a8db",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-07-04"
+    },
+    {
+      "id": "CVE-2026-99999",
+      "path": "cves/2026/99xxx/CVE-2026-99999.json",
+      "blob": "82bf91e4369921d0ec1979768ffc7601890e74d6",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-10-15"
+    },
+    {
+      "id": "CVE-2026-43499",
+      "path": "cves/2026/43xxx/CVE-2026-43499.json",
+      "blob": "1621cea998008233c64aef8f4e4bd85881131877",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-21"
+    },
+    {
+      "id": "CVE-2026-68169",
+      "path": "cves/2026/68xxx/CVE-2026-68169.json",
+      "blob": "3cc5f4c9a46e1be63e0d2607e67aae24ab4b58f0",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-08-10"
+    },
+    {
+      "id": "CVE-2026-99460",
+      "path": "cves/2026/99xxx/CVE-2026-99460.json",
+      "blob": "69ebb7b7a6046e2681f113154f7d867eb731ed87",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-11-19"
+    },
+    {
+      "id": "CVE-2026-136270",
+      "path": "cves/2026/136xxx/CVE-2026-136270.json",
+      "blob": "7a08b2a5807c47b4f3d1af413a2049fda5227000",
+      "state": "PUBLISHED",
+      "assigner": "glibc",
+      "datePublished": "2026-12-08"
+    },
+    {
+      "id": "CVE-2026-80530",
+      "path": "cves/2026/80xxx/CVE-2026-80530.json",
+      "blob": "4e837181313d5768f08b8a298b33c1549d1857dc",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-08-26"
+    },
+    {
+      "id": "CVE-2026-64600",
+      "path": "cves/2026/64xxx/CVE-2026-64600.json",
+      "blob": "e0e9ce7226406571cca1853d5202f02bdec1b21a",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "id": "CVE-2026-43502",
+      "path": "cves/2026/43xxx/CVE-2026-43502.json",
+      "blob": "362e254d7450cd4167b0ab81b514859ebfa08c0f",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-21"
+    },
+    {
+      "id": "CVE-2026-62840",
+      "path": "cves/2026/62xxx/CVE-2026-62840.json",
+      "blob": "2177fcb79ae419fc7b7d3e35fddf71185e11c1e0",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-10-13"
+    },
+    {
+      "id": "CVE-2026-17523",
+      "path": "cves/2026/17xxx/CVE-2026-17523.json",
+      "blob": "d890db6849fb44e52b35f6b0853365e3cacba268",
+      "state": "PUBLISHED",
+      "assigner": "redhat",
+      "datePublished": "2026-07-27"
+    },
+    {
+      "id": "CVE-2026-146388",
+      "path": "cves/2026/146xxx/CVE-2026-146388.json",
+      "blob": "7db3ca61f1789d5e0d0e1be4f20701fd38fe8868",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-22"
+    },
+    {
+      "id": "CVE-2026-43074",
+      "path": "cves/2026/43xxx/CVE-2026-43074.json",
+      "blob": "04bf00856fead443ce80a4aed772496ce71ddafb",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-05-06"
+    },
+    {
+      "id": "CVE-2026-31554",
+      "path": "cves/2026/31xxx/CVE-2026-31554.json",
+      "blob": "0a59b5efd0cb71479054e43ac3c942be5e65dc85",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-04-24"
+    },
+    {
+      "id": "CVE-2026-23278",
+      "path": "cves/2026/23xxx/CVE-2026-23278.json",
+      "blob": "cc9da548765c4a2363059bb39db0f20d93b0facd",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-03-20"
+    },
+    {
+      "id": "CVE-2026-23111",
+      "path": "cves/2026/23xxx/CVE-2026-23111.json",
+      "blob": "fb938e2a40b8edf93e435bdb1fbc9daa2c5b5d24",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-02-13"
+    },
+    {
+      "id": "CVE-2026-23231",
+      "path": "cves/2026/23xxx/CVE-2026-23231.json",
+      "blob": "d335450d0f73d3fc8430afcc0d43ab7290d99783",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "id": "CVE-2026-64564",
+      "path": "cves/2026/64xxx/CVE-2026-64564.json",
+      "blob": "5b089041213653e91f4e05d812905a4516018c78",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-08-04"
+    },
+    {
+      "id": "CVE-2026-143534",
+      "path": "cves/2026/143xxx/CVE-2026-143534.json",
+      "blob": "476150a52d24cc40bf4c6e916bd5e0bd3eb40f42",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-12-07"
+    },
+    {
+      "id": "CVE-2026-74580",
+      "path": "cves/2026/74xxx/CVE-2026-74580.json",
+      "blob": "572787b32fa9cddb9b0b26e4a2955c095b4bc57a",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-08-21"
+    },
+    {
+      "id": "CVE-2026-41054",
+      "path": "cves/2026/41xxx/CVE-2026-41054.json",
+      "blob": "848a4917bcdf6dc33e23605fa391c4fc3fba197e",
+      "state": "PUBLISHED",
+      "assigner": "suse",
+      "datePublished": "2026-05-20"
+    },
+    {
+      "id": "CVE-2026-98248",
+      "path": "cves/2026/98xxx/CVE-2026-98248.json",
+      "blob": "85210ac16ba6dc91040e3d2400871bce6291277f",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-10-06"
+    },
+    {
+      "id": "CVE-2026-90177",
+      "path": "cves/2026/90xxx/CVE-2026-90177.json",
+      "blob": "4f4e95051db0d227ac5bcaed518ec0a60be18855",
+      "state": "PUBLISHED",
+      "assigner": "Linux",
+      "datePublished": "2026-09-17"
+    },
+    {
+      "id": "CVE-2026-40369",
+      "path": "cves/2026/40xxx/CVE-2026-40369.json",
+      "blob": "104646452bdf4b64666ac71bca1b6b90ffee96a6",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-05-12"
+    },
+    {
+      "id": "CVE-2026-68820",
+      "path": "cves/2026/68xxx/CVE-2026-68820.json",
+      "blob": "e8249f976f39c820e655aae3dcea347f2ae877e2",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "id": "CVE-2026-61348",
+      "path": "cves/2026/61xxx/CVE-2026-61348.json",
+      "blob": "9c3fd864eebaa6881522802516511f6b4b2b1895",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "id": "CVE-2026-70307",
+      "path": "cves/2026/70xxx/CVE-2026-70307.json",
+      "blob": "4d71d1cc2c0f9dc62bdc3854252faf02044caecd",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "id": "CVE-2026-62832",
+      "path": "cves/2026/62xxx/CVE-2026-62832.json",
+      "blob": "d46b6fdb36d9df80989a1aa24ccaef29674f9dd1",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "id": "CVE-2026-81963",
+      "path": "cves/2026/81xxx/CVE-2026-81963.json",
+      "blob": "df6bfd9fcdd53d76499446c0718952ff73a1a35b",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "id": "CVE-2026-69840",
+      "path": "cves/2026/69xxx/CVE-2026-69840.json",
+      "blob": "1a9fcea432c8368c79e91faa80acc4f47b3751fb",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-10-13"
+    },
+    {
+      "id": "CVE-2026-122537",
+      "path": "cves/2026/122xxx/CVE-2026-122537.json",
+      "blob": "aabefd0962d28ddf3bcad792d354addbeab16625",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-12-08"
+    },
+    {
+      "id": "CVE-2026-68834",
+      "path": "cves/2026/68xxx/CVE-2026-68834.json",
+      "blob": "bb16c45acdb7b45afb418258498f705659b95a56",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "id": "CVE-2026-85880",
+      "path": "cves/2026/85xxx/CVE-2026-85880.json",
+      "blob": "6d6b539452b8379736c593e3220ef971c88b7547",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "id": "CVE-2026-137213",
+      "path": "cves/2026/137xxx/CVE-2026-137213.json",
+      "blob": "9915b0d2c97014381fd7e140445cdd53e1a42ea8",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-12-08"
+    },
+    {
+      "id": "CVE-2026-50343",
+      "path": "cves/2026/50xxx/CVE-2026-50343.json",
+      "blob": "fe9a7e48cf53a9e4f476cdbf0bb5e96f0215bf62",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-07-14"
+    },
+    {
+      "id": "CVE-2026-69433",
+      "path": "cves/2026/69xxx/CVE-2026-69433.json",
+      "blob": "0bf6f8e5079f9ffb8e2529a28e8cb262a7da4780",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "id": "CVE-2026-66804",
+      "path": "cves/2026/66xxx/CVE-2026-66804.json",
+      "blob": "f9c484be5ffa66fb9442bb63da65c963a359d9cd",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "id": "CVE-2026-62737",
+      "path": "cves/2026/62xxx/CVE-2026-62737.json",
+      "blob": "2853bf6196beb0a79111362add3268a0bb2cd6f3",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "id": "CVE-2026-83690",
+      "path": "cves/2026/83xxx/CVE-2026-83690.json",
+      "blob": "56dd730c6ef6d62d6518cc31499f483043be05af",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-10-13"
+    },
+    {
+      "id": "CVE-2026-21519",
+      "path": "cves/2026/21xxx/CVE-2026-21519.json",
+      "blob": "6c5a5828b796d7411f082d263ff1a94308b6c5ae",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-02-10"
+    },
+    {
+      "id": "CVE-2026-33825",
+      "path": "cves/2026/33xxx/CVE-2026-33825.json",
+      "blob": "0ba2c6c44630ddb46448131def15080eb07e5a2e",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-04-14"
+    },
+    {
+      "id": "CVE-2026-85868",
+      "path": "cves/2026/85xxx/CVE-2026-85868.json",
+      "blob": "183770e6cd1adad8cbb0d286c05cbc50b2baf3ff",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-10-13"
+    },
+    {
+      "id": "CVE-2026-85870",
+      "path": "cves/2026/85xxx/CVE-2026-85870.json",
+      "blob": "871faf88f77ac72d4bb70809f097f62509e86c5c",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-10-13"
+    },
+    {
+      "id": "CVE-2026-112445",
+      "path": "cves/2026/112xxx/CVE-2026-112445.json",
+      "blob": "04e303b04643f7a0fe03e993dc2feb32244b842d",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-12-14"
+    },
+    {
+      "id": "CVE-2026-113929",
+      "path": "cves/2026/113xxx/CVE-2026-113929.json",
+      "blob": "44315c5ef6cdc2ad5a8014ccfb95f5529ddd8870",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-12-14"
+    },
+    {
+      "id": "CVE-2026-39875",
+      "path": "cves/2026/39xxx/CVE-2026-39875.json",
+      "blob": "08d46799122079c185a91e675148047de4b872ea",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-07-27"
+    },
+    {
+      "id": "CVE-2026-0299",
+      "path": "cves/2026/0xxx/CVE-2026-0299.json",
+      "blob": "9521235b6f7aee13860894c3a7ffb6610316f047",
+      "state": "PUBLISHED",
+      "assigner": "palo_alto",
+      "datePublished": "2026-08-13"
+    },
+    {
+      "id": "CVE-2026-0246",
+      "path": "cves/2026/0xxx/CVE-2026-0246.json",
+      "blob": "18eced8b6495c0ef05d91cd37106dc90ec67d845",
+      "state": "PUBLISHED",
+      "assigner": "palo_alto",
+      "datePublished": "2026-05-13"
+    },
+    {
+      "id": "CVE-2026-43689",
+      "path": "cves/2026/43xxx/CVE-2026-43689.json",
+      "blob": "21b1a7cf4462e4a72d8e36b6e434f72bcc1d56e0",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "id": "CVE-2026-112705",
+      "path": "cves/2026/112xxx/CVE-2026-112705.json",
+      "blob": "81cf3c958068e4d2f96f46fc395a3a07d40bd1c3",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "id": "CVE-2025-31277",
+      "path": "cves/2025/31xxx/CVE-2025-31277.json",
+      "blob": "691b0fad76af1cef0226f425a756a918b3166989",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2025-07-29"
+    },
+    {
+      "id": "CVE-2026-20700",
+      "path": "cves/2026/20xxx/CVE-2026-20700.json",
+      "blob": "39245dc7a5d2f73b455b15b6646a540706539086",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-02-11"
+    },
+    {
+      "id": "CVE-2026-132409",
+      "path": "cves/2026/132xxx/CVE-2026-132409.json",
+      "blob": "2451e577c0a17a41ced4b79ed8e20e426ec2938c",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-12-14"
+    },
+    {
+      "id": "CVE-2026-28951",
+      "path": "cves/2026/28xxx/CVE-2026-28951.json",
+      "blob": "fe460cb1bb36e5bbdd1dae540982aa5b226f4997",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-05-11"
+    },
+    {
+      "id": "CVE-2026-64747",
+      "path": "cves/2026/64xxx/CVE-2026-64747.json",
+      "blob": "92d6d6517d67c1e6aa667f56ba99637fff5cf300",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-07-27"
+    },
+    {
+      "id": "CVE-2026-28858",
+      "path": "cves/2026/28xxx/CVE-2026-28858.json",
+      "blob": "3ac032b29edd1bd28490f7e90bf5ed0958ad7df1",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-03-25"
+    },
+    {
+      "id": "CVE-2026-132377",
+      "path": "cves/2026/132xxx/CVE-2026-132377.json",
+      "blob": "fa3ba68dfb79b25364571b43f1fbc3bbfbeb74d8",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-12-14"
+    },
+    {
+      "id": "CVE-2026-20631",
+      "path": "cves/2026/20xxx/CVE-2026-20631.json",
+      "blob": "556f4b1b07fb85ce6423736328cf1579a490c9f0",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-03-25"
+    },
+    {
+      "id": "CVE-2026-145421",
+      "path": "cves/2026/145xxx/CVE-2026-145421.json",
+      "blob": "e221fac79478c9b911de4dac8e15d6b2d76ce54e",
+      "state": "PUBLISHED",
+      "assigner": "apple",
+      "datePublished": "2026-12-14"
+    },
+    {
+      "id": "CVE-2024-3094",
+      "path": "cves/2024/3xxx/CVE-2024-3094.json",
+      "blob": "a6e7718ddb2d6dd69de9f390e3d4201609693324",
+      "state": "PUBLISHED",
+      "assigner": "redhat",
+      "datePublished": "2024-03-29"
+    },
+    {
+      "id": "CVE-2026-42945",
+      "path": "cves/2026/42xxx/CVE-2026-42945.json",
+      "blob": "99103654eef3d15b1664522d725a4001c5e8048d",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-05-13"
+    },
+    {
+      "id": "CVE-2025-9256",
+      "path": "cves/2025/9xxx/CVE-2025-9256.json",
+      "blob": "26e0904b2d812f358f0c83be94801dff5ecdcc16",
+      "state": "PUBLISHED",
+      "assigner": "twcert",
+      "datePublished": "2025-08-22"
+    },
+    {
+      "id": "CVE-2026-42530",
+      "path": "cves/2026/42xxx/CVE-2026-42530.json",
+      "blob": "cca233ff7e80f0bac3f06234658e82c9af8b33f7",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-06-17"
+    },
+    {
+      "id": "CVE-2026-42533",
+      "path": "cves/2026/42xxx/CVE-2026-42533.json",
+      "blob": "3937d60b140c8009f0ca5af2f756751847a3adfa",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-07-15"
+    },
+    {
+      "id": "CVE-2026-123007",
+      "path": "cves/2026/123xxx/CVE-2026-123007.json",
+      "blob": "2b2cf8777a86afe6d4c343fc798d69f80f22d4c4",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "id": "CVE-2026-123633",
+      "path": "cves/2026/123xxx/CVE-2026-123633.json",
+      "blob": "0ca1934be71c2cca49a51bbda0c11a891940567d",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "id": "CVE-2026-63030",
+      "path": "cves/2026/63xxx/CVE-2026-63030.json",
+      "blob": "929a735f9bbdfb28e63603effb63ec951ebd123a",
+      "state": "PUBLISHED",
+      "assigner": "WPScan",
+      "datePublished": "2026-07-17"
+    },
+    {
+      "id": "CVE-2026-60137",
+      "path": "cves/2026/60xxx/CVE-2026-60137.json",
+      "blob": "31160d75f1fd9f9d01e76ced5c0783b81b654cbc",
+      "state": "PUBLISHED",
+      "assigner": "WPScan",
+      "datePublished": "2026-07-17"
+    },
+    {
+      "id": "CVE-2026-159651",
+      "path": "cves/2026/159xxx/CVE-2026-159651.json",
+      "blob": "ba7ef1a589b9ba01850680c9ac4443bcd5d89e50",
+      "state": "PUBLISHED",
+      "assigner": "mitre",
+      "datePublished": "2026-12-24"
+    },
+    {
+      "id": "CVE-2026-109618",
+      "path": "cves/2026/109xxx/CVE-2026-109618.json",
+      "blob": "17af99f351b4194cdf2eea7e0c45c6de2481ea05",
+      "state": "PUBLISHED",
+      "assigner": "php",
+      "datePublished": "2026-10-21"
+    },
+    {
+      "id": "CVE-2026-109619",
+      "path": "cves/2026/109xxx/CVE-2026-109619.json",
+      "blob": "57e36d93beade412838bdf9271f3442cacf05a16",
+      "state": "PUBLISHED",
+      "assigner": "php",
+      "datePublished": "2026-10-21"
+    },
+    {
+      "id": "CVE-2026-128988",
+      "path": "cves/2026/128xxx/CVE-2026-128988.json",
+      "blob": "14726325ba16d92f06e03611afac116b11c9bef5",
+      "state": "PUBLISHED",
+      "assigner": "php",
+      "datePublished": "2026-12-17"
+    },
+    {
+      "id": "CVE-2026-143945",
+      "path": "cves/2026/143xxx/CVE-2026-143945.json",
+      "blob": "ebd8489bb62252ada49ba8973cf3b7b10616c2b0",
+      "state": "PUBLISHED",
+      "assigner": "openjs",
+      "datePublished": "2026-12-17"
+    },
+    {
+      "id": "CVE-2026-58043",
+      "path": "cves/2026/58xxx/CVE-2026-58043.json",
+      "blob": "795bc68fdb0f77a5da922de97da2cd7355079ef6",
+      "state": "PUBLISHED",
+      "assigner": "hackerone",
+      "datePublished": "2026-07-30"
+    },
+    {
+      "id": "CVE-2026-106073",
+      "path": "cves/2026/106xxx/CVE-2026-106073.json",
+      "blob": "4c66e1dc67b16eda23bd7001a62db3055ba909a3",
+      "state": "PUBLISHED",
+      "assigner": "hackerone",
+      "datePublished": "2026-10-23"
+    },
+    {
+      "id": "CVE-2026-143946",
+      "path": "cves/2026/143xxx/CVE-2026-143946.json",
+      "blob": "b6898fa678476dfbc613ea4b17708ee9047df210",
+      "state": "PUBLISHED",
+      "assigner": "openjs",
+      "datePublished": "2026-12-09"
+    },
+    {
+      "id": "CVE-2026-123634",
+      "path": "cves/2026/123xxx/CVE-2026-123634.json",
+      "blob": "1b411d1b2b12e767361764cd345971734415e6dc",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "id": "CVE-2026-121810",
+      "path": "cves/2026/121xxx/CVE-2026-121810.json",
+      "blob": "afb00e5f1174cdef747ba386c64dff577ea32bff",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "id": "CVE-2026-113425",
+      "path": "cves/2026/113xxx/CVE-2026-113425.json",
+      "blob": "5c5a288a5fbaacc6a43c7e8a3104819c1642b1ff",
+      "state": "PUBLISHED",
+      "assigner": "f5",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "id": "CVE-2026-137827",
+      "path": "cves/2026/137xxx/CVE-2026-137827.json",
+      "blob": "15fff965142e968ff1d93bf844093930b0de13c9",
+      "state": "PUBLISHED",
+      "assigner": "apache",
+      "datePublished": "2026-12-10"
+    },
+    {
+      "id": "CVE-2026-119618",
+      "path": "cves/2026/119xxx/CVE-2026-119618.json",
+      "blob": "7e1466bfa91c9557a0cc292df9ab99ba40a99a9f",
+      "state": "PUBLISHED",
+      "assigner": "apache",
+      "datePublished": "2026-11-11"
+    },
+    {
+      "id": "CVE-2026-86805",
+      "path": "cves/2026/86xxx/CVE-2026-86805.json",
+      "blob": "45cd676286ef5a1659bc380260891cb982c9c81e",
+      "state": "PUBLISHED",
+      "assigner": "glibc",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "id": "CVE-2026-142748",
+      "path": "cves/2026/142xxx/CVE-2026-142748.json",
+      "blob": "001313cc0a442dba4f3f252bc02b3f9abee9c3cf",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-12-08"
+    },
+    {
+      "id": "CVE-2026-87902",
+      "path": "cves/2026/87xxx/CVE-2026-87902.json",
+      "blob": "1baf0d31c8b250d8b9ae8dd70d94b750cbe8abb9",
+      "state": "PUBLISHED",
+      "assigner": "hackerone",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "id": "CVE-2026-34980",
+      "path": "cves/2026/34xxx/CVE-2026-34980.json",
+      "blob": "900d02121e7c5cd4235b1057c6d6171c8e4e7620",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "datePublished": "2026-04-03"
+    },
+    {
+      "id": "CVE-2026-34990",
+      "path": "cves/2026/34xxx/CVE-2026-34990.json",
+      "blob": "97820ded431f901309c53ca265911aea947401c7",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "datePublished": "2026-04-03"
+    },
+    {
+      "id": "CVE-2026-111497",
+      "path": "cves/2026/111xxx/CVE-2026-111497.json",
+      "blob": "b21601d4555c2df9f3d7e7a1e1d3c9181dadbd7f",
+      "state": "PUBLISHED",
+      "assigner": "Google",
+      "datePublished": "2026-10-22"
+    },
+    {
+      "id": "CVE-2026-101337",
+      "path": "cves/2026/101xxx/CVE-2026-101337.json",
+      "blob": "ff0711d754b2f7d99d88aff23b537bd69e4f1157",
+      "state": "PUBLISHED",
+      "assigner": "NLnet Labs",
+      "datePublished": "2026-10-14"
+    },
+    {
+      "id": "CVE-2026-110264",
+      "path": "cves/2026/110xxx/CVE-2026-110264.json",
+      "blob": "a8031d604f061bf0236cdde30d320a55030a2d46",
+      "state": "PUBLISHED",
+      "assigner": "GitLab",
+      "datePublished": "2026-10-22"
+    },
+    {
+      "id": "CVE-2026-145700",
+      "path": "cves/2026/145xxx/CVE-2026-145700.json",
+      "blob": "bc725f886dbf8c64da2e90f8fe36ae24b8f5085d",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-12-08"
+    },
+    {
+      "id": "CVE-2026-114938",
+      "path": "cves/2026/114xxx/CVE-2026-114938.json",
+      "blob": "52dd530eb6d6a95c6e94a0940dfdba780644bc7d",
+      "state": "PUBLISHED",
+      "assigner": "oracle",
+      "datePublished": "2026-11-17"
+    },
+    {
+      "id": "CVE-2026-76964",
+      "path": "cves/2026/76xxx/CVE-2026-76964.json",
+      "blob": "fb7b6e87d403141b667a743aa05a6e0382e1f816",
+      "state": "PUBLISHED",
+      "assigner": "sap",
+      "datePublished": "2026-11-10"
+    },
+    {
+      "id": "CVE-2026-89126",
+      "path": "cves/2026/89xxx/CVE-2026-89126.json",
+      "blob": "b16402a3a1474f06a999165bc8694de4985a94cb",
+      "state": "PUBLISHED",
+      "assigner": "sap",
+      "datePublished": "2026-11-10"
+    },
+    {
+      "id": "CVE-2026-123912",
+      "path": "cves/2026/123xxx/CVE-2026-123912.json",
+      "blob": "f8b4c13caa33b75ed101712a929bcd4950b693cf",
+      "state": "PUBLISHED",
+      "assigner": "vmware",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "id": "CVE-2026-50685",
+      "path": "cves/2026/50xxx/CVE-2026-50685.json",
+      "blob": "679832a9454495d83394bc85baaa57c98bb45aae",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-07-14"
+    },
+    {
+      "id": "CVE-2026-50518",
+      "path": "cves/2026/50xxx/CVE-2026-50518.json",
+      "blob": "2aec1e81f4db7a7d73994a0344e0f0be39fc4b40",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-07-14"
+    },
+    {
+      "id": "CVE-2026-69852",
+      "path": "cves/2026/69xxx/CVE-2026-69852.json",
+      "blob": "89b646d73886b4316d2036d154d9f3ae8dd8f2af",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "id": "CVE-2026-69910",
+      "path": "cves/2026/69xxx/CVE-2026-69910.json",
+      "blob": "1a15155f6220d87dffdb6c63dffd750f126646c3",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "id": "CVE-2026-73921",
+      "path": "cves/2026/73xxx/CVE-2026-73921.json",
+      "blob": "b10f3fb971df256a819c250d6a01ad4b70812e33",
+      "state": "PUBLISHED",
+      "assigner": "oracle",
+      "datePublished": "2026-08-18"
+    },
+    {
+      "id": "CVE-2026-48710",
+      "path": "cves/2026/48xxx/CVE-2026-48710.json",
+      "blob": "0cc48177ca022b2115633440aece5c904cb0c40b",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "datePublished": "2026-05-26"
+    },
+    {
+      "id": "CVE-2026-42271",
+      "path": "cves/2026/42xxx/CVE-2026-42271.json",
+      "blob": "316b41a2df9085168801104da6f30b4569fb98fb",
+      "state": "PUBLISHED",
+      "assigner": "GitHub_M",
+      "datePublished": "2026-05-08"
+    },
+    {
+      "id": "CVE-2026-123158",
+      "path": "cves/2026/123xxx/CVE-2026-123158.json",
+      "blob": "8ca3970787e1f639030ce1329c2d7b6a05bd8001",
+      "state": "PUBLISHED",
+      "assigner": "mitre",
+      "datePublished": "2026-11-05"
+    },
+    {
+      "id": "CVE-2026-108015",
+      "path": "cves/2026/108xxx/CVE-2026-108015.json",
+      "blob": "4d0e6bc98019d01c856fdb5c68791701b4466b45",
+      "state": "PUBLISHED",
+      "assigner": "HCL",
+      "datePublished": "2026-10-27"
+    },
+    {
+      "id": "CVE-2026-109141",
+      "path": "cves/2026/109xxx/CVE-2026-109141.json",
+      "blob": "4e130ced707b09ac2d304677f1605daa690cd7c2",
+      "state": "PUBLISHED",
+      "assigner": "NLnet Labs",
+      "datePublished": "2026-11-02"
+    },
+    {
+      "id": "CVE-2026-42769",
+      "path": "cves/2026/42xxx/CVE-2026-42769.json",
+      "blob": "fe19385128ac55e90ebe1b4542930ce14129d003",
+      "state": "PUBLISHED",
+      "assigner": "openssl",
+      "datePublished": "2026-06-09"
+    },
+    {
+      "id": "CVE-2026-54121",
+      "path": "cves/2026/54xxx/CVE-2026-54121.json",
+      "blob": "bed10a7fb52f9a178dda67619487fbae0d90ea0e",
+      "state": "PUBLISHED",
+      "assigner": "microsoft",
+      "datePublished": "2026-07-14"
+    },
+    {
+      "id": "CVE-2026-76234",
+      "path": "cves/2026/76xxx/CVE-2026-76234.json",
+      "blob": "7a5ad799eadb8a38d47c790a603d33f04b530c04",
+      "state": "PUBLISHED",
+      "assigner": "VulnCheck",
+      "datePublished": "2026-08-19"
+    },
+    {
+      "id": "CVE-2026-4115",
+      "path": "cves/2026/4xxx/CVE-2026-4115.json",
+      "blob": "d454954205c5389174d2977e6c376c14355f9954",
+      "state": "PUBLISHED",
+      "assigner": "VulDB",
+      "datePublished": "2026-03-22"
+    },
+    {
+      "id": "CVE-2026-54872",
+      "path": "cves/2026/54xxx/CVE-2026-54872.json",
+      "blob": "1720eefeded5c4504da0eab1064fa6dcbdb68020",
+      "state": "PUBLISHED",
+      "assigner": "openssl",
+      "datePublished": "2026-09-29"
+    }
+  ]
+}
